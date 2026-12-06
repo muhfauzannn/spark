@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readCatalog, searchCatalog, validateCatalog } from '../.agents/skills/ui-reference-lab/scripts/catalog.mjs';
+import { readCatalog, searchCatalog, validateCatalog } from '../.agents/skills/spark/scripts/catalog.mjs';
 
 const catalog = readCatalog();
 

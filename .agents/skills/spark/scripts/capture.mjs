@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 
 const settings = { deviceScaleFactor: 1, locale: 'en-US', timezoneId: 'UTC', colorScheme: 'light', reducedMotion: 'no-preference' };
-const trackingKey = '__uiReferenceLabAnimations';
+const trackingKey = '__sparkReferenceAnimations';
 
 function validateScenario(scenario) {
   const { url, section, viewports, framesMs = [], interaction, targets = {}, mask = [] } = scenario;
@@ -95,7 +95,7 @@ async function recordFrame(section, targets, mask, output, label, offsetMs = nul
   return { label, offsetMs, screenshot, ...measurements };
 }
 
-export async function captureScenario(scenario, outputDir, { channel = process.env.ZAN_UI_BROWSER_CHANNEL } = {}) {
+export async function captureScenario(scenario, outputDir, { channel = process.env.SPARK_BROWSER_CHANNEL } = {}) {
   validateScenario(scenario);
   const { url, section: selector, targets = {}, mask = [], viewports, interaction, framesMs = [] } = scenario;
   const output = resolve(outputDir);

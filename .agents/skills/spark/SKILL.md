@@ -1,9 +1,9 @@
 ---
-name: ui-reference-lab
+name: spark
 description: Find a concrete UI reference for a requested web component or section, inspect the live page at multiple viewport sizes and interaction states, then implement and verify the section against browser evidence. Use for reference-led heroes, pricing tables, feature sections, navigation, directories, testimonials, FAQs, and interaction or animation matching.
 ---
 
-# UI Reference Lab
+# Spark
 
 Work on one component or section at a time. Preserve a user-supplied reference when it fits the request. Otherwise, turn the brief into a section type, content requirements, viewport behavior, and interaction needs. Read the project for its existing components, tokens, and normal entry point.
 

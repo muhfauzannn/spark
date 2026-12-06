@@ -5,8 +5,8 @@ import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
-import { captureScenario } from '../.agents/skills/ui-reference-lab/scripts/capture.mjs';
-import { compareCaptures } from '../.agents/skills/ui-reference-lab/scripts/compare.mjs';
+import { captureScenario } from '../.agents/skills/spark/scripts/capture.mjs';
+import { compareCaptures } from '../.agents/skills/spark/scripts/compare.mjs';
 
 const pages = {
   '/reference': new URL('./fixtures/reference.html', import.meta.url),
@@ -25,7 +25,7 @@ const implementationSelectors = {
 };
 
 test('a responsive section matches an authorized baseline and fails with a delayed trigger', { timeout: 60000 }, async (t) => {
-  const fixtureDir = await mkdtemp(join(tmpdir(), 'zan-ui-e2e-'));
+  const fixtureDir = await mkdtemp(join(tmpdir(), 'spark-e2e-'));
   const server = createServer(async (request, response) => {
     const path = new URL(request.url, 'http://localhost').pathname;
     if (!Object.hasOwn(pages, path)) {

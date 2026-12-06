@@ -30,13 +30,13 @@ The example requires new, inspectable animations triggered by the click. Omit `f
 Mask only replaceable visual content, using matching regions in both captures. Include those same slots as measurement targets. Persist source captures before editing the implementation. Each capture requires a new directory and saves `capture.json` only after the run completes.
 
 ```sh
-SKILL_DIR=.agents/skills/ui-reference-lab
+SKILL_DIR=.agents/skills/spark
 node "$SKILL_DIR/scripts/capture.mjs" reference.scenario.json artifacts/baseline
 node "$SKILL_DIR/scripts/capture.mjs" implementation.scenario.json artifacts/implementation
 node "$SKILL_DIR/scripts/compare.mjs" artifacts/baseline artifacts/implementation artifacts/diff
 ```
 
-Install the pinned dependencies and matched Chromium from the repository before using these scripts. Set `ZAN_UI_BROWSER_CHANNEL=chrome` for local Chrome. The baseline and implementation must use the same browser version. Use the browser controls directly when the harness is unavailable.
+Install the pinned dependencies and matched Chromium from the repository before using these scripts. Set `SPARK_BROWSER_CHANNEL=chrome` for local Chrome. The baseline and implementation must use the same browser version. Use the browser controls directly when the harness is unavailable.
 
 ## Interpret the comparison
 

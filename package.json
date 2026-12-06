@@ -1,12 +1,12 @@
 {
-  "name": "zan-ui",
+  "name": "spark",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
-    "catalog:check": "node .agents/skills/ui-reference-lab/scripts/catalog.mjs validate",
-    "catalog:search": "node .agents/skills/ui-reference-lab/scripts/catalog.mjs search",
+    "catalog:check": "node .agents/skills/spark/scripts/catalog.mjs validate",
+    "catalog:search": "node .agents/skills/spark/scripts/catalog.mjs search",
     "test": "node --test",
     "test:e2e": "node --test tests/workflow.test.mjs"
   },
