@@ -22,7 +22,7 @@ npm run catalog:check
 
 Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) locally and opens the selected original website directly. The notes reflect what was observed on December 7, 2026. Use the live inspection workflow to confirm current layout, responsive behavior, and motion for the selected section.
 
-SaaSPO was used once to seed the initial list. Its [source citations](sources/saaspo-seed.json) document how that list was curated.
+SaaSPO was used once to curate the initial list. The [seed file](sources/saaspo-seed.json) links directly to the original websites.
 
 ## Run browser verification
 
