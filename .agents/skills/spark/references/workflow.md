@@ -19,4 +19,4 @@ Record the source URL and resolved URL, section heading or locator, capture date
 
 ## Maintain the catalog
 
-Saaspo links are discovery citations. The section labels, observations, and use cases are independently written from the destination pages. Each site has a destination URL, a concrete discovery URL, and one or more section entries with a locator, observation, use case, and search tags. Use locator text to find the section and derive current selectors from the rendered page. During maintenance, confirm the original URL and add notes only for page sections you can actually observe. Follow Saaspo's terms and use its expressly provided interface if automating discovery.
+Each bundled site has the original page URL and one or more section entries with a locator, observation, use case, and search tags. Use locator text to find the section and derive current selectors from the rendered page. During maintenance, confirm the original URL and add notes only for page sections you can observe there.

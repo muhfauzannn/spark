@@ -32,8 +32,6 @@ export function validateCatalog(catalog) {
     const host = httpsUrl(site.pageUrl, site.id + '.pageUrl').hostname.replace(/^www\./, '');
     requireValue(!domains.has(host), 'Duplicate website: ' + host);
     domains.add(host);
-    const source = httpsUrl(site.discoveryUrl, site.id + '.discoveryUrl');
-    requireValue(source.hostname.replace(/^www\./, '') === 'saaspo.com' && /^\/(pages|sections)\/[^/]+$/.test(source.pathname), site.id + ' needs a specific Saaspo listing');
     requireValue(Array.isArray(site.sections) && site.sections.length > 0, site.id + ' needs a section');
     const locators = new Set();
     for (const section of site.sections) {
@@ -87,7 +85,7 @@ export function searchCatalog(catalog, query, limit = 8) {
         if (weight) matches.push(term);
         score += weight;
       }
-      if (score) results.push({ site: site.name, pageUrl: site.pageUrl, discoveryUrl: site.discoveryUrl, ...section, score, matches });
+      if (score) results.push({ site: site.name, pageUrl: site.pageUrl, ...section, score, matches });
     }
   }
   return results.sort((a, b) => b.score - a.score || b.matches.length - a.matches.length || a.site.localeCompare(b.site)).slice(0, limit);

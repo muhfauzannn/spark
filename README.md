@@ -1,6 +1,6 @@
 # Spark
 
-Spark is an English-language Codex skill for finding, inspecting, and implementing one reference-led web component or section. The starter catalog contains 50 websites and 98 section annotations based on their original public pages. Each website includes a Saaspo discovery citation, an original page URL, and section notes that explain where to look and what the pattern suits.
+Spark is an English-language Codex skill for finding, inspecting, and implementing one reference-led web component or section. It ships with a ready-to-search catalog of 50 websites and 98 section annotations. Each entry includes the original page URL and notes on where to find the section and what the pattern suits.
 
 ## Use the skill
 
@@ -20,7 +20,9 @@ npm run catalog:search -- "integration directory category filters"
 npm run catalog:check
 ```
 
-The [catalog](.agents/skills/spark/references/catalog.json) is versioned data. It contains original annotations and discovery links. Saaspo's gallery was used to discover candidates. The destination pages were inspected independently on December 7, 2026. These notes describe the rendered content observed on that date. Use the live inspection workflow to confirm current layout, responsive behavior, and motion for the selected section. [Saaspo Terms of Service](https://saaspo.com/terms)
+Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) locally and opens the selected original website directly. The notes reflect what was observed on December 7, 2026. Use the live inspection workflow to confirm current layout, responsive behavior, and motion for the selected section.
+
+SaaSPO was used once to seed the initial list. Its [source citations](sources/saaspo-seed.json) document how that list was curated.
 
 ## Run browser verification
 
