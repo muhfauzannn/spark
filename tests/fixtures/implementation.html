@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rebuilt section</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px Arial, sans-serif; background-color: #edf5ef; color: #173a2d; }
+    article { width: min(720px, calc(100% - 32px)); margin: 24px auto; padding: 24px; background-color: white; }
+    .intro { display: grid; gap: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .intro h1 { margin: 0 0 12px; font-size: 26px; }
+    p { margin: 0; line-height: 1.5; }
+    button { padding: 10px 14px; margin-top: 12px; border: none; color: #fff; background-color: #173a2d; cursor: pointer; }
+    .placeholder { aspect-ratio: 2 / 1; background-color: #9ea7a1; align-self: start; }
+    .field-note { padding: 12px; margin-top: 16px; min-height: 48px; color: inherit; background-color: #e6f3e8; opacity: 0; }
+    [data-open] .field-note { animation: show-note 360ms ease-out var(--reveal-delay, 40ms) both; }
+    @keyframes show-note {
+      0% { transform: translateY(18px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+    @media (max-width: 560px) { .intro { grid-template-columns: minmax(0, 1fr); } }
+    @media (prefers-reduced-motion: reduce) { [data-open] .field-note { animation: none; opacity: 1; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article aria-labelledby="title">
+      <header class="intro">
+        <div class="intro-copy">
+          <h1 id="title">The trial garden</h1>
+          <p>See what grew during the first four weeks.</p>
+          <button type="button" aria-expanded="false" aria-controls="finding">Reveal note</button>
+        </div>
+        <div class="placeholder" aria-hidden="true"></div>
+      </header>
+      <p id="finding" class="field-note" aria-hidden="true">The shade bed recovered first.</p>
+    </article>
+  </main>
+  <script>
+    const article = document.querySelector('article');
+    if (new URL(location.href).searchParams.has('slow')) article.style.setProperty('--reveal-delay', '120ms');
+    article.querySelector('button').onclick = (event) => {
+      event.currentTarget.setAttribute('aria-expanded', 'true');
+      article.querySelector('#finding').setAttribute('aria-hidden', 'false');
+      article.setAttribute('data-open', '');
+    };
+  </script>
+</body>
+</html>

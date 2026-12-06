@@ -1,0 +1,18 @@
+{
+  "name": "zan-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "catalog:check": "node .agents/skills/ui-reference-lab/scripts/catalog.mjs validate",
+    "catalog:search": "node .agents/skills/ui-reference-lab/scripts/catalog.mjs search",
+    "test": "node --test",
+    "test:e2e": "node --test tests/workflow.test.mjs"
+  },
+  "devDependencies": {
+    "pixelmatch": "7.1.0",
+    "playwright": "1.65.1",
+    "pngjs": "7.0.0"
+  }
+}

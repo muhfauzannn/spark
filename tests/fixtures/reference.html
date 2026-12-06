@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authorized reference</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px Arial, sans-serif; color: #173a2d; background: #edf5ef; }
+    .reference { margin: 24px auto; padding: 24px; width: min(720px, calc(100% - 32px)); background: #fff; }
+    .columns { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    h1 { font-size: 26px; margin: 0 0 12px; }
+    p { line-height: 1.5; margin: 0; }
+    button { margin-top: 12px; background: #173a2d; border: 0; padding: 10px 14px; color: white; cursor: pointer; }
+    .media { background: #add6c0; aspect-ratio: 2 / 1; align-self: start; }
+    .note { min-height: 48px; margin-top: 16px; padding: 12px; background: #e6f3e8; opacity: 0; }
+    .revealed { animation: note-in 360ms ease-out 40ms both; }
+    @keyframes note-in {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 560px) { .columns { grid-template-columns: minmax(0, 1fr); } }
+    @media (prefers-reduced-motion: reduce) { .revealed { animation: none; opacity: 1; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="reference" aria-labelledby="heading">
+      <div class="columns">
+        <div class="message">
+          <h1 id="heading">The trial garden</h1>
+          <p>See what grew during the first four weeks.</p>
+          <button type="button" aria-expanded="false" aria-controls="note">Reveal note</button>
+        </div>
+        <div class="media" aria-hidden="true"></div>
+      </div>
+      <p id="note" class="note" aria-hidden="true">The shade bed recovered first.</p>
+    </section>
+  </main>
+  <script>
+    const control = document.querySelector('button');
+    control.addEventListener('click', () => {
+      control.setAttribute('aria-expanded', 'true');
+      const note = document.querySelector('#note');
+      note.setAttribute('aria-hidden', 'false');
+      note.classList.add('revealed');
+    });
+  </script>
+</body>
+</html>
