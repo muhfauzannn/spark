@@ -73,3 +73,27 @@ test('page-aware search returns only the requested site and page type', () => {
   assert.ok(fields.includes('email') && fields.includes('password'));
   assert.deepEqual(searchCatalog(catalog, 'login form', 8, { page: 'login', site: 'Cloudflare' }), []);
 });
+
+test('exploration keeps a strong match and surfaces a relevant section below the fold', () => {
+  const section = (locate, anchorY, tags, bestFor = '') => ({
+    region: 'main', type: 'Feature', locate, tags, bestFor,
+    observation: 'A demo', layout: { desktop: { anchorY } },
+  });
+  const fixture = {
+    inspection: { desktop: { height: 900 } },
+    sites: [
+      {
+        id: 'apex', name: 'Apex', pageType: 'Landing', pageUrl: 'https://apex.example/',
+        sections: [section('Hero', 90, ['preview', 'tabs']), section('Second result', 400, ['preview', 'tabs'])],
+      },
+      {
+        id: 'beacon', name: 'Beacon', pageType: 'Landing', pageUrl: 'https://beacon.example/',
+        sections: [section('Lower product tour', 1650, ['preview'], 'Tabbed content'), section('Unrelated list', 2000, ['entries'])],
+      },
+    ],
+  };
+  assert.deepEqual(searchCatalog(fixture, 'tabbed preview', 2).map(result => result.locate), ['Hero', 'Second result']);
+  assert.deepEqual(searchCatalog(fixture, 'tabbed preview', 2, { explore: true }).map(result => result.locate), ['Hero', 'Lower product tour']);
+  assert.deepEqual(searchCatalog(fixture, 'tabbed preview', 2, { explore: true, site: 'Apex', page: 'landing' }).map(result => result.site), ['Apex', 'Apex']);
+  assert.deepEqual(searchCatalog(fixture, 'tabbed preview', 2, { explore: true, page: 'login' }), []);
+});

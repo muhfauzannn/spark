@@ -43,6 +43,7 @@ With Node.js 22 or newer, catalog search and validation run without installing d
 ```sh
 npm run catalog:search -- "pricing comparison table" --limit 5
 npm run catalog:search -- "integration directory category filters"
+npm run catalog:search -- "tabbed product preview" --explore
 npm run catalog:search -- "email field and provider buttons" --page login
 npm run catalog:site -- "Cal.com" --pages
 npm run catalog:site -- "Cal.com" --page login
@@ -50,6 +51,8 @@ npm run catalog:check
 ```
 
 Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) and [per-site page inventories](.agents/skills/spark/references/pages) locally and opens the selected original URL directly. The inventories describe the default rendered views observed on December 7, 2026. Individual cards and headings are grouped with their parent section. Public account surfaces cover the visible entry UI. Each site records whether its linked login and signup routes were observed, shared, blocked, unavailable, or led to another page. Use the live inspection workflow to confirm current layout, interaction states, and motion for the selected section.
+
+Use `--explore` when several patterns could fit the brief. It favors relevant matches on different pages and surfaces a comparable section below the first screen when available.
 
 SaaSPO was used once to curate the initial list. The [seed file](sources/saaspo-seed.json) links directly to the original websites.
 

@@ -8,6 +8,12 @@
 - If the original cannot be reached, try another relevant catalog candidate. If the user chose the exact reference, use supplied screenshots or recordings as evidence for the states they show and report the missing measurements.
 - On account pages, inspect the public entry UI. Record observed form fields, provider controls, account links, and desktop and mobile layout. Keep credential submission, account creation, and recovery flow execution outside the inspection. Treat each later authentication state as unverified unless the user supplies evidence for it.
 
+## Compare viable references
+
+Translate the brief into required content, interaction, and layout behavior. Search the same job from two angles. For example, look for a customer proof carousel and for a selectable story preview. Use the latter only if its observed interaction can serve the user's brief.
+
+When several references fit, open the strongest candidate and a useful alternative. Read the live page's heading outline or catalog landmarks, scroll beyond the first viewport on long pages, and let relevant content render as it enters view. Inspect the target and its neighboring boundaries. Trigger the actual controls before treating an interaction as confirmed. Choose one section based on how well it meets the required content, hierarchy, responsive behavior, and motion. The selected section defines the implementation scope.
+
 ## Record the evidence
 
 Record the source URL and resolved URL, section heading or locator, capture date, viewport and DPR, input type, font or asset readiness, scroll position, theme, and reduced-motion preference. Mark each claim as measured, visually observed, estimated, or unverified.

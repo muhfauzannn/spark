@@ -138,20 +138,57 @@ const synonyms = {
   'create account': 'signup',
 };
 
+const connectorWords = new Set(['and', 'for', 'from', 'in', 'of', 'on', 'or', 'the', 'to', 'with']);
+
 function words(value) {
   let normalized = value.toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   for (const [phrase, alias] of Object.entries(synonyms)) {
     normalized = normalized.replaceAll(phrase, alias);
   }
   return new Set(normalized.split(/\s+/).filter(word => word.length > 1).map(word => {
+    if (word === 'tabbed' || word === 'tabs') return 'tab';
     if (word.endsWith('ies') && word.length > 4) return word.slice(0, -3) + 'y';
     return word.length > 4 && word.endsWith('s') && !word.endsWith('ss') ? word.slice(0, -1) : word;
   }));
 }
 
-export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, site: siteFilter } = {}) {
+function exploreResults(ranked, limit, inspection) {
+  if (limit === 1 || ranked.length < 2) return ranked.slice(0, limit);
+  const first = ranked[0];
+  const relevant = ranked.filter(result => result.score >= first.score * 0.65);
+  const chosen = new Set([first]);
+  const sites = new Set([first.site]);
+  const pages = new Set([first.pageUrl]);
+  const belowFold = result => result.region === 'main' && ['desktop', 'mobile'].some(viewport => {
+    const height = inspection?.[viewport]?.height;
+    return Number.isFinite(height) && result.layout?.[viewport]?.anchorY >= height;
+  });
+
+  function add(result) {
+    if (result && chosen.size < limit) {
+      chosen.add(result);
+      sites.add(result.site);
+      pages.add(result.pageUrl);
+    }
+  }
+
+  if (!belowFold(first)) {
+    const deeper = relevant.filter(belowFold);
+    add(deeper.find(result => result.site !== first.site) ?? deeper[0]);
+  }
+  for (const result of relevant) {
+    if (!sites.has(result.site)) add(result);
+  }
+  for (const result of relevant) {
+    if (!pages.has(result.pageUrl)) add(result);
+  }
+  for (const result of relevant) add(result);
+  return [...chosen];
+}
+
+export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, site: siteFilter, explore = false } = {}) {
   if (!Number.isSafeInteger(limit) || limit < 1) throw new Error('Limit must be a positive integer');
-  const terms = words(query);
+  const terms = [...words(query)].filter(term => !explore || !connectorWords.has(term));
   const results = [];
   for (const site of catalog.sites) {
     if (siteFilter && !matchesSite(site, siteFilter)) continue;
@@ -159,8 +196,9 @@ export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, sit
       if (pageFilter && !matchesPage(page, pageFilter)) continue;
       for (const section of page.sections) {
         const weights = [
-          [10, words(section.type)], [8, words(site.name)], [6, words(section.tags.join(' '))],
-          [4, words(section.bestFor)], [4, words(section.controls?.map(control => control.label).join(' ') ?? '')],
+          [10, words(section.type)], ...(!explore ? [[8, words(site.name)]] : []), [6, words(section.tags.join(' '))],
+          [4, words(section.bestFor)],
+          [4, words((section.controls ?? []).map(control => explore ? control.type + ' ' + control.label : control.label).join(' '))],
           [4, words((section.fields ?? []).map(field => field.label + ' ' + field.type).join(' '))],
           [2, words(section.observation + ' ' + section.locate)],
         ];
@@ -179,7 +217,8 @@ export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, sit
       }
     }
   }
-  return results.sort((a, b) => b.score - a.score || b.matches.length - a.matches.length || a.site.localeCompare(b.site)).slice(0, limit);
+  const ranked = results.sort((a, b) => b.score - a.score || b.matches.length - a.matches.length || a.site.localeCompare(b.site));
+  return explore ? exploreResults(ranked, limit, catalog.inspection) : ranked.slice(0, limit);
 }
 
 function matchesSite(site, name) {
@@ -251,12 +290,15 @@ if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realp
       const { values, positionals } = parseArgs({ args, allowPositionals: true, options: { page: { type: 'string' }, pages: { type: 'boolean' } } });
       console.log(describeSite(catalog, positionals.join(' '), values));
     } else if (command === 'search') {
-      const { values, positionals } = parseArgs({ args, allowPositionals: true, options: { page: { type: 'string' }, site: { type: 'string' }, limit: { type: 'string' } } });
+      const { values, positionals } = parseArgs({
+        args, allowPositionals: true,
+        options: { page: { type: 'string' }, site: { type: 'string' }, limit: { type: 'string' }, explore: { type: 'boolean' } },
+      });
       if (!positionals.length) throw new Error('Provide a section or layout brief to search');
       const limit = values.limit === undefined ? undefined : Number(values.limit);
       console.log(JSON.stringify(searchCatalog(catalog, positionals.join(' '), limit, values), null, 2));
     } else {
-      throw new Error('Usage: node catalog.mjs validate | site <website> [--pages | --page type] | search <brief> [--limit N] [--page type] [--site name]');
+      throw new Error('Usage: node catalog.mjs validate | site <website> [--pages | --page type] | search <brief> [--explore] [--limit N] [--page type] [--site name]');
     }
   } catch (error) {
     console.error(error.message);
