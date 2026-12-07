@@ -1,6 +1,6 @@
 # Spark
 
-Spark is an English-language skill for finding, inspecting, and implementing one reference-led web component or section. The catalog covers 50 websites, 356 reviewed pages, and 2,659 section entries. Page inventories include landing, pricing, product, integrations, docs, customer stories, contact, and public account entry pages where available. Section entries record purpose, a design use case, observed layout, and visible controls or form fields where applicable.
+Spark is an English-language skill for finding, inspecting, and implementing one reference-led web component or section. The catalog covers 910 websites, 1,227 reviewed pages, and 8,368 section entries. Page inventories include landing, pricing, product, integrations, docs, customer stories, contact, and public account entry pages where available. Section entries record purpose, a design use case, observed layout, and visible controls or form fields where applicable.
 
 Spark preserves the chosen section's hierarchy, responsive flow, interaction states, and motion. It implements that structure with the target project's design system.
 
@@ -45,16 +45,17 @@ npm run catalog:search -- "pricing comparison table" --limit 5
 npm run catalog:search -- "integration directory category filters"
 npm run catalog:search -- "tabbed product preview" --explore
 npm run catalog:search -- "email field and provider buttons" --page login
+npm run catalog:search -- "scroll motion" --collection gsap --page showcase --explore
 npm run catalog:site -- "Cal.com" --pages
 npm run catalog:site -- "Cal.com" --page login
 npm run catalog:check
 ```
 
-Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) and [per-site page inventories](.agents/skills/spark/references/pages) locally and opens the selected original URL directly. The inventories describe the default rendered views observed on December 7, 2026. Individual cards and headings are grouped with their parent section. Public account surfaces cover the visible entry UI. Each site records whether its linked login and signup routes were observed, shared, blocked, unavailable, or led to another page. Use the live inspection workflow to confirm current layout, interaction states, and motion for the selected section.
+Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) and [per-site page inventories](.agents/skills/spark/references/pages) locally and opens the selected original URL directly. The initial set includes secondary pages and public account entry where available. Showcase entries record the linked project pages. Each page outline records visible landmarks and viewport geometry. Use the live inspection workflow to confirm the current layout, interaction states, and motion of the selected section.
 
 Use `--explore` when several patterns could fit the brief. It favors relevant matches on different pages and surfaces a comparable section below the first screen when available.
 
-SaaSPO was used once to curate the initial list. The [seed file](sources/saaspo-seed.json) links directly to the original websites.
+The initial [SaaSPO seed](sources/saaspo-seed.json) links to original websites. The [reference coverage log](sources/reference-coverage.json) records the selected SaaSPO additions, the public Osmo and GSAP showcase links, and the result of each visit. Use `--collection saaspo`, `--collection osmo`, or `--collection gsap` to filter by discovery source. Spark opens the original sites during live inspection.
 
 ## Develop and test Spark
 

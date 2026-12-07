@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { mkdtemp, rm, symlink } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -20,15 +21,52 @@ test('the catalog command runs from a linked skill directory outside the repo', 
 });
 
 test('the seed includes fifty complete page inventories', () => {
-  const { sites, pages, sections, loginPages, signupPages } = validateCatalog(catalog);
+  const seed = catalog.sites.filter(site => !site.collection);
+  const { sites, pages, sections, loginPages, signupPages } = validateCatalog({ ...catalog, sites: seed });
   assert.equal(sites, 50);
   assert.ok(pages >= 300);
   assert.ok(sections >= 2000);
   assert.ok(loginPages >= 20);
   assert.ok(signupPages >= 15);
-  assert.ok(catalog.sites.every(site => site.pages.length >= 2 && site.access.login && site.access.signup));
-  const types = new Set(catalog.sites.flatMap(({ sections }) => sections.map(({ type }) => type)));
+  assert.ok(seed.every(site => site.pages.length >= 2 && site.access.login && site.access.signup));
+  const types = new Set(seed.flatMap(({ sections }) => sections.map(({ type }) => type)));
   assert.ok(types.has('Hero') && types.has('Pricing comparison') && types.has('Integration directory'));
+});
+
+test('every checked showcase destination has a recorded outcome and every indexed outcome points to a page', () => {
+  const coverage = JSON.parse(readFileSync(new URL('../sources/reference-coverage.json', import.meta.url), 'utf8'));
+  assert.deepEqual(coverage.collections.map(collection => collection.id), ['saaspo', 'osmo', 'gsap']);
+  const byId = new Map(catalog.sites.map(site => [site.id, site]));
+  const outcomes = new Set(['verified', 'already-indexed', 'blocked', 'unavailable', 'no-visible-content', 'insecure-redirect', 'redirected-off-project']);
+  for (const collection of coverage.collections) {
+    assert.ok(collection.destinations.length > 0);
+    assert.equal(new Set(collection.destinations.map(entry => entry.url)).size, collection.destinations.length);
+    if (collection.id === 'osmo') {
+      assert.equal(collection.cards - collection.cardsWithoutDestination - collection.duplicateDestinationCards, collection.destinations.length);
+    }
+    if (collection.id === 'gsap') {
+      assert.equal(collection.galleryCards + collection.featuredLinks - collection.linksWithoutWebsite - collection.duplicateDestinations, collection.destinations.length);
+    }
+    for (const entry of collection.destinations) {
+      assert.ok(outcomes.has(entry.outcome), entry.url);
+      if (entry.outcome !== 'verified' && entry.outcome !== 'already-indexed') continue;
+      const site = byId.get(entry.siteId);
+      assert.ok(site, entry.url);
+      const page = site.pages.find(page => page.id === entry.pageId);
+      const target = entry.pageId === 'primary' ? site.pageUrl : page?.resolvedUrl ?? page?.url;
+      assert.equal(target?.replace(/:\/\/www\./, '://').replace(/\/$/, ''), (entry.resolvedUrl ?? entry.url).replace(/:\/\/www\./, '://').replace(/\/$/, ''));
+    }
+  }
+});
+
+test('source filters surface original showcase URLs and measured motion sections', () => {
+  for (const collection of ['osmo', 'gsap']) {
+    const matches = searchCatalog(catalog, 'scroll motion', 8, { collection, page: 'showcase', explore: true });
+    assert.ok(matches.some(match => match.motion?.length > 0));
+    assert.ok(matches.every(match => match.collection === collection && match.pageType === 'showcase'));
+  }
+  const scrollTrigger = searchCatalog(catalog, 'ScrollTrigger', 8, { collection: 'gsap' });
+  assert.ok(scrollTrigger.some(match => match.galleryMotion?.includes('ScrollTrigger')));
 });
 
 test('a site outline preserves section order and shows the layout and controls', () => {

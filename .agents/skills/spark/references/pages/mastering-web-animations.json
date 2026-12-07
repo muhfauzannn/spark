@@ -1,0 +1,57 @@
+{
+  "siteId": "mastering-web-animations",
+  "reviewedOn": "2026-12-08",
+  "access": {
+    "login": {
+      "status": "not-reviewed"
+    },
+    "signup": {
+      "status": "not-reviewed"
+    }
+  },
+  "pages": [
+    {
+      "id": "pages-report",
+      "type": "showcase",
+      "url": "https://vwlab.io/pages/report",
+      "title": "Report",
+      "summary": "This showcase page was reviewed on desktop and mobile and includes hero patterns.",
+      "discoveredFrom": "https://gsap.com/showcase/",
+      "sections": [
+        {
+          "type": "Hero",
+          "region": "main",
+          "locate": "Visual stage",
+          "observation": "Contains iframe.",
+          "bestFor": "Introducing the page with its first headline, controls or media",
+          "tags": [
+            "hero",
+            "opening",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          }
+        }
+      ],
+      "collection": "gsap",
+      "galleryMotion": [
+        "ScrollTrigger",
+        "Flip",
+        "SplitText"
+      ]
+    }
+  ]
+}

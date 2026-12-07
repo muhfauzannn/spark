@@ -28,13 +28,17 @@ function httpsUrl(value, field) {
 
 function sitePages(site) {
   return [
-    { id: 'primary', type: site.pageType.toLowerCase(), url: site.pageUrl, summary: site.summary, sections: site.sections },
+    {
+      id: 'primary', type: site.pageType.toLowerCase(), url: site.pageUrl,
+      summary: site.summary, sections: site.sections, galleryMotion: site.galleryMotion,
+    },
     ...(site.pages ?? []),
   ];
 }
 
-const pageTypes = new Set(['landing', 'login', 'signup', 'pricing', 'product', 'integrations', 'docs', 'about', 'customers', 'contact', 'resources', 'security', 'careers']);
-const accessStates = new Set(['observed', 'not-linked', 'unavailable', 'blocked', 'shared-destination', 'other-page']);
+const pageTypes = new Set(['landing', 'login', 'signup', 'pricing', 'product', 'integrations', 'docs', 'about', 'customers', 'contact', 'resources', 'security', 'careers', 'showcase']);
+const accessStates = new Set(['observed', 'not-linked', 'not-reviewed', 'unavailable', 'blocked', 'shared-destination', 'other-page']);
+const collections = new Set(['saaspo', 'osmo', 'gsap']);
 
 function validateSections(page, name) {
   requireValue(Array.isArray(page.sections) && page.sections.some(section => section.region === 'main'), name + ' needs a page outline');
@@ -62,11 +66,18 @@ function validateSections(page, name) {
         typeof field.label === 'string' && field.label.trim() && typeof field.type === 'string'
       ), name + ' has invalid field metadata');
     }
+    if (section.motion) {
+      requireValue(Array.isArray(section.motion) && section.motion.every(sample =>
+        typeof sample.element === 'string' && Number.isInteger(sample.fromY) && Number.isInteger(sample.toY) &&
+        sample.toY > sample.fromY && Array.isArray(sample.properties) && sample.properties.length > 0 &&
+        sample.properties.every(property => ['transform', 'opacity'].includes(property))
+      ), name + ' has invalid scroll sample evidence');
+    }
   }
 }
 
 export function validateCatalog(catalog) {
-  requireValue([1, 2].includes(catalog.schemaVersion), 'Unsupported catalog version');
+  requireValue([1, 2, 3].includes(catalog.schemaVersion), 'Unsupported catalog version');
   requireValue(/^\d{4}-\d{2}-\d{2}$/.test(catalog.reviewedOn), 'Invalid review date');
   requireValue(Array.isArray(catalog.sites) && catalog.sites.length > 0, 'Catalog is empty');
 
@@ -85,10 +96,15 @@ export function validateCatalog(catalog) {
     const host = httpsUrl(site.pageUrl, site.id + '.pageUrl').hostname.replace(/^www\./, '');
     requireValue(!domains.has(host), 'Duplicate website: ' + host);
     domains.add(host);
-    requireValue(Array.isArray(site.sections) && site.sections.length >= 3, site.id + ' needs a page outline');
-    requireValue(site.sections[0].region === 'header' && site.sections.at(-1).region === 'footer', site.id + ' needs ordered navigation and footer entries');
-    if (catalog.schemaVersion === 2) {
-      requireValue(Array.isArray(site.pages) && site.pages.length, site.id + ' needs additional pages');
+    if (site.collection) {
+      requireValue(catalog.schemaVersion === 3 && collections.has(site.collection), site.id + ' has an unknown reference collection');
+      httpsUrl(site.discoveredFrom, site.id + '.discoveredFrom');
+    } else {
+      requireValue(Array.isArray(site.sections) && site.sections.length >= 3, site.id + ' needs a page outline');
+      requireValue(site.sections[0].region === 'header' && site.sections.at(-1).region === 'footer', site.id + ' needs ordered navigation and footer entries');
+    }
+    if (catalog.schemaVersion >= 2) {
+      requireValue(Array.isArray(site.pages) && (site.pages.length || site.collection), site.id + ' needs a page inventory');
       for (const kind of ['login', 'signup']) {
         const record = site.access?.[kind];
         requireValue(record && accessStates.has(record.status), site.id + ' needs an access status for ' + kind);
@@ -104,6 +120,11 @@ export function validateCatalog(catalog) {
       const name = site.id + '/' + page.id;
       requireValue(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(page.id) && !pageIds.has(page.id), 'Invalid or duplicate page id: ' + name);
       pageIds.add(page.id);
+      if (page.collection) requireValue(collections.has(page.collection), name + ' has an unknown reference collection');
+      if (page.galleryMotion) {
+        requireValue((page.collection ?? site.collection) === 'gsap' && Array.isArray(page.galleryMotion) &&
+          page.galleryMotion.every(tag => typeof tag === 'string' && /^[\w ]+$/.test(tag)), name + ' has invalid gallery motion labels');
+      }
       if (page.id !== 'primary') {
         requireValue(pageTypes.has(page.type), name + ' needs a recognized page type');
         requireValue(typeof page.title === 'string' && page.title.trim(), name + ' needs a page title');
@@ -157,7 +178,7 @@ function exploreResults(ranked, limit, inspection) {
   const first = ranked[0];
   const relevant = ranked.filter(result => result.score >= first.score * 0.65);
   const chosen = new Set([first]);
-  const sites = new Set([first.site]);
+  const sites = new Set([first.siteId]);
   const pages = new Set([first.pageUrl]);
   const belowFold = result => result.region === 'main' && ['desktop', 'mobile'].some(viewport => {
     const height = inspection?.[viewport]?.height;
@@ -167,17 +188,17 @@ function exploreResults(ranked, limit, inspection) {
   function add(result) {
     if (result && chosen.size < limit) {
       chosen.add(result);
-      sites.add(result.site);
+      sites.add(result.siteId);
       pages.add(result.pageUrl);
     }
   }
 
   if (!belowFold(first)) {
     const deeper = relevant.filter(belowFold);
-    add(deeper.find(result => result.site !== first.site) ?? deeper[0]);
+    add(deeper.find(result => result.siteId !== first.siteId) ?? deeper[0]);
   }
   for (const result of relevant) {
-    if (!sites.has(result.site)) add(result);
+    if (!sites.has(result.siteId)) add(result);
   }
   for (const result of relevant) {
     if (!pages.has(result.pageUrl)) add(result);
@@ -186,14 +207,18 @@ function exploreResults(ranked, limit, inspection) {
   return [...chosen];
 }
 
-export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, site: siteFilter, explore = false } = {}) {
+export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, site: siteFilter, collection, explore = false } = {}) {
   if (!Number.isSafeInteger(limit) || limit < 1) throw new Error('Limit must be a positive integer');
+  if (collection && !collections.has(collection)) throw new Error('Unknown collection: ' + collection);
   const terms = [...words(query)].filter(term => !explore || !connectorWords.has(term));
   const results = [];
-  for (const site of catalog.sites) {
-    if (siteFilter && !matchesSite(site, siteFilter)) continue;
+  const sites = siteFilter ? findSites(catalog, siteFilter) : catalog.sites;
+  for (const site of sites) {
     for (const page of sitePages(site)) {
+      const pageCollection = page.collection ?? site.collection ?? 'saaspo';
+      if (collection && pageCollection !== collection) continue;
       if (pageFilter && !matchesPage(page, pageFilter)) continue;
+      const galleryTerms = words((page.galleryMotion ?? []).join(' '));
       for (const section of page.sections) {
         const weights = [
           [10, words(section.type)], ...(!explore ? [[8, words(site.name)]] : []), [6, words(section.tags.join(' '))],
@@ -202,6 +227,7 @@ export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, sit
           [4, words((section.fields ?? []).map(field => field.label + ' ' + field.type).join(' '))],
           [2, words(section.observation + ' ' + section.locate)],
         ];
+        if (section.region === 'main') weights.push([3, galleryTerms]);
         let score = 0;
         const matches = [];
         for (const term of terms) {
@@ -210,8 +236,9 @@ export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, sit
           score += weight;
         }
         if (score) {
-          const result = { site: site.name, pageId: page.id, pageType: page.type, pageUrl: page.url, ...section, score, matches };
+          const result = { site: site.name, siteId: site.id, collection: pageCollection, pageId: page.id, pageType: page.type, pageUrl: page.url, ...section, score, matches };
           if (page.entryControl) result.entryControl = page.entryControl;
+          if (page.galleryMotion?.length) result.galleryMotion = page.galleryMotion;
           results.push(result);
         }
       }
@@ -221,9 +248,10 @@ export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, sit
   return explore ? exploreResults(ranked, limit, catalog.inspection) : ranked.slice(0, limit);
 }
 
-function matchesSite(site, name) {
+function findSites(catalog, name) {
   const key = name.trim().toLowerCase();
-  return site.id === key || site.name.toLowerCase() === key;
+  const site = catalog.sites.find(site => site.id === key);
+  return site ? [site] : catalog.sites.filter(site => site.name.toLowerCase() === key);
 }
 
 function matchesPage(page, filter) {
@@ -236,8 +264,9 @@ function matchesPage(page, filter) {
 }
 
 export function describeSite(catalog, name, { page: pageFilter, pages: listPages } = {}) {
-  const site = catalog.sites.find(site => matchesSite(site, name));
+  const [site, ...alternatives] = findSites(catalog, name);
   if (!site) throw new Error('Unknown website: ' + name);
+  if (alternatives.length) throw new Error('Use a website ID: ' + [site, ...alternatives].map(match => match.id).join(', '));
   const pages = sitePages(site);
   if (listPages) {
     const lines = ['# ' + site.name, '', site.summary, '', '## Page inventory', ''];
@@ -256,6 +285,9 @@ export function describeSite(catalog, name, { page: pageFilter, pages: listPages
   if (!page) throw new Error('Unknown page for ' + site.name + ': ' + pageFilter + '. Use --pages to see coverage.');
   const heading = page.id === 'primary' || page.title === site.name ? site.name : site.name + ' — ' + page.title;
   const lines = ['# ' + heading, '', page.url, '', page.summary];
+  const discoveredFrom = page.discoveredFrom ?? site.discoveredFrom;
+  if (discoveredFrom) lines.push('', '**Discovery source** ' + discoveredFrom);
+  if (page.galleryMotion?.length) lines.push('', '**GSAP Showcase labels for this page** ' + page.galleryMotion.join(', '));
   if (page.resolvedUrl) lines.push('', '**Resolved destination** ' + page.resolvedUrl);
   if (page.entryControl) lines.push('', '**Public entry control** ' + page.entryControl);
   for (const [index, section] of page.sections.entries()) {
@@ -276,6 +308,9 @@ export function describeSite(catalog, name, { page: pageFilter, pages: listPages
     if (section.fields?.length) {
       lines.push('- fields — ' + section.fields.map(({ type, label, required }) => label + ' (' + type + (required ? ', required' : '') + ')').join(', '));
     }
+    for (const { element, fromY, toY, properties } of section.motion ?? []) {
+      lines.push('- scroll sample — ' + element + ' changed ' + properties.join(' and ') + ' between y=' + fromY + ' and y=' + toY + ' px');
+    }
   }
   return lines.join('\n');
 }
@@ -292,13 +327,13 @@ if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realp
     } else if (command === 'search') {
       const { values, positionals } = parseArgs({
         args, allowPositionals: true,
-        options: { page: { type: 'string' }, site: { type: 'string' }, limit: { type: 'string' }, explore: { type: 'boolean' } },
+        options: { page: { type: 'string' }, site: { type: 'string' }, collection: { type: 'string' }, limit: { type: 'string' }, explore: { type: 'boolean' } },
       });
       if (!positionals.length) throw new Error('Provide a section or layout brief to search');
       const limit = values.limit === undefined ? undefined : Number(values.limit);
       console.log(JSON.stringify(searchCatalog(catalog, positionals.join(' '), limit, values), null, 2));
     } else {
-      throw new Error('Usage: node catalog.mjs validate | site <website> [--pages | --page type] | search <brief> [--explore] [--limit N] [--page type] [--site name]');
+      throw new Error('Usage: node catalog.mjs validate | site <website> [--pages | --page type] | search <brief> [--explore] [--limit N] [--page type] [--site name] [--collection saaspo|osmo|gsap]');
     }
   } catch (error) {
     console.error(error.message);
