@@ -1,0 +1,2614 @@
+{
+  "siteId": "exa-ai",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://dashboard.exa.ai/"
+    },
+    "signup": {
+      "status": "shared-destination",
+      "url": "https://dashboard.exa.ai/",
+      "resolvedUrl": "https://auth.exa.ai/",
+      "pageId": "login"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://dashboard.exa.ai/",
+      "title": "Start building with Exa",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://exa.ai/about",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Start building with Exa",
+          "observation": "This section exposes fields for Email and controls such as Continue with email.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 268,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 240,
+              "wrapperWidthPx": 326
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google and links including Sign in with SSO.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 378,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 350,
+              "wrapperWidthPx": 326
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign in with SSO"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://auth.exa.ai/"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://exa.ai/pricing",
+      "title": "Start searching for free",
+      "summary": "Pricing with Start searching for free, Calling all startups, Products.",
+      "discoveredFrom": "https://exa.ai/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Exa home, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa home",
+              "Docs",
+              "Pricing",
+              "Sign in",
+              "Contact sales",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Start searching for free",
+          "observation": "This section exposes controls such as Coding agents, Chatbots, News monitoring and subsections such as Starter, Developer, Growth.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 252,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 232,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Starter",
+              "Developer",
+              "Growth",
+              "Enterprise"
+            ],
+            "links": [
+              "https://exa.ai/llms.txt",
+              "STARTUPS Building a startup? Get up to $15,000 in free credits",
+              "Get started",
+              "Start building for free",
+              "all endpoints",
+              "All rates",
+              "Get an API key"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Coding agents"
+            },
+            {
+              "type": "button",
+              "label": "Chatbots"
+            },
+            {
+              "type": "button",
+              "label": "News monitoring"
+            },
+            {
+              "type": "button",
+              "label": "Enrichments"
+            },
+            {
+              "type": "button",
+              "label": "Voice agents"
+            },
+            {
+              "type": "button",
+              "label": "People search"
+            },
+            {
+              "type": "button",
+              "label": "Company search"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Calling all startups",
+          "observation": "This section exposes links including Terms apply, Grow with us.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1344,
+              "wrapperWidthPx": 1392
+            },
+            "mobile": {
+              "anchorY": 3329,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms apply",
+              "Grow with us"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Products",
+          "observation": "This section exposes subsections such as Search, Agent, Websets and links including Get started, Upgrade now. A measured desktop group uses 5 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1602,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3695,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Search",
+              "Agent",
+              "Websets",
+              "Contents",
+              "Monitors"
+            ],
+            "links": [
+              "Get started",
+              "Upgrade now"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Add Zero Data Retention with a Growth plan",
+          "observation": "This section exposes links including products, Upgrade now, ZDR docs and lists. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2287,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6513,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "products",
+              "Upgrade now",
+              "ZDR docs",
+              "FAQs"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Zero Data Retention FAQ",
+          "observation": "This section exposes controls such as How do I enable Zero Data Retention?, Does Exa train on my data? What does Exa retain, and for how…, Do subprocessors see my queries?. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2533,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7044,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How do I enable Zero Data Retention?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does Exa train on my data? What does Exa retain, and for how…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do subprocessors see my queries?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Where can I find the DPA and ZDR documentation for a security…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does ZDR cover traffic through a gateway?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Which products support ZDR?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Use cases",
+          "observation": "This section exposes controls such as Coding agents, Chatbots, News monitoring and subsections such as Coding agents. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3070,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7729,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Coding agents"
+            ],
+            "links": [
+              "Try Search for Free"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Coding agents"
+            },
+            {
+              "type": "tab",
+              "label": "Chatbots"
+            },
+            {
+              "type": "tab",
+              "label": "News monitoring"
+            },
+            {
+              "type": "tab",
+              "label": "Enrichments"
+            },
+            {
+              "type": "tab",
+              "label": "Voice agents"
+            },
+            {
+              "type": "tab",
+              "label": "People search"
+            },
+            {
+              "type": "tab",
+              "label": "Company search"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Endpoint pricing",
+          "observation": "This section exposes subsections such as Agent pricing, Websets pricing, Lite Search and links including Agent docs, Websets pricing. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3776,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9041,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Agent pricing",
+              "Websets pricing",
+              "Lite Search",
+              "Auto Search",
+              "Deep Search",
+              "Contents",
+              "Monitors"
+            ],
+            "links": [
+              "Agent docs",
+              "Websets pricing"
+            ],
+            "present": [
+              "tables"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Exa Connect pricing",
+          "observation": "This section exposes links including View pricing and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4950,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11880,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "View pricing"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Startup and Education Grants",
+          "observation": "This section exposes controls such as Contact Us and subsections such as Education grants, Startups: up to $15,000 in credits.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5327,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 13077,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Education grants",
+              "Startups: up to $15,000 in credits"
+            ],
+            "links": [
+              "See the Exa for Startups program"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Contact Us"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe, [PRODUCTS], [DEVELOPERS] and links including Pricing, API, Websets. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5906,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13663,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "API",
+              "Websets",
+              "Exa",
+              "Connect",
+              "API Dashboard",
+              "Docs"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            },
+            {
+              "type": "disclosure",
+              "label": "[PRODUCTS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[DEVELOPERS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[COMPANY]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[RESOURCES]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://exa.ai/",
+      "title": "The world’s data for AI agents",
+      "summary": "Homepage with The world’s data for AI agents, Customers, All the data.",
+      "discoveredFrom": "https://exa.ai/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Exa home, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa home",
+              "Docs",
+              "Pricing",
+              "Sign in",
+              "Contact sales",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The world’s data for AI agents",
+          "observation": "This section exposes fields for Search and controls such as Try another query, Category: Full Web, Latency: Lite (200ms). Click for Auto..",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "text",
+            "button",
+            "disclosure",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 182,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 140,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "https://exa.ai/llms.txt",
+              "Try API for Free",
+              "API Playground"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Try another query"
+            },
+            {
+              "type": "disclosure",
+              "label": "Category: Full Web"
+            },
+            {
+              "type": "button",
+              "label": "Latency: Lite (200ms). Click for Auto."
+            },
+            {
+              "type": "button",
+              "label": "Submit search"
+            },
+            {
+              "type": "tab",
+              "label": "Visual"
+            },
+            {
+              "type": "tab",
+              "label": "Code"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Customers",
+          "observation": "This section exposes links including Read the Cognition customer story, Read the monday.com customer story, Read the Firefox customer story and images. A measured desktop group uses 6 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 861,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Read the Cognition customer story",
+              "Read the monday.com customer story",
+              "Read the Firefox customer story",
+              "Read the StackAI customer story",
+              "Read the Aaru customer story",
+              "Read the HubSpot customer story"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "All the data",
+          "observation": "This section exposes controls such as FULL WEB, PEOPLE, NEWS and links including Use Our Search API, AI assistants, Inference providers.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1512,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1619,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Use Our Search API",
+              "AI assistants",
+              "Inference providers"
+            ],
+            "present": [
+              "lists",
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "FULL WEB"
+            },
+            {
+              "type": "button",
+              "label": "PEOPLE"
+            },
+            {
+              "type": "button",
+              "label": "NEWS"
+            },
+            {
+              "type": "button",
+              "label": "COMPANIES"
+            },
+            {
+              "type": "button",
+              "label": "RESEARCH PAPERS"
+            },
+            {
+              "type": "button",
+              "label": "FINANCIAL REPORTS"
+            },
+            {
+              "type": "button",
+              "label": "CODE"
+            },
+            {
+              "type": "button",
+              "label": "LEGAL AND REGULATORY"
+            },
+            {
+              "type": "button",
+              "label": "Copy API call"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "All-in-one search API for agents",
+          "observation": "This section exposes controls such as Token-efficient highlights save LLM spend, Leading search quality at every latency, The freshest data on the web and subsections such as Token-efficient highlights save LLM spend. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2397,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2643,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Token-efficient highlights save LLM spend"
+            ],
+            "links": [
+              "Integrate Exa",
+              "Exa Lite"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Token-efficient highlights save LLM spend"
+            },
+            {
+              "type": "tab",
+              "label": "Leading search quality at every latency"
+            },
+            {
+              "type": "tab",
+              "label": "The freshest data on the web"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Frontier retrieval research at massive scale",
+          "observation": "This section exposes fields for Crawl speed and links including Explore Our Research.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "range"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3305,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3591,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore Our Research"
+            ]
+          },
+          "fields": [
+            {
+              "type": "range",
+              "label": "Crawl speed",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Enterprise-grade security and controls",
+          "observation": "This section exposes controls such as Zero data retention, GDPR, SOC 2 Type II and links including Contact sales, Zero data retention., EU data residency. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4370,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4602,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Contact sales",
+              "Zero data retention.",
+              "EU data residency"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Zero data retention"
+            },
+            {
+              "type": "disclosure",
+              "label": "GDPR"
+            },
+            {
+              "type": "disclosure",
+              "label": "SOC 2 Type II"
+            },
+            {
+              "type": "disclosure",
+              "label": "CCPA"
+            },
+            {
+              "type": "disclosure",
+              "label": "HIPAA"
+            },
+            {
+              "type": "disclosure",
+              "label": "Enterprise agreements"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Exa leads across benchmarks.",
+          "observation": "This section exposes controls such as Quality vs cost, Verticals, Public evals and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5186,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5317,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Quality vs cost"
+            },
+            {
+              "type": "tab",
+              "label": "Verticals"
+            },
+            {
+              "type": "tab",
+              "label": "Public evals"
+            },
+            {
+              "type": "tab",
+              "label": "Effort scaling"
+            },
+            {
+              "type": "button",
+              "label": "Exa Auto: 80.3%/$0.066"
+            },
+            {
+              "type": "button",
+              "label": "Exa Lite: 79.2%/$0.044"
+            },
+            {
+              "type": "button",
+              "label": "Perplexity Medium: 80%/$0.07"
+            },
+            {
+              "type": "button",
+              "label": "Perplexity High: 79%/$0.067"
+            },
+            {
+              "type": "button",
+              "label": "Parallel Advanced: 74.8%/$0.059"
+            },
+            {
+              "type": "button",
+              "label": "Parallel Basic: 73.2%/$0.067"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Agents will search over 1000x more than humans by 2030.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5906,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6432,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by world-class teams to find the data they need",
+          "observation": "This section exposes controls such as Previous story, Next story, Watch Video and links including View All, Read the Cognition story.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6672,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7096,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "View All",
+              "Read the Cognition story"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous story"
+            },
+            {
+              "type": "button",
+              "label": "Next story"
+            },
+            {
+              "type": "button",
+              "label": "Watch Video"
+            },
+            {
+              "type": "button",
+              "label": "Story: Firefox"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Common questions",
+          "observation": "This section exposes fields for Ask another question about Exa and controls such as What does Exa do?, What does Exa’s web index cover?, What is Exa Connect?. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "text",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7653,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8027,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask another question about Exa",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What does Exa do?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What does Exa’s web index cover?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is Exa Connect?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How is Exa different from other web search APIs?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Exa help AI agents cite their sources?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is Exa secure and compliant?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do I get started?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Exa pricing work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What can I build with Exa?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I use Exa without writing code?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Give your agent the world’s data Give your agent the world’s data",
+          "observation": "This section exposes controls such as Copy a prompt to add Exa to your agent and links including Exa for AI assistants, Try API for Free, Contact Sales.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8723,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9086,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa for AI assistants",
+              "Try API for Free",
+              "Contact Sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy a prompt to add Exa to your agent"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe, [PRODUCTS], [DEVELOPERS] and links including Pricing, API, Websets. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9088,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9346,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "API",
+              "Websets",
+              "Exa",
+              "Connect",
+              "API Dashboard",
+              "Docs"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            },
+            {
+              "type": "disclosure",
+              "label": "[PRODUCTS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[DEVELOPERS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[COMPANY]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[RESOURCES]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://exa.ai/products/agent",
+      "title": "A single API for frontier web research",
+      "summary": "Product page with A single API for frontier web research, Built for real-world use cases, Frontier quality at a fraction of the cost.",
+      "discoveredFrom": "https://exa.ai/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Exa home, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa home",
+              "Docs",
+              "Pricing",
+              "Sign in",
+              "Contact sales",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "A single API for frontier web research",
+          "observation": "This section exposes links including https://exa.ai/llms.txt, Try now, Read the docs.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 235,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 203,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "https://exa.ai/llms.txt",
+              "Try now",
+              "Read the docs"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built for real-world use cases",
+          "observation": "This section exposes controls such as CRM Enrichment, GTM Intelligence, KYC / KYB Insights and links including Try in API Playground.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1197,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1088,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Try in API Playground"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "CRM Enrichment"
+            },
+            {
+              "type": "button",
+              "label": "GTM Intelligence"
+            },
+            {
+              "type": "button",
+              "label": "KYC / KYB Insights"
+            },
+            {
+              "type": "button",
+              "label": "Research Reports"
+            },
+            {
+              "type": "tab",
+              "label": "Document"
+            },
+            {
+              "type": "tab",
+              "label": "Terminal"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Frontier quality at a fraction of the cost",
+          "observation": "This section exposes fields for Benchmark and controls such as WideSearch, BrowseComp, FinanceAgent-V2. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "select",
+            "tab",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2166,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2113,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "WideSearch",
+              "Minimal",
+              "Low",
+              "Medium"
+            ],
+            "links": [
+              "(which have shown up to 94% reductions in token usage)"
+            ]
+          },
+          "fields": [
+            {
+              "type": "select",
+              "label": "Benchmark",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "tab",
+              "label": "WideSearch"
+            },
+            {
+              "type": "tab",
+              "label": "BrowseComp"
+            },
+            {
+              "type": "tab",
+              "label": "FinanceAgent-V2"
+            },
+            {
+              "type": "tab",
+              "label": "People-FindAll"
+            },
+            {
+              "type": "button",
+              "label": "Exa Agent Low: 36.2%/$0.025"
+            },
+            {
+              "type": "button",
+              "label": "Exa Agent Medium: 43%/$0.1"
+            },
+            {
+              "type": "button",
+              "label": "Exa Agent High: 52%/$0.5"
+            },
+            {
+              "type": "button",
+              "label": "Perplexity Pro: 26.5%/$0.1"
+            },
+            {
+              "type": "button",
+              "label": "Perplexity Advanced: 49.5%/$0.9"
+            },
+            {
+              "type": "button",
+              "label": "Parallel Ultra: 39.4%/$0.3"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Pay per request, scale to any effort level",
+          "observation": "This section exposes subsections such as High, Xhigh, Ultra and links including Try now, Talk to sales. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3574,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3376,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "High",
+              "Xhigh",
+              "Ultra",
+              "Auto",
+              "Minimal",
+              "Low",
+              "Medium"
+            ],
+            "links": [
+              "Try now",
+              "Talk to sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe, [PRODUCTS], [DEVELOPERS] and links including Pricing, API, Websets. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4102,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4288,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "API",
+              "Websets",
+              "Exa",
+              "Connect",
+              "API Dashboard",
+              "Docs"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            },
+            {
+              "type": "disclosure",
+              "label": "[PRODUCTS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[DEVELOPERS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[COMPANY]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[RESOURCES]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://exa.ai/docs",
+      "title": "Start building with Exa",
+      "summary": "Documentation with Start building with Exa, Examples, Available APIs.",
+      "discoveredFrom": "https://exa.ai/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Change theme preference, Search..., Toggle assistant panel and links including Exa home page, Blog, API Dashboard.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Exa home page",
+              "Blog",
+              "API Dashboard",
+              "Documentation",
+              "API Reference",
+              "Changelog"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Change theme preference"
+            },
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "button",
+              "label": "Toggle assistant panel"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Start building with Exa"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Start building with Exa",
+          "observation": "This section exposes controls such as Agent Skills and links including Overview, Quickstart, MCP.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 98,
+              "wrapperWidthPx": 984
+            },
+            "mobile": {
+              "anchorY": 146,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "page-title",
+          "elements": {
+            "links": [
+              "Overview",
+              "Quickstart",
+              "MCP",
+              "If you’re an LLM, read LLMs.txt",
+              "Get Started",
+              "Get API Key"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Agent Skills"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Examples",
+          "observation": "This section exposes fields for Ask a question and controls such as Data, Exa Connect, Copy the contents from the code block. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "text",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 419,
+              "wrapperWidthPx": 984,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 610,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "examples",
+          "elements": {
+            "links": [
+              "Quickstart",
+              "Deep Search",
+              "Highlights",
+              "Snapshot NEW",
+              "Decisions NEW",
+              "Best Practices",
+              "Agent Ultra"
+            ],
+            "present": [
+              "code blocks"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask a question",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Data"
+            },
+            {
+              "type": "disclosure",
+              "label": "Exa Connect"
+            },
+            {
+              "type": "button",
+              "label": "Copy the contents from the code block"
+            },
+            {
+              "type": "button",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Available APIs",
+          "observation": "This section exposes controls such as Tool Calling, Vercel, Marketplaces and links including Contents, Monitors, Batch.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 891,
+              "wrapperWidthPx": 984
+            },
+            "mobile": {
+              "anchorY": 1117,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "available-apis",
+          "elements": {
+            "links": [
+              "Contents",
+              "Monitors",
+              "Batch",
+              "Quickstart",
+              "ChatGPT & Codex",
+              "Claude Code, Web & Desktop",
+              "OpenAI SDK"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Tool Calling"
+            },
+            {
+              "type": "disclosure",
+              "label": "Vercel"
+            },
+            {
+              "type": "disclosure",
+              "label": "Marketplaces"
+            },
+            {
+              "type": "disclosure",
+              "label": "Agentic Payments"
+            },
+            {
+              "type": "disclosure",
+              "label": "More Integrations"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security & Compliance"
+            },
+            {
+              "type": "disclosure",
+              "label": "Reference"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including llms.txt for AI agents, linkedin.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1730,
+              "wrapperWidthPx": 1112
+            },
+            "mobile": {
+              "anchorY": 2442,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "llms.txt for AI agents",
+              "linkedin"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://exa.ai/contact",
+      "title": "How can we help?",
+      "summary": "Contact or demo page with How can we help?, Sales, Documentation.",
+      "discoveredFrom": "https://exa.ai/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Exa home, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa home",
+              "Docs",
+              "Pricing",
+              "Sign in",
+              "Contact sales",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How can we help?",
+          "observation": "This section exposes links including https://exa.ai/llms.txt.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "https://exa.ai/llms.txt"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Sales",
+          "observation": "This section exposes controls such as Copy support@exa.ai, Copy press@exa.ai and subsections such as Partner, Support, Press. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 403,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 366,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Partner",
+              "Support",
+              "Press"
+            ],
+            "links": [
+              "Contact sales",
+              "Contact partner team"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy support@exa.ai"
+            },
+            {
+              "type": "button",
+              "label": "Copy press@exa.ai"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Documentation",
+          "observation": "This section exposes controls such as Copy support@exa.ai, Copy press@exa.ai and subsections such as Join the community. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 688,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1293,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Join the community"
+            ],
+            "links": [
+              "Contact sales",
+              "Contact partner team",
+              "Exa Docs",
+              "Join Discord"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy support@exa.ai"
+            },
+            {
+              "type": "button",
+              "label": "Copy press@exa.ai"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe, [PRODUCTS], [DEVELOPERS] and links including Pricing, API, Websets. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 889,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1665,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "API",
+              "Websets",
+              "Exa",
+              "Connect",
+              "API Dashboard",
+              "Docs"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            },
+            {
+              "type": "disclosure",
+              "label": "[PRODUCTS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[DEVELOPERS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[COMPANY]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[RESOURCES]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://exa.ai/customers/11x",
+      "title": "How 11x finds novel GTM signals with Exa",
+      "summary": "Customer stories with How 11x finds novel GTM signals with Exa, Digital Workforce for GTM teams, Commodity GTM signals are not enough.",
+      "discoveredFrom": "https://exa.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Exa home, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa home",
+              "Docs",
+              "Pricing",
+              "Sign in",
+              "Contact sales",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How 11x finds novel GTM signals with Exa",
+          "observation": "This section exposes links including https://exa.ai/llms.txt.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "https://exa.ai/llms.txt"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Digital Workforce for GTM teams",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1449,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 1484,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Commodity GTM signals are not enough",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1901,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 2073,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Exa as the search layer inside 11x workflows",
+          "observation": "This section exposes links including account list and lists.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2410,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 2688,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "account list"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How 11x uses Exa",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2990,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 3390,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Validated signals from the live web",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3546,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 3993,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Search and Websets at production scale",
+          "observation": "This section exposes controls such as Copy a prompt to add Exa to your agent and links including Exa Search, Websets.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4084,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 4685,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa Search",
+              "Websets"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy a prompt to add Exa to your agent"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Give your agent the world’s data Give your agent the world’s data",
+          "observation": "This section exposes controls such as Copy a prompt to add Exa to your agent and links including Exa for AI assistants, Try API for Free, Contact Sales.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4812,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5449,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Exa for AI assistants",
+              "Try API for Free",
+              "Contact Sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy a prompt to add Exa to your agent"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe, [PRODUCTS], [DEVELOPERS] and links including Pricing, API, Websets. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5177,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5709,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "API",
+              "Websets",
+              "Exa",
+              "Connect",
+              "API Dashboard",
+              "Docs"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            },
+            {
+              "type": "disclosure",
+              "label": "[PRODUCTS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[DEVELOPERS]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[COMPANY]"
+            },
+            {
+              "type": "disclosure",
+              "label": "[RESOURCES]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

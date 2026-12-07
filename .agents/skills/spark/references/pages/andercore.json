@@ -1,0 +1,752 @@
+{
+  "siteId": "andercore",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://buy.andercore.com/en/auth/register"
+    },
+    "login": {
+      "status": "unavailable",
+      "url": "https://buy.andercore.com/en/auth/choose",
+      "resolvedUrl": "https://buy.andercore.com/en/auth/choose"
+    }
+  },
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://buy.andercore.com/en/auth/register",
+      "title": "Andercore",
+      "summary": "Account creation with text, tel fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.andercore.com/about-us",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Public account-creation panel",
+          "observation": "This section exposes fields for First name *, Last name *, Email *, Telephone number * and controls such as Continue, Accept All. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "tel",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 375,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 307,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Privacy policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "First name *",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Last name *",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Email *",
+              "required": false
+            },
+            {
+              "type": "tel",
+              "label": "Telephone number *",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            },
+            {
+              "type": "button",
+              "label": "Accept All"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.andercore.com/",
+      "title": "Your supplier of industrial materials – with speed, reliability, and…",
+      "summary": "Homepage with Your supplier of industrial materials – with speed, reliability,…, The challenge today, The AI-native supplier of industrial materials.",
+      "discoveredFrom": "https://www.andercore.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including About us, Career, Login and images.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About us",
+              "Career",
+              "Login",
+              "Become a supply partner",
+              "Get a quote"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Your supplier of industrial materials – with speed, reliability,…",
+          "observation": "This section exposes links including Get a quote, Become a supply partner.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 487,
+              "wrapperWidthPx": 704
+            },
+            "mobile": {
+              "anchorY": 408,
+              "wrapperWidthPx": 317
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a quote",
+              "Become a supply partner"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The challenge today",
+          "observation": "This section exposes subsections such as Offline, Opaque, Slow. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1068,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1022,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Offline",
+              "Opaque",
+              "Slow"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The AI-native supplier of industrial materials",
+          "observation": "This section exposes subsections such as Real time offering, Endless supply, Financing and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2319,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2369,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Real time offering",
+              "Endless supply",
+              "Financing",
+              "Distribution"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Our ecosystem for scale",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3128,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4796,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One guided flow from request to delivery",
+          "observation": "This section exposes subsections such as Provide order details and links including Get access now. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3690,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5543,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Provide order details"
+            ],
+            "links": [
+              "Get access now"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One supplier built to power your growth with confidence",
+          "observation": "This section exposes subsections such as Best price & service, Never out of stock, Integrated logistics & adjacent services and links including Get a quote.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4389,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6413,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Best price & service",
+              "Never out of stock",
+              "Integrated logistics & adjacent services",
+              "Flexible payment terms"
+            ],
+            "links": [
+              "Get a quote"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Quality, compliance, and risk management",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6213,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8795,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Global reach with local execution",
+          "observation": "This section exposes subsections such as Europe, MENA, Asia and links including Aschaffenburg, Berlin, Bonn.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6687,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9272,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Europe",
+              "MENA",
+              "Asia"
+            ],
+            "links": [
+              "Aschaffenburg",
+              "Berlin",
+              "Bonn",
+              "Braunschweig",
+              "Steyr",
+              "Belfast",
+              "Edinburgh"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "For those who build with purpose",
+          "observation": "This section exposes links including View open roles and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7586,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10962,
+              "wrapperWidthPx": 349
+            }
+          },
+          "elements": {
+            "links": [
+              "View open roles"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Streamline Your Industrial Supply Chain.",
+          "observation": "This section exposes links including Get a quote, Become a supply partner, +49 30 30807390. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8397,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11452,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a quote",
+              "Become a supply partner",
+              "+49 30 30807390",
+              "+44 204513 5457",
+              "+33 3 56 85 00 68",
+              "+39 010 848 0186"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "COMPANY About us Career FAQs Company Profile SOCIAL LinkedIn LEGA",
+          "observation": "This section exposes links including About us, Career, FAQs. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8928,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12242,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About us",
+              "Career",
+              "FAQs",
+              "Company Profile",
+              "LinkedIn",
+              "Privacy Policy",
+              "Imprint"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "careers",
+      "type": "careers",
+      "url": "https://www.andercore.com/career",
+      "title": "Andercore Careers",
+      "summary": "Careers with Andercore Careers, Backed by Europe’s top tier VCs and iconic company builders, Where ambitious minds do their best work.",
+      "discoveredFrom": "https://www.andercore.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including About us, Career, Login and images.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About us",
+              "Career",
+              "Login",
+              "Become a supply partner",
+              "Get a quote"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Andercore Careers",
+          "observation": "This section exposes links including Apply Now.",
+          "bestFor": "Helping job seekers understand the company or browse roles.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 586,
+              "wrapperWidthPx": 552
+            },
+            "mobile": {
+              "anchorY": 395,
+              "wrapperWidthPx": 317
+            }
+          },
+          "elements": {
+            "links": [
+              "Apply Now"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Backed by Europe’s top tier VCs and iconic company builders",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 5 columns.",
+          "bestFor": "Helping job seekers understand the company or browse roles.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 857,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Where ambitious minds do their best work",
+          "observation": "This section exposes subsections such as One of the things I value most at Andercore is the commitment to…, At Andercore, the learning environment is excellent., The atmosphere at Andercore is really special. and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping job seekers understand the company or browse roles.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1870,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1752,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "One of the things I value most at Andercore is the commitment to…",
+              "At Andercore, the learning environment is excellent.",
+              "The atmosphere at Andercore is really special."
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "We’re building the infrastructure behind European industry",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping job seekers understand the company or browse roles.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3026,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4237,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Our Talents Partners",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping job seekers understand the company or browse roles.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3348,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Apply now",
+          "observation": "This section exposes links including [email protected].",
+          "bestFor": "Helping job seekers understand the company or browse roles.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3845,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4660,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "[email protected]"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "COMPANY About us Career FAQs Company Profile SOCIAL LinkedIn LEGA",
+          "observation": "This section exposes links including About us, Career, FAQs. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4297,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5079,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About us",
+              "Career",
+              "FAQs",
+              "Company Profile",
+              "LinkedIn",
+              "Privacy Policy",
+              "Imprint"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

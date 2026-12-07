@@ -1,0 +1,2076 @@
+{
+  "siteId": "evpin",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://www.evpin.com/sign-in"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://www.evpin.com/sign-up"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://www.evpin.com/sign-in",
+      "title": "Sign in to EVpin",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to EVpin",
+          "observation": "This section exposes fields for Email address, Enter your password and controls such as Show password, Continue. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 304,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Forgot password?",
+              "Create account",
+              "Terms of Service",
+              "Privacy Policy"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Enter your password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Show password"
+            },
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://www.evpin.com/sign-up",
+      "title": "Create your account",
+      "summary": "Account creation with text, email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Create your account",
+          "observation": "This section exposes fields for First name, Last name, Email address, Enter your password and controls such as Show password, Continue. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 285,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign in",
+              "Terms of Service",
+              "Privacy Policy"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "First name",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Last name",
+              "required": false
+            },
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Enter your password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Show password"
+            },
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.evpin.com/",
+      "title": "The industry standard for finding prime EV charging sites",
+      "summary": "Homepage with The industry standard for finding prime EV charging sites, Trusted by half of the EV charging industry, “What once took an hour per project can now be completed in just.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Open menu and links including EVpin home, Log In, Create Account. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "EVpin home",
+              "Log In",
+              "Create Account"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The industry standard for finding prime EV charging sites",
+          "observation": "This section exposes controls such as Evaluate E, Find F and links including Start for Free, View Pricing.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 248,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 152,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start for Free",
+              "View Pricing"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Evaluate E"
+            },
+            {
+              "type": "tab",
+              "label": "Find F"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by half of the EV charging industry",
+          "observation": "This section exposes images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "“What once took an hour per project can now be completed in just",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1056,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 988,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "You shouldn't need to open 18 tabs to qualify one charging site",
+          "observation": "This section exposes images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2080,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1516,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Everything you need and more to evaluate charging sites.",
+          "observation": "This section exposes controls such as Station Utilization, Site Scores, EV adoption and subsections such as AHJ data, Property contact info, Utility company. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3267,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2627,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "AHJ data",
+              "Property contact info",
+              "Utility company",
+              "Filter stations",
+              "Driving direction",
+              "Crime rates"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Station Utilization"
+            },
+            {
+              "type": "button",
+              "label": "Site Scores"
+            },
+            {
+              "type": "button",
+              "label": "EV adoption"
+            },
+            {
+              "type": "button",
+              "label": "Rebates"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "See the full picture, one map layer at a time",
+          "observation": "This section exposes controls such as Close sidebar, Station utilization and subsections such as Disadvantaged communities, Median income, Power service areas. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5095,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4829,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Disadvantaged communities",
+              "Median income",
+              "Power service areas"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Close sidebar"
+            },
+            {
+              "type": "disclosure",
+              "label": "Station utilization"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Design your next station live, with your team",
+          "observation": "This section exposes subsections such as Every step from sketch to signed proposal and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6461,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6565,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Every step from sketch to signed proposal"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Share a detailed, interactive report in minutes.",
+          "observation": "This section exposes controls such as Location Data, Design Site, Cost Estimate and images.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8918,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8871,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Location Data"
+            },
+            {
+              "type": "tab",
+              "label": "Design Site"
+            },
+            {
+              "type": "tab",
+              "label": "Cost Estimate"
+            },
+            {
+              "type": "button",
+              "label": "About EV Adoption"
+            },
+            {
+              "type": "button",
+              "label": "About Travel Patterns"
+            },
+            {
+              "type": "button",
+              "label": "About Existing Infrastructure"
+            },
+            {
+              "type": "button",
+              "label": "About Purchasing Power"
+            },
+            {
+              "type": "button",
+              "label": "About Policies and Incentives"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The detail you skipped is the one that sinks the site",
+          "observation": "This section exposes subsections such as Leave no stone unturned and links including Try EVpin for free, View pricing plans.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10354,
+              "wrapperWidthPx": 808
+            },
+            "mobile": {
+              "anchorY": 10206,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Leave no stone unturned"
+            ],
+            "links": [
+              "Try EVpin for free",
+              "View pricing plans"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe to updates and links including EVpin home, Start designing free, Evaluate.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 365,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11885,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "EVpin home",
+              "Start designing free",
+              "Evaluate",
+              "Design",
+              "Estimate",
+              "API",
+              "Pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Subscribe to updates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.evpin.com/product/api",
+      "title": "Score any site from your own code.",
+      "summary": "Product page with Score any site from your own code., Your team already screens hundreds of sites in EVpin. Now your so, See how the stations nearby really perform..",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Open menu and links including EVpin home, Log In, Create Account. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "EVpin home",
+              "Log In",
+              "Create Account"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Score any site from your own code.",
+          "observation": "This section exposes controls such as 1 Infinite Loop, 350 Fifth Ave, 290 Bremner Blvd and links including Get an API key, Read the docs. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get an API key",
+              "Read the docs"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "1 Infinite Loop"
+            },
+            {
+              "type": "button",
+              "label": "350 Fifth Ave"
+            },
+            {
+              "type": "button",
+              "label": "290 Bremner Blvd"
+            },
+            {
+              "type": "button",
+              "label": "Send"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Your team already screens hundreds of sites in EVpin. Now your so",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1371,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1768,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "See how the stations nearby really perform.",
+          "observation": "This section exposes controls such as All stations, Tesla, Non-Tesla.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1976,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2305,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "All stations"
+            },
+            {
+              "type": "button",
+              "label": "Tesla"
+            },
+            {
+              "type": "button",
+              "label": "Non-Tesla"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Choose what matters to you.",
+          "observation": "This section exposes controls such as Default, Highway corridor, Urban destination. A measured desktop group uses 8 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "radio",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2923,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 8,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3629,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "radio",
+              "label": "Default"
+            },
+            {
+              "type": "radio",
+              "label": "Highway corridor"
+            },
+            {
+              "type": "radio",
+              "label": "Urban destination"
+            },
+            {
+              "type": "radio",
+              "label": "Fleet depot"
+            },
+            {
+              "type": "disclosure",
+              "label": "DC fast chargers"
+            },
+            {
+              "type": "disclosure",
+              "label": "10 miles"
+            },
+            {
+              "type": "disclosure",
+              "label": "all 8 signals"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One endpoint. Any stack.",
+          "observation": "This section exposes controls such as TypeScript, Python, cURL and subsections such as Address or coordinates, One bearer token, OpenAPI 3.1 spec.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4002,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4871,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Address or coordinates",
+              "One bearer token",
+              "OpenAPI 3.1 spec",
+              "Ready for AI agents"
+            ],
+            "links": [
+              "API reference",
+              "OpenAPI spec",
+              "llms.txt"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "TypeScript"
+            },
+            {
+              "type": "button",
+              "label": "Python"
+            },
+            {
+              "type": "button",
+              "label": "cURL"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Put site scoring in your pipeline.",
+          "observation": "This section exposes links including Get an API key, Read the docs.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4776,
+              "wrapperWidthPx": 691
+            },
+            "mobile": {
+              "anchorY": 6330,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get an API key",
+              "Read the docs"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe to updates and links including EVpin home, Start designing free, Evaluate.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 365,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6670,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "EVpin home",
+              "Start designing free",
+              "Evaluate",
+              "Design",
+              "Estimate",
+              "API",
+              "Pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Subscribe to updates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.evpin.com/changelog",
+      "title": "What’s new",
+      "summary": "Resources or changelog with What’s new, Auto-connect equipment: EVpin can draw your conduits for you, Introducing Version History.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Open menu and links including EVpin home, Log In, Create Account. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "EVpin home",
+              "Log In",
+              "Create Account"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "What’s new",
+          "observation": "This section exposes controls such as Subscribe to updates and links including Tue Aug 18 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 208,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 208,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue Aug 18 2026"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Subscribe to updates"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Auto-connect equipment: EVpin can draw your conduits for you",
+          "observation": "This section exposes links including Tue Aug 18 2026, Fri Aug 14 2026 and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 444,
+              "wrapperWidthPx": 1032,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 583,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue Aug 18 2026",
+              "Fri Aug 14 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Introducing Version History",
+          "observation": "This section exposes links including Fri Aug 14 2026, Wed Aug 12 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 622,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 837,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Fri Aug 14 2026",
+              "Wed Aug 12 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Station Open Date",
+          "observation": "This section exposes links including Wed Aug 12 2026, Thu Aug 06 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 772,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1063,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Aug 12 2026",
+              "Thu Aug 06 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Add parking signs, equipment pads, and fencing",
+          "observation": "This section exposes links including Thu Aug 06 2026, Fri Jul 31 2026 and images, lists.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 922,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1289,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Aug 06 2026",
+              "Fri Jul 31 2026"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "We've added support for Google satellite imagery",
+          "observation": "This section exposes links including Fri Jul 31 2026, Wed Jul 29 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1072,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1543,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Fri Jul 31 2026",
+              "Wed Jul 29 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Introducing Angled Stalls",
+          "observation": "This section exposes links including Wed Jul 29 2026, Thu Jul 23 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1222,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1797,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Jul 29 2026",
+              "Thu Jul 23 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Five new Design Mode features",
+          "observation": "This section exposes links including Thu Jul 23 2026, Tue Jul 14 2026 and images, lists.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1372,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 2023,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Jul 23 2026",
+              "Tue Jul 14 2026"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Three-month trends and full station insights Max",
+          "observation": "This section exposes links including Tue Jul 14 2026, Wed Jul 08 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1522,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 2249,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue Jul 14 2026",
+              "Wed Jul 08 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "You can now limit project visibility by user",
+          "observation": "This section exposes links including Wed Jul 08 2026, Thu Jul 02 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1672,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 2503,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Jul 08 2026",
+              "Thu Jul 02 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Control how your layout appears on the report",
+          "observation": "This section exposes links including Thu Jul 02 2026, Mon Jun 29 2026 and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1822,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 2757,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Jul 02 2026",
+              "Mon Jun 29 2026"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Assign projects to your team inside EVpin Pro",
+          "observation": "This section exposes links including Mon Jun 29 2026, Mon Jun 15 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1972,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 3011,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Mon Jun 29 2026",
+              "Mon Jun 15 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Add text labels to your entire design in a click",
+          "observation": "This section exposes links including Mon Jun 15 2026, Tue Jun 09 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2102,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 3245,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Mon Jun 15 2026",
+              "Tue Jun 09 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Your clients can sign off on your layouts",
+          "observation": "This section exposes links including Tue Jun 09 2026, Thu Jun 04 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2232,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 3479,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue Jun 09 2026",
+              "Thu Jun 04 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Design mode improvements",
+          "observation": "This section exposes links including Thu Jun 04 2026, Wed May 20 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2362,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 3713,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Jun 04 2026",
+              "Wed May 20 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Driving Directions",
+          "observation": "This section exposes links including Wed May 20 2026, Thu May 14 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2492,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 3919,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed May 20 2026",
+              "Thu May 14 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Introducing Estimate Templates",
+          "observation": "This section exposes links including Thu May 14 2026, Tue May 05 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2622,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 4125,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu May 14 2026",
+              "Tue May 05 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Average Utilization Breakdowns Max",
+          "observation": "This section exposes links including Tue May 05 2026, Wed Apr 29 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2752,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 4331,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue May 05 2026",
+              "Wed Apr 29 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "🗺️ My Projects",
+          "observation": "This section exposes links including Wed Apr 29 2026, Wed Apr 15 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2882,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 4565,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Apr 29 2026",
+              "Wed Apr 15 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Property Contact Info is Finally Here",
+          "observation": "This section exposes links including Wed Apr 15 2026, Mon Apr 06 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3012,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 4771,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Apr 15 2026",
+              "Mon Apr 06 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Right click to copy address/measure",
+          "observation": "This section exposes links including Mon Apr 06 2026, Wed Mar 18 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3142,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 5005,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Mon Apr 06 2026",
+              "Wed Mar 18 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Station filters just got better",
+          "observation": "This section exposes links including Wed Mar 18 2026, Thu Mar 12 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3272,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 5239,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Mar 18 2026",
+              "Thu Mar 12 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Conduits runs just got smarter",
+          "observation": "This section exposes links including Thu Mar 12 2026, Tue Mar 03 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3402,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 5445,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Mar 12 2026",
+              "Tue Mar 03 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Disadvantaged Communities",
+          "observation": "This section exposes links including Tue Mar 03 2026, Thu Feb 26 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3532,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 5651,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue Mar 03 2026",
+              "Thu Feb 26 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Multiple design layouts",
+          "observation": "This section exposes links including Thu Feb 26 2026, Thu Feb 12 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3662,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 5857,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Feb 26 2026",
+              "Thu Feb 12 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Amenity breakdown by type",
+          "observation": "This section exposes links including Thu Feb 12 2026, Thu Feb 05 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3792,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6063,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Feb 12 2026",
+              "Thu Feb 05 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Right-click to make stalls ADA compliant",
+          "observation": "This section exposes links including Thu Feb 05 2026, Tue Jan 27 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3922,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6269,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Thu Feb 05 2026",
+              "Tue Jan 27 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Parcel boundaries, right where you need them",
+          "observation": "This section exposes links including Tue Jan 27 2026, Mon Nov 24 2025.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4052,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6503,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Tue Jan 27 2026",
+              "Mon Nov 24 2025"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Multiplayer Mode",
+          "observation": "This section exposes links including Mon Nov 24 2025, Wed Nov 12 2025.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4182,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6737,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Mon Nov 24 2025",
+              "Wed Nov 12 2025"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Introducing Auto Layout",
+          "observation": "This section exposes links including Wed Nov 12 2025, Fri Nov 07 2025.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4312,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6943,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Wed Nov 12 2025",
+              "Fri Nov 07 2025"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Comps multi family properties Pro",
+          "observation": "This section exposes links including Fri Nov 07 2025, Tue Oct 21 2025.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4442,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 7149,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Fri Nov 07 2025",
+              "Tue Oct 21 2025"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Right click to add bollards",
+          "observation": "This section exposes controls such as Discover multifamily units that offer parking Pro, Add Wheel Stops, The U.S. multi-family landscape in one map. and subsections such as Discover multifamily units that offer parking Pro, Add Wheel Stops, The U.S. multi-family landscape in one map..",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4572,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 7383,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Discover multifamily units that offer parking Pro",
+              "Add Wheel Stops",
+              "The U.S. multi-family landscape in one map.",
+              "Design Mode Update: Ungroup Elements",
+              "EVpin is now live in Canada 🇨🇦",
+              "Find hotels that offer EV charging as an amenity",
+              "Summarize estimates in one click Pro"
+            ],
+            "links": [
+              "Tue Oct 21 2025",
+              "Tue Oct 14 2025",
+              "Tue Sep 30 2025",
+              "Fri Aug 29 2025",
+              "Fri Aug 22 2025",
+              "Tue Aug 19 2025",
+              "Thu Aug 07 2025"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Discover multifamily units that offer parking Pro"
+            },
+            {
+              "type": "disclosure",
+              "label": "Add Wheel Stops"
+            },
+            {
+              "type": "disclosure",
+              "label": "The U.S. multi-family landscape in one map."
+            },
+            {
+              "type": "disclosure",
+              "label": "Design Mode Update: Ungroup Elements"
+            },
+            {
+              "type": "disclosure",
+              "label": "EVpin is now live in Canada 🇨🇦"
+            },
+            {
+              "type": "disclosure",
+              "label": "Find hotels that offer EV charging as an amenity"
+            },
+            {
+              "type": "disclosure",
+              "label": "Summarize estimates in one click Pro"
+            },
+            {
+              "type": "disclosure",
+              "label": "Add bollards, search by lat/long, and new station filters"
+            },
+            {
+              "type": "disclosure",
+              "label": "Avg Nearby Utilization Of Existing Sites Pro Max"
+            },
+            {
+              "type": "disclosure",
+              "label": "State EV Registration Data"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Subscribe to updates and subsections such as Auto-connect equipment: EVpin can draw your conduits for you, Introducing Version History, Station Open Date.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 365,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 20785,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Auto-connect equipment: EVpin can draw your conduits for you",
+              "Introducing Version History",
+              "Station Open Date",
+              "Add parking signs, equipment pads, and fencing"
+            ],
+            "links": [
+              "EVpin home",
+              "Start designing free",
+              "Evaluate",
+              "Design",
+              "Estimate",
+              "API",
+              "Pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Subscribe to updates"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

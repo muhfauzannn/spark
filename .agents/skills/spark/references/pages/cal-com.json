@@ -1,0 +1,2568 @@
+{
+  "siteId": "cal-com",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.cal.com/auth/login"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://app.cal.com/signup"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.cal.com/auth/login",
+      "title": "Cal.com",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Cal.com",
+          "observation": "This section exposes fields for Email, Password and controls such as Show password, Continue.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 200,
+              "wrapperWidthPx": 366
+            },
+            "mobile": {
+              "anchorY": 165,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "links": [
+              "Forgot?",
+              "Create account"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Show password"
+            },
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Sign in with Google, Sign in with Microsoft, Sign in with SAML/OIDC.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 276,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 241,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign in with Google"
+            },
+            {
+              "type": "button",
+              "label": "Sign in with Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "Sign in with SAML/OIDC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://app.cal.com/signup",
+      "title": "Claim cal.com/you",
+      "summary": "Account creation with visible account-entry controls. The inventory covers the public entry state.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Claim cal.com/you",
+          "observation": "This section exposes controls such as Continue with Google, Continue with Microsoft, Continue with Email and links including Rated 4.5 out of 5 on Trustpilot, Rated 5 out of 5 on Product Hunt, Rated 4.5 out of 5 on G2.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 264,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 108,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Rated 4.5 out of 5 on Trustpilot",
+              "Rated 5 out of 5 on Product Hunt",
+              "Rated 4.5 out of 5 on G2",
+              "Terms of Service",
+              "Data Processing Agreement",
+              "SCC Schedule",
+              "Privacy Policy"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "Continue with Email"
+            },
+            {
+              "type": "button",
+              "label": "Continue with SAML"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://cal.com/pricing",
+      "title": "Choose your Cal.com subscription",
+      "summary": "Pricing with Choose your Cal.com subscription, Individuals, Trusted by fast-growing companies around the world Case study Cas.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Use cases, AI and links including Cal.com, Enterprise, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Cal.com",
+              "Enterprise",
+              "Pricing",
+              "Talk to sales",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "AI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Choose your Cal.com subscription",
+          "observation": "This section exposes links including Talk to sales, See feature breakdown.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 168,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Talk to sales",
+              "See feature breakdown"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Individuals",
+          "observation": "This section exposes controls such as Ask Cal.ai, 1 user, Unlimited links & calendars and subsections such as Teams, Organizations, Enterprise. A measured desktop group uses 4 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 416,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 502,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Teams",
+              "Organizations",
+              "Enterprise"
+            ],
+            "links": [
+              "Use for free",
+              "Try for free",
+              "Talk to sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Ask Cal.ai"
+            },
+            {
+              "type": "disclosure",
+              "label": "1 user"
+            },
+            {
+              "type": "disclosure",
+              "label": "Unlimited links & calendars"
+            },
+            {
+              "type": "disclosure",
+              "label": "Email & SMS notifications"
+            },
+            {
+              "type": "disclosure",
+              "label": "Integrate with 100+ apps"
+            },
+            {
+              "type": "disclosure",
+              "label": "Mobile App"
+            },
+            {
+              "type": "disclosure",
+              "label": "Browser Extension"
+            },
+            {
+              "type": "disclosure",
+              "label": "Accept Stripe & PayPal payments"
+            },
+            {
+              "type": "disclosure",
+              "label": "Two-way Salesforce & HubSpot sync"
+            },
+            {
+              "type": "disclosure",
+              "label": "1-click import Calendly events"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Trusted by fast-growing companies around the world Case study Cas",
+          "observation": "This section exposes links including Deel case study, Retell AI case study, Storyblok case study and images, lists. A measured desktop group uses 6 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1020,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2756,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Deel case study",
+              "Retell AI case study",
+              "Storyblok case study",
+              "AngelList case study",
+              "Collective case study"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Feature breakdown",
+          "observation": "This section exposes controls such as Unlimited links, Unlimited calendar connections, Unlimited meetings and links including Use for free, Try for free, Talk to sales. A measured desktop group uses 5 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1340,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3188,
+              "wrapperWidthPx": 374,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Use for free",
+              "Try for free",
+              "Talk to sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Unlimited links"
+            },
+            {
+              "type": "disclosure",
+              "label": "Unlimited calendar connections"
+            },
+            {
+              "type": "disclosure",
+              "label": "Unlimited meetings"
+            },
+            {
+              "type": "disclosure",
+              "label": "Multiple duration options"
+            },
+            {
+              "type": "disclosure",
+              "label": "Set custom meeting locations"
+            },
+            {
+              "type": "disclosure",
+              "label": "Control your meeting availability"
+            },
+            {
+              "type": "disclosure",
+              "label": "Automatic timezone detection & conflict checking"
+            },
+            {
+              "type": "disclosure",
+              "label": "Meeting cancellation"
+            },
+            {
+              "type": "disclosure",
+              "label": "Meeting rescheduling"
+            },
+            {
+              "type": "disclosure",
+              "label": "Meeting reassignment"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Offer bookable services? Get found on Discover.",
+          "observation": "This section exposes links including List your service, How Discover works. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4479,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6279,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "List your service",
+              "How Discover works"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Building scheduling into your own product?",
+          "observation": "This section exposes controls such as Copy code and links including See the scheduling API. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5004,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6788,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "See the scheduling API"
+            ],
+            "present": [
+              "tables",
+              "lists",
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy code"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Scheduling for absolutely everyone.",
+          "observation": "This section exposes links including Get started for free, or talk to sales, 4.5 on Trustpilot and lists. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6135,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8189,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started for free",
+              "or talk to sales",
+              "4.5 on Trustpilot",
+              "4.8 on Product Hunt",
+              "4.5 on G2"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Language, System, Light and links including support@cal.com, cal.com/help, System status. A measured desktop group uses 7 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6814,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 7,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8900,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "support@cal.com",
+              "cal.com/help",
+              "System status",
+              "LinkedIn",
+              "YouTube",
+              "Instagram",
+              "iPhone"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Language"
+            },
+            {
+              "type": "button",
+              "label": "System"
+            },
+            {
+              "type": "button",
+              "label": "Light"
+            },
+            {
+              "type": "button",
+              "label": "Dark"
+            },
+            {
+              "type": "button",
+              "label": "ISO 27001 Information Security"
+            },
+            {
+              "type": "button",
+              "label": "AICPA SOC 2"
+            },
+            {
+              "type": "button",
+              "label": "CCPA compliant"
+            },
+            {
+              "type": "button",
+              "label": "GDPR aligned"
+            },
+            {
+              "type": "button",
+              "label": "HIPAA compliant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://cal.com/features/app-store",
+      "title": "Every booking, where you already work",
+      "summary": "Product page with Every booking, where you already work, Trusted by fast-growing companies around the world Case study Cas, From the store to a booking.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Use cases, AI and links including Cal.com, Enterprise, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Cal.com",
+              "Enterprise",
+              "Pricing",
+              "Talk to sales",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "AI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Every booking, where you already work",
+          "observation": "This section exposes controls such as Ask Cal.ai and links including Get started, Browse apps.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 224,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started",
+              "Browse apps"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Ask Cal.ai"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Trusted by fast-growing companies around the world Case study Cas",
+          "observation": "This section exposes links including Deel case study, Retell AI case study, Storyblok case study and images, lists. A measured desktop group uses 6 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1350,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1338,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Deel case study",
+              "Retell AI case study",
+              "Storyblok case study",
+              "AngelList case study",
+              "Collective case study"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "From the store to a booking",
+          "observation": "This section exposes subsections such as Find the app, Install it where you need it, Sign in once and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1638,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1762,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Find the app",
+              "Install it where you need it",
+              "Sign in once",
+              "Pick it on the link",
+              "Every booking gets its own meeting",
+              "Put Zoom on a link in a sentence"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Watch it set up",
+          "observation": "This section exposes controls such as Play Install and use an app, 1 Find the app 0:09, 2 Install it where you need it 0:22 and images, lists.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6027,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 5313,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play Install and use an app"
+            },
+            {
+              "type": "button",
+              "label": "1 Find the app 0:09"
+            },
+            {
+              "type": "button",
+              "label": "2 Install it where you need it 0:22"
+            },
+            {
+              "type": "button",
+              "label": "3 Sign in once 0:46"
+            },
+            {
+              "type": "button",
+              "label": "4 Pick it on the link 0:56"
+            },
+            {
+              "type": "button",
+              "label": "5 Every booking gets its own meeting 1:12"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The whole store, by what it does",
+          "observation": "This section exposes links including Browse apps, Build an app and images, lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7194,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6041,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Browse apps",
+              "Build an app"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Try another feature",
+          "observation": "This section exposes subsections such as Webhooks, Mobile & desktop apps, Recurring events and links including Automation Webhooks Push every booking anywhere., Automation Mobile & desktop apps iOS, Android, macOS, Windows., Scheduling Recurring events Book a series in one go.. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8102,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8055,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Webhooks",
+              "Mobile & desktop apps",
+              "Recurring events"
+            ],
+            "links": [
+              "Automation Webhooks Push every booking anywhere.",
+              "Automation Mobile & desktop apps iOS, Android, macOS, Windows.",
+              "Scheduling Recurring events Book a series in one go."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Questions about apps",
+          "observation": "This section exposes fields for Ask anything else and controls such as Are the apps free?, Can I connect more than one calendar?, Where do I choose which app a link uses?. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "text",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8662,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8874,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Are the apps free?",
+              "Can I connect more than one calendar?",
+              "Where do I choose which app a link uses?",
+              "What does a CRM app do with a booking?",
+              "My tool isn't in the store. What now?",
+              "Can I build my own app?"
+            ],
+            "links": [
+              "Ask a question"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask anything else",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Are the apps free?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I connect more than one calendar?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Where do I choose which app a link uses?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What does a CRM app do with a booking?"
+            },
+            {
+              "type": "disclosure",
+              "label": "My tool isn't in the store. What now?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I build my own app?"
+            },
+            {
+              "type": "button",
+              "label": "Ask"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Connect the tools you already use",
+          "observation": "This section exposes links including Get started, Talk to sales, 4.5 on Trustpilot and lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9524,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 9840,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started",
+              "Talk to sales",
+              "4.5 on Trustpilot",
+              "4.8 on Product Hunt",
+              "4.5 on G2"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Language, System, Light and links including support@cal.com, cal.com/help, System status. A measured desktop group uses 7 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10177,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 7,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10472,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "support@cal.com",
+              "cal.com/help",
+              "System status",
+              "LinkedIn",
+              "YouTube",
+              "Instagram",
+              "iPhone"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Language"
+            },
+            {
+              "type": "button",
+              "label": "System"
+            },
+            {
+              "type": "button",
+              "label": "Light"
+            },
+            {
+              "type": "button",
+              "label": "Dark"
+            },
+            {
+              "type": "button",
+              "label": "ISO 27001 Information Security"
+            },
+            {
+              "type": "button",
+              "label": "AICPA SOC 2"
+            },
+            {
+              "type": "button",
+              "label": "CCPA compliant"
+            },
+            {
+              "type": "button",
+              "label": "GDPR aligned"
+            },
+            {
+              "type": "button",
+              "label": "HIPAA compliant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://cal.com/docs",
+      "title": "Introduction to API v2",
+      "summary": "Documentation with Introduction to API v2, Authentication, Teams endpoints.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search..., Ask Assistant, Change theme preference and links including Cal.com Docs home page, Support, Dashboard.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Cal.com Docs home page",
+              "Support",
+              "Dashboard"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "button",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "disclosure",
+              "label": "Change theme preference"
+            },
+            {
+              "type": "button",
+              "label": "Toggle assistant panel"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Getting Started Introduction to API v2"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Introduction to API v2",
+          "observation": "This section exposes controls such as Getting Started, On this page, Copy page and links including OAuth, Authentication, 1. Create an OAuth client and “Continue with Cal.com”.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 136,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "page-title",
+          "elements": {
+            "links": [
+              "OAuth",
+              "Authentication",
+              "1. Create an OAuth client and “Continue with Cal.com”",
+              "2. API key"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Getting Started"
+            },
+            {
+              "type": "button",
+              "label": "On this page"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "disclosure",
+              "label": "More actions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Authentication",
+          "observation": "This section exposes fields for Ask a question and controls such as CORE, CALENDARS, EVENT TYPES & AUTOMATION.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "textarea",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 244,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 342,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "authentication",
+          "elements": {
+            "headings": [
+              "1. Create an OAuth client and “Continue with Cal.com”",
+              "2. API key"
+            ],
+            "links": [
+              "Access Control",
+              "Migrating from API v1 to v2",
+              "MCP server",
+              "User booking limits",
+              "Calendar invite descriptions",
+              "AI agents",
+              "Cal.com agent quickstart"
+            ]
+          },
+          "fields": [
+            {
+              "type": "textarea",
+              "label": "Ask a question",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "CORE"
+            },
+            {
+              "type": "disclosure",
+              "label": "CALENDARS"
+            },
+            {
+              "type": "disclosure",
+              "label": "EVENT TYPES & AUTOMATION"
+            },
+            {
+              "type": "disclosure",
+              "label": "TEAMS"
+            },
+            {
+              "type": "disclosure",
+              "label": "ORGANIZATIONS"
+            },
+            {
+              "type": "disclosure",
+              "label": "AUTH & ACCESS"
+            },
+            {
+              "type": "disclosure",
+              "label": "DEPRECATED"
+            },
+            {
+              "type": "button",
+              "label": "Copy the contents from the code block"
+            },
+            {
+              "type": "button",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Teams endpoints",
+          "observation": "This section exposes links including Phone RSVPs, Enterprise dashboard, Insights page permissions.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1915,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2215,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "teams-endpoints",
+          "elements": {
+            "links": [
+              "Phone RSVPs",
+              "Enterprise dashboard",
+              "Insights page permissions",
+              "Discover location",
+              "Navigate to header: Teams endpoints"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Organizations endpoints",
+          "observation": "This section exposes links including Discover location, Discover listed prices, Import from Calendly or SavvyCal.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2029,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2357,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "organizations-endpoints",
+          "elements": {
+            "links": [
+              "Discover location",
+              "Discover listed prices",
+              "Import from Calendly or SavvyCal",
+              "User and schedule history",
+              "Sign out everywhere",
+              "Navigate to header: Organizations endpoints"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Rate limits",
+          "observation": "This section exposes links including Verified secondary domains, Delegation credentials, Deel out-of-office sync.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2199,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2583,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "rate-limits",
+          "elements": {
+            "links": [
+              "Verified secondary domains",
+              "Delegation credentials",
+              "Deel out-of-office sync",
+              "Deel time off mapping",
+              "Out-of-office Slack announcements",
+              "Cal Video reactions",
+              "Cal Video layouts"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Deprecated & Maintenance for existing users only",
+          "observation": "This section exposes subsections such as 2. Platform OAuth client credentials, 3. Platform Managed user access token and links including Navigate to header: Deprecated & Maintenance for existing users…, coss.com Scheduling, “Continue with Cal.com” OAuth client.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3033,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 3977,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "deprecated-&-maintenance-for-existing-users-only",
+          "elements": {
+            "headings": [
+              "2. Platform OAuth client credentials",
+              "3. Platform Managed user access token"
+            ],
+            "links": [
+              "Navigate to header: Deprecated & Maintenance for existing users…",
+              "coss.com Scheduling",
+              "“Continue with Cal.com” OAuth client",
+              "Navigate to header: 2. Platform OAuth client credentials",
+              "API reference",
+              "https://app.cal.com/settings/platform",
+              "Navigate to header: 3. Platform Managed user access token"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Platform endpoints",
+          "observation": "This section exposes controls such as Yes, No and links including Navigate to header: Platform endpoints, Next: OAuth.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4442,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 6209,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "platform-endpoints",
+          "elements": {
+            "links": [
+              "Navigate to header: Platform endpoints",
+              "Next: OAuth"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Yes"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including github, linkedin, Powered by This documentation is built and hosted on Mintlify, a….",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4964,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 6835,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "github",
+              "linkedin",
+              "Powered by This documentation is built and hosted on Mintlify, a…"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://cal.com/docs/api-reference/v2/introduction"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://cal.com/contact",
+      "title": "Get in touch with Cal.com",
+      "summary": "Contact or demo page with Get in touch with Cal.com.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Use cases, AI and links including Cal.com, Enterprise, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Cal.com",
+              "Enterprise",
+              "Pricing",
+              "Talk to sales",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "AI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Get in touch with Cal.com",
+          "observation": "This section exposes controls such as Ask Cal.ai and links including Email support, Talk to sales, Support Questions about your account, bookings, calendars,…. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 192,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 176,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Email support",
+              "Talk to sales",
+              "Support Questions about your account, bookings, calendars,…",
+              "Sales and enterprise Organizations, Enterprise, custom…",
+              "Security Report a vulnerability responsibly. We run a disclosure…",
+              "Developers Bugs, feature requests and pull requests live on…",
+              "Service status"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Ask Cal.ai"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Language, System, Light and links including support@cal.com, cal.com/help, System status. A measured desktop group uses 7 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1098,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 7,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1805,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "support@cal.com",
+              "cal.com/help",
+              "System status",
+              "LinkedIn",
+              "YouTube",
+              "Instagram",
+              "iPhone"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Language"
+            },
+            {
+              "type": "button",
+              "label": "System"
+            },
+            {
+              "type": "button",
+              "label": "Light"
+            },
+            {
+              "type": "button",
+              "label": "Dark"
+            },
+            {
+              "type": "button",
+              "label": "ISO 27001 Information Security"
+            },
+            {
+              "type": "button",
+              "label": "AICPA SOC 2"
+            },
+            {
+              "type": "button",
+              "label": "CCPA compliant"
+            },
+            {
+              "type": "button",
+              "label": "GDPR aligned"
+            },
+            {
+              "type": "button",
+              "label": "HIPAA compliant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://cal.com/about",
+      "title": "Connect a billion people by 2031 through calendar scheduling.",
+      "summary": "About or company page with Connect a billion people by 2031 through calendar scheduling., From Calendso to Cal.com, At our core.",
+      "discoveredFrom": "https://cal.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Use cases, AI and links including Cal.com, Enterprise, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Cal.com",
+              "Enterprise",
+              "Pricing",
+              "Talk to sales",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "AI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Connect a billion people by 2031 through calendar scheduling.",
+          "observation": "This section exposes controls such as Ask Cal.ai and links including Join us, Contact, Cal.ai Agents that book, and phone calls that confirm.. A measured desktop group uses 4 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 224,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Join us",
+              "Contact",
+              "Cal.ai Agents that book, and phone calls that confirm.",
+              "Integrate with Cal.com API v2, React Atoms and embeds.",
+              "Open startup Revenue, growth and team metrics, public.",
+              "coss.com Email, SMS, scheduling and more for developers, from…"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Ask Cal.ai"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "From Calendso to Cal.com",
+          "observation": "This section exposes subsections such as Peer Richelsen, Bailey Pumfleet and links including Revenue, growth and team metrics on cal.com/open. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1156,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1639,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Peer Richelsen",
+              "Bailey Pumfleet"
+            ],
+            "links": [
+              "Revenue, growth and team metrics on cal.com/open"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "At our core",
+          "observation": "This section exposes subsections such as Scheduling for absolutely everyone, Built to be embedded, Ship monthly, share the numbers and lists. A measured desktop group uses 3 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2282,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3932,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Scheduling for absolutely everyone",
+              "Built to be embedded",
+              "Ship monthly, share the numbers"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Remote across borders",
+          "observation": "This section exposes links including LinkedIn, YouTube, GitHub and images, lists. A measured desktop group uses 8 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3048,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 8,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5207,
+              "wrapperWidthPx": 374,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "LinkedIn",
+              "YouTube",
+              "GitHub",
+              "Open roles",
+              "Open startup",
+              "Peer Richelsen on LinkedIn",
+              "Bailey Pumfleet on LinkedIn"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "What Cal.com does",
+          "observation": "This section exposes subsections such as Scheduling links and booking pages, Team scheduling, Workflows and links including Team scheduling Round-robin by weight or priority, collective…, Workflows Emails, SMS, WhatsApp, webhooks and AI calls before or…, Cal Video and Notes Built-in video with recording and…. A measured desktop group uses 4 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5630,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8475,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Scheduling links and booking pages",
+              "Team scheduling",
+              "Workflows",
+              "Cal Video and Notes",
+              "Cal.ai",
+              "API, Atoms and embeds",
+              "Events and Discover"
+            ],
+            "links": [
+              "Team scheduling Round-robin by weight or priority, collective…",
+              "Workflows Emails, SMS, WhatsApp, webhooks and AI calls before or…",
+              "Cal Video and Notes Built-in video with recording and…",
+              "Cal.ai A scheduling agent in Slack, Telegram, email and the…",
+              "API, Atoms and embeds API v2, React Atoms and embeds put the…",
+              "Events and Discover A registration page for webinars and…",
+              "Enterprise SSO, SCIM, audit logs, custom domains and admin…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "What makes Cal.com different",
+          "observation": "This section exposes subsections such as API first, Built to be embedded, A free plan without limits. A measured desktop group uses 3 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6510,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10439,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "API first",
+              "Built to be embedded",
+              "A free plan without limits",
+              "AI that books and answers",
+              "Compliance that passes the audit",
+              "Ships every month"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Who uses Cal.com",
+          "observation": "This section exposes subsections such as Sales and customer success, Healthcare and telehealth, Recruiting and links including Sales and customer success Routing inbound demos and renewals at…, Recruiting Interview loops across time zones, scheduled without…, Healthcare and telehealth Clinics and single practices booking…. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7315,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11959,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Sales and customer success",
+              "Healthcare and telehealth",
+              "Recruiting",
+              "Software and marketplaces",
+              "Education",
+              "Professional services",
+              "Beauty, fitness and wellness"
+            ],
+            "links": [
+              "Sales and customer success Routing inbound demos and renewals at…",
+              "Recruiting Interview loops across time zones, scheduled without…",
+              "Healthcare and telehealth Clinics and single practices booking…",
+              "Software and marketplaces Products with booking built in through…",
+              "Professional services Law firms, financial advisors, consultants…",
+              "Education Universities, schools, tutors and admissions teams",
+              "Beauty, fitness and wellness Salons, studios and spas taking…"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How Cal.com works with customers",
+          "observation": "This section exposes subsections such as Get started, Support, Enterprise onboarding and links including Enterprise onboarding A scoping call, a security review with the…, Developers API v2 with an API key, embedded scheduling with…. A measured desktop group uses 4 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9103,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 15197,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get started",
+              "Support",
+              "Enterprise onboarding",
+              "Developers"
+            ],
+            "links": [
+              "Enterprise onboarding A scoping call, a security review with the…",
+              "Developers API v2 with an API key, embedded scheduling with…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Our path of progress",
+          "observation": "This section exposes controls such as Every release since 2022 (48) and links including Cal.com v7.0Cal.com Events, Discover, Desktop app, Cal Video…, Cal.com v6.9Workflows 2.0, Cal.ai back in app store,…, Cal.com v6.8Cal Events, New troubleshooter, AI chat in routing…. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9667,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 16253,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Cal.com v7.0Cal.com Events, Discover, Desktop app, Cal Video…",
+              "Cal.com v6.9Workflows 2.0, Cal.ai back in app store,…",
+              "Cal.com v6.8Cal Events, New troubleshooter, AI chat in routing…",
+              "Cal.com v6.7Cal.com Notes, Cal Pay, Private Event Notes &…",
+              "Cal.com v6.6New Design System and UI Overhaul, New Scheduling…",
+              "Cal.com v6.5Salesforce improvements, Scheduling link history,…",
+              "Cal.com v6.4Our origin story, Changes to Open Source license &…"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Every release since 2022 (48)"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Latest news",
+          "observation": "This section exposes subsections such as 8 Best LeanData Alternatives for Lead Routing in 2027 (Reviewed), How to Run a Project Kickoff Meeting, With Agenda Templates and…, 10 Best Sales Engagement Platforms in 2027 and links including All posts, Apps Dec 1, 2026 8 Best LeanData Alternatives for Lead Routing…, Evergreens Nov 30, 2026 How to Run a Project Kickoff Meeting,…. A measured desktop group uses 4 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10614,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 17229,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "8 Best LeanData Alternatives for Lead Routing in 2027 (Reviewed)",
+              "How to Run a Project Kickoff Meeting, With Agenda Templates and…",
+              "10 Best Sales Engagement Platforms in 2027",
+              "9 Best Planner Apps for Students in 2027"
+            ],
+            "links": [
+              "All posts",
+              "Apps Dec 1, 2026 8 Best LeanData Alternatives for Lead Routing…",
+              "Evergreens Nov 30, 2026 How to Run a Project Kickoff Meeting,…",
+              "Apps Nov 27, 2026 10 Best Sales Engagement Platforms in 2027",
+              "Use cases Nov 25, 2026 9 Best Planner Apps for Students in 2027"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Key facts",
+          "observation": "This section exposes links including x.com/calcom, linkedin.com/company/cal-com, youtube.com/@calcominc and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11104,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 18267,
+              "wrapperWidthPx": 374,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "x.com/calcom",
+              "linkedin.com/company/cal-com",
+              "youtube.com/@calcominc",
+              "github.com/calcom",
+              "producthunt.com/products/cal-com"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes fields for Ask anything else and controls such as Is Cal.com free?, How is Cal.com different from Calendly?, Can I embed Cal.com in my own product?. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "about",
+            "text",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12781,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 21259,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Is Cal.com free?",
+              "How is Cal.com different from Calendly?",
+              "Can I embed Cal.com in my own product?",
+              "Is Cal.com HIPAA compliant?",
+              "Which calendars and tools does Cal.com connect to?",
+              "Does Cal.com have AI features?",
+              "Where is Cal.com based?"
+            ],
+            "links": [
+              "Ask a question"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask anything else",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Is Cal.com free?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How is Cal.com different from Calendly?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I embed Cal.com in my own product?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is Cal.com HIPAA compliant?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Which calendars and tools does Cal.com connect to?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does Cal.com have AI features?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Where is Cal.com based?"
+            },
+            {
+              "type": "button",
+              "label": "Ask"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Scheduling for absolutely everyone.",
+          "observation": "This section exposes links including Get started for free, or talk to sales, 4.5 on Trustpilot and lists.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13731,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 22255,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started for free",
+              "or talk to sales",
+              "4.5 on Trustpilot",
+              "4.8 on Product Hunt",
+              "4.5 on G2"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Language, System, Light and links including support@cal.com, cal.com/help, System status. A measured desktop group uses 7 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "about",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14411,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 7,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 22966,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "support@cal.com",
+              "cal.com/help",
+              "System status",
+              "LinkedIn",
+              "YouTube",
+              "Instagram",
+              "iPhone"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Language"
+            },
+            {
+              "type": "button",
+              "label": "System"
+            },
+            {
+              "type": "button",
+              "label": "Light"
+            },
+            {
+              "type": "button",
+              "label": "Dark"
+            },
+            {
+              "type": "button",
+              "label": "ISO 27001 Information Security"
+            },
+            {
+              "type": "button",
+              "label": "AICPA SOC 2"
+            },
+            {
+              "type": "button",
+              "label": "CCPA compliant"
+            },
+            {
+              "type": "button",
+              "label": "GDPR aligned"
+            },
+            {
+              "type": "button",
+              "label": "HIPAA compliant"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3319 @@
+{
+  "siteId": "coderabbit",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.coderabbit.ai/login"
+    },
+    "signup": {
+      "status": "shared-destination",
+      "url": "https://app.coderabbit.ai/login",
+      "resolvedUrl": "https://app.coderabbit.ai/login",
+      "pageId": "login"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.coderabbit.ai/login",
+      "title": "Sign into CodeRabbit",
+      "summary": "Sign-in page with visible account-entry controls. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign into CodeRabbit",
+          "observation": "This section exposes controls such as GitHub Cloud, GitHub sign-in options, GitLab Cloud and links including Sign up, Terms of Use (opens in new tab), Privacy Policy (opens in new tab). A measured desktop group uses 2 columns.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 246,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up",
+              "Terms of Use (opens in new tab)",
+              "Privacy Policy (opens in new tab)",
+              "CodeRabbit home"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "GitHub Cloud"
+            },
+            {
+              "type": "disclosure",
+              "label": "GitHub sign-in options"
+            },
+            {
+              "type": "button",
+              "label": "GitLab Cloud"
+            },
+            {
+              "type": "disclosure",
+              "label": "GitLab sign-in options"
+            },
+            {
+              "type": "button",
+              "label": "Bitbucket Cloud"
+            },
+            {
+              "type": "disclosure",
+              "label": "Bitbucket sign-in options"
+            },
+            {
+              "type": "button",
+              "label": "Azure DevOps Cloud"
+            },
+            {
+              "type": "disclosure",
+              "label": "Azure DevOps sign-in options"
+            },
+            {
+              "type": "disclosure",
+              "label": "Single Sign-On"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.coderabbit.ai/",
+      "title": "The fastest path from idea to done, without sacrificing q u a l i t y s e c u r…",
+      "summary": "Homepage with The fastest path from idea to done, without sacrificing q u a l…, Fast code. Faster chaos., CodeRabbit for Slack and CodeRabbit Plan.",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources and links including Customers, Pricing, Contact Us.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17,
+              "wrapperWidthPx": 509
+            }
+          },
+          "elements": {
+            "links": [
+              "Customers",
+              "Pricing",
+              "Contact Us"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The fastest path from idea to done, without sacrificing q u a l…",
+          "observation": "This section exposes controls such as 01 Review every PR automatically coderabbitai bot commented 2…, 02 Prioritize Now Within each person's daily capacity 14 P0…, 03 Understand and links including Try it for free, Read the Swiggy case study in a new tab, Read the Visma case study in a new tab. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 238,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 158,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Try it for free",
+              "Read the Swiggy case study in a new tab",
+              "Read the Visma case study in a new tab",
+              "Read the Trivago case study in a new tab",
+              "Read the Clerk case study in a new tab",
+              "Read the Task Rabbit case study in a new tab",
+              "Watch the NVIDIA customer story in a new tab"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "01 Review every PR automatically coderabbitai bot commented 2…"
+            },
+            {
+              "type": "button",
+              "label": "02 Prioritize Now Within each person's daily capacity 14 P0…"
+            },
+            {
+              "type": "button",
+              "label": "03 Understand"
+            },
+            {
+              "type": "button",
+              "label": "04 Secure REAL-TIME CODEBASE HEALTH Mostly healthy Scanning…"
+            },
+            {
+              "type": "button",
+              "label": "05 Verify CodeRabbit Verify 1 failed Generated checkout…"
+            },
+            {
+              "type": "button",
+              "label": "Pause automatic feature rotation"
+            },
+            {
+              "type": "disclosure",
+              "label": "Committable suggestion"
+            },
+            {
+              "type": "button",
+              "label": "Show previous feature"
+            },
+            {
+              "type": "button",
+              "label": "Show next feature"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Fast code. Faster chaos.",
+          "observation": "This section exposes controls such as Agent loops with reviews Loops with your coding agents to…, Continuous learning Auto learns from your usage and adapts to…, Pre-Merge Checks & Post-Merge Actions Enforce standards before… and subsections such as Validate your code with best-in-class reviews, Prioritize PRs that matter, automate the rest, Understand every change, however big or complex.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1928,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1745,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "fast-code-chaos-title",
+          "elements": {
+            "headings": [
+              "Validate your code with best-in-class reviews",
+              "Prioritize PRs that matter, automate the rest",
+              "Understand every change, however big or complex",
+              "Continuously find and fix threats in your codebase",
+              "Catch functional bugs with agentic QA.",
+              "Best-in-class context.",
+              "More ways to tame the chaos."
+            ],
+            "links": [
+              "See a sample review : Validate your code with best-in-class…",
+              "Learn more : Prioritize PRs that matter, automate the rest",
+              "Learn more : Continuously find and fix threats in your codebase",
+              "Learn more about Verify : Catch functional bugs with agentic QA."
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Agent loops with reviews Loops with your coding agents to…"
+            },
+            {
+              "type": "button",
+              "label": "Continuous learning Auto learns from your usage and adapts to…"
+            },
+            {
+              "type": "button",
+              "label": "Pre-Merge Checks & Post-Merge Actions Enforce standards before…"
+            },
+            {
+              "type": "button",
+              "label": "Apply discount at checkout 01 · Failed"
+            },
+            {
+              "type": "button",
+              "label": "Keep discount after refresh 02 · Failed"
+            },
+            {
+              "type": "button",
+              "label": "Reject an invalid coupon 03 · Passed"
+            },
+            {
+              "type": "tab",
+              "label": "Recording"
+            },
+            {
+              "type": "tab",
+              "label": "Screenshot"
+            },
+            {
+              "type": "tab",
+              "label": "Logs"
+            },
+            {
+              "type": "button",
+              "label": "Replay demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "CodeRabbit for Slack and CodeRabbit Plan",
+          "observation": "This section exposes images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8749,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9975,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Raise the quality bar. Lower the review burden.",
+          "observation": "This section exposes links including Case study: Writer, Case study: Abnormal, Case study: Swiggy. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9583,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11085,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "customer-outcomes-title",
+          "elements": {
+            "links": [
+              "Case study: Writer",
+              "Case study: Abnormal",
+              "Case study: Swiggy",
+              "Case study: Clerk"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started with CodeRabbit Get a free trial",
+          "observation": "This section exposes links including Get a free trial. A measured desktop group uses 2 columns.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10129,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 12547,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a free trial"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English, Subscribe and links including CodeRabbit home, CodeRabbit on discord, CodeRabbit on x. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10464,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12948,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "CodeRabbit home",
+              "CodeRabbit on discord",
+              "CodeRabbit on x",
+              "CodeRabbit on linkedin",
+              "CodeRabbit on bluesky",
+              "CodeRabbit RSS feed",
+              "CodeRabbit Review"
+            ],
+            "present": [
+              "images",
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            },
+            {
+              "type": "button",
+              "label": "Subscribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.coderabbit.ai/",
+      "title": "Trust layer for agentic software development",
+      "summary": "Documentation with Trust layer for agentic software development, AI code reviews, CodeRabbit Triage.",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Dismiss banner, Search..., Change theme preference and links including Explore Triage →, CodeRabbit home page, Sign up.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Explore Triage →",
+              "CodeRabbit home page",
+              "Sign up",
+              "Review",
+              "Triage",
+              "Explain",
+              "Verify"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Dismiss banner"
+            },
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "disclosure",
+              "label": "Change theme preference"
+            },
+            {
+              "type": "disclosure",
+              "label": "Agents"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Start here Trust layer for agentic software…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Trust layer for agentic software development",
+          "observation": "This section exposes controls such as Product tour, Copy page, More actions and links including Quickstart, Changelog, Support.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 224,
+              "wrapperWidthPx": 817
+            },
+            "mobile": {
+              "anchorY": 232,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "page-title",
+          "elements": {
+            "links": [
+              "Quickstart",
+              "Changelog",
+              "Support",
+              "Discord",
+              "Overview",
+              "Architecture"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product tour"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "disclosure",
+              "label": "More actions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "AI code reviews",
+          "observation": "This section exposes controls such as Hands-on guide and links including Quickstart, Overview, PR Summaries.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 525,
+              "wrapperWidthPx": 817
+            },
+            "mobile": {
+              "anchorY": 683,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_39deehkd74t9_",
+          "elements": {
+            "links": [
+              "Quickstart",
+              "Overview",
+              "PR Summaries"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Hands-on guide"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "CodeRabbit Triage",
+          "observation": "This section exposes controls such as Customize reviews and subsections such as CodeRabbit Explain, CodeRabbit Verify.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 719,
+              "wrapperWidthPx": 262
+            },
+            "mobile": {
+              "anchorY": 973,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_159deehkd74t9_",
+          "elements": {
+            "headings": [
+              "CodeRabbit Explain",
+              "CodeRabbit Verify"
+            ],
+            "links": [
+              "Overview",
+              "PR Summaries",
+              "PR Walkthroughs",
+              "Merge Risk",
+              "Formal verification",
+              "CI/CD Pipeline Analysis",
+              "Linked Issues"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Customize reviews"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "CodeRabbit Secure",
+          "observation": "This section exposes controls such as Customize reviews, Commands, Finishing touches and subsections such as CodeRabbit for Slack and Discord, Coding Agent.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 989,
+              "wrapperWidthPx": 262
+            },
+            "mobile": {
+              "anchorY": 1639,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_459deehkd74t9_",
+          "elements": {
+            "headings": [
+              "CodeRabbit for Slack and Discord",
+              "Coding Agent"
+            ],
+            "links": [
+              "Status check",
+              "Post-Merge Actions",
+              "Overview"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Customize reviews"
+            },
+            {
+              "type": "disclosure",
+              "label": "Commands"
+            },
+            {
+              "type": "disclosure",
+              "label": "Finishing touches"
+            },
+            {
+              "type": "disclosure",
+              "label": "Pre-merge checks"
+            },
+            {
+              "type": "disclosure",
+              "label": "Approvals"
+            },
+            {
+              "type": "disclosure",
+              "label": "Issues"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Web App",
+          "observation": "This section exposes controls such as Where settings live and subsections such as Agent for Slack, CLI Tool, IDE Extension. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1407,
+              "wrapperWidthPx": 817,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2561,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_199deehkd74t9_",
+          "elements": {
+            "headings": [
+              "Agent for Slack",
+              "CLI Tool",
+              "IDE Extension"
+            ],
+            "links": [
+              "Overview",
+              "Learnings",
+              "Code Guidelines",
+              "Multi-Repo Analysis",
+              "Knowledge repositories",
+              "MCP Servers",
+              "Web Search"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Where settings live"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "How to use this documentation",
+          "observation": "This section exposes controls such as Where settings live, How configuration is resolved, Guides and links including Third-party tools, Tool catalog, Glossary.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1783,
+              "wrapperWidthPx": 817
+            },
+            "mobile": {
+              "anchorY": 3499,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "how-to-use-this-documentation",
+          "elements": {
+            "links": [
+              "Third-party tools",
+              "Tool catalog",
+              "Glossary",
+              "CodeRabbit FAQ",
+              "Caching",
+              "Navigate to header: How to use this documentation",
+              "Review"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Where settings live"
+            },
+            {
+              "type": "disclosure",
+              "label": "How configuration is resolved"
+            },
+            {
+              "type": "disclosure",
+              "label": "Guides"
+            },
+            {
+              "type": "disclosure",
+              "label": "Examples"
+            },
+            {
+              "type": "disclosure",
+              "label": "Reference"
+            },
+            {
+              "type": "disclosure",
+              "label": "Per-tool guides"
+            },
+            {
+              "type": "button",
+              "label": "Yes"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Switch to system theme, Switch to light theme, Switch to dark theme and links including CodeRabbit home page, Blog, Pricing. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2645,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4857,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "CodeRabbit home page",
+              "Blog",
+              "Pricing",
+              "Changelog",
+              "Support knowledge base",
+              "Schedule a demo",
+              "Get support"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Switch to system theme"
+            },
+            {
+              "type": "button",
+              "label": "Switch to light theme"
+            },
+            {
+              "type": "button",
+              "label": "Switch to dark theme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.coderabbit.ai/contact-us",
+      "title": "How can we help?",
+      "summary": "Contact or demo page with How can we help?, Contact Sales, Find Your Answers.",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources and links including Customers, Pricing, Contact Us.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17,
+              "wrapperWidthPx": 509
+            }
+          },
+          "elements": {
+            "links": [
+              "Customers",
+              "Pricing",
+              "Contact Us"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How can we help?",
+          "observation": "This section exposes links including Contact Sales Speak to our sales team about plans, pricing,…, Contact Support Ask product questions, report problems, or leave….",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 164,
+              "wrapperWidthPx": 1168
+            },
+            "mobile": {
+              "anchorY": 108,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Contact Sales Speak to our sales team about plans, pricing,…",
+              "Contact Support Ask product questions, report problems, or leave…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Contact Sales",
+          "observation": "This section exposes subsections such as Contact Support and links including Contact Sales Speak to our sales team about plans, pricing,…, Contact Support Ask product questions, report problems, or leave…, Find Your Answers Got questions? Find quick answers in our FAQ…. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 385,
+              "wrapperWidthPx": 1168,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 459,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Contact Support"
+            ],
+            "links": [
+              "Contact Sales Speak to our sales team about plans, pricing,…",
+              "Contact Support Ask product questions, report problems, or leave…",
+              "Find Your Answers Got questions? Find quick answers in our FAQ…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Find Your Answers",
+          "observation": "This section exposes links including Find Your Answers Got questions? Find quick answers in our FAQ…, Join the community More than 1,000 CodeRabbit users share…. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 612,
+              "wrapperWidthPx": 1168,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 956,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Find Your Answers Got questions? Find quick answers in our FAQ…",
+              "Join the community More than 1,000 CodeRabbit users share…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Join the community",
+          "observation": "This section exposes links including Join the community More than 1,000 CodeRabbit users share…, Documentation Get an overview of CodeRabbit’s features,…. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 713,
+              "wrapperWidthPx": 1168,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1175,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Join the community More than 1,000 CodeRabbit users share…",
+              "Documentation Get an overview of CodeRabbit’s features,…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Documentation",
+          "observation": "This section exposes links including Find Your Answers Got questions? Find quick answers in our FAQ…, Join the community More than 1,000 CodeRabbit users share…, Documentation Get an overview of CodeRabbit’s features,….",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 814,
+              "wrapperWidthPx": 1168
+            },
+            "mobile": {
+              "anchorY": 1394,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Find Your Answers Got questions? Find quick answers in our FAQ…",
+              "Join the community More than 1,000 CodeRabbit users share…",
+              "Documentation Get an overview of CodeRabbit’s features,…",
+              "General communication For other queries, please get in touch…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "General communication",
+          "observation": "This section exposes links including General communication For other queries, please get in touch…, Press inquiries For media requests and press opportunities,…. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 911,
+              "wrapperWidthPx": 1168,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1587,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "General communication For other queries, please get in touch…",
+              "Press inquiries For media requests and press opportunities,…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Press inquiries",
+          "observation": "This section exposes links including Press inquiries For media requests and press opportunities,…. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1004,
+              "wrapperWidthPx": 1168,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1780,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Press inquiries For media requests and press opportunities,…"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes fields for Sign up for our newsletter and controls such as English, Subscribe. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "email",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1224,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2074,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "CodeRabbit home",
+              "CodeRabbit on discord",
+              "CodeRabbit on x",
+              "CodeRabbit on linkedin",
+              "CodeRabbit on bluesky",
+              "CodeRabbit RSS feed",
+              "CodeRabbit Review"
+            ],
+            "present": [
+              "images",
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Sign up for our newsletter",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            },
+            {
+              "type": "button",
+              "label": "Subscribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.coderabbit.ai/case-studies",
+      "title": "Case Studies",
+      "summary": "Customer stories with Case Studies, How Cadent uses CodeRabbit to scale AI-assisted development and…, More stories.",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources and links including Customers, Pricing, Contact Us.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17,
+              "wrapperWidthPx": 509
+            }
+          },
+          "elements": {
+            "links": [
+              "Customers",
+              "Pricing",
+              "Contact Us"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Case Studies",
+          "observation": "This section exposes links including Read: How Cadent uses CodeRabbit to scale AI-assisted….",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 226,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 138,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read: How Cadent uses CodeRabbit to scale AI-assisted…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How Cadent uses CodeRabbit to scale AI-assisted development and…",
+          "observation": "This section exposes links including Read: How Cadent uses CodeRabbit to scale AI-assisted… and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 384,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 638,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read: How Cadent uses CodeRabbit to scale AI-assisted…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "More stories",
+          "observation": "This section exposes subsections such as How CloudTalk built CodeRabbit into its multi-agent development…, How NetSPI brings code quality back in line with AI-driven…, How Cresta brings consistent review to AI-generated code with… and links including Read: How CloudTalk built CodeRabbit into its multi-agent…, Read: How NetSPI brings code quality back in line with AI-driven…, Read: How Cresta brings consistent review to AI-generated code…. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1233,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1491,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How CloudTalk built CodeRabbit into its multi-agent development…",
+              "How NetSPI brings code quality back in line with AI-driven…",
+              "How Cresta brings consistent review to AI-generated code with…",
+              "How LeoLabs scales Orbital Intelligence with CodeRabbit",
+              "How Nursa rebuilt its platform in 7 months without losing…",
+              "How Capacity solved the AI code review bottleneck",
+              "How testRigor uses CodeRabbit to protect code quality as…"
+            ],
+            "links": [
+              "Read: How CloudTalk built CodeRabbit into its multi-agent…",
+              "Read: How NetSPI brings code quality back in line with AI-driven…",
+              "Read: How Cresta brings consistent review to AI-generated code…",
+              "Read: How LeoLabs scales Orbital Intelligence with CodeRabbit",
+              "Read: How Nursa rebuilt its platform in 7 months without losing…",
+              "Read: How Capacity solved the AI code review bottleneck",
+              "Read: How testRigor uses CodeRabbit to protect code quality as…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Start a 14-day free trial",
+          "observation": "This section exposes links including Start trial, Still have questions? Contact us.. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4941,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10944,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start trial",
+              "Still have questions? Contact us."
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes fields for Sign up for our newsletter and controls such as English, Subscribe. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers",
+            "email",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5315,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11388,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "CodeRabbit home",
+              "CodeRabbit on discord",
+              "CodeRabbit on x",
+              "CodeRabbit on linkedin",
+              "CodeRabbit on bluesky",
+              "CodeRabbit RSS feed",
+              "CodeRabbit Review"
+            ],
+            "present": [
+              "images",
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Sign up for our newsletter",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            },
+            {
+              "type": "button",
+              "label": "Subscribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.coderabbit.ai/about-us",
+      "title": "We make every software change trustworthy.",
+      "summary": "About or company page with We make every software change trustworthy., We’rebuildingtheindependentcontrollayerforsoftwarecreatedbypeople…, Build the future of software change with us..",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources and links including Customers, Pricing, Contact Us.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 59,
+              "wrapperWidthPx": 1424
+            }
+          },
+          "elements": {
+            "links": [
+              "Customers",
+              "Pricing",
+              "Contact Us"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "We make every software change trustworthy.",
+          "observation": "This section exposes images.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1720,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 125,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "We’rebuildingtheindependentcontrollayerforsoftwarecreatedbypeople…",
+          "observation": "This section exposes subsections such as Meet the team.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9304,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1024,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Meet the team"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build the future of software change with us.",
+          "observation": "This section exposes links including Explore open roles, Contact us.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10554,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1972,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore open roles",
+              "Contact us"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes fields for Sign up for our newsletter and controls such as English, Subscribe.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "about",
+            "email",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13578,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2565,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "CodeRabbit home",
+              "CodeRabbit on discord",
+              "CodeRabbit on x",
+              "CodeRabbit on linkedin",
+              "CodeRabbit on bluesky",
+              "CodeRabbit RSS feed",
+              "CodeRabbit Review"
+            ],
+            "present": [
+              "images",
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Sign up for our newsletter",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            },
+            {
+              "type": "button",
+              "label": "Subscribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://docs.coderabbit.ai/changelog/",
+      "title": "Changelog",
+      "summary": "Resources or changelog with Changelog, Formal verification, Carrot usage estimates.",
+      "discoveredFrom": "https://www.coderabbit.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Dismiss banner, Search..., Change theme preference and subsections such as Changelog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "headings": [
+              "Changelog"
+            ],
+            "links": [
+              "Explore Triage →",
+              "CodeRabbit home page",
+              "Sign up",
+              "Review",
+              "Triage",
+              "Explain",
+              "Verify"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Dismiss banner"
+            },
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "disclosure",
+              "label": "Change theme preference"
+            },
+            {
+              "type": "disclosure",
+              "label": "Agents"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Changelog"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Changelog",
+          "observation": "This section exposes controls such as PR Reviews, Management, CLI Tool and links including Quickstart, Support, Discord.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 194,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 202,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "page-title",
+          "elements": {
+            "links": [
+              "Quickstart",
+              "Support",
+              "Discord",
+              "Navigate to changelog: Formal verification"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "PR Reviews"
+            },
+            {
+              "type": "button",
+              "label": "Management"
+            },
+            {
+              "type": "button",
+              "label": "CLI Tool"
+            },
+            {
+              "type": "button",
+              "label": "Tools"
+            },
+            {
+              "type": "button",
+              "label": "CodeRabbit Security"
+            },
+            {
+              "type": "button",
+              "label": "CodeRabbit Agent"
+            },
+            {
+              "type": "button",
+              "label": "Platforms"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "disclosure",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Open RSS feed"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Formal verification",
+          "observation": "This section exposes controls such as CodeRabbit Agent, Platforms, Change Stack and links including Explain overview, Navigation, Read changes. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 362,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 568,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "formal-verification",
+          "elements": {
+            "links": [
+              "Explain overview",
+              "Navigation",
+              "Read changes",
+              "Findings",
+              "Review and merge",
+              "Chat",
+              "Slack and Discord collaboration"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "CodeRabbit Agent"
+            },
+            {
+              "type": "button",
+              "label": "Platforms"
+            },
+            {
+              "type": "button",
+              "label": "Change Stack"
+            },
+            {
+              "type": "button",
+              "label": "IDE Extension"
+            },
+            {
+              "type": "button",
+              "label": "User Experience"
+            },
+            {
+              "type": "button",
+              "label": "Triage"
+            },
+            {
+              "type": "button",
+              "label": "Plan"
+            },
+            {
+              "type": "button",
+              "label": "Issue Trackers"
+            },
+            {
+              "type": "button",
+              "label": "Knowledge Base"
+            },
+            {
+              "type": "button",
+              "label": "Self-hosted"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Carrot usage estimates",
+          "observation": "This section exposes controls such as Tickets for security findings and links including Navigate to changelog: Carrot usage estimates, Navigate to header: Carrot usage estimates, Agent usage in Carrots. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 742,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1168,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "carrot-usage-estimates",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Carrot usage estimates",
+              "Navigate to header: Carrot usage estimates",
+              "Agent usage in Carrots",
+              "Navigate to changelog: Tickets for security findings"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Tickets for security findings"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Tickets for security findings",
+          "observation": "This section exposes controls such as CLI v0.9.7 and links including Navigate to changelog: Tickets for security findings, Navigate to header: Tickets for security findings, ticket destination. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 970,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1544,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "tickets-for-security-findings",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Tickets for security findings",
+              "Navigate to header: Tickets for security findings",
+              "ticket destination",
+              "Navigate to changelog: CLI v0.9.7"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "CLI v0.9.7"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "CLI v0.9.7 |",
+          "observation": "This section exposes controls such as Learnings as documentation PRs and links including Navigate to changelog: CLI v0.9.7, Navigate to header: CLI v0.9.7 |, coderabbit verify. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1302,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2048,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "cli-v0-9-7-|",
+          "elements": {
+            "links": [
+              "Navigate to changelog: CLI v0.9.7",
+              "Navigate to header: CLI v0.9.7 |",
+              "coderabbit verify",
+              "list and read files",
+              "tells a script",
+              "/skills",
+              "Navigate to changelog: Learnings as documentation PRs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Learnings as documentation PRs"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Learnings as documentation PRs",
+          "observation": "This section exposes controls such as V3 repository configuration and links including Navigate to changelog: Learnings as documentation PRs, Navigate to header: Learnings as documentation PRs, Publish learnings as a documentation PR. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1814,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2804,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "learnings-as-documentation-prs",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Learnings as documentation PRs",
+              "Navigate to header: Learnings as documentation PRs",
+              "Publish learnings as a documentation PR",
+              "Navigate to changelog: V3 repository configuration"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "V3 repository configuration"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Configuration V3",
+          "observation": "This section exposes controls such as V3 repository configuration, Copy the contents from the code block, Deep Scan Focus mode and links including Navigate to changelog: V3 repository configuration, Navigate to header: Configuration V3, migration guide. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2122,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3260,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "configuration-v3",
+          "elements": {
+            "links": [
+              "Navigate to changelog: V3 repository configuration",
+              "Navigate to header: Configuration V3",
+              "migration guide",
+              "Navigate to changelog: Deep Scan Focus mode"
+            ],
+            "present": [
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "V3 repository configuration"
+            },
+            {
+              "type": "button",
+              "label": "Copy the contents from the code block"
+            },
+            {
+              "type": "button",
+              "label": "Deep Scan Focus mode"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Focus mode for Deep Scan findings",
+          "observation": "This section exposes controls such as Deep Scan Focus mode, CLI v0.9.6 and links including Navigate to changelog: Deep Scan Focus mode, Navigate to header: Focus mode for Deep Scan findings, Focus mode documentation. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2718,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4052,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "focus-mode-for-deep-scan-findings",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Deep Scan Focus mode",
+              "Navigate to header: Focus mode for Deep Scan findings",
+              "Focus mode documentation",
+              "Navigate to changelog: CLI v0.9.6"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Deep Scan Focus mode"
+            },
+            {
+              "type": "button",
+              "label": "CLI v0.9.6"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "CLI v0.9.6",
+          "observation": "This section exposes controls such as Agent Skills in reviews and links including Navigate to changelog: CLI v0.9.6, Navigate to header: CLI v0.9.6, review command. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3026,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4532,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "cli-v0-9-6",
+          "elements": {
+            "links": [
+              "Navigate to changelog: CLI v0.9.6",
+              "Navigate to header: CLI v0.9.6",
+              "review command",
+              "findings export",
+              "cloud task guide",
+              "Navigate to changelog: Agent Skills in reviews"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Agent Skills in reviews"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Agent Skills as review guidelines",
+          "observation": "This section exposes controls such as Agent Skills in reviews, Minimum blocking severity and links including Navigate to changelog: Agent Skills in reviews, Navigate to header: Agent Skills as review guidelines, Agent Skills. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3246,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4924,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "agent-skills-as-review-guidelines",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Agent Skills in reviews",
+              "Navigate to header: Agent Skills as review guidelines",
+              "Agent Skills",
+              "Navigate to changelog: Minimum blocking severity"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Agent Skills in reviews"
+            },
+            {
+              "type": "button",
+              "label": "Minimum blocking severity"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Minimum blocking severity for Automatic Approvals",
+          "observation": "This section exposes controls such as Minimum blocking severity, Copy the contents from the code block, CodeRabbit Verify and links including Navigate to changelog: Minimum blocking severity, Navigate to header: Minimum blocking severity for Automatic…, Set the minimum blocking severity. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3490,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5340,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "minimum-blocking-severity-for-automatic-approvals",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Minimum blocking severity",
+              "Navigate to header: Minimum blocking severity for Automatic…",
+              "Set the minimum blocking severity",
+              "Navigate to changelog: CodeRabbit Verify"
+            ],
+            "present": [
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Minimum blocking severity"
+            },
+            {
+              "type": "button",
+              "label": "Copy the contents from the code block"
+            },
+            {
+              "type": "button",
+              "label": "CodeRabbit Verify"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "CodeRabbit Verify",
+          "observation": "This section exposes controls such as Triage for open source and links including Navigate to changelog: CodeRabbit Verify, Navigate to header: CodeRabbit Verify, Agent credits or paid usage. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3974,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6024,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "coderabbit-verify",
+          "elements": {
+            "links": [
+              "Navigate to changelog: CodeRabbit Verify",
+              "Navigate to header: CodeRabbit Verify",
+              "Agent credits or paid usage",
+              "Navigate to changelog: Triage for open source"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Triage for open source"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Triage for open-source organizations |",
+          "observation": "This section exposes controls such as Triage for open source, CodeRabbit API and MCP and links including Navigate to changelog: Triage for open source, Navigate to header: Triage for open-source organizations |, Triage overview. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4646,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6988,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "triage-for-open-source-organizations-|",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Triage for open source",
+              "Navigate to header: Triage for open-source organizations |",
+              "Triage overview",
+              "Navigate to changelog: CodeRabbit API and MCP"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Triage for open source"
+            },
+            {
+              "type": "button",
+              "label": "CodeRabbit API and MCP"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "CodeRabbit API and hosted MCP server",
+          "observation": "This section exposes controls such as CodeRabbit API and MCP, Configuration directory and links including Navigate to changelog: CodeRabbit API and MCP, Navigate to header: CodeRabbit API and hosted MCP server, everything else the API covers. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4938,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7428,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "coderabbit-api-and-hosted-mcp-server",
+          "elements": {
+            "links": [
+              "Navigate to changelog: CodeRabbit API and MCP",
+              "Navigate to header: CodeRabbit API and hosted MCP server",
+              "everything else the API covers",
+              "how to connect an MCP client",
+              "Navigate to changelog: Configuration directory"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "CodeRabbit API and MCP"
+            },
+            {
+              "type": "button",
+              "label": "Configuration directory"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Configuration directory",
+          "observation": "This section exposes controls such as Docstrings retired and links including Navigate to changelog: Configuration directory, Navigate to header: Configuration directory, configuration directory documentation. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5406,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8164,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "configuration-directory",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Configuration directory",
+              "Navigate to header: Configuration directory",
+              "configuration directory documentation",
+              "Navigate to changelog: Docstrings retired"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Docstrings retired"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Generate docstrings and Docstring Coverage retired",
+          "observation": "This section exposes controls such as Docstrings retired, Repository YAML source and links including Navigate to changelog: Docstrings retired, Navigate to header: Generate docstrings and Docstring Coverage…, Finishing Touches. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5714,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8644,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "generate-docstrings-and-docstring-coverage-retired",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Docstrings retired",
+              "Navigate to header: Generate docstrings and Docstring Coverage…",
+              "Finishing Touches",
+              "built-in pre-merge checks",
+              "Navigate to changelog: Repository YAML source"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Docstrings retired"
+            },
+            {
+              "type": "button",
+              "label": "Repository YAML source"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Choose the branch CodeRabbit reads your configuration from",
+          "observation": "This section exposes controls such as Repository YAML source, Delta scan full-scan fallback and links including Navigate to changelog: Repository YAML source, Navigate to header: Choose the branch CodeRabbit reads your…, Configuration source. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5982,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9136,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "choose-the-branch-coderabbit-reads-your-configuration-from",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Repository YAML source",
+              "Navigate to header: Choose the branch CodeRabbit reads your…",
+              "Configuration source",
+              "Navigate to changelog: Delta scan full-scan fallback"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Repository YAML source"
+            },
+            {
+              "type": "button",
+              "label": "Delta scan full-scan fallback"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Full-scan fallback for delta automation",
+          "observation": "This section exposes controls such as Delta scan full-scan fallback, API organization names and links including Navigate to changelog: Delta scan full-scan fallback, Navigate to header: Full-scan fallback for delta automation, delta Deep Scan. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6318,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9644,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "full-scan-fallback-for-delta-automation",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Delta scan full-scan fallback",
+              "Navigate to header: Full-scan fallback for delta automation",
+              "delta Deep Scan",
+              "Navigate to changelog: API organization names"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Delta scan full-scan fallback"
+            },
+            {
+              "type": "button",
+              "label": "API organization names"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Organization names for workspace API tokens",
+          "observation": "This section exposes controls such as API organization names, Review and priority APIs and links including Navigate to changelog: API organization names, Navigate to header: Organization names for workspace API tokens, org_name. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6578,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10052,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "organization-names-for-workspace-api-tokens",
+          "elements": {
+            "links": [
+              "Navigate to changelog: API organization names",
+              "Navigate to header: Organization names for workspace API tokens",
+              "org_name",
+              "Navigate to changelog: Review and priority APIs"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "API organization names"
+            },
+            {
+              "type": "button",
+              "label": "Review and priority APIs"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Review threads and Triage priority in the API",
+          "observation": "This section exposes controls such as Review and priority APIs, JetBrains plugin beta and links including Navigate to changelog: Review and priority APIs, Navigate to header: Review threads and Triage priority in the API, a whole GitHub review thread. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6814,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10440,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "review-threads-and-triage-priority-in-the-api",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Review and priority APIs",
+              "Navigate to header: Review threads and Triage priority in the API",
+              "a whole GitHub review thread",
+              "CodeRabbit API",
+              "MCP server",
+              "set a pull request’s priority",
+              "Navigate to changelog: JetBrains plugin beta"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Review and priority APIs"
+            },
+            {
+              "type": "button",
+              "label": "JetBrains plugin beta"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "CodeRabbit for JetBrains IDEs",
+          "observation": "This section exposes controls such as JetBrains plugin beta, Risk instructions and links including Navigate to changelog: JetBrains plugin beta, Navigate to header: CodeRabbit for JetBrains IDEs, Get started. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7138,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10940,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "coderabbit-for-jetbrains-ides",
+          "elements": {
+            "links": [
+              "Navigate to changelog: JetBrains plugin beta",
+              "Navigate to header: CodeRabbit for JetBrains IDEs",
+              "Get started",
+              "Navigate to changelog: Risk instructions"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "JetBrains plugin beta"
+            },
+            {
+              "type": "button",
+              "label": "Risk instructions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Risk instructions |",
+          "observation": "This section exposes controls such as GitLab group hook migration and links including Navigate to changelog: Risk instructions, Navigate to header: Risk instructions |, Automatic Approvals. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7574,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11620,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "risk-instructions-|",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Risk instructions",
+              "Navigate to header: Risk instructions |",
+              "Automatic Approvals",
+              "merge risk limit",
+              "merge the approved pull requests",
+              "merge risk instructions",
+              "security risk instructions"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "GitLab group hook migration"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "GitLab group webhook migration",
+          "observation": "This section exposes controls such as GitLab group hook migration, Fix CI on GitLab Cloud and links including Navigate to changelog: GitLab group hook migration, Navigate to header: GitLab group webhook migration, webhook migration script. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7866,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 12108,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "gitlab-group-webhook-migration",
+          "elements": {
+            "links": [
+              "Navigate to changelog: GitLab group hook migration",
+              "Navigate to header: GitLab group webhook migration",
+              "webhook migration script",
+              "Navigate to changelog: Fix CI on GitLab Cloud"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "GitLab group hook migration"
+            },
+            {
+              "type": "button",
+              "label": "Fix CI on GitLab Cloud"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Fix CI on GitLab Cloud |",
+          "observation": "This section exposes controls such as Delta scan triggers and links including Navigate to changelog: Fix CI on GitLab Cloud, Navigate to header: Fix CI on GitLab Cloud |, Fix CI failures documentation. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8142,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 12580,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "fix-ci-on-gitlab-cloud-|",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Fix CI on GitLab Cloud",
+              "Navigate to header: Fix CI on GitLab Cloud |",
+              "Fix CI failures documentation",
+              "Navigate to changelog: Delta scan triggers"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Delta scan triggers"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Delta scan triggers",
+          "observation": "This section exposes controls such as IDE extension v0.25.0 and links including Navigate to changelog: Delta scan triggers, Navigate to header: Delta scan triggers, delta scans documentation. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8385,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 12947,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "delta-scan-triggers",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Delta scan triggers",
+              "Navigate to header: Delta scan triggers",
+              "delta scans documentation",
+              "Navigate to changelog: IDE extension v0.25.0"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "IDE extension v0.25.0"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "IDE extension v0.25.0",
+          "observation": "This section exposes controls such as Review check run and links including Navigate to changelog: IDE extension v0.25.0, Navigate to header: IDE extension v0.25.0, IDE extension release notes. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8645,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 13331,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "ide-extension-v0-25-0",
+          "elements": {
+            "links": [
+              "Navigate to changelog: IDE extension v0.25.0",
+              "Navigate to header: IDE extension v0.25.0",
+              "IDE extension release notes",
+              "install or update the extension",
+              "Navigate to changelog: Review check run"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Review check run"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Review check run",
+          "observation": "This section exposes controls such as Delta Deep Scans and links including Navigate to changelog: Review check run, Navigate to header: Review check run, CodeRabbit status check documentation. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8937,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 13771,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "review-check-run",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Review check run",
+              "Navigate to header: Review check run",
+              "CodeRabbit status check documentation",
+              "Navigate to changelog: Delta Deep Scans"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Delta Deep Scans"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Delta Deep Scans",
+          "observation": "This section exposes controls such as Runtime verification and links including Navigate to changelog: Delta Deep Scans, Navigate to header: Delta Deep Scans, delta Deep Scan. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9568,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 14520,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "delta-deep-scans",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Delta Deep Scans",
+              "Navigate to header: Delta Deep Scans",
+              "delta Deep Scan",
+              "Navigate to changelog: Runtime verification"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Runtime verification"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Runtime verification for Deep Scan findings",
+          "observation": "This section exposes controls such as Runtime verification, CLI v0.9.1 and links including Navigate to changelog: Runtime verification, Navigate to header: Runtime verification for Deep Scan findings, Runtime verification documentation. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9836,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 14936,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "runtime-verification-for-deep-scan-findings",
+          "elements": {
+            "links": [
+              "Navigate to changelog: Runtime verification",
+              "Navigate to header: Runtime verification for Deep Scan findings",
+              "Runtime verification documentation",
+              "Navigate to changelog: CLI v0.9.1"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Runtime verification"
+            },
+            {
+              "type": "button",
+              "label": "CLI v0.9.1"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "CLI v0.9.1",
+          "observation": "This section exposes controls such as GitLab migration CSV input and links including Navigate to changelog: CLI v0.9.1, Navigate to header: CLI v0.9.1, reviews.auto_review.base_branches. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10168,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 15468,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "cli-v0-9-1",
+          "elements": {
+            "links": [
+              "Navigate to changelog: CLI v0.9.1",
+              "Navigate to header: CLI v0.9.1",
+              "reviews.auto_review.base_branches",
+              "coderabbit skills install, update, and uninstall",
+              "CLI command reference",
+              "Navigate to changelog: GitLab migration CSV input"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "GitLab migration CSV input"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "GitLab migration CSV input",
+          "observation": "This section exposes controls such as Claude Code rules and links including Navigate to changelog: GitLab migration CSV input, Navigate to header: GitLab migration CSV input, GitLab webhook migration guide. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10644,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 16212,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "gitlab-migration-csv-input",
+          "elements": {
+            "links": [
+              "Navigate to changelog: GitLab migration CSV input",
+              "Navigate to header: GitLab migration CSV input",
+              "GitLab webhook migration guide",
+              "Navigate to changelog: Claude Code rules"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Claude Code rules"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Claude Code rules in Code Guidelines",
+          "observation": "This section exposes controls such as Claude Code rules, Fix comments and Autofix renamed, CLI v0.9.0 and subsections such as Autofix is now Fix comments, and Autopilot is now Autofix, CLI v0.9.0, Metrics API capacity errors. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10912,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 16604,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "claude-code-rules-in-code-guidelines",
+          "elements": {
+            "headings": [
+              "Autofix is now Fix comments, and Autopilot is now Autofix",
+              "CLI v0.9.0",
+              "Metrics API capacity errors",
+              "Security merge blocking",
+              "Deep Scan with linked repositories",
+              "Deep Scan API access",
+              "Author approval control"
+            ],
+            "links": [
+              "Navigate to changelog: Claude Code rules",
+              "Navigate to header: Claude Code rules in Code Guidelines",
+              "Code Guidelines documentation",
+              "Navigate to changelog: Fix comments and Autofix renamed",
+              "Navigate to header: Autofix is now Fix comments, and Autopilot…",
+              "Fix comments",
+              "Autofix"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Claude Code rules"
+            },
+            {
+              "type": "button",
+              "label": "Fix comments and Autofix renamed"
+            },
+            {
+              "type": "button",
+              "label": "CLI v0.9.0"
+            },
+            {
+              "type": "button",
+              "label": "Metrics API capacity errors"
+            },
+            {
+              "type": "button",
+              "label": "Security merge blocking"
+            },
+            {
+              "type": "button",
+              "label": "Deep Scan linked repositories"
+            },
+            {
+              "type": "button",
+              "label": "Deep Scan API access"
+            },
+            {
+              "type": "button",
+              "label": "Author approval control"
+            },
+            {
+              "type": "button",
+              "label": "Repository guideline files"
+            },
+            {
+              "type": "button",
+              "label": "GitLab webhook migration"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Switch to system theme, Switch to light theme, Switch to dark theme and links including CodeRabbit home page, Blog, Pricing. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 115360,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 172378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "CodeRabbit home page",
+              "Blog",
+              "Pricing",
+              "Changelog",
+              "Support knowledge base",
+              "Schedule a demo",
+              "Get support"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Switch to system theme"
+            },
+            {
+              "type": "button",
+              "label": "Switch to light theme"
+            },
+            {
+              "type": "button",
+              "label": "Switch to dark theme"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://docs.coderabbit.ai/changelog"
+    }
+  ]
+}

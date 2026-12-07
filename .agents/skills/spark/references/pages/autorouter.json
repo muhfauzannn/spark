@@ -1,0 +1,1367 @@
+{
+  "siteId": "autorouter",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://auto.sh/sign-in"
+    },
+    "signup": {
+      "status": "shared-destination",
+      "url": "https://auth.autorouter.com/sign-up",
+      "resolvedUrl": "https://auth.autorouter.com/",
+      "pageId": "login"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://auto.sh/sign-in",
+      "title": "Sign in",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://auto.sh/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in",
+          "observation": "This section exposes fields for Email and controls such as Continue with email.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 296,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 268,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes links including Continue with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 457,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 429,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Continue with Google"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://auth.autorouter.com/"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://auto.sh/pricing",
+      "title": "What Auto costs.",
+      "summary": "Pricing with What Auto costs., Free, Plans at a glance..",
+      "discoveredFrom": "https://auto.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Auto, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Auto",
+              "Pricing",
+              "Sign in",
+              "Download"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "What Auto costs.",
+          "observation": "This section exposes links including eligible AI subscriptions, models outside your plans. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 165,
+              "wrapperWidthPx": 1198,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 133,
+              "wrapperWidthPx": 388
+            }
+          },
+          "anchor": "pricing-title",
+          "elements": {
+            "links": [
+              "eligible AI subscriptions",
+              "models outside your plans"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Free",
+          "observation": "This section exposes subsections such as Pro, Enterprise and links including Get Started, Go Pro, Get in touch. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 510,
+              "wrapperWidthPx": 1198,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 515,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pro",
+              "Enterprise"
+            ],
+            "links": [
+              "Get Started",
+              "Go Pro",
+              "Get in touch"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Plans at a glance.",
+          "observation": "This section exposes links including Get in touch, Auto and LiteLLM, Auto and OpenRouter and tables. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1378,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2402,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "summary-title",
+          "elements": {
+            "links": [
+              "Get in touch",
+              "Auto and LiteLLM",
+              "Auto and OpenRouter"
+            ],
+            "present": [
+              "tables"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Questions.",
+          "observation": "This section exposes controls such as How much does Auto cost?, Do I need a subscription?, What runs on my plan, and what uses Pro’s usage? and links including support@autorouter.com. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2290,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3596,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "faq-title",
+          "elements": {
+            "links": [
+              "support@autorouter.com"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How much does Auto cost?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do I need a subscription?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What runs on my plan, and what uses Pro’s usage?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How are paid models billed?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does Auto charge per API call or a flat monthly fee?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does Auto have seat or team pricing?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is Auto the same as LiteLLM’s Auto Router?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens when a plan runs out?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do credits work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does the free week of Pro work?"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Privacy choices and links including Download for macOS, Subscriptions, Routing and insights. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3014,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4657,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Download for macOS",
+              "Subscriptions",
+              "Routing and insights",
+              "Models",
+              "Privacy Mode",
+              "Pricing",
+              "Codex"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://auto.sh/integrations",
+      "title": "Works where you code.",
+      "summary": "Integration directory with Works where you code., Auto inside your agent., Every app it works in..",
+      "discoveredFrom": "https://auto.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Auto, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Auto",
+              "Pricing",
+              "Sign in",
+              "Download"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Works where you code.",
+          "observation": "This section exposes controls such as Codex, Claude Code, Cursor and links including Download for free, See every app. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 209,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "hero-title",
+          "elements": {
+            "links": [
+              "Download for free",
+              "See every app"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Codex"
+            },
+            {
+              "type": "button",
+              "label": "Claude Code"
+            },
+            {
+              "type": "button",
+              "label": "Cursor"
+            },
+            {
+              "type": "button",
+              "label": "Claude Desktop"
+            },
+            {
+              "type": "button",
+              "label": "T3 Code"
+            },
+            {
+              "type": "button",
+              "label": "Terminal"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Auto inside your agent.",
+          "observation": "This section exposes subsections such as ChatGPT plugin, Claude Code plugin and links including The ChatGPT plugin, Install from GitHub. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1324,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1258,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "plugins-title",
+          "elements": {
+            "headings": [
+              "ChatGPT plugin",
+              "Claude Code plugin"
+            ],
+            "links": [
+              "The ChatGPT plugin",
+              "Install from GitHub"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Every app it works in.",
+          "observation": "This section exposes subsections such as Codex, Claude Code, Cursor and links including Claude Opus 5.5 on your Claude plan Moved billing onto the…, GPT-6.1 Sol on your ChatGPT plan The test waits on a timer CI…, Gemini 3.1 Pro through Auto Renamed it in the routes, the models…. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2167,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2687,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "apps-title",
+          "elements": {
+            "headings": [
+              "Codex",
+              "Claude Code",
+              "Cursor",
+              "Claude Desktop",
+              "T3 Code",
+              "Terminal",
+              "OpenCode"
+            ],
+            "links": [
+              "Claude Opus 5.5 on your Claude plan Moved billing onto the…",
+              "GPT-6.1 Sol on your ChatGPT plan The test waits on a timer CI…",
+              "Gemini 3.1 Pro through Auto Renamed it in the routes, the models…",
+              "GPT-6.1 Sol on your ChatGPT plan Three steps: add the new…",
+              "Claude Sonnet 5.5 on your Claude plan Added cursor pagination…",
+              "GPT-6 Astra on your ChatGPT plan Upgraded the client and fixed…",
+              "OpenCode /models Auto OpenCode Enable OpenCode, then pick Auto…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Set up in three steps.",
+          "observation": "This section exposes images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3788,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6530,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "setup-title",
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "What changes on your Mac.",
+          "observation": "This section exposes links including Read about credentials and permissions. and images, lists, code blocks. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4708,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7765,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "changes-title",
+          "elements": {
+            "links": [
+              "Read about credentials and permissions."
+            ],
+            "present": [
+              "images",
+              "lists",
+              "code blocks"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Models change. Your setup doesn’t.",
+          "observation": "This section exposes links including Download for macOS, Get in touch and images.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5454,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 8688,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "closing-title",
+          "elements": {
+            "links": [
+              "Download for macOS",
+              "Get in touch"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Privacy choices and links including Subscriptions, Routing and insights, Models. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5812,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9031,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Subscriptions",
+              "Routing and insights",
+              "Models",
+              "Privacy Mode",
+              "Pricing",
+              "Codex",
+              "Claude Code"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://auto.sh/about",
+      "title": "About Auto",
+      "summary": "About or company page with About Auto.",
+      "discoveredFrom": "https://auto.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and subsections such as About Auto.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "About Auto"
+            ],
+            "links": [
+              "Auto",
+              "Pricing",
+              "Sign in",
+              "Download"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About Auto",
+          "observation": "This section exposes links including other coding agents, research and datasets, blog.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 60,
+              "wrapperWidthPx": 1198
+            },
+            "mobile": {
+              "anchorY": 60,
+              "wrapperWidthPx": 388
+            }
+          },
+          "elements": {
+            "links": [
+              "other coding agents",
+              "research and datasets",
+              "blog",
+              "get support"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Privacy choices and links including Download for macOS, Subscriptions, Routing and insights. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 551,
+              "wrapperWidthPx": 1198,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 558,
+              "wrapperWidthPx": 388,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Download for macOS",
+              "Subscriptions",
+              "Routing and insights",
+              "Models",
+              "Privacy Mode",
+              "Pricing",
+              "Codex"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://auto.sh/blog",
+      "title": "Auto Blog",
+      "summary": "Resources or changelog with Auto Blog, How to choose and change models in Codex and Claude Code, Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding.",
+      "discoveredFrom": "https://auto.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Auto, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Auto",
+              "Pricing",
+              "Sign in",
+              "Download"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Auto Blog",
+          "observation": "This section exposes fields for Search posts and controls such as All, Claude Code, Guides. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "search",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 164,
+              "wrapperWidthPx": 1198,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 132,
+              "wrapperWidthPx": 388
+            }
+          },
+          "elements": {
+            "links": [
+              "the original research and datasets",
+              "OpenRouter",
+              "LiteLLM",
+              "Portkey",
+              "Requesty",
+              "Vercel AI Gateway",
+              "Claude Code Router"
+            ]
+          },
+          "fields": [
+            {
+              "type": "search",
+              "label": "Search posts",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "All"
+            },
+            {
+              "type": "button",
+              "label": "Claude Code"
+            },
+            {
+              "type": "button",
+              "label": "Guides"
+            },
+            {
+              "type": "button",
+              "label": "Costs"
+            },
+            {
+              "type": "button",
+              "label": "Models"
+            },
+            {
+              "type": "disclosure",
+              "label": "More"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to choose and change models in Codex and Claude Code",
+          "observation": "This section exposes subsections such as An open scorecard for benchmarking coding agents on your own…, How to see which model handled each turn, and what it cost and links including An open scorecard for benchmarking coding agents on your own…, How to see which model handled each turn, and what it cost, Browse all supported models.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 508,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 645,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "An open scorecard for benchmarking coding agents on your own…",
+              "How to see which model handled each turn, and what it cost"
+            ],
+            "links": [
+              "An open scorecard for benchmarking coding agents on your own…",
+              "How to see which model handled each turn, and what it cost",
+              "Browse all supported models",
+              "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…",
+              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov…",
+              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding",
+          "observation": "This section exposes subsections such as Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding, Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding and links including Browse all supported models, Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…, Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1200,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 1541,
+              "wrapperWidthPx": 348,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding",
+              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding"
+            ],
+            "links": [
+              "Browse all supported models",
+              "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…",
+              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov…",
+              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding…"
+            ],
+            "present": [
+              "video",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Grading coding agents: tests, rubrics or an LLM judge",
+          "observation": "This section exposes subsections such as How to use Codex in Cursor, How to test an AGENTS.md change before it reaches your team and links including How to use Codex in Cursor, How to test an AGENTS.md change before it reaches your team.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1319,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 1696,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to use Codex in Cursor",
+              "How to test an AGENTS.md change before it reaches your team"
+            ],
+            "links": [
+              "How to use Codex in Cursor",
+              "How to test an AGENTS.md change before it reaches your team"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How Ramp, Cursor and Uber build AI coding benchmarks, and how…",
+          "observation": "This section exposes subsections such as How to use Codex in Claude Code, How to use Claude Code in Cursor and links including How to use Codex in Claude Code, How to use Claude Code in Cursor.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1535,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 2294,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to use Codex in Claude Code",
+              "How to use Claude Code in Cursor"
+            ],
+            "links": [
+              "How to use Codex in Claude Code",
+              "How to use Claude Code in Cursor"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How do you build an AI coding benchmark for your company?",
+          "observation": "This section exposes subsections such as Do model routers charge per call or a flat monthly fee?, Which Portkey alternative fits your coding agents? and links including Do model routers charge per call or a flat monthly fee?, Which Portkey alternative fits your coding agents?.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1751,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 2871,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Do model routers charge per call or a flat monthly fee?",
+              "Which Portkey alternative fits your coding agents?"
+            ],
+            "links": [
+              "Do model routers charge per call or a flat monthly fee?",
+              "Which Portkey alternative fits your coding agents?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Kiro vs Claude Code: which AI coding tool to use",
+          "observation": "This section exposes subsections such as Gemini CLI vs Claude Code: which terminal agent to use, Google Antigravity vs Claude Code: which agent to use and links including Gemini CLI vs Claude Code: which terminal agent to use, Google Antigravity vs Claude Code: which agent to use.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1967,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 3491,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Gemini CLI vs Claude Code: which terminal agent to use",
+              "Google Antigravity vs Claude Code: which agent to use"
+            ],
+            "links": [
+              "Gemini CLI vs Claude Code: which terminal agent to use",
+              "Google Antigravity vs Claude Code: which agent to use"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "When do Claude Code, Codex and Cursor usage limits reset?",
+          "observation": "This section exposes subsections such as GitHub Copilot vs Claude Code: which to use, and how to use both, Gemini 4 Neon for coding: price, benchmarks and how to use it and links including GitHub Copilot vs Claude Code: which to use, and how to use both, Gemini 4 Neon for coding: price, benchmarks and how to use it.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2183,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 4111,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "GitHub Copilot vs Claude Code: which to use, and how to use both",
+              "Gemini 4 Neon for coding: price, benchmarks and how to use it"
+            ],
+            "links": [
+              "GitHub Copilot vs Claude Code: which to use, and how to use both",
+              "Gemini 4 Neon for coding: price, benchmarks and how to use it"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Not Diamond alternatives for model routing",
+          "observation": "This section exposes subsections such as How much is a Claude or ChatGPT plan worth per model?, CodexBar alternatives for Codex and Claude Code limits and links including How much is a Claude or ChatGPT plan worth per model?, CodexBar alternatives for Codex and Claude Code limits.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2399,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 4731,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "How much is a Claude or ChatGPT plan worth per model?",
+              "CodexBar alternatives for Codex and Claude Code limits"
+            ],
+            "links": [
+              "How much is a Claude or ChatGPT plan worth per model?",
+              "CodexBar alternatives for Codex and Claude Code limits"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "ZenMux alternatives for Codex and Claude Code",
+          "observation": "This section exposes subsections such as Magpie alternatives for Codex and Claude Code, CLIProxyAPI alternatives for Codex and Claude Code and links including Magpie alternatives for Codex and Claude Code, CLIProxyAPI alternatives for Codex and Claude Code, Load more.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2615,
+              "wrapperWidthPx": 303
+            },
+            "mobile": {
+              "anchorY": 5330,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Magpie alternatives for Codex and Claude Code",
+              "CLIProxyAPI alternatives for Codex and Claude Code"
+            ],
+            "links": [
+              "Magpie alternatives for Codex and Claude Code",
+              "CLIProxyAPI alternatives for Codex and Claude Code",
+              "Load more"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Privacy choices and links including Download for macOS, Subscriptions, Routing and insights. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3023,
+              "wrapperWidthPx": 1198,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6150,
+              "wrapperWidthPx": 388,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Download for macOS",
+              "Subscriptions",
+              "Routing and insights",
+              "Models",
+              "Privacy Mode",
+              "Pricing",
+              "Codex"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Privacy choices"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

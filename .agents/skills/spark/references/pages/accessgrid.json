@@ -1,0 +1,2211 @@
+{
+  "siteId": "accessgrid",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://accessgrid.com/users/sign_in"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://accessgrid.com/signup"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://accessgrid.com/users/sign_in",
+      "title": "AccessGrid",
+      "summary": "Sign-in page with email, password, checkbox fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "AccessGrid",
+          "observation": "This section exposes fields for Email address, Password, Remember me and links including Forgot password?, Okta, Microsoft.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "checkbox"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 294,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 304,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "new_user",
+          "elements": {
+            "links": [
+              "Forgot password?",
+              "Okta",
+              "Microsoft",
+              "Create account"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "Remember me",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://accessgrid.com/signup",
+      "title": "Get started quickly with Access Grid",
+      "summary": "Account creation with text, email, tel fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Get started quickly with Access Grid",
+          "observation": "This section exposes fields for Company name, Company website, Name, Email and subsections such as Safe and secure access for your customers, Streamlined user experience, Advanced analytics. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "email",
+            "tel"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 216,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Safe and secure access for your customers",
+              "Streamlined user experience",
+              "Advanced analytics"
+            ],
+            "links": [
+              "Sign in"
+            ],
+            "present": [
+              "images",
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Company name",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Company website",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Name",
+              "required": false
+            },
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "type": "tel",
+              "label": "Phone number (optional)",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://accessgrid.com/pricing",
+      "title": "Totally free, for a year.",
+      "summary": "Pricing with Totally free, for a year., Self serve. Everything you need to stand up wallet credentials…, Frequently asked questions.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Developers, Menu and subsections such as Totally free, for a year..",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Totally free, for a year."
+            ],
+            "links": [
+              "AccessGrid",
+              "Pricing",
+              "About",
+              "Guides Learn, create, innovate: Step-by-step access control &…",
+              "Tools Our resources include the bit format comparison and NFC…",
+              "Case studies Our customers stories are the only ones that matter",
+              "Read docs"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Developers"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Totally free, for a year.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 540
+            },
+            "mobile": {
+              "anchorY": 92,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Self serve. Everything you need to stand up wallet credentials…",
+          "observation": "This section exposes fields for Per credential and subsections such as Partner pricing. Everything you need to deploy wallet…. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 378,
+              "wrapperWidthPx": 848,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 323,
+              "wrapperWidthPx": 382
+            }
+          },
+          "elements": {
+            "headings": [
+              "Partner pricing. Everything you need to deploy wallet…"
+            ],
+            "links": [
+              "Sign up today",
+              "Book a demo",
+              "Contact us",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Per credential",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes controls such as How do guest passes work?, Can I reuse a credential?, Can I pay on a monthly basis? and links including accessgrid.com/terms, Read about our security, Contact sales. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2454,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3281,
+              "wrapperWidthPx": 386
+            }
+          },
+          "anchor": "faq-title",
+          "elements": {
+            "links": [
+              "accessgrid.com/terms",
+              "Read about our security",
+              "Contact sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "How do guest passes work?"
+            },
+            {
+              "type": "button",
+              "label": "Can I reuse a credential?"
+            },
+            {
+              "type": "button",
+              "label": "Can I pay on a monthly basis?"
+            },
+            {
+              "type": "button",
+              "label": "What payment methods do you accept?"
+            },
+            {
+              "type": "button",
+              "label": "Can I pay on net 30, net 45 or net 60 terms?"
+            },
+            {
+              "type": "button",
+              "label": "How secure is your system?"
+            },
+            {
+              "type": "button",
+              "label": "Does AccessGrid work with my existing reader deployment?"
+            },
+            {
+              "type": "button",
+              "label": "Does Accessgrid work with MIFARE Classic?"
+            },
+            {
+              "type": "button",
+              "label": "Have a large employee base?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Mobile credentials. Zero complexity.",
+          "observation": "This section exposes links including Get started, Contact sales.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3373,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4252,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "cta-title",
+          "elements": {
+            "links": [
+              "Get started",
+              "Contact sales"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Documentation, Guides, Tools and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3737,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4480,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Documentation",
+              "Guides",
+              "Tools",
+              "Employee badges",
+              "Multi-family keys",
+              "Hotel keys",
+              "Partner pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://accessgrid.com/",
+      "title": "Mobile wallet credentials made easy.",
+      "summary": "Homepage with Mobile wallet credentials made easy., Dozens of systems and readers are compatible today. View our inte, We've done the hard work of getting widespread hardware….",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Developers, Menu and links including AccessGrid, Pricing, About.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "AccessGrid",
+              "Pricing",
+              "About",
+              "Guides Learn, create, innovate: Step-by-step access control &…",
+              "Tools Our resources include the bit format comparison and NFC…",
+              "Case studies Our customers stories are the only ones that matter",
+              "Read docs"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Developers"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Mobile wallet credentials made easy.",
+          "observation": "This section exposes links including Get started, See how it works and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 172,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 116,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started",
+              "See how it works"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Dozens of systems and readers are compatible today. View our inte",
+          "observation": "This section exposes links including View our integrations and images, lists.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 732,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 545,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "View our integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "We've done the hard work of getting widespread hardware…",
+          "observation": "This section exposes fields for Search readers and subsections such as Widespread hardware support, Comprehensive use-case coverage, Expert support built-in. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1178,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 983,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "statement-title",
+          "elements": {
+            "headings": [
+              "Widespread hardware support",
+              "Comprehensive use-case coverage",
+              "Expert support built-in"
+            ],
+            "links": [
+              "View all readers",
+              "View customer stories"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search readers",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Never forget credentials wherever you go.",
+          "observation": "This section exposes controls such as Corporate ID, Multifamily, Hospitality and images, lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2282,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3165,
+              "wrapperWidthPx": 386
+            }
+          },
+          "anchor": "dark-title",
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Corporate ID"
+            },
+            {
+              "type": "tab",
+              "label": "Multifamily"
+            },
+            {
+              "type": "tab",
+              "label": "Hospitality"
+            },
+            {
+              "type": "button",
+              "label": "Expand at your pace."
+            },
+            {
+              "type": "button",
+              "label": "Identity integrated."
+            },
+            {
+              "type": "button",
+              "label": "Mobile is additive."
+            },
+            {
+              "type": "button",
+              "label": "Biometrics on device."
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Partnering with you to deliver outcomes that matter",
+          "observation": "This section exposes links including Read customer stories.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3570,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4382,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "stories-title",
+          "elements": {
+            "links": [
+              "Read customer stories"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Customer stories",
+          "observation": "This section exposes links including Read customer stories, Read case study and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3714,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4584,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Read customer stories",
+              "Read case study"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "A few simple steps to get started.",
+          "observation": "This section exposes controls such as 1. Create a card template, 2. Select & configure your reader, 3. Integrate your access control system and links including Choose your reader. A measured desktop group uses 5 columns.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "landing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4351,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5080,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "api-title-d",
+          "elements": {
+            "links": [
+              "Choose your reader"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "1. Create a card template"
+            },
+            {
+              "type": "disclosure",
+              "label": "2. Select & configure your reader"
+            },
+            {
+              "type": "disclosure",
+              "label": "3. Integrate your access control system"
+            },
+            {
+              "type": "disclosure",
+              "label": "4. Collect pre-launch material"
+            },
+            {
+              "type": "disclosure",
+              "label": "5. Deploy your credentials to your users!"
+            },
+            {
+              "type": "button",
+              "label": "Play Icon’s pre-launch video"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Connect to existing systems. Everything you like.",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5401,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9036,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "connect-title",
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built for reliability at any scale",
+          "observation": "This section exposes links including View status page.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6391,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9599,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "reliability-title",
+          "elements": {
+            "links": [
+              "View status page"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Changelog",
+          "observation": "This section exposes subsections such as K-12 Access Control Market Report, We're making 2027 free for all customers, About page re-design and links including See all, K-12 Access Control Market Report, We're making 2027 free for all customers. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7067,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10391,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "changelog-title",
+          "elements": {
+            "headings": [
+              "K-12 Access Control Market Report",
+              "We're making 2027 free for all customers",
+              "About page re-design",
+              "We now support Pass Balances"
+            ],
+            "links": [
+              "See all",
+              "K-12 Access Control Market Report",
+              "We're making 2027 free for all customers",
+              "About page re-design",
+              "We now support Pass Balances"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Mobile credentials. Zero complexity.",
+          "observation": "This section exposes links including Get started, Contact sales.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7939,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11305,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "cta-title",
+          "elements": {
+            "links": [
+              "Get started",
+              "Contact sales"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Documentation, Guides, Tools and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8303,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11533,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Documentation",
+              "Guides",
+              "Tools",
+              "Employee badges",
+              "Multi-family keys",
+              "Hotel keys",
+              "Partner pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://accessgrid.com/docs",
+      "title": "API Documentation",
+      "summary": "Documentation with API Documentation, Install SDK, Rate Limits.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Developers, Menu and links including AccessGrid, Pricing, About.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "AccessGrid",
+              "Pricing",
+              "About",
+              "Guides Learn, create, innovate: Step-by-step access control &…",
+              "Tools Our resources include the bit format comparison and NFC…",
+              "Case studies Our customers stories are the only ones that matter",
+              "Read docs"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Developers"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "API Documentation",
+          "observation": "This section exposes fields for All, Multi-family, select-one, Choose docs page and controls such as Terminal, JavaScript, Ruby.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "checkbox",
+            "select",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 108,
+              "wrapperWidthPx": 358
+            }
+          },
+          "fields": [
+            {
+              "type": "checkbox",
+              "label": "All",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "Multi-family",
+              "required": false
+            },
+            {
+              "type": "select",
+              "label": "select-one",
+              "required": false
+            },
+            {
+              "type": "select",
+              "label": "Choose docs page",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Terminal"
+            },
+            {
+              "type": "button",
+              "label": "JavaScript"
+            },
+            {
+              "type": "button",
+              "label": "Ruby"
+            },
+            {
+              "type": "button",
+              "label": "GO"
+            },
+            {
+              "type": "button",
+              "label": "Python"
+            },
+            {
+              "type": "button",
+              "label": "C#"
+            },
+            {
+              "type": "button",
+              "label": "Java"
+            },
+            {
+              "type": "button",
+              "label": "php"
+            },
+            {
+              "type": "button",
+              "label": "Elixir"
+            },
+            {
+              "type": "button",
+              "label": "Scroll languages left"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Install SDK",
+          "observation": "This section exposes fields for All, Corporate, Multi-family, Hotel and controls such as Filters 0, Toggle docs menu.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "checkbox",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 444,
+              "wrapperWidthPx": 70
+            },
+            "mobile": {
+              "anchorY": 433,
+              "wrapperWidthPx": 70
+            }
+          },
+          "anchor": "install-sdk",
+          "elements": {
+            "headings": [
+              "Authentication"
+            ],
+            "links": [
+              "Installation",
+              "Authentication",
+              "Rate Limits",
+              "Access Pass",
+              "Card Template",
+              "Event Log",
+              "HID Org"
+            ]
+          },
+          "fields": [
+            {
+              "type": "checkbox",
+              "label": "All",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "Corporate",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "Multi-family",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "Hotel",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Filters 0"
+            },
+            {
+              "type": "button",
+              "label": "Toggle docs menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Rate Limits",
+          "observation": "This section exposes lists.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1420,
+              "wrapperWidthPx": 628
+            },
+            "mobile": {
+              "anchorY": 2325,
+              "wrapperWidthPx": 205
+            }
+          },
+          "anchor": "rate-limits",
+          "elements": {
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Documentation, Guides, Tools and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2166,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 3497,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Documentation",
+              "Guides",
+              "Tools",
+              "Employee badges",
+              "Multi-family keys",
+              "Hotel keys",
+              "Partner pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://accessgrid.com/integrations",
+      "title": "Integrations",
+      "summary": "Integration directory with Integrations, Readers Use any Apple Wallet capable reader., Delivery Simple methods for pass delivery..",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Developers, Menu and subsections such as Integrations.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Integrations"
+            ],
+            "links": [
+              "AccessGrid",
+              "Pricing",
+              "About",
+              "Guides Learn, create, innovate: Step-by-step access control &…",
+              "Tools Our resources include the bit format comparison and NFC…",
+              "Case studies Our customers stories are the only ones that matter",
+              "Read docs"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Developers"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Integrations",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 92,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Readers Use any Apple Wallet capable reader.",
+          "observation": "This section exposes links including HID, Farpointe Data, Dot Origin and images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 439,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 270,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "readers",
+          "elements": {
+            "links": [
+              "HID",
+              "Farpointe Data",
+              "Dot Origin",
+              "Elatec",
+              "+20 readers"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Delivery Simple methods for pass delivery.",
+          "observation": "This section exposes links including Twilio, SendGrid, SMTP2GO and images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 944,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 770,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "delivery",
+          "elements": {
+            "links": [
+              "Twilio",
+              "SendGrid",
+              "SMTP2GO",
+              "Postmark"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Access control systems Integrate with every access control…",
+          "observation": "This section exposes links including PDK, Millennium, Lenel S2 and images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1449,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1145,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "access-control-systems",
+          "elements": {
+            "links": [
+              "PDK",
+              "Millennium",
+              "Lenel S2",
+              "DMP",
+              "CDVI",
+              "Avigilon",
+              "Genetec"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Authentication Connect your identity provider of choice.",
+          "observation": "This section exposes links including Rippling, Google, Microsoft Entra and images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2170,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1770,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "authentication",
+          "elements": {
+            "links": [
+              "Rippling",
+              "Google",
+              "Microsoft Entra",
+              "Okta",
+              "Gusto"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Mobile credentials. Zero complexity.",
+          "observation": "This section exposes links including Get started, Contact sales.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2906,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2325,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "cta-title",
+          "elements": {
+            "links": [
+              "Get started",
+              "Contact sales"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Documentation, Guides, Tools and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2553,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Documentation",
+              "Guides",
+              "Tools",
+              "Employee badges",
+              "Multi-family keys",
+              "Hotel keys",
+              "Partner pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://accessgrid.com/changelog",
+      "title": "Change log",
+      "summary": "Resources or changelog with Change log, K-12 Access Control Market Report, We're making 2027 free for all customers.",
+      "discoveredFrom": "https://accessgrid.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Developers, Menu and subsections such as Change log.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Change log"
+            ],
+            "links": [
+              "AccessGrid",
+              "Pricing",
+              "About",
+              "Guides Learn, create, innovate: Step-by-step access control &…",
+              "Tools Our resources include the bit format comparison and NFC…",
+              "Case studies Our customers stories are the only ones that matter",
+              "Read docs"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Developers"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Change log",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 172,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 92,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "K-12 Access Control Market Report",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 424,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 277,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "We're making 2027 free for all customers",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 600,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 505,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "About page re-design",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 776,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 709,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "We now support Pass Balances",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 952,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 889,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Microsoft Entra now supported",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1128,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1093,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "New tools page",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1304,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1297,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "All enterprise features included in all plans",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1480,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1473,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Preview notifications in card templates",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1656,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1677,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Add information on `skip_system_id` to docs",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1832,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1857,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "New Key Diversification Tool",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2008,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2061,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Organization now optional on Apple corporate back of pass",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2184,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2289,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Add support for SMTP2GO",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2360,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2541,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Add list card templates endpoint to API",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2536,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2745,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Student ID support for Apple DESFire now in private beta",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2712,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2997,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "HID Origo account integration update",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2888,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3201,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Card art preview tool now available",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3064,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3453,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Multi-family passes now support sharing",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3240,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3705,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Credential profiles are now deletable via API",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3416,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3957,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Multi-family support is now live",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3592,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4185,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Fix billing statement download",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3768,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4413,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Allow setting android_device_limit for card templates via API",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3944,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4641,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Webhook URLs require verification",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4120,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4893,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Security questionnaire now public",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4308,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5193,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Documentation, Guides, Tools and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4544,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5357,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Documentation",
+              "Guides",
+              "Tools",
+              "Employee badges",
+              "Multi-family keys",
+              "Hotel keys",
+              "Partner pricing"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

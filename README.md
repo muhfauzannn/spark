@@ -1,6 +1,6 @@
 # Spark
 
-Spark is an English-language Codex skill for finding, inspecting, and implementing one reference-led web component or section. It ships with a ready-to-search catalog of 50 websites and 435 section entries. Each site has a purpose summary, its original page URL, and an ordered outline from navigation through footer. Section entries include a locator, design use case, observed layout, and visible elements or controls where available.
+Spark is an English-language skill for finding, inspecting, and implementing one reference-led web component or section. The catalog covers 50 websites, 356 reviewed pages, and 2,659 section entries. Page inventories include landing, pricing, product, integrations, docs, customer stories, contact, and public account entry pages where available. Section entries record purpose, a design use case, observed layout, and visible controls or form fields where applicable.
 
 Spark preserves the chosen section's hierarchy, responsive flow, interaction states, and motion. It implements that structure with the target project's design system.
 
@@ -43,11 +43,13 @@ With Node.js 22 or newer, catalog search and validation run without installing d
 ```sh
 npm run catalog:search -- "pricing comparison table" --limit 5
 npm run catalog:search -- "integration directory category filters"
-npm run catalog:site -- "CodeRabbit"
+npm run catalog:search -- "email field and provider buttons" --page login
+npm run catalog:site -- "Cal.com" --pages
+npm run catalog:site -- "Cal.com" --page login
 npm run catalog:check
 ```
 
-Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) locally and opens the selected original website directly. The inventory describes the default rendered view of each listed page as observed on December 7, 2026, from desktop and mobile captures. Individual cards and headings are grouped with their parent section. Use the live inspection workflow to confirm current layout, interaction states, and motion for the selected section.
+Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) and [per-site page inventories](.agents/skills/spark/references/pages) locally and opens the selected original URL directly. The inventories describe the default rendered views observed on December 7, 2026. Individual cards and headings are grouped with their parent section. Public account surfaces cover the visible entry UI. Each site records whether its linked login and signup routes were observed, shared, blocked, unavailable, or led to another page. Use the live inspection workflow to confirm current layout, interaction states, and motion for the selected section.
 
 SaaSPO was used once to curate the initial list. The [seed file](sources/saaspo-seed.json) links directly to the original websites.
 

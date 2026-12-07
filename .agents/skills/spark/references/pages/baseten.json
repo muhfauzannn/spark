@@ -1,0 +1,2395 @@
+{
+  "siteId": "baseten",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://login.baseten.co/"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://login.baseten.co/sign-up"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://login.baseten.co/",
+      "title": "Sign in to Baseten",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to Baseten",
+          "observation": "This section exposes fields for Email and controls such as Continue with email.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 210,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 198,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up",
+              "Terms of Service",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes links including Continue with Google, Continue with GitHub.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 399,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 371,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Continue with Google",
+              "Continue with GitHub"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://login.baseten.co/sign-up",
+      "title": "Own your inference",
+      "summary": "Account creation with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Own your inference",
+          "observation": "This section exposes fields for Email and controls such as Continue.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 191,
+              "wrapperWidthPx": 400
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Create an account"
+            ],
+            "links": [
+              "Sign in",
+              "Terms of Service",
+              "Privacy Policy",
+              "Talk to our engineers"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes links including Continue with Google, Continue with GitHub.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 503,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 374,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Continue with Google",
+              "Continue with GitHub"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.baseten.co/pricing/",
+      "title": "Pricing that scales with you. From your first token to your trillionth.",
+      "summary": "Pricing with Pricing that scales with you. From your first token to your…, Secure capacity and pricing.",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Security, Resources and subsections such as Pricing that scales with you. From your first token to your….",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pricing that scales with you. From your first token to your…"
+            ],
+            "links": [
+              "Baseten home",
+              "Research",
+              "Customers",
+              "Pricing",
+              "Models",
+              "Docs",
+              "Log in"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing that scales with you. From your first token to your…",
+          "observation": "This section exposes subsections such as Start building today, Secure capacity for production, Token pricing ($ per 1M tokens) and links including View pricing, Talk to us.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 88,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Start building today",
+              "Secure capacity for production",
+              "Token pricing ($ per 1M tokens)",
+              "Compute pricing",
+              "Serverless Loops token pricing ($ per 1M tokens)",
+              "Training Compute",
+              "Runtime Pricing"
+            ],
+            "links": [
+              "View pricing",
+              "Talk to us"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Secure capacity and pricing",
+          "observation": "This section exposes links including Start deploying, Talk to an engineer and images.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5290,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 8861,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Start deploying",
+              "Talk to an engineer"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Dedicated Inference, Model APIs, Training and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5942,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9604,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Dedicated Inference",
+              "Model APIs",
+              "Training",
+              "Sandboxes",
+              "Grid",
+              "Blog",
+              "Articles"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.baseten.co/products/dedicated-inference/",
+      "title": "Inference for custom models",
+      "summary": "Product page with Inference for custom models, Harvey, Fast, reliable inference with global capacity and expert support..",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Security, Resources and subsections such as Inference for custom models.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Inference for custom models"
+            ],
+            "links": [
+              "Baseten home",
+              "Research",
+              "Customers",
+              "Pricing",
+              "Models",
+              "Docs",
+              "Log in"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Inference for custom models",
+          "observation": "This section exposes links including Start deploying, Talk to an engineer. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 492,
+              "wrapperWidthPx": 1368,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 24,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start deploying",
+              "Talk to an engineer"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Harvey",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 744,
+              "wrapperWidthPx": 1416,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Fast, reliable inference with global capacity and expert support.",
+          "observation": "This section exposes subsections such as 99.99% uptime, 20+ cloud providers, 24/7 support and links including See the status page, How we built MCM, Meet our forward deployed engineers. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1074,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1323,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "99.99% uptime",
+              "20+ cloud providers",
+              "24/7 support",
+              "Built around your p99 target"
+            ],
+            "links": [
+              "See the status page",
+              "How we built MCM",
+              "Meet our forward deployed engineers",
+              "Read the docs"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "STABILITY GUARANTEES I want the best possible experience for our",
+          "observation": "This section exposes controls such as Coding agents, Healthcare, Voice AI and links including View case study.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1624,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2610,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "View case study"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Coding agents"
+            },
+            {
+              "type": "tab",
+              "label": "Healthcare"
+            },
+            {
+              "type": "tab",
+              "label": "Voice AI"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Deploy, scale, and optimize any model.",
+          "observation": "This section exposes controls such as 01 Deploy, Pause autoplay, 02 Scale and subsections such as 01 Deploy, 02 Scale, 03 Optimize. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2358,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3770,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "01 Deploy",
+              "02 Scale",
+              "03 Optimize",
+              "Deploy",
+              "Scale",
+              "Optimize"
+            ],
+            "links": [
+              "Check out the model library"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "01 Deploy"
+            },
+            {
+              "type": "button",
+              "label": "Pause autoplay"
+            },
+            {
+              "type": "button",
+              "label": "02 Scale"
+            },
+            {
+              "type": "button",
+              "label": "03 Optimize"
+            },
+            {
+              "type": "button",
+              "label": "Deploy"
+            },
+            {
+              "type": "button",
+              "label": "Scale"
+            },
+            {
+              "type": "button",
+              "label": "Optimize"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Inference for teams pushing the frontier.",
+          "observation": "This section exposes subsections such as Speculative decoding, Custom GPU kernels, Scheduling and disaggregated serving and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3232,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5569,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Speculative decoding",
+              "Custom GPU kernels",
+              "Scheduling and disaggregated serving",
+              "Quantization turned to your model",
+              "KV-cache optimization",
+              "Topology-aware parallelism"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Reliability without a single-cloud dependency.",
+          "observation": "This section exposes subsections such as Deploy for resilience, Fail over automatically, Keep workloads in the right region and links including Read about how we built it. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4062,
+              "wrapperWidthPx": 1416,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7284,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Deploy for resilience",
+              "Fail over automatically",
+              "Keep workloads in the right region"
+            ],
+            "links": [
+              "Read about how we built it"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The right performance for every workload.",
+          "observation": "This section exposes subsections such as LLMs, Embeddings and rerankers, Voice and audio models. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5073,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8580,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "LLMs",
+              "Embeddings and rerankers",
+              "Voice and audio models"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "More power behind your models.",
+          "observation": "This section exposes links including Start deploying, Talk to an engineer and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5593,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 9416,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Start deploying",
+              "Talk to an engineer"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Dedicated Inference, Model APIs, Training and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5912,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10049,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Dedicated Inference",
+              "Model APIs",
+              "Training",
+              "Sandboxes",
+              "Grid",
+              "Blog",
+              "Articles"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.baseten.co/",
+      "title": "Run, deploy, and train models",
+      "summary": "Documentation with Run, deploy, and train models, Quickstarts, Model APIs.",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search..., Toggle assistant panel, More actions and links including Baseten home page.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Baseten home page"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "button",
+              "label": "Toggle assistant panel"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Get started Baseten overview"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Run, deploy, and train models",
+          "observation": "This section exposes fields for Ask a question and controls such as Send message.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 269,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 404,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Overview",
+              "Quickstart",
+              "Security",
+              "How Baseten works",
+              "Manage Baseten with an agent",
+              "Reasoning",
+              "Vision"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "textarea",
+              "label": "Ask a question",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Quickstarts",
+          "observation": "This section exposes fields for Ask a question and controls such as Speech and audio, Send message.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "textarea",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 716,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1052,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "quickstarts",
+          "elements": {
+            "headings": [
+              "Choose a product"
+            ],
+            "links": [
+              "Overview",
+              "Call your model",
+              "Streaming",
+              "Support",
+              "Return to Baseten",
+              "Navigate to header: Quickstarts",
+              "Navigate to header: Choose a product"
+            ]
+          },
+          "fields": [
+            {
+              "type": "textarea",
+              "label": "Ask a question",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Speech and audio"
+            },
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Model APIs",
+          "observation": "This section exposes controls such as Speech and audio, Files and binary data, Send message and subsections such as Dedicated Inference. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 903,
+              "wrapperWidthPx": 1032,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1239,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_i55dfehkd74t9_",
+          "elements": {
+            "headings": [
+              "Dedicated Inference"
+            ],
+            "links": [
+              "Streaming",
+              "Async inference",
+              "Structured outputs",
+              "JSON mode",
+              "Function calling",
+              "Configure HTTP clients",
+              "Support"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Speech and audio"
+            },
+            {
+              "type": "disclosure",
+              "label": "Files and binary data"
+            },
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Training",
+          "observation": "This section exposes controls such as Files and binary data, Integrations, Learn post-training and subsections such as Sandboxes, Baseten Grid, Model APIs. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1077,
+              "wrapperWidthPx": 1032,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1611,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_id5dfehkd74t9_",
+          "elements": {
+            "headings": [
+              "Sandboxes",
+              "Baseten Grid",
+              "Model APIs"
+            ],
+            "links": [
+              "Function calling",
+              "Configure HTTP clients",
+              "Overview",
+              "Quickstart",
+              "Concepts",
+              "Supported models",
+              "Migrate from Tinker"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Files and binary data"
+            },
+            {
+              "type": "disclosure",
+              "label": "Integrations"
+            },
+            {
+              "type": "disclosure",
+              "label": "Learn post-training"
+            },
+            {
+              "type": "disclosure",
+              "label": "Loops"
+            },
+            {
+              "type": "disclosure",
+              "label": "Compute"
+            },
+            {
+              "type": "disclosure",
+              "label": "Runs"
+            },
+            {
+              "type": "disclosure",
+              "label": "Train a model"
+            },
+            {
+              "type": "disclosure",
+              "label": "Sampling"
+            },
+            {
+              "type": "disclosure",
+              "label": "Checkpoints"
+            },
+            {
+              "type": "disclosure",
+              "label": "Reinforcement learning"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Dedicated Inference",
+          "observation": "This section exposes controls such as Training Jobs, Jobs, Compute and links including Overview, Quickstart, Train on your data.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1660,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1413,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "dedicated-inference",
+          "elements": {
+            "links": [
+              "Overview",
+              "Quickstart",
+              "Train on your data",
+              "Concepts",
+              "Navigate to header: Dedicated Inference",
+              "Develop a model on Baseten",
+              "Chains"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Training Jobs"
+            },
+            {
+              "type": "disclosure",
+              "label": "Jobs"
+            },
+            {
+              "type": "disclosure",
+              "label": "Compute"
+            },
+            {
+              "type": "disclosure",
+              "label": "Data and storage"
+            },
+            {
+              "type": "disclosure",
+              "label": "Checkpoints"
+            },
+            {
+              "type": "disclosure",
+              "label": "Remote access"
+            },
+            {
+              "type": "disclosure",
+              "label": "Workstations"
+            },
+            {
+              "type": "disclosure",
+              "label": "RL Rollouts"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Deploy a model",
+          "observation": "This section exposes controls such as RL Rollouts and subsections such as How Baseten works. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2055,
+              "wrapperWidthPx": 1032,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3636,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_ld5dfehkd74t9_",
+          "elements": {
+            "headings": [
+              "How Baseten works"
+            ],
+            "links": [
+              "Overview",
+              "Deploy RL Rollouts",
+              "Publish checkpoints",
+              "Load new weights"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "RL Rollouts"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Inference engines",
+          "observation": "This section exposes controls such as For admins, For developers and links including Overview, Supported agents and models, Get started.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2196,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 3951,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "inference-engines",
+          "elements": {
+            "links": [
+              "Overview",
+              "Supported agents and models",
+              "Get started",
+              "Endpoints",
+              "Groups and API keys",
+              "Navigate to header: Inference engines",
+              "Engine-Builder-LLM"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "For admins"
+            },
+            {
+              "type": "disclosure",
+              "label": "For developers"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Operate in production",
+          "observation": "This section exposes controls such as Manage sandboxes, Observability and subsections such as Training, Sandboxes.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2534,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 4513,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "operate-in-production",
+          "elements": {
+            "headings": [
+              "Training",
+              "Sandboxes"
+            ],
+            "links": [
+              "Rate and usage limits",
+              "Billing events",
+              "Call a model",
+              "Overview",
+              "Manage images",
+              "Previews",
+              "Sandbox volumes"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Manage sandboxes"
+            },
+            {
+              "type": "disclosure",
+              "label": "Observability"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Sandboxes",
+          "observation": "This section exposes controls such as Configuration, Model class and links including Configure a model server, The development loop, Custom Docker containers.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3178,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 1785,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "sandboxes",
+          "elements": {
+            "links": [
+              "Configure a model server",
+              "The development loop",
+              "Custom Docker containers",
+              "Navigate to header: Sandboxes",
+              "standby"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Configuration"
+            },
+            {
+              "type": "disclosure",
+              "label": "Model class"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Frontier Gateway",
+          "observation": "This section exposes controls such as Transports, Weights and caching, BDN sealed volumes and links including Performance optimization, Navigate to header: Frontier Gateway.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3320,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 5971,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "frontier-gateway",
+          "elements": {
+            "links": [
+              "Performance optimization",
+              "Navigate to header: Frontier Gateway"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Transports"
+            },
+            {
+              "type": "disclosure",
+              "label": "Weights and caching"
+            },
+            {
+              "type": "disclosure",
+              "label": "BDN sealed volumes"
+            },
+            {
+              "type": "disclosure",
+              "label": "Operations"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Baseten for Model Labs",
+          "observation": "This section exposes controls such as Develop a Chain and links including Overview, Deployments, Environments.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3490,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6253,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "baseten-for-model-labs",
+          "elements": {
+            "links": [
+              "Overview",
+              "Deployments",
+              "Environments",
+              "Navigate to header: Baseten for Model Labs",
+              "Distribution Platform",
+              "talk to us"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Develop a Chain"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Next steps",
+          "observation": "This section exposes links including Rolling deployments, Regional environments, Regional deployments.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3680,
+              "wrapperWidthPx": 1032
+            },
+            "mobile": {
+              "anchorY": 6555,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "next-steps",
+          "elements": {
+            "links": [
+              "Rolling deployments",
+              "Regional environments",
+              "Regional deployments",
+              "Resources",
+              "Navigate to header: Next steps"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Quickstart",
+          "observation": "This section exposes controls such as Manage, Autoscaling and subsections such as Manage Baseten with an agent. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3799,
+              "wrapperWidthPx": 1032,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6674,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_r55dfehkd74t9_",
+          "elements": {
+            "headings": [
+              "Manage Baseten with an agent"
+            ],
+            "links": [
+              "Regional environments",
+              "Regional deployments",
+              "Resources",
+              "CI/CD",
+              "Overview"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Manage"
+            },
+            {
+              "type": "disclosure",
+              "label": "Autoscaling"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Examples",
+          "observation": "This section exposes controls such as Manage, Autoscaling, BEI and subsections such as API reference. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3973,
+              "wrapperWidthPx": 1032,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7022,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_1r55dfehkd74t9_",
+          "elements": {
+            "headings": [
+              "API reference"
+            ],
+            "links": [
+              "Regional environments",
+              "Regional deployments",
+              "Resources",
+              "CI/CD",
+              "Overview",
+              "Manage your model",
+              "Report usage"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Manage"
+            },
+            {
+              "type": "disclosure",
+              "label": "Autoscaling"
+            },
+            {
+              "type": "disclosure",
+              "label": "BEI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Engine-Builder-LLM"
+            },
+            {
+              "type": "disclosure",
+              "label": "BIS-LLM"
+            },
+            {
+              "type": "disclosure",
+              "label": "Performance"
+            },
+            {
+              "type": "disclosure",
+              "label": "Distribution Platform"
+            },
+            {
+              "type": "button",
+              "label": "Yes"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Baseten home page, Return to Baseten, Changelog and images.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4390,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 7605,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Baseten home page",
+              "Return to Baseten",
+              "Changelog",
+              "Support",
+              "Status",
+              "github",
+              "linkedin"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://docs.baseten.co/overview"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.baseten.co/talk-to-us/",
+      "title": "We love AI, but it’s nice to talk to a human",
+      "summary": "Contact or demo page with We love AI, but it’s nice to talk to a human.",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Security, Resources and subsections such as We love AI, but it’s nice to talk to a human.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "We love AI, but it’s nice to talk to a human"
+            ],
+            "links": [
+              "Baseten home",
+              "Research",
+              "Customers",
+              "Pricing",
+              "Models",
+              "Docs",
+              "Log in"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "We love AI, but it’s nice to talk to a human",
+          "observation": "This section exposes images.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 64,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Dedicated Inference, Model APIs, Training and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 884,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1270,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Dedicated Inference",
+              "Model APIs",
+              "Training",
+              "Sandboxes",
+              "Grid",
+              "Blog",
+              "Articles"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.baseten.co/resources/customers/",
+      "title": "The most ambitious teams build on Baseten.",
+      "summary": "Customer stories with The most ambitious teams build on Baseten., Media showcase, Trusted for your most important workloads..",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Security, Resources and links including Baseten home, Research, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Baseten home",
+              "Research",
+              "Customers",
+              "Pricing",
+              "Models",
+              "Docs",
+              "Log in"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The most ambitious teams build on Baseten.",
+          "observation": "This section exposes links including Start deploying, Talk to an engineer. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 516,
+              "wrapperWidthPx": 1368,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 390,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "links": [
+              "Start deploying",
+              "Talk to an engineer"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Media showcase",
+          "observation": "This section exposes images. A measured desktop group uses 6 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 728,
+              "wrapperWidthPx": 1416,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 657,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted for your most important workloads.",
+          "observation": "This section exposes subsections such as $1.9M, 2-3x, 3x and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1161,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1077,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "$1.9M",
+              "2-3x",
+              "3x",
+              "80%"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The teams building on Baseten",
+          "observation": "This section exposes links including Read more and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1610,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1919,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Powered by Baseten",
+          "observation": "This section exposes controls such as All, Coding agents, Developer tools and subsections such as OpenEvidence delivers instant, accurate medical information with…, How Writer helps businesses transform with custom medical and…, How Zed is reimagining the code editor from the ground up. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3237,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4895,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "OpenEvidence delivers instant, accurate medical information with…",
+              "How Writer helps businesses transform with custom medical and…",
+              "How Zed is reimagining the code editor from the ground up",
+              "Rime serves speech synthesis API with stellar uptime using…",
+              "Wispr Flow creates fast and accurate voice dictation on Baseten",
+              "How Gamma makes building presentations criminally fun with 5x…",
+              "How Superhuman achieves 80% faster embedding model inference…"
+            ],
+            "links": [
+              "Read customer story"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "All"
+            },
+            {
+              "type": "button",
+              "label": "Coding agents"
+            },
+            {
+              "type": "button",
+              "label": "Developer tools"
+            },
+            {
+              "type": "button",
+              "label": "Enterprise agents"
+            },
+            {
+              "type": "button",
+              "label": "Healthcare"
+            },
+            {
+              "type": "button",
+              "label": "Model Labs"
+            },
+            {
+              "type": "button",
+              "label": "Voice AI"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The team behind your team.",
+          "observation": "This section exposes links including Start deploying, Talk to an engineer and images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7734,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 18970,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Start deploying",
+              "Talk to an engineer"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Dedicated Inference, Model APIs, Training and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8386,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 19713,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Dedicated Inference",
+              "Model APIs",
+              "Training",
+              "Sandboxes",
+              "Grid",
+              "Blog",
+              "Articles"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.baseten.co/blog/",
+      "title": "Inference engineering",
+      "summary": "Resources or changelog with Inference engineering, Bring open models to production today..",
+      "discoveredFrom": "https://www.baseten.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Security, Resources and subsections such as Inference engineering.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Inference engineering"
+            ],
+            "links": [
+              "Baseten home",
+              "Research",
+              "Customers",
+              "Pricing",
+              "Models",
+              "Docs",
+              "Log in"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Inference engineering",
+          "observation": "This section exposes fields for Search, By category and controls such as Load more.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "search",
+            "select",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 143,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 75,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Open-weight models beat the closed frontier on legal tasks with…",
+              "Meet bison-1 and groundhog-1, frontier American decision models",
+              "How we secure 100+ clusters across 20+ clouds",
+              "Baseten is now available on Microsoft Foundry",
+              "Announcing our Series G",
+              "Least-privilege access for inference workloads",
+              "Deploy private Hugging Face models without sharing your access…"
+            ],
+            "links": [
+              "How we secure 100+ clusters across 20+ clouds",
+              "Open-weight models beat the closed frontier on legal tasks with…",
+              "Meet bison-1 and groundhog-1, frontier American decision models",
+              "Baseten is now available on Microsoft Foundry",
+              "Announcing our Series G",
+              "Least-privilege access for inference workloads",
+              "Deploy private Hugging Face models without sharing your access…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "search",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "type": "select",
+              "label": "By category",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Load more"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Bring open models to production today.",
+          "observation": "This section exposes links including Get started and images.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2274,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 4107,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Dedicated Inference, Model APIs, Training and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2594,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4740,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Dedicated Inference",
+              "Model APIs",
+              "Training",
+              "Sandboxes",
+              "Grid",
+              "Blog",
+              "Articles"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

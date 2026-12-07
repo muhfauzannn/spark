@@ -1,0 +1,1835 @@
+{
+  "siteId": "crisp",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.crisp.chat/"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://app.crisp.chat/initiate/signup/?locale=en"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.crisp.chat/",
+      "title": "Crisp",
+      "summary": "Sign-in page with email, checkbox fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Crisp",
+          "observation": "This section exposes fields for Sign in with your email address *, Remember me and controls such as Sign in to Dashboard.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "checkbox",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 311,
+              "wrapperWidthPx": 600
+            },
+            "mobile": {
+              "anchorY": 307,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "a3feaaa6-c746-43ab-885c-a5d95d4092d8",
+          "elements": {
+            "links": [
+              "Learn More"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Sign in with your email address *",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "Remember me",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign in to Dashboard"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://app.crisp.chat/initiate/login/"
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://app.crisp.chat/initiate/signup/?locale=en",
+      "title": "Crisp",
+      "summary": "Account creation with text, password, checkbox fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Crisp",
+          "observation": "This section exposes fields for Your first name *, Your last name *, Email *, Password * and controls such as Continue.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "password",
+            "checkbox",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 398,
+              "wrapperWidthPx": 600
+            },
+            "mobile": {
+              "anchorY": 370,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "e13175f8-d7ea-48a0-bc9a-64f3d37866ac",
+          "elements": {
+            "links": [
+              "Terms & Conditions",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Your first name *",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Your last name *",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "Email *",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password *",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "I agree to the Terms & Conditions and have read the Privacy…",
+              "required": false
+            },
+            {
+              "type": "checkbox",
+              "label": "I agree to my information being used for personalized marketing",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://crisp.chat/en/pricing/",
+      "title": "Try any plan for free for 14 days",
+      "summary": "Pricing with Try any plan for free for 14 days, Compare our plans, Need something more custom?.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including NEW Discover the State of AI Support - the 2026 report on…, Crisp, Hugo and images, lists.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "header",
+          "elements": {
+            "links": [
+              "NEW Discover the State of AI Support - the 2026 report on…",
+              "Crisp",
+              "Hugo",
+              "AI Agent",
+              "Apps",
+              "Pricing",
+              "Integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Try any plan for free for 14 days",
+          "observation": "This section exposes subsections such as Free, Mini, Essentials and links including Use Crisp for free, Start my trial for free.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 900
+            },
+            "mobile": {
+              "anchorY": 177,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Free",
+              "Mini",
+              "Essentials",
+              "Plus"
+            ],
+            "links": [
+              "Use Crisp for free",
+              "Start my trial for free"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Compare our plans",
+          "observation": "This section exposes fields for select-one and controls such as See all features.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "select",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 912,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 856,
+              "wrapperWidthPx": 1431
+            }
+          },
+          "elements": {
+            "headings": [
+              "A flat pricing per workspace",
+              "Mini",
+              "Essentials",
+              "Plus"
+            ],
+            "links": [
+              "Enterprise",
+              "Start my trial for free",
+              "Get started"
+            ],
+            "present": [
+              "tables"
+            ]
+          },
+          "fields": [
+            {
+              "type": "select",
+              "label": "select-one",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "See all features"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Need something more custom?",
+          "observation": "This section exposes controls such as Ask for a demo, Find my plan and subsections such as Enterprise, What plan is right for you?, Compare our plans. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1960,
+              "wrapperWidthPx": 1184,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4611,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Enterprise",
+              "What plan is right for you?",
+              "Compare our plans",
+              "Choose the best plan for your business with our detailed feature…",
+              "Frequently asked questions"
+            ],
+            "links": [
+              "Enterprise",
+              "Get started",
+              "Ask ChatGPT",
+              "Ask Claude",
+              "Ask Perplexity",
+              "Contact us",
+              "Will I pay more for some features?"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Ask for a demo"
+            },
+            {
+              "type": "button",
+              "label": "Find my plan"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "10,000 companies have already made the move",
+          "observation": "This section exposes controls such as English (United States) and links including See what they say about Crisp, Get your AI Agent, facebook. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5732,
+              "wrapperWidthPx": 1184,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7665,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "See what they say about Crisp",
+              "Get your AI Agent",
+              "facebook",
+              "youtube",
+              "instagram",
+              "linkedin",
+              "github"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "English (United States)"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready to build exceptional customer support?",
+          "observation": "This section exposes subsections such as Meet Hugo, your brand's most efficient support teammate. and links including System status, Ready to build exceptional customer support? Get your AI agent, Meet Hugo, your brand's most efficient support teammate.….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8281,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 11391,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Meet Hugo, your brand's most efficient support teammate."
+            ],
+            "links": [
+              "System status",
+              "Ready to build exceptional customer support? Get your AI agent",
+              "Meet Hugo, your brand's most efficient support teammate.…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://crisp.chat/",
+      "title": "Augment your customer experience. AI made to support your team & customers.",
+      "summary": "Homepage with Augment your customer experience. AI made to support your team &…, One platform to delight your teams and customers, Build your perfect AI Agent in 4 steps.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including NEW Discover the State of AI Support - the 2026 report on…, Crisp, Hugo and images, lists.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "header",
+          "elements": {
+            "links": [
+              "NEW Discover the State of AI Support - the 2026 report on…",
+              "Crisp",
+              "Hugo",
+              "AI Agent",
+              "Apps",
+              "Pricing",
+              "Integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Augment your customer experience. AI made to support your team &…",
+          "observation": "This section exposes controls such as Play video and links including Get your AI Agent, emma, airfrance.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 225,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 228,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "Get your AI Agent",
+              "emma",
+              "airfrance",
+              "decathlon",
+              "refugiees",
+              "hotelbb",
+              "reedsy"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play video"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One platform to delight your teams and customers",
+          "observation": "This section exposes links including Included in the Crisp Plus plan and images, video, lists. A measured desktop group uses 6 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1525,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1148,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Included in the Crisp Plus plan"
+            ],
+            "present": [
+              "images",
+              "video",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build your perfect AI Agent in 4 steps",
+          "observation": "This section exposes subsections such as Step 1 Train your AI, 2 Create a Workflow, 3 Test & Deploy Workflow and links including Included in the Crisp Plus plan, Step 1 Train your AI Teach Crisp about your product or business,…, 2 Create a Workflow. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2689,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2010,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Step 1 Train your AI",
+              "2 Create a Workflow",
+              "3 Test & Deploy Workflow",
+              "4 Validate & Measure"
+            ],
+            "links": [
+              "Included in the Crisp Plus plan",
+              "Step 1 Train your AI Teach Crisp about your product or business,…",
+              "2 Create a Workflow",
+              "3 Test & Deploy Workflow",
+              "4 Validate & Measure",
+              "Create my AI Agent now"
+            ],
+            "present": [
+              "images",
+              "video",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Centralize all your inbound messages",
+          "observation": "This section exposes links including See all messaging channels and images, video.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3510,
+              "wrapperWidthPx": 1180,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3349,
+              "wrapperWidthPx": 354,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "See all messaging channels"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Let your users search for answers themselves",
+          "observation": "This section exposes links including Learn more on Crisp Knowledge Base and images, video. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4181,
+              "wrapperWidthPx": 1180,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4413,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "links": [
+              "Learn more on Crisp Knowledge Base"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Craft tailor-made automated internal workflows",
+          "observation": "This section exposes links including Learn more on the Crisp AI Chatbot and images, video. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4677,
+              "wrapperWidthPx": 1180,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5346,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "links": [
+              "Learn more on the Crisp AI Chatbot"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "As your business grows, you're facing more complex queries.…",
+          "observation": "This section exposes subsections such as Instantly support leads and customers with a chat widget, Keep information about your customers in Crisp's built-in CRM, AI that helps your teams and customers move faster and links including Learn more. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5434,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6383,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Instantly support leads and customers with a chat widget",
+              "Keep information about your customers in Crisp's built-in CRM",
+              "AI that helps your teams and customers move faster",
+              "See how efficient your customer support team is"
+            ],
+            "links": [
+              "Learn more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built for customer support, marketing, and sales teams. All…",
+          "observation": "This section exposes links including Customer Support Cross-channel customer support experiences…, Inbound Sales Sell more by automating your sales pipeline using…, Marketing Retarget customers by sending marketing emails and… and images, lists. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6656,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8471,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Customer Support Cross-channel customer support experiences…",
+              "Inbound Sales Sell more by automating your sales pipeline using…",
+              "Marketing Retarget customers by sending marketing emails and…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "10,000 companies have already made the move",
+          "observation": "This section exposes controls such as English (United States) and links including See what they say about Crisp, Get your AI Agent, facebook. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7938,
+              "wrapperWidthPx": 1184,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9649,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "See what they say about Crisp",
+              "Get your AI Agent",
+              "facebook",
+              "youtube",
+              "instagram",
+              "linkedin",
+              "github"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "English (United States)"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready to build exceptional customer support?",
+          "observation": "This section exposes subsections such as Meet Hugo, your brand's most efficient support teammate. and links including System status, Ready to build exceptional customer support? Get your AI agent, Meet Hugo, your brand's most efficient support teammate.….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10487,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 13344,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Meet Hugo, your brand's most efficient support teammate."
+            ],
+            "links": [
+              "System status",
+              "Ready to build exceptional customer support? Get your AI agent",
+              "Meet Hugo, your brand's most efficient support teammate.…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://crisp.chat/en/"
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://hugo.ai/en/",
+      "title": "Resolve up to 60% of your support tickets",
+      "summary": "Product page with Resolve up to 60% of your support tickets, Why?, 1 agent. 10 channels. 1,000 possibilities..",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes subsections such as Resolve up to 60% of your support tickets and links including Hugo Your best AI support agent teammate., Crisp The one complete suite for AI-first customer support,…, Why.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Resolve up to 60% of your support tickets"
+            ],
+            "links": [
+              "Hugo Your best AI support agent teammate.",
+              "Crisp The one complete suite for AI-first customer support,…",
+              "Why",
+              "Solutions",
+              "Features",
+              "How it works",
+              "Integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Resolve up to 60% of your support tickets",
+          "observation": "This section exposes controls such as Watch demo and subsections such as Built for the real world., Grounded in truth..",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 144,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Built for the real world.",
+              "Grounded in truth."
+            ],
+            "links": [
+              "Try for free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Watch demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Why?",
+          "observation": "This section exposes subsections such as Transparent by design., Engineered for longevity., Autonomy with responsibility. and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1004,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1192,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Transparent by design.",
+              "Engineered for longevity.",
+              "Autonomy with responsibility.",
+              "Built for the real world.",
+              "Grounded in truth."
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "1 agent. 10 channels. 1,000 possibilities.",
+          "observation": "This section exposes subsections such as Multi-turn intelligence., Deep integration., Smart escalation. and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1644,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2386,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Multi-turn intelligence.",
+              "Deep integration.",
+              "Smart escalation.",
+              "Security at core.",
+              "GDPR-compliant.",
+              "Europe hosted."
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Everything you need, nothing you don't.",
+          "observation": "This section exposes subsections such as Four steps., Interested in Hugo? and links including Try for free. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2833,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4363,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Four steps.",
+              "Interested in Hugo?"
+            ],
+            "links": [
+              "Try for free"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Works with your stack, not against it.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8436,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 9960,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Your orbit of intelligence.",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8864,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10352,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Real teams, real results.",
+          "observation": "This section exposes links including Link to AFS Foil website, Link to Emma website, Link to SpiderVO website and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9725,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10966,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Link to AFS Foil website",
+              "Link to Emma website",
+              "Link to SpiderVO website"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "No surprises, no hidden fees.",
+          "observation": "This section exposes links including Try for free and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10713,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 13114,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Try for free"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Got questions?",
+          "observation": "This section exposes controls such as Got more questions? Ask Hugo. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11584,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 14273,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Got more questions? Ask Hugo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started with Hugo today.",
+          "observation": "This section exposes controls such as Watch demo and links including Try for free.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12974,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 15859,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Try for free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Watch demo"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Contact us, Language selector and links including Why, Solutions, Features. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13286,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 16283,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Why",
+              "Solutions",
+              "Features",
+              "How it works",
+              "Integrations",
+              "Case studies",
+              "Pricing"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Contact us"
+            },
+            {
+              "type": "disclosure",
+              "label": "Language selector"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://help.crisp.chat/",
+      "title": "Featured & Frequently Read Articles",
+      "summary": "Documentation with Featured & Frequently Read Articles, Browse All Categories.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search our help center... and links including Crisp Knowledge Base, Go to website.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "searchbox"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Crisp Knowledge Base",
+              "Go to website"
+            ],
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "searchbox",
+              "label": "Search our help center..."
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Featured & Frequently Read Articles",
+          "observation": "This section exposes links including Getting started with the Crisp Knowledge Base, How to Install Crisp Live Chat Software on a Custom Website, How to use Message Triggers and Quick Replies in Hugo AI Agent and lists.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 281,
+              "wrapperWidthPx": 940,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Getting started with the Crisp Knowledge Base",
+              "How to Install Crisp Live Chat Software on a Custom Website",
+              "How to use Message Triggers and Quick Replies in Hugo AI Agent",
+              "How to replace the default live chat widget button with a custom…",
+              "How to connect Whatsapp Business with Crisp",
+              "Crisp Cookie Policy"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Browse All Categories",
+          "observation": "This section exposes links including Contacts & CRM Manage customer profiles, segments, custom data,…, Getting Started Get familiar with Crisp, choose the right setup…, Live-chat Widget Install the Crisp live chat widget on your… and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 607,
+              "wrapperWidthPx": 940,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 215,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Contacts & CRM Manage customer profiles, segments, custom data,…",
+              "Getting Started Get familiar with Crisp, choose the right setup…",
+              "Live-chat Widget Install the Crisp live chat widget on your…",
+              "Channels Connect and manage customer support channels like…",
+              "Billing & Subscription Manage your subscription, payments,…",
+              "Inbox Manage customer conversations, organize your support…",
+              "Migrate to Crisp Move your customer support from Intercom,…"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Chat with us, Send us an email, Crisp Knowledge and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1876,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2571,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Chat with us",
+              "Send us an email",
+              "Crisp Knowledge"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://help.crisp.chat/en/"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://crisp.chat/en/contact/",
+      "title": "Let's get in touch!",
+      "summary": "Contact or demo page with Let's get in touch!, Ready to build exceptional customer support?.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including NEW Discover the State of AI Support - the 2026 report on…, Crisp, Hugo and images, lists.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "header",
+          "elements": {
+            "links": [
+              "NEW Discover the State of AI Support - the 2026 report on…",
+              "Crisp",
+              "Hugo",
+              "AI Agent",
+              "Apps",
+              "Pricing",
+              "Integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Let's get in touch!",
+          "observation": "This section exposes controls such as Chat with us, English (United States) and links including Get your AI Agent, facebook, youtube.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 447,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 188,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get your AI Agent",
+              "facebook",
+              "youtube",
+              "instagram",
+              "linkedin",
+              "github",
+              "Testimonials 4.5"
+            ],
+            "present": [
+              "embedded content"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Chat with us"
+            },
+            {
+              "type": "button",
+              "label": "English (United States)"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready to build exceptional customer support?",
+          "observation": "This section exposes subsections such as Meet Hugo, your brand's most efficient support teammate. and links including System status, Ready to build exceptional customer support? Get your AI agent, Meet Hugo, your brand's most efficient support teammate.….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2289,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 2727,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Meet Hugo, your brand's most efficient support teammate."
+            ],
+            "links": [
+              "System status",
+              "Ready to build exceptional customer support? Get your AI agent",
+              "Meet Hugo, your brand's most efficient support teammate.…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://crisp.chat/en/about/",
+      "title": "We strive to make customer interaction crispy.",
+      "summary": "About or company page with We strive to make customer interaction crispy., Here’s the team that works hard to make your life easier., Join our team.",
+      "discoveredFrom": "https://crisp.chat/en/integrations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including NEW Discover the State of AI Support - the 2026 report on…, Crisp, Hugo and images, lists.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "header",
+          "elements": {
+            "links": [
+              "NEW Discover the State of AI Support - the 2026 report on…",
+              "Crisp",
+              "Hugo",
+              "AI Agent",
+              "Apps",
+              "Pricing",
+              "Integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "We strive to make customer interaction crispy.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 167,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Here’s the team that works hard to make your life easier.",
+          "observation": "This section exposes links including @baptistejamin, @valeriansaliou, @Ant0ine_Gt and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 668,
+              "wrapperWidthPx": 1184,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1162,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "@baptistejamin",
+              "@valeriansaliou",
+              "@Ant0ine_Gt",
+              "@eliottvct",
+              "@nesium",
+              "@sebvitard"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Join our team",
+          "observation": "This section exposes links including All Opened positions Nantes (France) or Remote, Marketing Spontaneous application Nantes (France) or Remote, Development Spontaneous application Nantes (France) or Remote and images, lists.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3652,
+              "wrapperWidthPx": 1184
+            },
+            "mobile": {
+              "anchorY": 6898,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "All Opened positions Nantes (France) or Remote",
+              "Marketing Spontaneous application Nantes (France) or Remote",
+              "Development Spontaneous application Nantes (France) or Remote"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Our manifesto",
+          "observation": "This section exposes controls such as English (United States) and subsections such as Our Essence:, Bootstrapped and Unbound:, Remote-First, World-Wide:.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4062,
+              "wrapperWidthPx": 1184
+            },
+            "mobile": {
+              "anchorY": 7308,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Our Essence:",
+              "Bootstrapped and Unbound:",
+              "Remote-First, World-Wide:",
+              "A Flat World:",
+              "Tech and Design Connoisseurs:",
+              "Continuous Growth, Iterative Excellence:"
+            ],
+            "links": [
+              "Our Essence:",
+              "Bootstrapped and Unbound:",
+              "Remote-First, World-Wide:",
+              "A Flat World:",
+              "Tech and Design Connoisseurs:",
+              "Continuous Growth, Iterative Excellence:",
+              "Get your AI Agent"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "English (United States)"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready to build exceptional customer support?",
+          "observation": "This section exposes subsections such as Meet Hugo, your brand's most efficient support teammate. and links including System status, Ready to build exceptional customer support? Get your AI agent, Meet Hugo, your brand's most efficient support teammate.….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7543,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 14188,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Meet Hugo, your brand's most efficient support teammate."
+            ],
+            "links": [
+              "System status",
+              "Ready to build exceptional customer support? Get your AI agent",
+              "Meet Hugo, your brand's most efficient support teammate.…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

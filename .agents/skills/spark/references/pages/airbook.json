@@ -1,0 +1,1172 @@
+{
+  "siteId": "airbook",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://app.airbook.io/signup"
+    },
+    "login": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://app.airbook.io/signup",
+      "title": "This App is unavailable on Mobile",
+      "summary": "Account creation with text, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.airbook.io/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Sign Up | Airbook App",
+          "observation": "This section exposes fields for Work Email, Password and controls such as Continue.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 297,
+              "wrapperWidthPx": 414
+            },
+            "mobile": {
+              "anchorY": 258,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms and Conditions",
+              "Privacy Policy",
+              "Visit Airbook Website"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Work Email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 297,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 258,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.airbook.io/pricing",
+      "title": "Simple pricing that let's you scale",
+      "summary": "Pricing with Simple pricing that let's you scale, Don't break the bank, Compare All Features.",
+      "discoveredFrom": "https://www.airbook.io/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Simple pricing that let's you scale",
+          "observation": "This section exposes controls such as Without Airbook, With Airbook and subsections such as Growth, Freemium, Starter.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Growth",
+              "Freemium",
+              "Starter",
+              "Scale",
+              "Enterprise Solutions",
+              "Enterprise"
+            ],
+            "links": [
+              "Get Started Free",
+              "Start Free Trial",
+              "Contact Sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Without Airbook"
+            },
+            {
+              "type": "tab",
+              "label": "With Airbook"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Don't break the bank",
+          "observation": "This section exposes subsections such as 10+ products in one, Traditional data stacks and methods cost companies millions and…, Everything you ever wished for in one single solution. Simple.… and images.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2141,
+              "wrapperWidthPx": 584
+            },
+            "mobile": {
+              "anchorY": 3887,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "10+ products in one",
+              "Traditional data stacks and methods cost companies millions and…",
+              "Everything you ever wished for in one single solution. Simple.…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Compare All Features",
+          "observation": "This section exposes subsections such as AI Requests, Seats & Users, Connect and tables.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2370,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4100,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI Requests",
+              "Seats & Users",
+              "Connect",
+              "Analyze",
+              "Organize",
+              "Present",
+              "Activate"
+            ],
+            "present": [
+              "tables"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Pricing FAQs",
+          "observation": "This section exposes controls such as What counts as an AI Request?, Can I add extra connectors or seats?, Are viewer seats always unlimited? and subsections such as What counts as an AI Request?, Can I add extra connectors or seats?, Are viewer seats always unlimited?.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6057,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 16106,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What counts as an AI Request?",
+              "Can I add extra connectors or seats?",
+              "Are viewer seats always unlimited?",
+              "What's included in data activation and workflows?",
+              "What's the difference between Analyst seats and Viewers?",
+              "How do connectors work?",
+              "Is there really a free plan forever?"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What counts as an AI Request?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I add extra connectors or seats?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Are viewer seats always unlimited?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What's included in data activation and workflows?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What's the difference between Analyst seats and Viewers?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do connectors work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is there really a free plan forever?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens if I go over my AI Request limit?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "MAKE YOUR MOVE Get started free Talk to us",
+          "observation": "This section exposes links including Get started free, Talk to us, Airbook on X (Formerly Twitter).",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6593,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 8,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started free",
+              "Talk to us",
+              "Airbook on X (Formerly Twitter)",
+              "Airbook on LinkedIn",
+              "Airbook on Substack",
+              "Airbook on YouTube",
+              "Airbook 2.0 - Think Notion, but for analytics | Product Hunt"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.airbook.io/",
+      "title": "One place where data and business come together",
+      "summary": "Homepage with One place where data and business come together, AI Assistant, Complete data workflow in one platform.",
+      "discoveredFrom": "https://www.airbook.io/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "One place where data and business come together",
+          "observation": "This section exposes links including Get started free, Talk to us and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 144,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started free",
+              "Talk to us"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "AI Assistant",
+          "observation": "This section exposes images, video.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 676,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Complete data workflow in one platform",
+          "observation": "This section exposes controls such as Connect, Explore, Present and subsections such as Connect, Explore, Present. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1792,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1547,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "Connect",
+              "Explore",
+              "Present",
+              "Activate"
+            ],
+            "present": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Connect"
+            },
+            {
+              "type": "disclosure",
+              "label": "Explore"
+            },
+            {
+              "type": "disclosure",
+              "label": "Present"
+            },
+            {
+              "type": "disclosure",
+              "label": "Activate"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "From question to insight in seconds",
+          "observation": "This section exposes controls such as Add context, Agent and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2641,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2639,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Add context"
+            },
+            {
+              "type": "button",
+              "label": "Agent"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Everything data, one familiar place",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3497,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 4035,
+              "wrapperWidthPx": 366
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build and act on insights seamlessly through a single…",
+          "observation": "This section exposes controls such as All the Powers of BI, Flexibility of Docs, Real-Time Collaboration and subsections such as All the Powers of BI, Flexibility of Docs, Real-Time Collaboration. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3611,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4155,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "All the Powers of BI",
+              "Flexibility of Docs",
+              "Real-Time Collaboration",
+              "Connected to Action"
+            ],
+            "present": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "All the Powers of BI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Flexibility of Docs"
+            },
+            {
+              "type": "disclosure",
+              "label": "Real-Time Collaboration"
+            },
+            {
+              "type": "disclosure",
+              "label": "Connected to Action"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Effortless, direct connections",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4329,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 5154,
+              "wrapperWidthPx": 366
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Access clean, actionable data from business tools, databases,…",
+          "observation": "This section exposes controls such as Airbook for RevOps Build a single source of truth for your… and subsections such as Airbook for RevOps.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4443,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5274,
+              "wrapperWidthPx": 390,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Airbook for RevOps"
+            ],
+            "links": [
+              "See All Integrations"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Airbook for RevOps Build a single source of truth for your…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The old way GTM data scattered across CRMs, spreadsheets, and das",
+          "observation": "This section exposes controls such as Airbook for RevOps Build a single source of truth for your…, Airbook for GTM Teams Know what's working. And act on it fast.… and subsections such as Airbook for GTM Teams. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5276,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6015,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Airbook for GTM Teams"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Airbook for RevOps Build a single source of truth for your…"
+            },
+            {
+              "type": "button",
+              "label": "Airbook for GTM Teams Know what's working. And act on it fast.…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The old way Don't know which campaigns drive revenue — not just l",
+          "observation": "This section exposes controls such as Airbook for GTM Teams Know what's working. And act on it fast.…, Airbook for Data Teams Skip the ETL madness. Let teams… and subsections such as Airbook for Data Teams. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5500,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6251,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Airbook for Data Teams"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Airbook for GTM Teams Know what's working. And act on it fast.…"
+            },
+            {
+              "type": "button",
+              "label": "Airbook for Data Teams Skip the ETL madness. Let teams…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Let your data work for you",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5813,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 6555,
+              "wrapperWidthPx": 366
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Learn how you can turn your data into powerful insights and…",
+          "observation": "This section exposes controls such as Learn More and links including Data Exploration Query across sources, link them, and uncover…, Cross-Functional BI Bring GTM, Product, and more together.…, Growth Activation Create target audiences and scale personalized…. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5927,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6675,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Data Exploration Query across sources, link them, and uncover…",
+              "Cross-Functional BI Bring GTM, Product, and more together.…",
+              "Growth Activation Create target audiences and scale personalized…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Learn More"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Why choose Airbook",
+          "observation": "This section exposes controls such as Without Airbook, With Airbook.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6325,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7623,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Without Airbook"
+            },
+            {
+              "type": "tab",
+              "label": "With Airbook"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Don't break the bank",
+          "observation": "This section exposes subsections such as 10+ products in one, Traditional data stacks and methods cost companies millions and…, Everything you ever wished for in one single solution. Simple.… and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6991,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 8201,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "10+ products in one",
+              "Traditional data stacks and methods cost companies millions and…",
+              "Everything you ever wished for in one single solution. Simple.…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Secure & Accessible",
+          "observation": "This section exposes images. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7186,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8416,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "MAKE YOUR MOVE Get started free Talk to us",
+          "observation": "This section exposes links including Get started free, Talk to us, Airbook on X (Formerly Twitter).",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7787,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 8,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started free",
+              "Talk to us",
+              "Airbook on X (Formerly Twitter)",
+              "Airbook on LinkedIn",
+              "Airbook on Substack",
+              "Airbook on YouTube",
+              "Airbook 2.0 - Think Notion, but for analytics | Product Hunt"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.airbook.io/features/activate",
+      "title": "Everything you need, in one place",
+      "summary": "Product page with Activate Don’t let your insights sit idle Airbook closes the anal, Everything you need, in one place, Advanced Messaging Airbook powers targeted campaigns and in-app m.",
+      "discoveredFrom": "https://www.airbook.io/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Activate Don’t let your insights sit idle Airbook closes the anal",
+          "observation": "This section exposes links including Get started free, Talk to us and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 64,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 64,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started free",
+              "Talk to us"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Everything you need, in one place",
+          "observation": "This section exposes controls such as Build Audiences, Create Workflows, Define Actions and subsections such as Build Audiences, Create Workflows, Define Actions. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1034,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 892,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "Build Audiences",
+              "Create Workflows",
+              "Define Actions",
+              "Measure Success"
+            ],
+            "present": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Build Audiences"
+            },
+            {
+              "type": "disclosure",
+              "label": "Create Workflows"
+            },
+            {
+              "type": "disclosure",
+              "label": "Define Actions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Measure Success"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Advanced Messaging Airbook powers targeted campaigns and in-app m",
+          "observation": "This section exposes images. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1765,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1868,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Tutorials",
+          "observation": "This section exposes embedded content. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2345,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3377,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "embedded content"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Let your data work for you",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2850,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 4337,
+              "wrapperWidthPx": 366
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Learn how you can turn your data into powerful insights and…",
+          "observation": "This section exposes controls such as Learn More and links including Data Exploration Query across sources, link them, and uncover…, Cross-Functional BI Bring GTM, Product, and more together.…, Growth Activation Create target audiences and scale personalized…. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2964,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4457,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Data Exploration Query across sources, link them, and uncover…",
+              "Cross-Functional BI Bring GTM, Product, and more together.…",
+              "Growth Activation Create target audiences and scale personalized…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Learn More"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "MAKE YOUR MOVE Get started free Talk to us",
+          "observation": "This section exposes links including Get started free, Talk to us, Airbook on X (Formerly Twitter).",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3314,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 8,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started free",
+              "Talk to us",
+              "Airbook on X (Formerly Twitter)",
+              "Airbook on LinkedIn",
+              "Airbook on Substack",
+              "Airbook on YouTube",
+              "Airbook 2.0 - Think Notion, but for analytics | Product Hunt"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

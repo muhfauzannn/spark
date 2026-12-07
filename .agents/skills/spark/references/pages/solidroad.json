@@ -1,0 +1,1101 @@
+{
+  "siteId": "solidroad",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.solidroad.com/login"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://app.solidroad.com/sign-up"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.solidroad.com/login",
+      "title": "Sign in to Solidroad",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to Solidroad",
+          "observation": "This section exposes fields for Email and controls such as Continue.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 391,
+              "wrapperWidthPx": 400
+            },
+            "mobile": {
+              "anchorY": 363,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://app.solidroad.com/sign-up",
+      "title": "What's your work email?",
+      "summary": "Account creation with email, checkbox fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "What's your work email?",
+          "observation": "This section exposes fields for Work email, I agree to the terms & conditions and privacy policy. and links including terms & conditions, privacy policy.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "email",
+            "checkbox"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 269,
+              "wrapperWidthPx": 600
+            },
+            "mobile": {
+              "anchorY": 268,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "links": [
+              "terms & conditions",
+              "privacy policy"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "checkbox",
+              "label": "I agree to the terms & conditions and privacy policy.",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes links including Sign up with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 478,
+              "wrapperWidthPx": 600
+            },
+            "mobile": {
+              "anchorY": 467,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up with Google"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Continue and links including Sign in.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 786,
+              "wrapperWidthPx": 600
+            },
+            "mobile": {
+              "anchorY": 748,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign in"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.solidroad.com/customers/crypto",
+      "title": "Crypto.com practices customer scenarios before live tickets",
+      "summary": "Customer stories with Crypto.com practices customer scenarios before live tickets, The training challenge, Practice before live tickets.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Open menu and links including Solidroad home, Customers, Resources.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Solidroad home",
+              "Customers",
+              "Resources",
+              "Sign in",
+              "Try Solidroad",
+              "Get a demo"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Crypto.com practices customer scenarios before live tickets",
+          "observation": "This section exposes links including Summarize this page with ChatGPT (opens in a new tab), Summarize this page with Perplexity (opens in a new tab), Summarize this page with Grok (opens in a new tab) and images, lists.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 232,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Summarize this page with ChatGPT (opens in a new tab)",
+              "Summarize this page with Perplexity (opens in a new tab)",
+              "Summarize this page with Grok (opens in a new tab)",
+              "Summarize this page with Claude (opens in a new tab)",
+              "The training challenge",
+              "Practice before live tickets",
+              "A separate training workflow"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The training challenge",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1418,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 1050,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "the-training-challenge"
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Practice before live tickets",
+          "observation": "This section exposes links including The training challenge, A separate training workflow and images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1537,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 1214,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "practice-before-live-tickets",
+          "elements": {
+            "links": [
+              "The training challenge",
+              "A separate training workflow"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "A separate training workflow",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2064,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 1834,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "a-separate-training-workflow"
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "More case studies",
+          "observation": "This section exposes links including Ryanair uses simulations to assess candidates before interviews, Tech Mahindra creates simulations and scorecards for agent… and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2343,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2102,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "more-case-studies",
+          "elements": {
+            "links": [
+              "Ryanair uses simulations to assess candidates before interviews",
+              "Tech Mahindra creates simulations and scorecards for agent…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.solidroad.com/resources",
+      "title": "The roadmap for modern CX leaders",
+      "summary": "Resources or changelog with The roadmap for modern CX leaders, Highlight, Featured.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Open menu and links including Solidroad home, Customers, Resources.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Solidroad home",
+              "Customers",
+              "Resources",
+              "Sign in",
+              "Try Solidroad",
+              "Get a demo"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The roadmap for modern CX leaders",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 232,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Highlight",
+          "observation": "This section exposes subsections such as Measure time to proficiency with explicit milestones and links including Measure time to proficiency with explicit milestones Read more.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 436,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Measure time to proficiency with explicit milestones"
+            ],
+            "links": [
+              "Measure time to proficiency with explicit milestones Read more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Featured",
+          "observation": "This section exposes controls such as Previous featured resource, Next featured resource and subsections such as Train for the decisions people make with AI tools, How to calibrate AI simulation feedback with your trainers, Build a training sandbox or use system simulations?. A measured desktop group uses 5 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1180,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1058,
+              "wrapperWidthPx": 390,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Train for the decisions people make with AI tools",
+              "How to calibrate AI simulation feedback with your trainers",
+              "Build a training sandbox or use system simulations?",
+              "Solidroad Named OpenAI Select Partner",
+              "AI-Powered Training for Customer Support Agents: A Complete Guide"
+            ],
+            "links": [
+              "Training Oct 29, 2026 Train for the decisions people make with…",
+              "Training Sep 12, 2026 How to calibrate AI simulation feedback…",
+              "Training Aug 12, 2026 Build a training sandbox or use system…",
+              "Announcements Jul 29, 2026 Solidroad Named OpenAI Select Partner",
+              "Training Jun 1, 2026 AI-Powered Training for Customer Support…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous featured resource"
+            },
+            {
+              "type": "button",
+              "label": "Next featured resource"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Latest",
+          "observation": "This section exposes controls such as All, Announcements, Hiring and subsections such as Measure time to proficiency with explicit milestones, Train for the decisions people make with AI tools, Make practice useful for experienced representatives. A measured desktop group uses 4 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "tab",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1849,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1617,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Measure time to proficiency with explicit milestones",
+              "Train for the decisions people make with AI tools",
+              "Make practice useful for experienced representatives",
+              "Prepare new hires for nesting without removing their support",
+              "Personalize practice without changing the readiness standard",
+              "How to keep a simulation library current",
+              "Plan simulation licenses for onboarding cohorts and ongoing…"
+            ],
+            "links": [
+              "Training Nov 3, 2026 Measure time to proficiency with explicit…",
+              "Training Oct 29, 2026 Train for the decisions people make with…",
+              "Training Oct 23, 2026 Make practice useful for experienced…",
+              "Training Oct 18, 2026 Prepare new hires for nesting without…",
+              "Training Oct 11, 2026 Personalize practice without changing the…",
+              "Training Oct 5, 2026 How to keep a simulation library current",
+              "Training Sep 30, 2026 Plan simulation licenses for onboarding…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "All"
+            },
+            {
+              "type": "tab",
+              "label": "Announcements"
+            },
+            {
+              "type": "tab",
+              "label": "Hiring"
+            },
+            {
+              "type": "tab",
+              "label": "Training"
+            },
+            {
+              "type": "button",
+              "label": "Previous featured resource"
+            },
+            {
+              "type": "button",
+              "label": "Next featured resource"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "More Articles",
+          "observation": "This section exposes controls such as Previous page, Page 1, Page 2 and subsections such as How to test language and accent realism in training simulations, How to calibrate AI simulation feedback with your trainers, Why passing the product test does not prove readiness.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3149,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5952,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to test language and accent realism in training simulations",
+              "How to calibrate AI simulation feedback with your trainers",
+              "Why passing the product test does not prove readiness",
+              "What to ask in a training simulation security review",
+              "Will your team actually use AI role-play?"
+            ],
+            "links": [
+              "How to test language and accent realism in training simulations…",
+              "How to calibrate AI simulation feedback with your trainers Sep…",
+              "Why passing the product test does not prove readiness Sep 5, 2026",
+              "What to ask in a training simulation security review Aug 30, 2026",
+              "Will your team actually use AI role-play? Aug 24, 2026"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous page"
+            },
+            {
+              "type": "button",
+              "label": "Page 1"
+            },
+            {
+              "type": "button",
+              "label": "Page 2"
+            },
+            {
+              "type": "button",
+              "label": "Page 3"
+            },
+            {
+              "type": "button",
+              "label": "Page 4"
+            },
+            {
+              "type": "button",
+              "label": "Next page"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.solidroad.com/demo",
+      "title": "Get started with Solidroad",
+      "summary": "Contact or demo page with Get started with Solidroad.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Open menu and links including Solidroad home, Customers, Resources.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Solidroad home",
+              "Customers",
+              "Resources",
+              "Sign in",
+              "Try Solidroad",
+              "Get a demo"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Get started with Solidroad",
+          "observation": "This section exposes fields for First name, Last name, Company name, Work email and controls such as Get a demo. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "text",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 262,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 584,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "demo-heading",
+          "elements": {
+            "present": [
+              "images",
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "First name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Last name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Company name",
+              "required": true
+            },
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Leave this field empty",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Get a demo, Customers, Resources and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1094,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2032,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "footer",
+          "elements": {
+            "links": [
+              "Get a demo",
+              "Customers",
+              "Resources",
+              "Product updates",
+              "BPO agent training",
+              "Partners",
+              "Careers (opens in a new tab)"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers-2",
+      "type": "customers",
+      "url": "https://www.solidroad.com/customers",
+      "title": "How teams put practice to work.",
+      "summary": "Customer stories with How teams put practice to work., Customer testimonials, Ryanair.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Open menu and links including Solidroad home, Customers, Resources.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Solidroad home",
+              "Customers",
+              "Resources",
+              "Sign in",
+              "Try Solidroad",
+              "Get a demo"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How teams put practice to work.",
+          "observation": "This section exposes controls such as Previous customer story, Next customer story and links including Crypto.com Crypto.com practices customer scenarios before live…, ActiveCampaign ActiveCampaign builds practice into…, Podium Podium gives new support hires a place to practice…. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 200,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 189,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Crypto.com Crypto.com practices customer scenarios before live…",
+              "ActiveCampaign ActiveCampaign builds practice into…",
+              "Podium Podium gives new support hires a place to practice…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous customer story"
+            },
+            {
+              "type": "button",
+              "label": "Next customer story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Customer testimonials",
+          "observation": "This section exposes controls such as Testimonial 1 of 3: ActiveCampaign, Testimonial 2 of 3: Crypto.com, Testimonial 3 of 3: Podium and links including Case study: ActiveCampaign.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 981,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 967,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "testimonials-section",
+          "elements": {
+            "links": [
+              "Case study: ActiveCampaign"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Testimonial 1 of 3: ActiveCampaign"
+            },
+            {
+              "type": "button",
+              "label": "Testimonial 2 of 3: Crypto.com"
+            },
+            {
+              "type": "button",
+              "label": "Testimonial 3 of 3: Podium"
+            },
+            {
+              "type": "button",
+              "label": "Previous testimonial"
+            },
+            {
+              "type": "button",
+              "label": "Next testimonial"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Ryanair",
+          "observation": "This section exposes links including Tech Mahindra, Crypto.com, Finom and images, lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1763,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1753,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "logos",
+          "elements": {
+            "links": [
+              "Tech Mahindra",
+              "Crypto.com",
+              "Finom",
+              "Amenitiz",
+              "Crescendo",
+              "ActiveCampaign",
+              "Podium"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

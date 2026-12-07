@@ -1,0 +1,1637 @@
+{
+  "siteId": "11x",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://julian.11x.ai/login"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://julian.11x.ai/login",
+      "title": "Welcome to the Future of Work",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Welcome to the Future of Work",
+          "observation": "This section exposes fields for Email and controls such as Continue with email, Use a password instead.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 530
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Privacy Policy"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            },
+            {
+              "type": "button",
+              "label": "Use a password instead"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google, Continue with Microsoft, Continue with SSO.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 421,
+              "wrapperWidthPx": 402
+            },
+            "mobile": {
+              "anchorY": 323,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "Continue with SSO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.11x.ai/platform",
+      "title": "Three motions. One provider.",
+      "summary": "Product page with Three motions. One provider., 01 02 03 04 05 06 07 08 09 10 11 12 01 02 03 04 05 06 07 08 09 10, Sales agents that turn conversations into revenue.",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Log in and links including REGISTER: How 11x builds and deploys voice agents at scale |…, 11x home, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "REGISTER: How 11x builds and deploys voice agents at scale |…",
+              "11x home",
+              "Customers",
+              "Blog",
+              "Book a Demo",
+              "Menu Close"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Log in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Three motions. One provider.",
+          "observation": "This section exposes links including Get a demo, Try Voice AI and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 454,
+              "wrapperWidthPx": 740
+            },
+            "mobile": {
+              "anchorY": 165,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a demo",
+              "Try Voice AI"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "01 02 03 04 05 06 07 08 09 10 11 12 01 02 03 04 05 06 07 08 09 10",
+          "observation": "This section exposes images. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 680,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 680,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Sales agents that turn conversations into revenue",
+          "observation": "This section exposes links including RECEPTIONIST, SPEED-TO-LEAD, UPSELL.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 810,
+              "wrapperWidthPx": 496
+            },
+            "mobile": {
+              "anchorY": 810,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "RECEPTIONIST",
+              "SPEED-TO-LEAD",
+              "UPSELL"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Unified customer and market context",
+          "observation": "This section exposes links including RECEPTIONIST, SPEED-TO-LEAD, UPSELL. A measured desktop group uses 6 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1004,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 988,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "RECEPTIONIST",
+              "SPEED-TO-LEAD",
+              "UPSELL",
+              "CONFIDENT",
+              "ENERGETIC",
+              "SUPPORTIVE",
+              "PROFESSIONAL"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Turn buyer insight into conversations that drive revenue",
+          "observation": "This section exposes subsections such as Conversational Intelligence, Audience Intelligence, Campaign Strategy.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1698,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1946,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Conversational Intelligence",
+              "Audience Intelligence",
+              "Campaign Strategy",
+              "Deep Research"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Every channel, 105 languages, wherever your buyers are",
+          "observation": "This section exposes controls such as Previous slide, Next slide.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5327,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2415,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous slide"
+            },
+            {
+              "type": "button",
+              "label": "Next slide"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Always Improving with every interaction.",
+          "observation": "This section exposes subsections such as Live outbound campaign preview, Smart Outcomes, Campaign performance.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5594,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3054,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Live outbound campaign preview",
+              "Smart Outcomes",
+              "Campaign performance",
+              "Automated assessments"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Your agents. Your rules.",
+          "observation": "This section exposes controls such as Previous slide, Next slide and images.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9060,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3555,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous slide"
+            },
+            {
+              "type": "button",
+              "label": "Next slide"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Control how agents work. Improve how they perform.",
+          "observation": "This section exposes subsections such as Agent instructions, in your hands, Deliverability, protected, Sharpens with every campaign. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9361,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3839,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Agent instructions, in your hands",
+              "Deliverability, protected",
+              "Sharpens with every campaign"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Expert support at every step",
+          "observation": "This section exposes subsections such as Your team, Expert support, Optimized agents. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4856,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your team",
+              "Expert support",
+              "Optimized agents"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built for scale. Ready for enterprise.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10372,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5284,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready for launch?",
+          "observation": "This section exposes links including Book a Live Demo, Try Voice AI, Home.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10800,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5655,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a Live Demo",
+              "Try Voice AI",
+              "Home",
+              "Voice Agents",
+              "Outbound",
+              "Platform",
+              "About us"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.11x.ai/introduction",
+      "title": "Introduction to 11x",
+      "summary": "Documentation with Introduction to 11x, The two digital workers, How a digital worker differs from a sales tool.",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes subsections such as Introduction to 11x and links including Documentation, Getting Started.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 120,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 140,
+              "wrapperWidthPx": 310
+            }
+          },
+          "elements": {
+            "headings": [
+              "Introduction to 11x"
+            ],
+            "links": [
+              "Documentation",
+              "Getting Started"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Introduction to 11x",
+          "observation": "This section exposes controls such as Start the quickstart, Search, Open sidebar navigation and links including Quickstart The shortest path from signup to a live digital…, https://docs.11x.ai/llms.txt, logo.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 162,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 182,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Quickstart The shortest path from signup to a live digital…",
+              "https://docs.11x.ai/llms.txt",
+              "logo"
+            ],
+            "present": [
+              "images",
+              "tables",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Start the quickstart"
+            },
+            {
+              "type": "button",
+              "label": "Search"
+            },
+            {
+              "type": "button",
+              "label": "Open sidebar navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "The two digital workers",
+          "observation": "This section exposes controls such as Copy link to section and links including Alice (outbound) Identifies and researches accounts, writes…, Julian (inbound) Answers inbound leads in under 60 seconds by….",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 691,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 880,
+              "wrapperWidthPx": 310
+            }
+          },
+          "anchor": "the-two-digital-workers",
+          "elements": {
+            "links": [
+              "Alice (outbound) Identifies and researches accounts, writes…",
+              "Julian (inbound) Answers inbound leads in under 60 seconds by…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy link to section"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "How a digital worker differs from a sales tool",
+          "observation": "This section exposes controls such as Copy link to section and links including what is a digital worker?.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1036,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 1465,
+              "wrapperWidthPx": 310
+            }
+          },
+          "anchor": "how-a-digital-worker-differs-from-a-sales-tool",
+          "elements": {
+            "links": [
+              "what is a digital worker?"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy link to section"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Reported outcomes",
+          "observation": "This section exposes controls such as Copy link to section and links including Alice overview, Julian overview.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1575,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 2062,
+              "wrapperWidthPx": 310
+            }
+          },
+          "anchor": "reported-outcomes",
+          "elements": {
+            "links": [
+              "Alice overview",
+              "Julian overview"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy link to section"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Who uses 11x",
+          "observation": "This section exposes controls such as Copy link to section and links including Sales Alice keeps the top of funnel full without adding SDR…, RevOps Owns CRM mapping, routing, and reporting. 11x writes…, Marketing Event follow-up, closed-lost revival, and visitor….",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2066,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 2584,
+              "wrapperWidthPx": 310
+            }
+          },
+          "anchor": "who-uses-11x",
+          "elements": {
+            "links": [
+              "Sales Alice keeps the top of funnel full without adding SDR…",
+              "RevOps Owns CRM mapping, routing, and reporting. 11x writes…",
+              "Marketing Event follow-up, closed-lost revival, and visitor…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy link to section"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Browse all documentation",
+          "observation": "This section exposes controls such as Copy link to section, Yes, this page was helpful, No, this page was not helpful and subsections such as Documentation, Help Center, Changelog.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2390,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 3260,
+              "wrapperWidthPx": 310
+            }
+          },
+          "anchor": "browse-all-documentation",
+          "elements": {
+            "headings": [
+              "Documentation",
+              "Help Center",
+              "Changelog"
+            ],
+            "links": [
+              "Introduction",
+              "Quickstart",
+              "Core Concepts",
+              "Glossary",
+              "Alice overview",
+              "Set up Alice",
+              "ICP and targeting"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy link to section"
+            },
+            {
+              "type": "button",
+              "label": "Yes, this page was helpful"
+            },
+            {
+              "type": "button",
+              "label": "No, this page was not helpful"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Built with Documentation.AI.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6439,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 7403,
+              "wrapperWidthPx": 310
+            }
+          },
+          "elements": {
+            "links": [
+              "Built with Documentation.AI"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://www.11x.ai/platform/integrations/api",
+      "title": "API",
+      "summary": "Integration directory with API, Full control from any system in your stack., Pipeline from leads you'd written off..",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Log in and links including REGISTER: How 11x builds and deploys voice agents at scale |…, 11x home, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "REGISTER: How 11x builds and deploys voice agents at scale |…",
+              "11x home",
+              "Customers",
+              "Blog",
+              "Book a Demo",
+              "Menu Close"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Log in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "API",
+          "observation": "This section exposes links including Get Started and images.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 272,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 200,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get Started"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Full control from any system in your stack.",
+          "observation": "This section exposes images. A measured desktop group uses 4 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1691,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1875,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Pipeline from leads you'd written off.",
+          "observation": "This section exposes subsections such as 1.5x increase, $1M+ pipeline, 35% of pipeline and links including Read customer story. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2505,
+              "wrapperWidthPx": 1024,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2521,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "headings": [
+              "1.5x increase",
+              "$1M+ pipeline",
+              "35% of pipeline"
+            ],
+            "links": [
+              "Read customer story"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Explore more from the platform",
+          "observation": "This section exposes links including CRM Integration, Signals & Triggers, Analytics and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3949,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5457,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "CRM Integration",
+              "Signals & Triggers",
+              "Analytics",
+              "Sequence Builder",
+              "Home",
+              "Voice Agents",
+              "Outbound"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.11x.ai/demo",
+      "title": "Grow faster.",
+      "summary": "Contact or demo page with Grow faster., How modern GTM teams are winning with 11x..",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Log in and links including REGISTER: How 11x builds and deploys voice agents at scale |…, 11x home, Menu Close.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "REGISTER: How 11x builds and deploys voice agents at scale |…",
+              "11x home",
+              "Menu Close",
+              "Customers",
+              "Blog",
+              "Book a Demo"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Log in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Grow faster.",
+          "observation": "This section exposes fields for First name*, Last name*, Business email* Please enter a valid email address. and links including Book a Demo.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "text",
+            "email"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 208,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a Demo"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "First name*",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Last name*",
+              "required": true
+            },
+            {
+              "type": "email",
+              "label": "Business email* Please enter a valid email address.",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How modern GTM teams are winning with 11x.",
+          "observation": "This section exposes controls such as Previous slide, Next slide and subsections such as \"We chose 11x for their commitment to partnership. They were….",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1020,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "\"We chose 11x for their commitment to partnership. They were…"
+            ],
+            "links": [
+              "7x ROI"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous slide"
+            },
+            {
+              "type": "button",
+              "label": "Next slide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.11x.ai/customers",
+      "title": "11x is redefining what's possible.",
+      "summary": "Customer stories with 11x is redefining what's possible., 700% ROI from leads that used to go untouched $4M in pipeline and, Customer Stories.",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Log in and links including REGISTER: How 11x builds and deploys voice agents at scale |…, 11x home, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "REGISTER: How 11x builds and deploys voice agents at scale |…",
+              "11x home",
+              "Customers",
+              "Blog",
+              "Book a Demo",
+              "Menu Close"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Log in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "11x is redefining what's possible.",
+          "observation": "This section exposes links including Book a Demo, MEDIA & VIDEO 40 BDRs worth of output from a single operator… and images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 254,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a Demo",
+              "MEDIA & VIDEO 40 BDRs worth of output from a single operator…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "700% ROI from leads that used to go untouched $4M in pipeline and",
+          "observation": "This section exposes links including 700% ROI from leads that used to go untouched, $4M in pipeline and a full-funnel GTM motion, 5x more qualified meetings from automated outbound and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 956,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 648,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "700% ROI from leads that used to go untouched",
+              "$4M in pipeline and a full-funnel GTM motion",
+              "5x more qualified meetings from automated outbound",
+              "75% more pipeline, a month of meetings every week"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Customer Stories",
+          "observation": "This section exposes subsections such as From neglected leads to 700% ROI: How Checkr scaled pipeline…, How Ansarada generated 58 opportunities in 6 months, across new…, How Leica Biosystems generated $4M in pipeline and built a… and links including From neglected leads to 700% ROI: How Checkr scaled pipeline…, How Ansarada generated 58 opportunities in 6 months, across new…, How Leica Biosystems generated $4M in pipeline and built a….",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1346,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1128,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "From neglected leads to 700% ROI: How Checkr scaled pipeline…",
+              "How Ansarada generated 58 opportunities in 6 months, across new…",
+              "How Leica Biosystems generated $4M in pipeline and built a…",
+              "How Canibuild built a scalable inbound and outbound pipeline…",
+              "How Gupshup Generated 50% More SQLs per SDR with 11x",
+              "How Unitech used 11x to automate lead response and generate 35%…",
+              "How Questex automates outbound at scale to achieve 5x ROI with…"
+            ],
+            "links": [
+              "From neglected leads to 700% ROI: How Checkr scaled pipeline…",
+              "How Ansarada generated 58 opportunities in 6 months, across new…",
+              "How Leica Biosystems generated $4M in pipeline and built a…",
+              "How Canibuild built a scalable inbound and outbound pipeline…",
+              "How Gupshup Generated 50% More SQLs per SDR with 11x",
+              "How Unitech used 11x to automate lead response and generate 35%…",
+              "How Questex automates outbound at scale to achieve 5x ROI with…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "“ 11x became the execution layer behind our inbound and outbound",
+          "observation": "This section exposes links including Read Canibuild’s story →, Home, Voice Agents and images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7267,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12500,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read Canibuild’s story →",
+              "Home",
+              "Voice Agents",
+              "Outbound",
+              "Platform",
+              "About us",
+              "Blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.11x.ai/about-us",
+      "title": "Be more human.",
+      "summary": "About or company page with Be more human., Helping businesses grow faster, Investors.",
+      "discoveredFrom": "https://www.11x.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Log in and links including REGISTER: How 11x builds and deploys voice agents at scale |…, 11x home, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "REGISTER: How 11x builds and deploys voice agents at scale |…",
+              "11x home",
+              "Customers",
+              "Blog",
+              "Book a Demo",
+              "Menu Close"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Log in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Be more human.",
+          "observation": "This section exposes images.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 208,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 208,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Helping businesses grow faster",
+          "observation": "This section exposes subsections such as Superhuman results around the clock.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 887,
+              "wrapperWidthPx": 608
+            },
+            "mobile": {
+              "anchorY": 690,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "headings": [
+              "Superhuman results around the clock"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Investors",
+          "observation": "This section exposes images.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1545,
+              "wrapperWidthPx": 560
+            },
+            "mobile": {
+              "anchorY": 2407,
+              "wrapperWidthPx": 303,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The AI Growth Company",
+          "observation": "This section exposes links including Join us and images.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2084,
+              "wrapperWidthPx": 1296
+            },
+            "mobile": {
+              "anchorY": 2935,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "links": [
+              "Join us"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Our Offices",
+          "observation": "This section exposes links including GET DIRECTIONS and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2656,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3501,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "GET DIRECTIONS"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Choose your seat",
+          "observation": "This section exposes links including Home, Voice Agents, Outbound.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3618,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4564,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Home",
+              "Voice Agents",
+              "Outbound",
+              "Platform",
+              "About us",
+              "Blog",
+              "Docs"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

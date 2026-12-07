@@ -1,0 +1,2516 @@
+{
+  "siteId": "mintlify",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.mintlify.com/"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.mintlify.com/",
+      "title": "Sign in to Mintlify",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to Mintlify",
+          "observation": "This section exposes fields for Enter your email, Enter your password and controls such as Continue with email, Show password, Continue.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 208,
+              "wrapperWidthPx": 388
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started",
+              "Forgot password?",
+              "Terms of Service",
+              "Privacy Policy",
+              "Contact support"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Enter your password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            },
+            {
+              "type": "button",
+              "label": "Show password"
+            },
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google and links including Log in with SSO.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 288,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 260,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Log in with SSO"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://app.mintlify.com/login"
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.mintlify.com/",
+      "title": "The intelligent documentation platform",
+      "summary": "Homepage with The intelligent documentation platform, Join 20,000+ of the world's most ambitious companies building…, One platform for your entire knowledge stack. Agents that keep….",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Go to homepage, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "Pricing",
+              "Sign in",
+              "Contact sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The intelligent documentation platform",
+          "observation": "This section exposes controls such as Set up with agents and links including Agent traffic 83.1518 . %, Get started, Sign up with Google.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 195,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 138,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Agent traffic 83.1518 . %",
+              "Get started",
+              "Sign up with Google",
+              "Anthropic",
+              "Coinbase"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Set up with agents"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Join 20,000+ of the world's most ambitious companies building…",
+          "observation": "This section exposes links including Read customer stories, Anthropic, Coinbase and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1086,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 938,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Read customer stories",
+              "Anthropic",
+              "Coinbase",
+              "Cognition",
+              "AT&T",
+              "Rivian"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One platform for your entire knowledge stack. Agents that keep…",
+          "observation": "This section exposes subsections such as Agent-native platform, Self-updating knowledge, Collaborate with your team & agents and links including Get started. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1705,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1887,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Agent-native platform",
+              "Self-updating knowledge",
+              "Collaborate with your team & agents",
+              "Control who has access",
+              "Connect with your systems",
+              "Build on top of your existing setup"
+            ],
+            "links": [
+              "Get started"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Powering businesses of all sizes. Run your business on a…",
+          "observation": "This section exposes controls such as Previous customer story, Next customer story and subsections such as See how Anthropic accelerates AI adoption with Mintlify, How Coinbase became agent-ready with Mintlify.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3365,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4742,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "See how Anthropic accelerates AI adoption with Mintlify",
+              "How Coinbase became agent-ready with Mintlify"
+            ],
+            "links": [
+              "For enterprises",
+              "See how Anthropic accelerates AI adoption with Mintlify 10M+…",
+              "How Coinbase became agent-ready with Mintlify +50x Faster…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous customer story"
+            },
+            {
+              "type": "button",
+              "label": "Next customer story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built to scale with the agent web. Built for scale with…",
+          "observation": "This section exposes links including For enterprises, See the data. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4229,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5998,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "For enterprises",
+              "See the data"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Enabling the next generation of startups. Powering a quarter of…",
+          "observation": "This section exposes controls such as Previous startup story, Next startup story and links including For startups.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5106,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7231,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "For startups"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous startup story"
+            },
+            {
+              "type": "button",
+              "label": "Next startup story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Startup customer stories",
+          "observation": "This section exposes controls such as Previous startup story, Next startup story and links including For startups, Lovable builds its AI-native coding platform and developer…, Kalshi powers its developer documentation with Mintlify. Read…. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5322,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7553,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "_R_1qnmqaivb_",
+          "elements": {
+            "links": [
+              "For startups",
+              "Lovable builds its AI-native coding platform and developer…",
+              "Kalshi powers its developer documentation with Mintlify. Read…",
+              "Decagon ships sleek, AI-native documentation built on Mintlify.…",
+              "Learn how Replit uses Mintlify to turn documentation into a…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous startup story"
+            },
+            {
+              "type": "button",
+              "label": "Next startup story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by teams building for agents.",
+          "observation": "This section exposes controls such as Pause testimonials and links including Read more. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6052,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8218,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Pause testimonials"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Latest updates",
+          "observation": "This section exposes links including All posts, Announcements Oct 29, 2026 Introducing Mintlify Base, Announcements Oct 20, 2026 Autopilot: Always-on agent for… and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6935,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10265,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "All posts",
+              "Announcements Oct 29, 2026 Introducing Mintlify Base",
+              "Announcements Oct 20, 2026 Autopilot: Always-on agent for…",
+              "Announcements Oct 19, 2026 Improved Admin MCP"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "This section exposes controls such as Why should I use Mintlify instead of open source?, Can we use Mintlify for free, and what happens as our team…, Do we keep our documentation in Git, and can we move it later? and subsections such as Why should I use Mintlify instead of open source?, Can we use Mintlify for free, and what happens as our team grows?, Do we keep our documentation in Git, and can we move it later?. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7565,
+              "wrapperWidthPx": 1088,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10909,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Why should I use Mintlify instead of open source?",
+              "Can we use Mintlify for free, and what happens as our team grows?",
+              "Do we keep our documentation in Git, and can we move it later?",
+              "Is Mintlify useful if we do not have a public API?",
+              "Can non-engineers edit docs without learning Git?",
+              "Can we customize Mintlify with our own components and styling?",
+              "Can we self-host Mintlify in our own cloud?"
+            ],
+            "links": [
+              "Compare building and buying"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Why should I use Mintlify instead of open source?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can we use Mintlify for free, and what happens as our team…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do we keep our documentation in Git, and can we move it later?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is Mintlify useful if we do not have a public API?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can non-engineers edit docs without learning Git?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can we customize Mintlify with our own components and styling?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can we self-host Mintlify in our own cloud?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can Mintlify generate interactive API docs from an OpenAPI…"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Mintlify make our docs accessible to AI agents?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Mintlify compare to other documentation platforms?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The knowledge platform built for agents",
+          "observation": "This section exposes links including Talk to sales, Get started. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8556,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 12475,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Talk to sales",
+              "Get started"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Light, Dark, System and links including Go to homepage, All systems normal, Startups.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8645,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12709,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "All systems normal",
+              "Startups",
+              "Enterprise",
+              "Build vs Buy",
+              "Switch",
+              "OSS program"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://www.mintlify.com/docs",
+      "title": "Mintlify documentation",
+      "summary": "Documentation with Mintlify documentation, Get started, Work with agents.",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search, Ask Assistant, Switch to dark theme and subsections such as Mintlify documentation.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Mintlify documentation"
+            ],
+            "links": [
+              "Get started",
+              "Documentation",
+              "API reference",
+              "Changelog",
+              "Talk to us",
+              "Mintlify"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search"
+            },
+            {
+              "type": "disclosure",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "button",
+              "label": "Switch to dark theme"
+            },
+            {
+              "type": "disclosure",
+              "label": "Learn"
+            },
+            {
+              "type": "disclosure",
+              "label": "English"
+            },
+            {
+              "type": "disclosure",
+              "label": "Navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Mintlify documentation",
+          "observation": "This section exposes controls such as Create content, Copy a setup prompt for your coding agent, Connect your agent and links including Introduction, Quickstart, AI-native. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 154,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 81,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "mintlify-documentation",
+          "elements": {
+            "links": [
+              "Introduction",
+              "Quickstart",
+              "AI-native",
+              "CLI",
+              "Desktop app",
+              "Migration guide",
+              "Projects"
+            ],
+            "present": [
+              "images",
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Create content"
+            },
+            {
+              "type": "button",
+              "label": "Copy a setup prompt for your coding agent"
+            },
+            {
+              "type": "tab",
+              "label": "Connect your agent"
+            },
+            {
+              "type": "tab",
+              "label": "Create a site"
+            },
+            {
+              "type": "tab",
+              "label": "Deploy"
+            },
+            {
+              "type": "button",
+              "label": "Copy"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Get started",
+          "observation": "This section exposes controls such as Pages, Formatting, Media and links including Projects, Components, Reusable snippets. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 427,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 541,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "get-started",
+          "elements": {
+            "links": [
+              "Projects",
+              "Components",
+              "Reusable snippets",
+              "Personalized content",
+              "Editor",
+              "Mintlify MCP",
+              "CI checks"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Pages"
+            },
+            {
+              "type": "disclosure",
+              "label": "Formatting"
+            },
+            {
+              "type": "disclosure",
+              "label": "Media"
+            },
+            {
+              "type": "disclosure",
+              "label": "Manage your site"
+            },
+            {
+              "type": "disclosure",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "button",
+              "label": "Search"
+            },
+            {
+              "type": "disclosure",
+              "label": "More actions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Work with agents",
+          "observation": "This section exposes controls such as Manage your site, Repository setup, Visual customization and links including Global settings, Navigation, Contextual menu. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 794,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1532,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "work-with-agents",
+          "elements": {
+            "links": [
+              "Global settings",
+              "Navigation",
+              "Contextual menu",
+              "Narration",
+              "Bring your own model",
+              "Redirects",
+              "Exclude files"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Manage your site"
+            },
+            {
+              "type": "disclosure",
+              "label": "Repository setup"
+            },
+            {
+              "type": "disclosure",
+              "label": "Visual customization"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Choose how to edit",
+          "observation": "This section exposes controls such as Export your site, Security, Personal settings and links including Deployments, Hosting, Authentication. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1161,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2543,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "choose-how-to-edit",
+          "elements": {
+            "links": [
+              "Deployments",
+              "Hosting",
+              "Authentication",
+              "What is the agent?",
+              "Add the agent to Slack",
+              "Automations",
+              "Autopilot New"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Export your site"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Personal settings"
+            },
+            {
+              "type": "disclosure",
+              "label": "Agent"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Topics",
+          "observation": "This section exposes controls such as Assistant, Improve answers and links including Autopilot New, Customize agent behavior, Write effective prompts. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1528,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3534,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "topics",
+          "elements": {
+            "links": [
+              "Autopilot New",
+              "Customize agent behavior",
+              "Write effective prompts",
+              "Use cases",
+              "Set up",
+              "Route to your team",
+              "Display"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Assistant"
+            },
+            {
+              "type": "disclosure",
+              "label": "Improve answers"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Need help?",
+          "observation": "This section exposes controls such as Agent-ready content and subsections such as Have an idea?. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1825,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4165,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "need-help",
+          "elements": {
+            "headings": [
+              "Have an idea?"
+            ],
+            "links": [
+              "Display",
+              "Embed in your product",
+              "Billing",
+              "Contact support",
+              "status page",
+              "Request a feature"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Agent-ready content"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Are you an agent?",
+          "observation": "This section exposes controls such as Agent-ready content and links including Display, Embed in your product, Billing. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1957,
+              "wrapperWidthPx": 1070,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4381,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "are-you-an-agent",
+          "elements": {
+            "links": [
+              "Display",
+              "Embed in your product",
+              "Billing",
+              "Overview",
+              "Docs MCP",
+              "llms.txt",
+              "skill.md"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Agent-ready content"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Startups, Enterprise, OSS program and lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2088,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4488,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Startups",
+              "Enterprise",
+              "OSS program",
+              "Switch",
+              "Customers",
+              "Blog",
+              "Pricing"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.mintlify.com/customers/anaconda",
+      "title": "How Anaconda saves $200,000 a year in documentation headcount",
+      "summary": "Customer stories with How Anaconda saves $200,000 a year in documentation headcount, A toolchain held together with duct tape, Escaping the rebuild trap.",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Go to homepage, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "Pricing",
+              "Sign in",
+              "Contact sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How Anaconda saves $200,000 a year in documentation headcount",
+          "observation": "This section exposes links including All stories, Talk to our team and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 189,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 385,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "All stories",
+              "Talk to our team"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "A toolchain held together with duct tape",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1515,
+              "wrapperWidthPx": 624
+            },
+            "mobile": {
+              "anchorY": 2491,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "a-toolchain-held-together-with-duct-tape"
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Escaping the rebuild trap",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2469,
+              "wrapperWidthPx": 624
+            },
+            "mobile": {
+              "anchorY": 4245,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "escaping-the-rebuild-trap"
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "From cost center to growth engine",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3108,
+              "wrapperWidthPx": 624
+            },
+            "mobile": {
+              "anchorY": 5389,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "from-cost-center-to-growth-engine"
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Knowledge for 50 million developers",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4218,
+              "wrapperWidthPx": 624
+            },
+            "mobile": {
+              "anchorY": 7402,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "knowledge-for-50-million-developers"
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Related customer stories you might be interested in reading",
+          "observation": "This section exposes controls such as Previous customer story, Next customer story and subsections such as See how Anthropic accelerates AI adoption with Mintlify, How Coinbase became agent-ready with Mintlify.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4767,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8759,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "See how Anthropic accelerates AI adoption with Mintlify",
+              "How Coinbase became agent-ready with Mintlify"
+            ],
+            "links": [
+              "See how Anthropic accelerates AI adoption with Mintlify 10M+…",
+              "How Coinbase became agent-ready with Mintlify +50x Faster…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous customer story"
+            },
+            {
+              "type": "button",
+              "label": "Next customer story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Join teams like Anaconda using Mintlify to grow their business.",
+          "observation": "This section exposes links including Start for free, Talk to our team. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5440,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9832,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start for free",
+              "Talk to our team"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Light, Dark, System and links including Go to homepage, All systems normal, Startups.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5568,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10098,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "All systems normal",
+              "Startups",
+              "Enterprise",
+              "Build vs Buy",
+              "Switch",
+              "OSS program"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.mintlify.com/blog",
+      "title": "Autopilot: Always-on agent for self-updating docs",
+      "summary": "Resources or changelog with Autopilot: Always-on agent for self-updating docs, How do agents use documentation, and how can we help them?, Improved governance for your docs: reviews and expanded roles.",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Go to homepage, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "Pricing",
+              "Sign in",
+              "Contact sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Autopilot: Always-on agent for self-updating docs",
+          "observation": "This section exposes links including All articles, AI trends, Announcements and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 163,
+              "wrapperWidthPx": 1086,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 331,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "All articles",
+              "AI trends",
+              "Announcements",
+              "For founders",
+              "Engineering",
+              "Design",
+              "Best practices"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How do agents use documentation, and how can we help them?",
+          "observation": "This section exposes subsections such as The assistant now files support tickets for you, Why we started Context and links including The assistant now files support tickets for you, Why we started Context.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 877,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 796,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "The assistant now files support tickets for you",
+              "Why we started Context"
+            ],
+            "links": [
+              "The assistant now files support tickets for you",
+              "Why we started Context"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Improved governance for your docs: reviews and expanded roles",
+          "observation": "This section exposes subsections such as Who reads developer docs now, Mintlify Enterprise now supports linked billing with Claude… and links including Mintlify Enterprise now supports linked billing with Claude…, Who reads developer docs now.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1247,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 1842,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Who reads developer docs now",
+              "Mintlify Enterprise now supports linked billing with Claude…"
+            ],
+            "links": [
+              "Mintlify Enterprise now supports linked billing with Claude…",
+              "Who reads developer docs now"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "We gave agents better instructions",
+          "observation": "This section exposes subsections such as We built one page to help AI agents set up Mintlify, Migrate to Mintlify with your agent and links including We built one page to help AI agents set up Mintlify, Migrate to Mintlify with your agent.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1618,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 2888,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "We built one page to help AI agents set up Mintlify",
+              "Migrate to Mintlify with your agent"
+            ],
+            "links": [
+              "We built one page to help AI agents set up Mintlify",
+              "Migrate to Mintlify with your agent"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The Harness and Memory Architecture Behind Self-Updating Docs",
+          "observation": "This section exposes subsections such as Modern docs playbook, Introducing Mintlify Base and links including Modern docs playbook, Introducing Mintlify Base.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1989,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 3910,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Modern docs playbook",
+              "Introducing Mintlify Base"
+            ],
+            "links": [
+              "Modern docs playbook",
+              "Introducing Mintlify Base"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Your wiki is becoming a codebase",
+          "observation": "This section exposes subsections such as Your agent can now publish your docs, Self-updating external docs is an infinite market and links including Your agent can now publish your docs, Self-updating external docs is an infinite market.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2359,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 4933,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your agent can now publish your docs",
+              "Self-updating external docs is an infinite market"
+            ],
+            "links": [
+              "Your agent can now publish your docs",
+              "Self-updating external docs is an infinite market"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Bring your own skills to the Mintlify agent",
+          "observation": "This section exposes subsections such as Improved Admin MCP, Mintlify saves your team time and money, and now we can show you… and links including Improved Admin MCP, Mintlify saves your team time and money, and now we can show you….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2730,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 5955,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Improved Admin MCP",
+              "Mintlify saves your team time and money, and now we can show you…"
+            ],
+            "links": [
+              "Improved Admin MCP",
+              "Mintlify saves your team time and money, and now we can show you…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Less is more: Improving editor performance",
+          "observation": "This section exposes subsections such as Inside Mentha, Mintlify's new design system, Mintlify Pro for Startups and Open Source Projects and links including Inside Mentha, Mintlify's new design system, Mintlify Pro for Startups and Open Source Projects.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3101,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 7025,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Inside Mentha, Mintlify's new design system",
+              "Mintlify Pro for Startups and Open Source Projects"
+            ],
+            "links": [
+              "Inside Mentha, Mintlify's new design system",
+              "Mintlify Pro for Startups and Open Source Projects"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Explore your analytics with the Mintlify agent",
+          "observation": "This section exposes subsections such as Relaunching the Mintlify Free Plan, Meet Mintlify Desktop and links including Relaunching the Mintlify Free Plan, Meet Mintlify Desktop, Next.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3471,
+              "wrapperWidthPx": 325
+            },
+            "mobile": {
+              "anchorY": 8095,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Relaunching the Mintlify Free Plan",
+              "Meet Mintlify Desktop"
+            ],
+            "links": [
+              "Relaunching the Mintlify Free Plan",
+              "Meet Mintlify Desktop",
+              "Next"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The knowledge platform built for agents",
+          "observation": "This section exposes links including Talk to sales, Get started. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3789,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9058,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Talk to sales",
+              "Get started"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Light, Dark, System and links including Go to homepage, All systems normal, Startups.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3878,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9292,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "All systems normal",
+              "Startups",
+              "Enterprise",
+              "Build vs Buy",
+              "Switch",
+              "OSS program"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.mintlify.com/contact/sales",
+      "title": "Get your docs ready for agents",
+      "summary": "Contact or demo page with Get your docs ready for agents, Trusted by 20,000+ companies building for agents..",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Go to homepage, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "Pricing",
+              "Sign in",
+              "Contact sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Get your docs ready for agents",
+          "observation": "This section exposes fields for First name, Last name, Work email, Company and controls such as Book a call. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "text",
+            "email",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 129,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "First name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Last name",
+              "required": true
+            },
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Company",
+              "required": true
+            },
+            {
+              "type": "textarea",
+              "label": "Anything we should know?",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Book a call"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by 20,000+ companies building for agents.",
+          "observation": "This section exposes images.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 608,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1015,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Light, Dark, System and links including Go to homepage, All systems normal, Startups.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 937,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1596,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "All systems normal",
+              "Startups",
+              "Enterprise",
+              "Build vs Buy",
+              "Switch",
+              "OSS program"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "type": "security",
+      "url": "https://www.mintlify.com/security/responsible-disclosure",
+      "title": "Responsible Disclosure",
+      "summary": "Security and trust with Responsible Disclosure, How to report an issue, In scope.",
+      "discoveredFrom": "https://www.mintlify.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Go to homepage, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "security",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "Pricing",
+              "Sign in",
+              "Contact sales"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Responsible Disclosure",
+          "observation": "This section exposes links including Privacy Policy, Terms of Service, Third-Party Provider Terms.",
+          "bestFor": "Explaining trust, privacy, or procurement information.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "security"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 129,
+              "wrapperWidthPx": 994
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "links": [
+              "Privacy Policy",
+              "Terms of Service",
+              "Third-Party Provider Terms"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How to report an issue",
+          "observation": "This section exposes links including security@mintlify.com.",
+          "bestFor": "Explaining trust, privacy, or procurement information.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "security"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 433,
+              "wrapperWidthPx": 620
+            },
+            "mobile": {
+              "anchorY": 504,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "how-to-report-an-issue",
+          "elements": {
+            "links": [
+              "security@mintlify.com"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "In scope",
+          "observation": "This section exposes links including https://mintlify.com/docs, https://app.mintlify.com, https://leaves.mintlify.com.",
+          "bestFor": "Explaining trust, privacy, or procurement information.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "security"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1032,
+              "wrapperWidthPx": 620
+            },
+            "mobile": {
+              "anchorY": 1495,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "in-scope",
+          "elements": {
+            "links": [
+              "https://mintlify.com/docs",
+              "https://app.mintlify.com",
+              "https://leaves.mintlify.com"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Out-of-scope",
+          "observation": "This section exposes subsections such as We kindly ask you, Report Format, Risk Assessment and Bounties and links including We kindly ask you, Report Format, security@mintlify.com.",
+          "bestFor": "Explaining trust, privacy, or procurement information.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "security"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1391,
+              "wrapperWidthPx": 620
+            },
+            "mobile": {
+              "anchorY": 1994,
+              "wrapperWidthPx": 300
+            }
+          },
+          "anchor": "out-of-scope",
+          "elements": {
+            "headings": [
+              "We kindly ask you",
+              "Report Format",
+              "Risk Assessment and Bounties"
+            ],
+            "links": [
+              "We kindly ask you",
+              "Report Format",
+              "security@mintlify.com",
+              "Risk Assessment and Bounties"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The knowledge platform built for agents",
+          "observation": "This section exposes links including Talk to sales, Get started. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining trust, privacy, or procurement information.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "security"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3079,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4641,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Talk to sales",
+              "Get started"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Light, Dark, System and links including Go to homepage, All systems normal, Startups.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "security",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3168,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4875,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Go to homepage",
+              "All systems normal",
+              "Startups",
+              "Enterprise",
+              "Build vs Buy",
+              "Switch",
+              "OSS program"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

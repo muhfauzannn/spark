@@ -1,0 +1,1376 @@
+{
+  "siteId": "respan",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://platform.respan.ai/"
+    },
+    "login": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://platform.respan.ai/",
+      "title": "Respan",
+      "summary": "Account creation with visible account-entry controls. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Respan",
+          "observation": "This section exposes controls such as Continue with Google, Continue with email, Home and links including Enterprise portal ->.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 368,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 240,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Enterprise portal ->"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with email"
+            },
+            {
+              "type": "button",
+              "label": "Home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.respan.ai/pricing",
+      "title": "Pricing",
+      "summary": "Pricing with Pricing, Platform, Frequently asked questions.",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Models, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 24,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 24,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Models",
+              "Docs",
+              "Pricing",
+              "Contact",
+              "Respan Gateway on GitHub",
+              "Book a demo",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Product"
+            },
+            {
+              "type": "button",
+              "label": "Solutions"
+            },
+            {
+              "type": "button",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing",
+          "observation": "This section exposes controls such as $50K, $200K, $500K and subsections such as Weekly deals, up to 40% off, Pay as you go, 0% fee, Volume discounts, up to 45% off.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 172,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 172,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Weekly deals, up to 40% off",
+              "Pay as you go, 0% fee",
+              "Volume discounts, up to 45% off"
+            ],
+            "links": [
+              "GLM 5.3 Flash",
+              "Kimi K3.1 Pro",
+              "MiniMax M3.1 Flash",
+              "GPT-6.2 Sol",
+              "Gemini 4 Hydrogen",
+              "See all 10 deals",
+              "Get API key"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "$50K"
+            },
+            {
+              "type": "button",
+              "label": "$200K"
+            },
+            {
+              "type": "button",
+              "label": "$500K"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Platform",
+          "observation": "This section exposes controls such as Billed yearly and subsections such as Free, Team, Enterprise.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "switch"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1067,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1932,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Free",
+              "Team",
+              "Enterprise"
+            ],
+            "links": [
+              "Sign up for free",
+              "Get started",
+              "Book a demo ->",
+              "Talk to sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "switch",
+              "label": "Billed yearly"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes controls such as What is Respan's pricing?, How does Respan charge for AI gateway usage?, Does Respan add a fee or markup to model prices? and subsections such as What is Respan's pricing?, How does Respan charge for AI gateway usage?, Does Respan add a fee or markup to model prices?.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5573,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 7680,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "What is Respan's pricing?",
+              "How does Respan charge for AI gateway usage?",
+              "Does Respan add a fee or markup to model prices?",
+              "Does Respan offer volume discounts on the AI gateway?",
+              "Can I use my own provider API keys?",
+              "How do Respan credits work?",
+              "Is the Respan gateway free?"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What is Respan's pricing?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Respan charge for AI gateway usage?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does Respan add a fee or markup to model prices?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does Respan offer volume discounts on the AI gateway?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I use my own provider API keys?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do Respan credits work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is the Respan gateway free?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do gateway requests count toward my plan's log limit?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built for AI agents. Break less. Ship more.",
+          "observation": "This section exposes links including Start for free, Get a demo.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6231,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 8428,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Start for free",
+              "Get a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including YouTube, LinkedIn, Discord.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6541,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8848,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "YouTube",
+              "LinkedIn",
+              "Discord",
+              "GitHub",
+              "Trace",
+              "Evaluate",
+              "Optimize"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://platform.respan.ai/platform/models",
+      "title": "Status",
+      "summary": "Product page with Status, Context length, Input pricing.",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Status",
+          "observation": "This section exposes controls such as Reset status and links including Leaderboard.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 151,
+              "wrapperWidthPx": 272
+            }
+          },
+          "elements": {
+            "links": [
+              "Leaderboard"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Reset status"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Context length",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 310,
+              "wrapperWidthPx": 272
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Input pricing",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 421,
+              "wrapperWidthPx": 272
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Output pricing",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 532,
+              "wrapperWidthPx": 272
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Model age",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 643,
+              "wrapperWidthPx": 272
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "DeepSWE score",
+          "observation": "This section exposes controls such as Respan Gateway is open source on GitHub, Community, Docs and links including About DeepSWE.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 754,
+              "wrapperWidthPx": 272
+            }
+          },
+          "elements": {
+            "links": [
+              "About DeepSWE"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Respan Gateway is open source on GitHub"
+            },
+            {
+              "type": "button",
+              "label": "Community"
+            },
+            {
+              "type": "button",
+              "label": "Docs"
+            },
+            {
+              "type": "button",
+              "label": "Book a demo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://www.respan.ai/docs/documentation/overview",
+      "title": "Quickstart",
+      "summary": "Documentation with Quickstart.",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search documentation, Ask AI, Toggle docs colors and links including Respan home, Docs, Platform.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Respan home",
+              "Docs",
+              "Platform",
+              "OSS gateway",
+              "API reference",
+              "OSS gateway on GitHub",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Search documentation"
+            },
+            {
+              "type": "disclosure",
+              "label": "Ask AI"
+            },
+            {
+              "type": "button",
+              "label": "Toggle docs colors"
+            },
+            {
+              "type": "button",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Quickstart",
+          "observation": "This section exposes controls such as Scroll to top, Copy page, More page actions and links including platform.respan.ai, Gateway Call 1000+ models through one API., Observability Trace every LLM call, tool call, and agent step.. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 141,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 113,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "platform.respan.ai",
+              "Gateway Call 1000+ models through one API.",
+              "Observability Trace every LLM call, tool call, and agent step.",
+              "Security Mask PII and red-team your agent before launch.",
+              "Span-02 A decision model that answers typed questions with a…",
+              "Next MCP"
+            ],
+            "present": [
+              "lists",
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Scroll to top"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "disclosure",
+              "label": "More page actions"
+            },
+            {
+              "type": "button",
+              "label": "Copy code"
+            },
+            {
+              "type": "button",
+              "label": "Toggle word wrap"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Switch documentation theme and links including Get help, Status, Trust center. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1137,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1177,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get help",
+              "Status",
+              "Trust center",
+              "Discord",
+              "Website"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Switch documentation theme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://www.respan.ai/docs/integrations/cognee",
+      "title": "Cognee",
+      "summary": "Integration directory with Cognee, Setup, How it works.",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search documentation, Ask AI, Toggle docs colors and links including Respan home, Docs, Platform.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Respan home",
+              "Docs",
+              "Platform",
+              "OSS gateway",
+              "API reference",
+              "OSS gateway on GitHub",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Search documentation"
+            },
+            {
+              "type": "disclosure",
+              "label": "Ask AI"
+            },
+            {
+              "type": "button",
+              "label": "Toggle docs colors"
+            },
+            {
+              "type": "button",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Cognee",
+          "observation": "This section exposes controls such as Scroll to top, Set up Respan, Resources and links including Setup, How it works, Configuration.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "button",
+            "disclosure",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 141,
+              "wrapperWidthPx": 774
+            },
+            "mobile": {
+              "anchorY": 113,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Setup",
+              "How it works",
+              "Configuration",
+              "Custom span names",
+              "Troubleshooting"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Scroll to top"
+            },
+            {
+              "type": "disclosure",
+              "label": "Set up Respan"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "tab",
+              "label": "Tracing"
+            },
+            {
+              "type": "button",
+              "label": "Copy code"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "disclosure",
+              "label": "More page actions"
+            },
+            {
+              "type": "button",
+              "label": "Toggle word wrap"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Setup",
+          "observation": "This section exposes controls such as Copy code, Toggle word wrap and subsections such as Install packages, Set environment variables, Initialize and run.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 746,
+              "wrapperWidthPx": 774
+            },
+            "mobile": {
+              "anchorY": 843,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "setup",
+          "elements": {
+            "headings": [
+              "Install packages",
+              "Set environment variables",
+              "Initialize and run",
+              "View your trace"
+            ],
+            "links": [
+              "Permalink for this section",
+              "Install packages",
+              "Set environment variables",
+              "Initialize and run",
+              "View your trace",
+              "Traces page"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy code"
+            },
+            {
+              "type": "button",
+              "label": "Toggle word wrap"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "How it works",
+          "observation": "This section exposes links including Permalink for this section.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2138,
+              "wrapperWidthPx": 774
+            },
+            "mobile": {
+              "anchorY": 2371,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "how-it-works",
+          "elements": {
+            "links": [
+              "Permalink for this section"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Configuration",
+          "observation": "This section exposes links including Permalink for this section.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2377,
+              "wrapperWidthPx": 774
+            },
+            "mobile": {
+              "anchorY": 2718,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "configuration",
+          "elements": {
+            "links": [
+              "Permalink for this section"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Custom span names",
+          "observation": "This section exposes controls such as Copy code, Toggle word wrap and links including Permalink for this section.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2643,
+              "wrapperWidthPx": 774
+            },
+            "mobile": {
+              "anchorY": 3092,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "custom-span-names",
+          "elements": {
+            "links": [
+              "Permalink for this section"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy code"
+            },
+            {
+              "type": "button",
+              "label": "Toggle word wrap"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Troubleshooting",
+          "observation": "This section exposes links including Permalink for this section, Previous Hyperspell, Next Slack.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2965,
+              "wrapperWidthPx": 774
+            },
+            "mobile": {
+              "anchorY": 3415,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "troubleshooting",
+          "elements": {
+            "links": [
+              "Permalink for this section",
+              "Previous Hyperspell",
+              "Next Slack"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Switch documentation theme and links including Get help, Status, Trust center. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "integrations",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3428,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3942,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get help",
+              "Status",
+              "Trust center",
+              "Discord",
+              "Website"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Switch documentation theme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.respan.ai/contact",
+      "title": "Contact us",
+      "summary": "Contact or demo page with Contact us.",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Models, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 24,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 24,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Models",
+              "Docs",
+              "Pricing",
+              "Contact",
+              "Respan Gateway on GitHub",
+              "Book a demo",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Product"
+            },
+            {
+              "type": "button",
+              "label": "Solutions"
+            },
+            {
+              "type": "button",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Contact us",
+          "observation": "This section exposes controls such as Schedule a demo and links including Email support, Discord, Docs. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 172,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 172,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Email support",
+              "Discord",
+              "Docs",
+              "Status"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Schedule a demo"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including YouTube, LinkedIn, Discord.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 767,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1072,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "YouTube",
+              "LinkedIn",
+              "Discord",
+              "GitHub",
+              "Trace",
+              "Evaluate",
+              "Optimize"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.respan.ai/blog/customer",
+      "title": "Blog",
+      "summary": "Customer stories with Blog, Built for AI agents. Break less. Ship more..",
+      "discoveredFrom": "https://www.respan.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Models, Docs, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 24,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 24,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Models",
+              "Docs",
+              "Pricing",
+              "Contact",
+              "Respan Gateway on GitHub",
+              "Book a demo",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Product"
+            },
+            {
+              "type": "button",
+              "label": "Solutions"
+            },
+            {
+              "type": "button",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Blog",
+          "observation": "This section exposes controls such as All, Customer story, Guide and subsections such as How Octolane scaled to 4.4M agent requests with Respan, How Finta runs evals in production with Respan, How Retell AI runs 1M+ hourly LLM calls for voice AI agents on….",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 152,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Octolane scaled to 4.4M agent requests with Respan",
+              "How Finta runs evals in production with Respan",
+              "How Retell AI runs 1M+ hourly LLM calls for voice AI agents on…",
+              "How Mem0 built a 99.99% reliable memory layer for AI agents on…",
+              "How Apten debugs and deploys LLM models 10x faster with Respan"
+            ],
+            "links": [
+              "How Octolane scaled to 4.4M agent requests with Respan Octolane…",
+              "How Finta runs evals in production with Respan Finta uses Respan…",
+              "How Retell AI runs 1M+ hourly LLM calls for voice AI agents on…",
+              "How Mem0 built a 99.99% reliable memory layer for AI agents on…",
+              "How Apten debugs and deploys LLM models 10x faster with Respan…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "All"
+            },
+            {
+              "type": "button",
+              "label": "Customer story"
+            },
+            {
+              "type": "button",
+              "label": "Guide"
+            },
+            {
+              "type": "button",
+              "label": "Model"
+            },
+            {
+              "type": "button",
+              "label": "News"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built for AI agents. Break less. Ship more.",
+          "observation": "This section exposes links including Start for free, Get a demo.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1246,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2487,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Start for free",
+              "Get a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including YouTube, LinkedIn, Discord.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1556,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2907,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "YouTube",
+              "LinkedIn",
+              "Discord",
+              "GitHub",
+              "Trace",
+              "Evaluate",
+              "Optimize"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

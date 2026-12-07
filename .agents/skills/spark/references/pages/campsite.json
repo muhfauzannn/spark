@@ -1,0 +1,159 @@
+{
+  "siteId": "campsite",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "unavailable",
+      "url": "https://www.campsite.com/start"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.campsite.com/contact",
+      "title": "Contact us",
+      "summary": "Contact or demo page with Contact us.",
+      "discoveredFrom": "https://www.campsite.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Contact us",
+          "observation": "This section exposes fields for Your name, Work email, Company name, Message and controls such as Submit, Toggle Site Navigation Menu. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "text",
+            "email",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "jump to list",
+              "Desktop App Icon",
+              "Blog",
+              "Changelog",
+              "Open app",
+              "Campsite",
+              "X/Twitter"
+            ],
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Your name",
+              "required": true
+            },
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Company name",
+              "required": true
+            },
+            {
+              "type": "textarea",
+              "label": "Message",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Submit"
+            },
+            {
+              "type": "button",
+              "label": "Toggle Site Navigation Menu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.campsite.com/changelog",
+      "title": "Changelog",
+      "summary": "Resources or changelog with Changelog.",
+      "discoveredFrom": "https://www.campsite.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Changelog",
+          "observation": "This section exposes controls such as Toggle Site Navigation Menu and subsections such as Our latest features and updates. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 260,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 212,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Our latest features and updates"
+            ],
+            "links": [
+              "jump to list",
+              "Desktop App Icon",
+              "Blog",
+              "Open app",
+              "NEW Campsite is winding down",
+              "Campsite’s founders have joined Notion",
+              "Next"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Toggle Site Navigation Menu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

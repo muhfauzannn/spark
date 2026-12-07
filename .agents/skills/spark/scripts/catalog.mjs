@@ -1,10 +1,19 @@
 import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { parseArgs } from 'node:util';
 
 const catalogUrl = new URL('../references/catalog.json', import.meta.url);
 
 export function readCatalog() {
-  return JSON.parse(readFileSync(catalogUrl, 'utf8'));
+  const catalog = JSON.parse(readFileSync(catalogUrl, 'utf8'));
+  if (catalog.schemaVersion === 1) return catalog;
+  catalog.sites = catalog.sites.map(site => {
+    requireValue(site.pageInventory === 'pages/' + site.id + '.json', site.id + ' needs a page inventory path');
+    const inventory = JSON.parse(readFileSync(new URL(site.pageInventory, catalogUrl), 'utf8'));
+    requireValue(inventory.siteId === site.id, 'Page inventory belongs to a different site: ' + site.id);
+    return { ...site, pages: inventory.pages, access: inventory.access };
+  });
+  return catalog;
 }
 
 function requireValue(condition, message) {
@@ -17,14 +26,56 @@ function httpsUrl(value, field) {
   return url;
 }
 
+function sitePages(site) {
+  return [
+    { id: 'primary', type: site.pageType.toLowerCase(), url: site.pageUrl, summary: site.summary, sections: site.sections },
+    ...(site.pages ?? []),
+  ];
+}
+
+const pageTypes = new Set(['landing', 'login', 'signup', 'pricing', 'product', 'integrations', 'docs', 'about', 'customers', 'contact', 'resources', 'security', 'careers']);
+const accessStates = new Set(['observed', 'not-linked', 'unavailable', 'blocked', 'shared-destination', 'other-page']);
+
+function validateSections(page, name) {
+  requireValue(Array.isArray(page.sections) && page.sections.some(section => section.region === 'main'), name + ' needs a page outline');
+  const regions = ['header', 'main', 'footer'];
+  const locators = new Set();
+  let previousRegion = -1;
+  for (const [index, section] of page.sections.entries()) {
+    const region = regions.indexOf(section.region);
+    requireValue(region >= previousRegion && region >= 0, name + ' has a section outside its page outline');
+    previousRegion = region;
+    if (section.region === 'header') requireValue(index === 0, name + ' has more than one header');
+    if (section.region === 'footer') requireValue(index === page.sections.length - 1, name + ' has more than one footer');
+    for (const field of ['type', 'locate', 'observation', 'bestFor']) {
+      requireValue(typeof section[field] === 'string' && section[field].trim(), name + ' has an empty ' + field);
+    }
+    const layouts = Object.entries(section.layout ?? {});
+    requireValue(layouts.length && layouts.every(([viewport, layout]) =>
+      ['desktop', 'mobile'].includes(viewport) && Number.isInteger(layout?.anchorY) && layout.anchorY >= 0
+    ), name + ' needs rendered layout evidence for ' + section.locate);
+    requireValue(!locators.has(section.locate), name + ' has a duplicate section locator');
+    locators.add(section.locate);
+    requireValue(Array.isArray(section.tags) && section.tags.length > 0 && section.tags.every(tag => typeof tag === 'string' && tag.trim()), name + ' needs search tags');
+    if (section.fields) {
+      requireValue(Array.isArray(section.fields) && section.fields.every(field =>
+        typeof field.label === 'string' && field.label.trim() && typeof field.type === 'string'
+      ), name + ' has invalid field metadata');
+    }
+  }
+}
+
 export function validateCatalog(catalog) {
-  requireValue(catalog.schemaVersion === 1, 'Unsupported catalog version');
+  requireValue([1, 2].includes(catalog.schemaVersion), 'Unsupported catalog version');
   requireValue(/^\d{4}-\d{2}-\d{2}$/.test(catalog.reviewedOn), 'Invalid review date');
   requireValue(Array.isArray(catalog.sites) && catalog.sites.length > 0, 'Catalog is empty');
 
   const ids = new Set();
   const domains = new Set();
+  let pageCount = 0;
   let sectionCount = 0;
+  let loginPages = 0;
+  let signupPages = 0;
   for (const site of catalog.sites) {
     requireValue(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(site.id) && !ids.has(site.id), 'Invalid or duplicate site ID: ' + site.id);
     ids.add(site.id);
@@ -36,25 +87,41 @@ export function validateCatalog(catalog) {
     domains.add(host);
     requireValue(Array.isArray(site.sections) && site.sections.length >= 3, site.id + ' needs a page outline');
     requireValue(site.sections[0].region === 'header' && site.sections.at(-1).region === 'footer', site.id + ' needs ordered navigation and footer entries');
-    const locators = new Set();
-    for (const [index, section] of site.sections.entries()) {
-      for (const field of ['type', 'locate', 'observation', 'bestFor']) {
-        requireValue(typeof section[field] === 'string' && section[field].trim(), site.id + ' has an empty ' + field);
+    if (catalog.schemaVersion === 2) {
+      requireValue(Array.isArray(site.pages) && site.pages.length, site.id + ' needs additional pages');
+      for (const kind of ['login', 'signup']) {
+        const record = site.access?.[kind];
+        requireValue(record && accessStates.has(record.status), site.id + ' needs an access status for ' + kind);
+        if (record.url) httpsUrl(record.url, site.id + '.access.' + kind);
+        if (record.status === 'observed') {
+          requireValue(site.pages.some(page => page.id === record.pageId && page.type === kind && page.url === record.url), site.id + ' needs a matching inventory for ' + kind);
+        }
       }
-      if (index > 0 && index < site.sections.length - 1) {
-        requireValue(section.region === 'main', site.id + ' has a section outside its page outline');
+    }
+    const pageIds = new Set();
+    const destinations = new Set();
+    for (const page of sitePages(site)) {
+      const name = site.id + '/' + page.id;
+      requireValue(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(page.id) && !pageIds.has(page.id), 'Invalid or duplicate page id: ' + name);
+      pageIds.add(page.id);
+      if (page.id !== 'primary') {
+        requireValue(pageTypes.has(page.type), name + ' needs a recognized page type');
+        requireValue(typeof page.title === 'string' && page.title.trim(), name + ' needs a page title');
+        requireValue(typeof page.summary === 'string' && page.summary.trim(), name + ' needs a page summary');
+        httpsUrl(page.discoveredFrom, name + '.discoveredFrom');
       }
-      const layouts = Object.entries(section.layout ?? {});
-      requireValue(layouts.length && layouts.every(([viewport, layout]) =>
-        ['desktop', 'mobile'].includes(viewport) && Number.isInteger(layout?.anchorY) && layout.anchorY >= 0
-      ), site.id + ' needs rendered layout evidence for ' + section.locate);
-      requireValue(!locators.has(section.locate), site.id + ' has a duplicate section locator');
-      locators.add(section.locate);
-      requireValue(Array.isArray(section.tags) && section.tags.length > 0 && section.tags.every(tag => typeof tag === 'string' && tag.trim()), site.id + ' needs search tags');
-      sectionCount += 1;
+      httpsUrl(page.url, name + '.url');
+      const destination = httpsUrl(page.resolvedUrl ?? page.url, name + '.resolvedUrl').href.replace(/\/$/, '');
+      requireValue(!destinations.has(destination), name + ' has a duplicate destination');
+      destinations.add(destination);
+      validateSections(page, name);
+      pageCount += 1;
+      sectionCount += page.sections.length;
+      loginPages += Number(page.type === 'login');
+      signupPages += Number(page.type === 'signup');
     }
   }
-  return { sites: domains.size, sections: sectionCount };
+  return { sites: domains.size, pages: pageCount, sections: sectionCount, loginPages, signupPages };
 }
 
 const synonyms = {
@@ -65,6 +132,10 @@ const synonyms = {
   'social proof': 'testimonials',
   'feature matrix': 'comparison table',
   'above the fold': 'hero',
+  'sign in': 'login',
+  'log in': 'login',
+  'sign up': 'signup',
+  'create account': 'signup',
 };
 
 function words(value) {
@@ -78,36 +149,77 @@ function words(value) {
   }));
 }
 
-export function searchCatalog(catalog, query, limit = 8) {
+export function searchCatalog(catalog, query, limit = 8, { page: pageFilter, site: siteFilter } = {}) {
   if (!Number.isSafeInteger(limit) || limit < 1) throw new Error('Limit must be a positive integer');
   const terms = words(query);
   const results = [];
   for (const site of catalog.sites) {
-    for (const section of site.sections) {
-      const weights = [
-        [10, words(section.type)], [8, words(site.name)], [6, words(section.tags.join(' '))],
-        [4, words(section.bestFor)], [4, words(section.controls?.map(control => control.label).join(' ') ?? '')],
-        [2, words(section.observation + ' ' + section.locate)],
-      ];
-      let score = 0;
-      const matches = [];
-      for (const term of terms) {
-        const weight = weights.find(([, tokens]) => tokens.has(term))?.[0] ?? 0;
-        if (weight) matches.push(term);
-        score += weight;
+    if (siteFilter && !matchesSite(site, siteFilter)) continue;
+    for (const page of sitePages(site)) {
+      if (pageFilter && !matchesPage(page, pageFilter)) continue;
+      for (const section of page.sections) {
+        const weights = [
+          [10, words(section.type)], [8, words(site.name)], [6, words(section.tags.join(' '))],
+          [4, words(section.bestFor)], [4, words(section.controls?.map(control => control.label).join(' ') ?? '')],
+          [4, words((section.fields ?? []).map(field => field.label + ' ' + field.type).join(' '))],
+          [2, words(section.observation + ' ' + section.locate)],
+        ];
+        let score = 0;
+        const matches = [];
+        for (const term of terms) {
+          const weight = weights.find(([, tokens]) => tokens.has(term))?.[0] ?? 0;
+          if (weight) matches.push(term);
+          score += weight;
+        }
+        if (score) {
+          const result = { site: site.name, pageId: page.id, pageType: page.type, pageUrl: page.url, ...section, score, matches };
+          if (page.entryControl) result.entryControl = page.entryControl;
+          results.push(result);
+        }
       }
-      if (score) results.push({ site: site.name, pageUrl: site.pageUrl, ...section, score, matches });
     }
   }
   return results.sort((a, b) => b.score - a.score || b.matches.length - a.matches.length || a.site.localeCompare(b.site)).slice(0, limit);
 }
 
-export function describeSite(catalog, name) {
+function matchesSite(site, name) {
   const key = name.trim().toLowerCase();
-  const site = catalog.sites.find(site => site.id === key || site.name.toLowerCase() === key);
+  return site.id === key || site.name.toLowerCase() === key;
+}
+
+function matchesPage(page, filter) {
+  const key = filter.trim().toLowerCase();
+  if (key.startsWith('/')) {
+    const path = key.replace(/\/+$/, '');
+    if ([page.url, page.resolvedUrl].some(url => url && new URL(url).pathname.toLowerCase().replace(/\/+$/, '') === path)) return true;
+  }
+  return page.id === key || page.type === key || (words(key).size === 1 && words(key).has(page.type));
+}
+
+export function describeSite(catalog, name, { page: pageFilter, pages: listPages } = {}) {
+  const site = catalog.sites.find(site => matchesSite(site, name));
   if (!site) throw new Error('Unknown website: ' + name);
-  const lines = ['# ' + site.name, '', site.pageUrl, '', site.pageType + ' page. ' + site.summary];
-  for (const [index, section] of site.sections.entries()) {
+  const pages = sitePages(site);
+  if (listPages) {
+    const lines = ['# ' + site.name, '', site.summary, '', '## Page inventory', ''];
+    for (const page of pages) {
+      lines.push('- `' + page.id + '` — ' + page.type + ', ' + page.sections.length + ' sections — ' + page.url);
+    }
+    if (site.access) {
+      lines.push('', '## Public account entry coverage', '');
+      for (const [kind, record] of Object.entries(site.access)) {
+        lines.push('- ' + kind + ' — ' + record.status + (record.url ? ' — ' + record.url : ''));
+      }
+    }
+    return lines.join('\n');
+  }
+  const page = pageFilter ? pages.find(candidate => matchesPage(candidate, pageFilter)) : pages[0];
+  if (!page) throw new Error('Unknown page for ' + site.name + ': ' + pageFilter + '. Use --pages to see coverage.');
+  const heading = page.id === 'primary' || page.title === site.name ? site.name : site.name + ' — ' + page.title;
+  const lines = ['# ' + heading, '', page.url, '', page.summary];
+  if (page.resolvedUrl) lines.push('', '**Resolved destination** ' + page.resolvedUrl);
+  if (page.entryControl) lines.push('', '**Public entry control** ' + page.entryControl);
+  for (const [index, section] of page.sections.entries()) {
     lines.push('', '## ' + (index + 1) + '. ' + section.locate + ' (' + section.type + ')', '', section.observation, '', '**Use for** ' + section.bestFor, '');
     for (const [viewport, layout] of Object.entries(section.layout)) {
       const details = ['position ' + layout.anchorY + ' px from top'];
@@ -122,6 +234,9 @@ export function describeSite(catalog, name) {
     if (section.controls?.length) {
       lines.push('- controls — ' + section.controls.map(({ type, label }) => label + ' (' + type + ')').join(', '));
     }
+    if (section.fields?.length) {
+      lines.push('- fields — ' + section.fields.map(({ type, label, required }) => label + ' (' + type + (required ? ', required' : '') + ')').join(', '));
+    }
   }
   return lines.join('\n');
 }
@@ -133,15 +248,15 @@ if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realp
     if (command === 'validate') {
       console.log(JSON.stringify(validateCatalog(catalog)));
     } else if (command === 'site') {
-      console.log(describeSite(catalog, args.join(' ')));
+      const { values, positionals } = parseArgs({ args, allowPositionals: true, options: { page: { type: 'string' }, pages: { type: 'boolean' } } });
+      console.log(describeSite(catalog, positionals.join(' '), values));
     } else if (command === 'search') {
-      const options = [...args];
-      const limitFlag = options.indexOf('--limit');
-      const limit = limitFlag < 0 ? undefined : Number(options.splice(limitFlag, 2)[1]);
-      if (!options.length) throw new Error('Provide a section or layout brief to search');
-      console.log(JSON.stringify(searchCatalog(catalog, options.join(' '), limit), null, 2));
+      const { values, positionals } = parseArgs({ args, allowPositionals: true, options: { page: { type: 'string' }, site: { type: 'string' }, limit: { type: 'string' } } });
+      if (!positionals.length) throw new Error('Provide a section or layout brief to search');
+      const limit = values.limit === undefined ? undefined : Number(values.limit);
+      console.log(JSON.stringify(searchCatalog(catalog, positionals.join(' '), limit, values), null, 2));
     } else {
-      throw new Error('Usage: node catalog.mjs validate | site <website> | search <brief> [--limit N]');
+      throw new Error('Usage: node catalog.mjs validate | site <website> [--pages | --page type] | search <brief> [--limit N] [--page type] [--site name]');
     }
   } catch (error) {
     console.error(error.message);

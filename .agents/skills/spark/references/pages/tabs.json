@@ -1,0 +1,1512 @@
+{
+  "siteId": "tabs",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.tabsplatform.com/"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.tabsplatform.com/",
+      "title": "Sign in",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in",
+          "observation": "This section exposes fields for Email and controls such as Continue with email.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 259,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 239,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes links including Continue with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 444,
+              "wrapperWidthPx": 440
+            },
+            "mobile": {
+              "anchorY": 416,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Continue with Google"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://login.tabs.com/"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.tabs.com/pricing",
+      "title": "START BILLING IN MINUTES",
+      "summary": "Pricing with Scale revenue with intelligence., Launch, What’s included.",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Show menu and links including Introducing Tempo by Tabs: your AI command center for accounting…, Home, Navigate to Customers. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Introducing Tempo by Tabs: your AI command center for accounting…",
+              "Home",
+              "Navigate to Customers",
+              "Navigate to Resources",
+              "Navigate to Pricing",
+              "Log in to Tabs Platform",
+              "Get a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Show menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Scale revenue with intelligence.",
+          "observation": "This section exposes subsections such as MOST POPULAR.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 227,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "MOST POPULAR"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Launch",
+          "observation": "This section exposes subsections such as Growth, Scale, Enterprise and links including Get started, Talk to sales. A measured desktop group uses 4 columns.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 554,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 630,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Growth",
+              "Scale",
+              "Enterprise",
+              "MOST POPULAR"
+            ],
+            "links": [
+              "Get started",
+              "Talk to sales"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "What’s included",
+          "observation": "This section exposes subsections such as Launch, Growth, Scale and links including Get started, Talk to sales, Talk to us. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1250,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2409,
+              "wrapperWidthPx": 390,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Launch",
+              "Growth",
+              "Scale",
+              "Enterprise",
+              "Optional Add-ons",
+              "Implementation"
+            ],
+            "links": [
+              "Get started",
+              "Talk to sales",
+              "Talk to us"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "AI Agents",
+          "observation": "This section exposes subsections such as Others charge extra for AI. We don’t. and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4020,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6643,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Others charge extra for AI. We don’t."
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Get a demo, Close faster. Bill smarter. Report with confidence. Watch demo…, Summarise this page with Claude and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5680,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9014,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a demo",
+              "Close faster. Bill smarter. Report with confidence. Watch demo…",
+              "Summarise this page with Claude",
+              "Summarise this page with Openai",
+              "Summarise this page with Perplexity",
+              "Summarise this page with Grok",
+              "Summarise this page with Gemini"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.tabs.com/product/november-2026",
+      "title": "November 2026",
+      "summary": "Product page with November 2026, Meet Tempo. Your AI command center for getting more done with…, Less time managing agents. More time getting work done..",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Show menu and links including Introducing Tempo by Tabs: your AI command center for accounting…, Home, Navigate to Customers. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Introducing Tempo by Tabs: your AI command center for accounting…",
+              "Home",
+              "Navigate to Customers",
+              "Navigate to Resources",
+              "Navigate to Pricing",
+              "Log in to Tabs Platform",
+              "Get a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Show menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "November 2026",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 210,
+              "wrapperWidthPx": 120
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 120
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Meet Tempo. Your AI command center for getting more done with…",
+          "observation": "This section exposes links including Join the waitlist and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 265,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 183,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Join the waitlist"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Less time managing agents. More time getting work done.",
+          "observation": "This section exposes controls such as Smarter coordination One instruction sets work in motion. Tempo…, Complete control Your agents can take the lead without taking…, Full visibility Every agent, workflow, and action in one view.… and subsections such as Smarter coordination, Complete control, Full visibility.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1632,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1040,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Smarter coordination",
+              "Complete control",
+              "Full visibility"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Smarter coordination One instruction sets work in motion. Tempo…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Complete control Your agents can take the lead without taking…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Full visibility Every agent, workflow, and action in one view.…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "THE TEMPO EXPERIENCE",
+          "observation": "This section exposes subsections such as Tell Tempo what you need. Let your agents take it from there., Assistant, On a schedule.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2603,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2745,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Tell Tempo what you need. Let your agents take it from there.",
+              "Assistant",
+              "On a schedule",
+              "Always-on"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "INTRODUCING TEMPO ROUTINES",
+          "observation": "This section exposes subsections such as Your accounting workflows. Built your way., Build workflows around the way you work., Schedule recurring work to run automatically..",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3691,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4791,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your accounting workflows. Built your way.",
+              "Build workflows around the way you work.",
+              "Schedule recurring work to run automatically."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "CONTEXT INTELLIGENCE",
+          "observation": "This section exposes subsections such as Give every agent the context behind your business. and lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5167,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 6827,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Give every agent the context behind your business."
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "VISIBILITY AND CONTROL",
+          "observation": "This section exposes subsections such as Know what ran. Control what happens next. and images, lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5722,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 7609,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Know what ran. Control what happens next."
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "POWERED BY TABS AGENTIC HARNESS",
+          "observation": "This section exposes subsections such as Financial intelligence that goes beyond the model..",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6406,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8114,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Financial intelligence that goes beyond the model."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Media showcase",
+          "observation": "This section exposes images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6751,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8487,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "block-00882d7beb90",
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "CUSTOM WORKFLOWS",
+          "observation": "This section exposes subsections such as Connected Tempo to the tools you use. and images, lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7546,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9001,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Connected Tempo to the tools you use."
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Revenue insights.",
+          "observation": "This section exposes subsections such as Introducing Tempo: Get more done from one place, without… and links including Blog NOV 9, 2026 Introducing Tempo: Get more done from one…, Blog NOV 25, 2026 Flexible billing software: The complete guide…, Blog NOV 25, 2026 How to automate revenue recognition for SaaS…. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8140,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9502,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Introducing Tempo: Get more done from one place, without…"
+            ],
+            "links": [
+              "Blog NOV 9, 2026 Introducing Tempo: Get more done from one…",
+              "Blog NOV 25, 2026 Flexible billing software: The complete guide…",
+              "Blog NOV 25, 2026 How to automate revenue recognition for SaaS…",
+              "All resources"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Tempo FAQs",
+          "observation": "This section exposes controls such as How can I get access to Tempo?, What is Tempo by Tabs?, How is Tempo different from a traditional AI chatbot? and subsections such as How can I get access to Tempo?, What is Tempo by Tabs?, How is Tempo different from a traditional AI chatbot?.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8947,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10526,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How can I get access to Tempo?",
+              "What is Tempo by Tabs?",
+              "How is Tempo different from a traditional AI chatbot?",
+              "What can I automate with Tempo Routines?",
+              "How does Tempo keep my team in control?",
+              "How does Tempo understand my business?"
+            ],
+            "links": [
+              "Join the Tempo waitlist"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How can I get access to Tempo?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is Tempo by Tabs?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How is Tempo different from a traditional AI chatbot?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What can I automate with Tempo Routines?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Tempo keep my team in control?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does Tempo understand my business?"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Get a demo, Close faster. Bill smarter. Report with confidence. Watch demo…, Summarise this page with Claude and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9763,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11407,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a demo",
+              "Close faster. Bill smarter. Report with confidence. Watch demo…",
+              "Summarise this page with Claude",
+              "Summarise this page with Openai",
+              "Summarise this page with Perplexity",
+              "Summarise this page with Grok",
+              "Summarise this page with Gemini"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.tabs.com/about-tabs",
+      "title": "About Tabs",
+      "summary": "Documentation with About Tabs, How revenue operations flow through Tabs, Explore Getting Started.",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search, Ask AI, Theme and links including Logo, Log in, Getting Started.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "fern-header",
+          "elements": {
+            "links": [
+              "Logo",
+              "Log in",
+              "Getting Started",
+              "API Guides",
+              "API Reference"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search"
+            },
+            {
+              "type": "button",
+              "label": "Ask AI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Theme"
+            },
+            {
+              "type": "button",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "About Tabs",
+          "observation": "This section exposes controls such as Ask a question, Copy page, More actions and links including View as Markdown, Collections Agent.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 148,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 104,
+              "wrapperWidthPx": 333,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "View as Markdown",
+              "Collections Agent"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Ask a question"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "How revenue operations flow through Tabs",
+          "observation": "This section exposes links including Confirm Customer, Product Catalog, Integrations.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 746,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 954,
+              "wrapperWidthPx": 333
+            }
+          },
+          "anchor": "how-revenue-operations-flow-through-tabs",
+          "elements": {
+            "links": [
+              "Confirm Customer",
+              "Product Catalog",
+              "Integrations",
+              "Tabs data model"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Explore Getting Started",
+          "observation": "This section exposes links including Customers Customer records, billing contacts, and how accounts…, Contracts How deals become structured billing data — ingestion,…, Product Catalog What you sell — pricing models, cadence, revenue….",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1954,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 2414,
+              "wrapperWidthPx": 333
+            }
+          },
+          "anchor": "explore-getting-started",
+          "elements": {
+            "links": [
+              "Customers Customer records, billing contacts, and how accounts…",
+              "Contracts How deals become structured billing data — ingestion,…",
+              "Product Catalog What you sell — pricing models, cadence, revenue…",
+              "Billing Billing terms, schedules, invoice generation, and ERP…",
+              "Payments Recording payments, Tabs Pay, Stripe, Plaid, cash…",
+              "Collections Receivables workflows, dunning, the Collections…",
+              "Revenue Revenue recognition, performance obligations, SSP…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Key concepts",
+          "observation": "This section exposes links including Billing, Revenue, Integrations.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3092,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 4311,
+              "wrapperWidthPx": 333
+            }
+          },
+          "anchor": "key-concepts",
+          "elements": {
+            "links": [
+              "Billing",
+              "Revenue",
+              "Integrations",
+              "ERP & Account Mapping",
+              "Confirm Customer"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Build with the API",
+          "observation": "This section exposes links including Tabs data model Entity definitions, relationships, and a worked…, Invoice a customer Define billing terms and send your first…, Develop with the Tabs API Authentication, core endpoints, usage….",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3595,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 5114,
+              "wrapperWidthPx": 333
+            }
+          },
+          "anchor": "build-with-the-api",
+          "elements": {
+            "links": [
+              "Tabs data model Entity definitions, relationships, and a worked…",
+              "Invoice a customer Define billing terms and send your first…",
+              "Develop with the Tabs API Authentication, core endpoints, usage…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Further reading",
+          "observation": "This section exposes links including Tabs data model, Integration Overview, Develop with the Tabs API.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4079,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 5752,
+              "wrapperWidthPx": 333
+            }
+          },
+          "anchor": "further-reading",
+          "elements": {
+            "links": [
+              "Tabs data model",
+              "Integration Overview",
+              "Develop with the Tabs API"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Yes, No and links including Next: Customers, Built with.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4375,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 6132,
+              "wrapperWidthPx": 333
+            }
+          },
+          "elements": {
+            "links": [
+              "Next: Customers",
+              "Built with"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Yes"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://www.tabs.com/integrations",
+      "title": "INTEGRATIONS",
+      "summary": "Integration directory with INTEGRATIONS.",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Show menu and links including Introducing Tempo by Tabs: your AI command center for accounting…, Home, Navigate to Customers. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Introducing Tempo by Tabs: your AI command center for accounting…",
+              "Home",
+              "Navigate to Customers",
+              "Navigate to Resources",
+              "Navigate to Pricing",
+              "Log in to Tabs Platform",
+              "Get a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Show menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "INTEGRATIONS",
+          "observation": "This section exposes fields for Search integrations and controls such as All (16), ERPs (5), CRMs (2). A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "text",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 171,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Seamless integrations across your tech stack",
+              "Campfire",
+              "Sage",
+              "NetSuite",
+              "QuickBooks",
+              "Rillet",
+              "Salesforce"
+            ],
+            "links": [
+              "Campfire Automatically transform complex billing and revenue…",
+              "Sage Get the most out of your Sage environment with a unified…",
+              "NetSuite Turbocharge your NetSuite implementation with best…",
+              "QuickBooks Automate billing, track invoices, and consolidate…",
+              "Rillet Turn complex B2B billing data from Tabs into an accurate…",
+              "Salesforce Enterprise-ready automation in Tabs handles complex,…",
+              "HubSpot Turn every closed won deal in HubSpot into an accurate…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search integrations",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "All (16)"
+            },
+            {
+              "type": "button",
+              "label": "ERPs (5)"
+            },
+            {
+              "type": "button",
+              "label": "CRMs (2)"
+            },
+            {
+              "type": "button",
+              "label": "Documents & Agreements (2)"
+            },
+            {
+              "type": "button",
+              "label": "Tax & Compliance (3)"
+            },
+            {
+              "type": "button",
+              "label": "Payments (3)"
+            },
+            {
+              "type": "button",
+              "label": "Communications (1)"
+            },
+            {
+              "type": "button",
+              "label": "All"
+            },
+            {
+              "type": "button",
+              "label": "ERPs"
+            },
+            {
+              "type": "button",
+              "label": "CRMs"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Get a demo, Close faster. Bill smarter. Report with confidence. Watch demo…, Summarise this page with Claude and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3334,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5277,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a demo",
+              "Close faster. Bill smarter. Report with confidence. Watch demo…",
+              "Summarise this page with Claude",
+              "Summarise this page with Openai",
+              "Summarise this page with Perplexity",
+              "Summarise this page with Grok",
+              "Summarise this page with Gemini"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.tabs.com/demo",
+      "title": "See what Tabs can do for you",
+      "summary": "Contact or demo page with See what Tabs can do for you.",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "See what Tabs can do for you",
+          "observation": "This section exposes links including Terms of Use, Privacy Policy.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 380,
+              "wrapperWidthPx": 720
+            },
+            "mobile": {
+              "anchorY": 636,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Use",
+              "Privacy Policy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.tabs.com/customers",
+      "title": "Why companies choose Tabs",
+      "summary": "Customer stories with Why companies choose Tabs.",
+      "discoveredFrom": "https://www.tabs.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Show menu and links including Navigate to Customers, Navigate to Resources, Navigate to Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 109,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Navigate to Customers",
+              "Navigate to Resources",
+              "Navigate to Pricing",
+              "Introducing Tempo by Tabs: your AI command center for accounting…",
+              "Home"
+            ],
+            "present": [
+              "lists",
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Show menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Why companies choose Tabs",
+          "observation": "This section exposes images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6024,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 128,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Get a demo, Close faster. Bill smarter. Report with confidence. Watch demo…, Summarise this page with Claude and images, lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 955,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a demo",
+              "Close faster. Bill smarter. Report with confidence. Watch demo…",
+              "Summarise this page with Claude",
+              "Summarise this page with Openai",
+              "Summarise this page with Perplexity",
+              "Summarise this page with Grok",
+              "Summarise this page with Gemini"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

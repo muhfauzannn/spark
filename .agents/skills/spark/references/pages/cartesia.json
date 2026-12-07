@@ -1,0 +1,3121 @@
+{
+  "siteId": "cartesia",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://play.cartesia.ai/sign-in"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://play.cartesia.ai/sign-up"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://play.cartesia.ai/sign-in",
+      "title": "Sign in",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in",
+          "observation": "This section exposes fields for Email address and controls such as Continue.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 252,
+              "wrapperWidthPx": 420
+            },
+            "mobile": {
+              "anchorY": 152,
+              "wrapperWidthPx": 342
+            }
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google, Continue with GitHub, Sign in with passkey.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 312,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 208,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with GitHub"
+            },
+            {
+              "type": "button",
+              "label": "Sign in with passkey"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Terms, Privacy Policy, Acceptable Use Policy.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "login"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 861,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 786,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms",
+              "Privacy Policy",
+              "Acceptable Use Policy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://play.cartesia.ai/sign-up",
+      "title": "Sign up",
+      "summary": "Account creation with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Sign up",
+          "observation": "This section exposes fields for Email address and controls such as Continue, Sign in instead?.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 252,
+              "wrapperWidthPx": 420
+            },
+            "mobile": {
+              "anchorY": 152,
+              "wrapperWidthPx": 342
+            }
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            },
+            {
+              "type": "button",
+              "label": "Sign in instead?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google, Continue with GitHub.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 312,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 208,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with GitHub"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Terms, Privacy Policy, Acceptable Use Policy.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "signup"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 861,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 786,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms",
+              "Privacy Policy",
+              "Acceptable Use Policy"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://play.cartesia.ai/sign-in/create"
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.cartesia.ai/",
+      "title": "#1-ranked for real-time voice. Models and agents built on frontier research.",
+      "summary": "Homepage with #1-ranked for real-time voice. Models and agents built on…, Voices callers love talking to. EliseAI runs 5M+ voice calls a…, The full stack for interactive intelligence.",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Cartesia, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia",
+              "Customers",
+              "Pricing",
+              "Sign in",
+              "Contact Sales",
+              "Try Cartesia"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "#1-ranked for real-time voice. Models and agents built on…",
+          "observation": "This section exposes controls such as Previous voice, Choose Corey, Support, Choose Jessica, Narration and links including Try Cartesia, Contact Sales, Read the ServiceNow customer story.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "button",
+            "option",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 141,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Try Cartesia",
+              "Contact Sales",
+              "Read the ServiceNow customer story",
+              "Read the Blue Machines customer story",
+              "Read the Retell customer story",
+              "Read the Fundamento customer story",
+              "Read the Quora customer story"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous voice"
+            },
+            {
+              "type": "option",
+              "label": "Choose Corey, Support"
+            },
+            {
+              "type": "option",
+              "label": "Choose Jessica, Narration"
+            },
+            {
+              "type": "option",
+              "label": "Choose George, Companion"
+            },
+            {
+              "type": "option",
+              "label": "Choose Gemma, Stories"
+            },
+            {
+              "type": "option",
+              "label": "Talk to Skylar"
+            },
+            {
+              "type": "button",
+              "label": "Next voice"
+            },
+            {
+              "type": "disclosure",
+              "label": "Play with sound"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Voices callers love talking to. EliseAI runs 5M+ voice calls a…",
+          "observation": "This section exposes controls such as Play with sound and links including Read story.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1248,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 2066,
+              "wrapperWidthPx": 324
+            }
+          },
+          "elements": {
+            "links": [
+              "Read story"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Play with sound"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The full stack for interactive intelligence",
+          "observation": "This section exposes subsections such as Voice agents as fast and accurate as the models powering them and links including Try Cartesia, Ink. Speech-to-text The fastest, most accurate streaming…, Sonic. Text-to-speech The fastest, ultra-realistic voice…. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1934,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2498,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Voice agents as fast and accurate as the models powering them"
+            ],
+            "links": [
+              "Try Cartesia",
+              "Ink. Speech-to-text The fastest, most accurate streaming…",
+              "Sonic. Text-to-speech The fastest, ultra-realistic voice…",
+              "Managed Agents. AI voice agents for phone calls The fastest,…"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Pioneering AI research: Architectures that learn through…",
+          "observation": "This section exposes links including Our research and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3146,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4291,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Our research"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Deploy AI anywhere. Own it everywhere.",
+          "observation": "This section exposes controls such as Cloud, On-premise, On-device and subsections such as Cloud, On-premise, On-device. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3465,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5138,
+              "wrapperWidthPx": 324
+            }
+          },
+          "elements": {
+            "headings": [
+              "Cloud",
+              "On-premise",
+              "On-device"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Cloud"
+            },
+            {
+              "type": "disclosure",
+              "label": "On-premise"
+            },
+            {
+              "type": "disclosure",
+              "label": "On-device"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started today",
+          "observation": "This section exposes links including Contact Sales, Try Cartesia, Careers page. A measured desktop group uses 2 columns.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4067,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5749,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Contact Sales",
+              "Try Cartesia",
+              "Careers page"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English and links including Cartesia home, LinkedIn, GitHub. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4512,
+              "wrapperWidthPx": 1278,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6417,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia home",
+              "LinkedIn",
+              "GitHub",
+              "Ask ChatGPT about Cartesia (opens in a new tab)",
+              "Ask Claude about Cartesia (opens in a new tab)",
+              "Ask Perplexity about Cartesia (opens in a new tab)",
+              "Ask Google AI about Cartesia (opens in a new tab)"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.cartesia.ai/product/ai-dubbing",
+      "title": "AI voice dubbing in 49 languages",
+      "summary": "Product page with AI voice dubbing in 49 languages, Hear AI dubbing voices in Spanish, French, and Japanese, How to dub a video with AI voices.",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Cartesia, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia",
+              "Customers",
+              "Pricing",
+              "Sign in",
+              "Contact Sales",
+              "Try Cartesia"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "AI voice dubbing in 49 languages",
+          "observation": "This section exposes links including Tools, Create a free voice track, Hear samples.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 194,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 170,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Tools",
+              "Create a free voice track",
+              "Hear samples"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Hear AI dubbing voices in Spanish, French, and Japanese",
+          "observation": "This section exposes controls such as Play Spanish, Iria, Play French, Étienne, Play Japanese, Naoki and subsections such as Spanish, French, Japanese.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 572,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 518,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Spanish",
+              "French",
+              "Japanese"
+            ],
+            "links": [
+              "More Spanish voices",
+              "More French voices",
+              "More Japanese voices",
+              "Read the ServiceNow customer story",
+              "Read the Blue Machines customer story",
+              "Read the Retell customer story",
+              "Read the Fundamento customer story"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play Spanish, Iria"
+            },
+            {
+              "type": "button",
+              "label": "Play French, Étienne"
+            },
+            {
+              "type": "button",
+              "label": "Play Japanese, Naoki"
+            },
+            {
+              "type": "button",
+              "label": "Talk to Cartesia"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How to dub a video with AI voices",
+          "observation": "This section exposes subsections such as Split the translated script, Pick a voice for each speaker, Generate the lines and links including Read the speech API docs. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1527,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2743,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Split the translated script",
+              "Pick a voice for each speaker",
+              "Generate the lines",
+              "Drop the audio into your edit"
+            ],
+            "links": [
+              "Read the speech API docs"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Dubbed lines that sound native in each market",
+          "observation": "This section exposes subsections such as Native accents, Names said right, Delivery that fits the scene and links including Browse voices, Explore voice localization. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2199,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4466,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Native accents",
+              "Names said right",
+              "Delivery that fits the scene"
+            ],
+            "links": [
+              "Browse voices",
+              "Explore voice localization"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Keep the original speaker's voice in every language version",
+          "observation": "This section exposes controls such as Play Original, Play Clone and links including Explore AI voice cloning.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2747,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 5499,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore AI voice cloning"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play Original"
+            },
+            {
+              "type": "button",
+              "label": "Play Clone"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Every language from one API",
+          "observation": "This section exposes controls such as Mexican Spanish, 2 voices, Canadian French, 2 voices, Brazilian Portuguese, 2 voices and links including Explore languages, Explore 49 languages.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3101,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6092,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore languages",
+              "Explore 49 languages"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Mexican Spanish, 2 voices"
+            },
+            {
+              "type": "button",
+              "label": "Canadian French, 2 voices"
+            },
+            {
+              "type": "button",
+              "label": "Brazilian Portuguese, 2 voices"
+            },
+            {
+              "type": "button",
+              "label": "Play Skylar, American English"
+            },
+            {
+              "type": "button",
+              "label": "Previous locale"
+            },
+            {
+              "type": "button",
+              "label": "Next locale"
+            },
+            {
+              "type": "button",
+              "label": "Play American English"
+            },
+            {
+              "type": "button",
+              "label": "Play Mexican Spanish"
+            },
+            {
+              "type": "button",
+              "label": "Play Mandarin Chinese"
+            },
+            {
+              "type": "button",
+              "label": "Play Hindi"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Explore more voice tools",
+          "observation": "This section exposes controls such as What is AI dubbing? and subsections such as AI voice generator, Realistic text to speech, AI voiceover generator. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3967,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7180,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI voice generator",
+              "Realistic text to speech",
+              "AI voiceover generator"
+            ],
+            "links": [
+              "All free tools",
+              "AI voice generator Type a script and hear it read by a lifelike…",
+              "Realistic text to speech Speech that sounds recorded, from the…",
+              "AI voiceover generator Realistic narration from any script, for…"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What is AI dubbing?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "AI dubbing FAQs",
+          "observation": "This section exposes controls such as What is AI dubbing?, Can AI dub my voice?, Is AI dubbing free?. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4409,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8112,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What is AI dubbing?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can AI dub my voice?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is AI dubbing free?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is AI dubbing legal?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is there an AI dubbing API?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Which languages can I dub into?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do I make the dub fit the scene?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do I dub a video with several speakers?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is the difference between dubbing and voiceover?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started today",
+          "observation": "This section exposes links including Contact Sales, Try Cartesia. A measured desktop group uses 2 columns.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5100,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8833,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Contact Sales",
+              "Try Cartesia"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English and links including Cartesia home, LinkedIn, GitHub. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5445,
+              "wrapperWidthPx": 1278,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9320,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia home",
+              "LinkedIn",
+              "GitHub",
+              "Ask ChatGPT about Cartesia (opens in a new tab)",
+              "Ask Claude about Cartesia (opens in a new tab)",
+              "Ask Perplexity about Cartesia (opens in a new tab)",
+              "Ask Google AI about Cartesia (opens in a new tab)"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.cartesia.ai/",
+      "title": "Welcome to Cartesia",
+      "summary": "Documentation with Welcome to Cartesia, Text to Speech, Voice Agents.",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as English, Search..., Ask Assistant and links including Cartesia Docs home page, Log In, Playground.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Cartesia Docs home page",
+              "Log In",
+              "Playground",
+              "Models",
+              "Agents",
+              "API",
+              "Examples"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            },
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "button",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "disclosure",
+              "label": "Change theme preference"
+            },
+            {
+              "type": "button",
+              "label": "Toggle assistant panel"
+            },
+            {
+              "type": "button",
+              "label": "More actions"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Overview Welcome to Cartesia"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Welcome to Cartesia",
+          "observation": "This section exposes controls such as Get started Build with Cartesia, On this page, Copy page and links including Overview, Text-to-Speech, Speech-to-Text.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 868
+            },
+            "mobile": {
+              "anchorY": 176,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "page-title",
+          "elements": {
+            "links": [
+              "Overview",
+              "Text-to-Speech",
+              "Speech-to-Text",
+              "Generate speech",
+              "Transcribe audio",
+              "Start building",
+              "The models"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Get started Build with Cartesia"
+            },
+            {
+              "type": "button",
+              "label": "On this page"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "disclosure",
+              "label": "More actions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Text to Speech",
+          "observation": "This section exposes fields for Ask a question and subsections such as Speech to Text. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 449,
+              "wrapperWidthPx": 800,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 611,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_26ipmmlubqoqe9qj4npfiutb_",
+          "elements": {
+            "headings": [
+              "Speech to Text"
+            ],
+            "links": [
+              "Generate speech",
+              "Transcribe audio",
+              "Authentication",
+              "Pricing",
+              "SDKs",
+              "AI agent guide"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask a question",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Voice Agents",
+          "observation": "This section exposes subsections such as Voice Cloning and links including Generate speech, Transcribe audio, Authentication. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 623,
+              "wrapperWidthPx": 800,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 959,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_66ipmmlubqoqe9qj4npfiutb_",
+          "elements": {
+            "headings": [
+              "Voice Cloning"
+            ],
+            "links": [
+              "Generate speech",
+              "Transcribe audio",
+              "Authentication",
+              "Pricing",
+              "SDKs",
+              "AI agent guide",
+              "Agent skills"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Start building",
+          "observation": "This section exposes fields for Ask a question and controls such as Send message.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "text",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 764,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 1274,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "start-building",
+          "elements": {
+            "links": [
+              "Overview",
+              "Partners",
+              "LiveKit",
+              "Navigate to header: Start building"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask a question",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Quickstart",
+          "observation": "This section exposes fields for Ask a question and controls such as Community, Send message. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "text",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 883,
+              "wrapperWidthPx": 800,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1393,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_2eipmmlubqoqe9qj4npfiutb_",
+          "elements": {
+            "headings": [
+              "Playground",
+              "API reference"
+            ],
+            "links": [
+              "Overview",
+              "Partners",
+              "LiveKit",
+              "Pipecat"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Ask a question",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Community"
+            },
+            {
+              "type": "button",
+              "label": "Send message"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "The models",
+          "observation": "This section exposes links including Navigate to header: The models, text-to-speech models, speech-to-text models.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1072,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 1906,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "the-models",
+          "elements": {
+            "links": [
+              "Navigate to header: The models",
+              "text-to-speech models",
+              "speech-to-text models",
+              "Managed Agents"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Support",
+          "observation": "This section exposes links including Navigate to header: Support.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1450,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 2536,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "support",
+          "elements": {
+            "links": [
+              "Navigate to header: Support"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Email support",
+          "observation": "This section exposes controls such as Yes, No and links including support@cartesia.ai.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1561,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 2647,
+              "wrapperWidthPx": 350
+            }
+          },
+          "anchor": "_R_16ipmmlubqoqe9qj4npfiutb_",
+          "elements": {
+            "links": [
+              "support@cartesia.ai"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Yes"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://docs.cartesia.ai/get-started/overview"
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://www.cartesia.ai/integrations",
+      "title": "Connect Cartesia to the tools you already use",
+      "summary": "Integration directory with Connect Cartesia to the tools you already use, Agent frameworks, AI assistants (MCP).",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Cartesia, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia",
+              "Customers",
+              "Pricing",
+              "Sign in",
+              "Contact Sales",
+              "Try Cartesia"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Connect Cartesia to the tools you already use",
+          "observation": "This section exposes fields for Search integrations and links including Agent frameworks 5, AI assistants (MCP) 4, Automation 3. A measured desktop group uses 5 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "integrations",
+            "search"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 252,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Agent frameworks 5",
+              "AI assistants (MCP) 4",
+              "Automation 3"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "search",
+              "label": "Search integrations",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Agent frameworks",
+          "observation": "This section exposes fields for Search integrations and controls such as Talk to Cartesia. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "search",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 581,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 774,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "agent-frameworks-title",
+          "elements": {
+            "headings": [
+              "LiveKit",
+              "Pipecat",
+              "Vercel AI SDK",
+              "Rasa",
+              "Vision Agents by Stream"
+            ],
+            "links": [
+              "Agent frameworks 5",
+              "AI assistants (MCP) 4",
+              "Automation 3",
+              "Carriers and SIP 8",
+              "Cloud, inference and gateways 4",
+              "Commerce and finance 9",
+              "Contact centers 4"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "search",
+              "label": "Search integrations",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Talk to Cartesia"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "AI assistants (MCP)",
+          "observation": "This section exposes subsections such as Claude Code, Cursor, ChatGPT and links including MCP Claude Code Add Cartesia's MCP server to Claude Code with…, MCP Cursor Add Cartesia's MCP server or plugin to Cursor, then…, MCP ChatGPT Add Cartesia's MCP server to ChatGPT as a custom…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1696,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2511,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "ai-assistants-title",
+          "elements": {
+            "headings": [
+              "Claude Code",
+              "Cursor",
+              "ChatGPT",
+              "Grok"
+            ],
+            "links": [
+              "MCP Claude Code Add Cartesia's MCP server to Claude Code with…",
+              "MCP Cursor Add Cartesia's MCP server or plugin to Cursor, then…",
+              "MCP ChatGPT Add Cartesia's MCP server to ChatGPT as a custom…",
+              "MCP Grok Add the Cartesia plugin to Grok in one click, then ask…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Automation",
+          "observation": "This section exposes subsections such as Zapier, Make, n8n and links including Automation Zapier Send a voice agent's calls and tool requests…, Automation Make Trigger a Make scenario from a voice agent…, Automation n8n Call an n8n workflow from a voice agent through a…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2473,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3955,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "automation-title",
+          "elements": {
+            "headings": [
+              "Zapier",
+              "Make",
+              "n8n"
+            ],
+            "links": [
+              "Automation Zapier Send a voice agent's calls and tool requests…",
+              "Automation Make Trigger a Make scenario from a voice agent…",
+              "Automation n8n Call an n8n workflow from a voice agent through a…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Carriers and SIP",
+          "observation": "This section exposes subsections such as Twilio, Bandwidth, Telnyx and links including Official Twilio Connect your Twilio account to bring your…, Guide Bandwidth Stream Bandwidth calls to Cartesia speech to…, SIP trunk Telnyx Run a Cartesia voice agent on Telnyx numbers…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3223,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5003,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "carriers-sip-title",
+          "elements": {
+            "headings": [
+              "Twilio",
+              "Bandwidth",
+              "Telnyx",
+              "Plivo",
+              "Vonage",
+              "SIP trunking",
+              "SignalWire"
+            ],
+            "links": [
+              "Official Twilio Connect your Twilio account to bring your…",
+              "Guide Bandwidth Stream Bandwidth calls to Cartesia speech to…",
+              "SIP trunk Telnyx Run a Cartesia voice agent on Telnyx numbers…",
+              "SIP trunk Plivo Run a Cartesia voice agent on Plivo numbers with…",
+              "SIP trunk Vonage Run a Cartesia voice agent on Vonage numbers…",
+              "SIP trunk SIP trunking Point your carrier at sip.cartesia.ai and…",
+              "Built in SignalWire Use Cartesia voices from SignalWire's…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Cloud, inference and gateways",
+          "observation": "This section exposes subsections such as AWS, Together AI, TrueFoundry and links including Official AWS Subscribe to Cartesia through AWS Marketplace and…, Built in Together AI Cartesia text to speech is available on…, Built in TrueFoundry Route Cartesia text to speech and speech to…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4652,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7672,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "cloud-inference-title",
+          "elements": {
+            "headings": [
+              "AWS",
+              "Together AI",
+              "TrueFoundry",
+              "Cloudflare AI Gateway"
+            ],
+            "links": [
+              "Official AWS Subscribe to Cartesia through AWS Marketplace and…",
+              "Built in Together AI Cartesia text to speech is available on…",
+              "Built in TrueFoundry Route Cartesia text to speech and speech to…",
+              "Built in Cloudflare AI Gateway Route Cartesia text to speech…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Commerce and finance",
+          "observation": "This section exposes subsections such as Stripe, QuickBooks Online, Xero and links including Webhook tool Stripe Look up invoices and send a payment link…, Webhook tool QuickBooks Online Read open invoices, log a payment…, Webhook tool Xero Find a Xero contact, read outstanding invoices…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5429,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9099,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "commerce-finance-title",
+          "elements": {
+            "headings": [
+              "Stripe",
+              "QuickBooks Online",
+              "Xero",
+              "Oracle NetSuite",
+              "Odoo",
+              "Klaviyo",
+              "Shopify"
+            ],
+            "links": [
+              "Webhook tool Stripe Look up invoices and send a payment link…",
+              "Webhook tool QuickBooks Online Read open invoices, log a payment…",
+              "Webhook tool Xero Find a Xero contact, read outstanding invoices…",
+              "Webhook tool Oracle NetSuite Check order status, find the…",
+              "Webhook tool Odoo Find a contact, create a CRM lead and check a…",
+              "Webhook tool Klaviyo Find a Klaviyo profile by phone, save…",
+              "Webhook tool Shopify Answer where's-my-order calls with order…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Contact centers",
+          "observation": "This section exposes subsections such as Genesys, Amazon Connect, Five9 and links including Guide Genesys Use Cartesia voices in Genesys Cloud through the…, Phone hand-off Amazon Connect Pass calls between Amazon Connect…, Phone hand-off Five9 Pass calls between a Five9 IVR and a…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7197,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12138,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "contact-center-title",
+          "elements": {
+            "headings": [
+              "Genesys",
+              "Amazon Connect",
+              "Five9",
+              "NICE CXone"
+            ],
+            "links": [
+              "Guide Genesys Use Cartesia voices in Genesys Cloud through the…",
+              "Phone hand-off Amazon Connect Pass calls between Amazon Connect…",
+              "Phone hand-off Five9 Pass calls between a Five9 IVR and a…",
+              "Phone hand-off NICE CXone Pass calls between a CXone Studio…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "CRM and sales",
+          "observation": "This section exposes subsections such as HubSpot, Salesforce, GoHighLevel and links including Webhook tool HubSpot Webhook tools for HubSpot's CRM API: search…, Webhook tool Salesforce A voice agent that reads and writes…, Webhook tool GoHighLevel Webhook tools that let a Cartesia voice…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7974,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13531,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "crm-title",
+          "elements": {
+            "headings": [
+              "HubSpot",
+              "Salesforce",
+              "GoHighLevel",
+              "Pipedrive",
+              "Zoho CRM",
+              "Microsoft Dynamics 365",
+              "Attio"
+            ],
+            "links": [
+              "Webhook tool HubSpot Webhook tools for HubSpot's CRM API: search…",
+              "Webhook tool Salesforce A voice agent that reads and writes…",
+              "Webhook tool GoHighLevel Webhook tools that let a Cartesia voice…",
+              "Webhook tool Pipedrive Webhook tools for the Pipedrive API: find…",
+              "Webhook tool Zoho CRM Find or create Zoho CRM leads and add a…",
+              "Webhook tool Microsoft Dynamics 365 Find contacts and create…",
+              "Webhook tool Attio Find the caller in Attio by phone number,…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Customer support",
+          "observation": "This section exposes subsections such as Zendesk, Freshdesk, Intercom and links including Webhook tool Zendesk Create and update Zendesk tickets from a…, Webhook tool Freshdesk A webhook tool for the Freshdesk tickets…, Webhook tool Intercom Add phone to your Intercom support: a…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9715,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 16519,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "support-title",
+          "elements": {
+            "headings": [
+              "Zendesk",
+              "Freshdesk",
+              "Intercom",
+              "Zoho Desk",
+              "Jira Service Management",
+              "Gorgias",
+              "Help Scout"
+            ],
+            "links": [
+              "Webhook tool Zendesk Create and update Zendesk tickets from a…",
+              "Webhook tool Freshdesk A webhook tool for the Freshdesk tickets…",
+              "Webhook tool Intercom Add phone to your Intercom support: a…",
+              "Webhook tool Zoho Desk Find a Zoho Desk contact by phone, create…",
+              "Webhook tool Jira Service Management Raise service desk requests…",
+              "Webhook tool Gorgias Turn store support calls into Gorgias…",
+              "Webhook tool Help Scout Open phone conversations in your Help…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Field service and property",
+          "observation": "This section exposes subsections such as ServiceTitan, Housecall Pro, Jobber and links including Webhook tool ServiceTitan An AI voice agent that answers service…, Webhook tool Housecall Pro Give a Cartesia voice agent webhook…, Webhook tool Jobber Webhook tools that let a Cartesia voice…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11170,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 19162,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "field-service-title",
+          "elements": {
+            "headings": [
+              "ServiceTitan",
+              "Housecall Pro",
+              "Jobber",
+              "Buildium"
+            ],
+            "links": [
+              "Webhook tool ServiceTitan An AI voice agent that answers service…",
+              "Webhook tool Housecall Pro Give a Cartesia voice agent webhook…",
+              "Webhook tool Jobber Webhook tools that let a Cartesia voice…",
+              "Webhook tool Buildium Find the tenant and file a Buildium…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Healthcare and dental",
+          "observation": "This section exposes subsections such as Open Dental, athenahealth, Epic and links including Webhook tool Open Dental Webhook tools for Open Dental's REST…, Webhook tool athenahealth Voice agent for a practice on…, Webhook tool Epic A voice agent that reads open slots and routes…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11947,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 20588,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "healthcare-title",
+          "elements": {
+            "headings": [
+              "Open Dental",
+              "athenahealth",
+              "Epic",
+              "NexHealth"
+            ],
+            "links": [
+              "Webhook tool Open Dental Webhook tools for Open Dental's REST…",
+              "Webhook tool athenahealth Voice agent for a practice on…",
+              "Webhook tool Epic A voice agent that reads open slots and routes…",
+              "Webhook tool NexHealth Find open slots and book patients through…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Legal",
+          "observation": "This section exposes subsections such as Clio, MyCase and links including Webhook tool Clio A voice agent that takes first-contact legal…, Webhook tool MyCase Take first-contact legal calls and create a…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12724,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 21955,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "legal-title",
+          "elements": {
+            "headings": [
+              "Clio",
+              "MyCase"
+            ],
+            "links": [
+              "Webhook tool Clio A voice agent that takes first-contact legal…",
+              "Webhook tool MyCase Take first-contact legal calls and create a…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Messaging",
+          "observation": "This section exposes subsections such as Podium, Slack, WhatsApp and links including Webhook tool Podium Save callers as Podium contacts and have…, Webhook tool Slack A voice agent that posts call summaries and…, Webhook tool WhatsApp A phone agent that sends the caller an…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13162,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 22684,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "messaging-title",
+          "elements": {
+            "headings": [
+              "Podium",
+              "Slack",
+              "WhatsApp",
+              "Microsoft Teams"
+            ],
+            "links": [
+              "Webhook tool Podium Save callers as Podium contacts and have…",
+              "Webhook tool Slack A voice agent that posts call summaries and…",
+              "Webhook tool WhatsApp A phone agent that sends the caller an…",
+              "Webhook tool Microsoft Teams Post urgent calls and callback…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Phone systems",
+          "observation": "This section exposes subsections such as RingCentral, Nextiva, Dialpad and links including Phone hand-off RingCentral Forward RingCentral calls to a…, Phone hand-off Nextiva Forward a Nextiva user's calls to a…, Phone hand-off Dialpad Send callers from a Dialpad IVR menu…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13938,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 24051,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "phone-systems-title",
+          "elements": {
+            "headings": [
+              "RingCentral",
+              "Nextiva",
+              "Dialpad",
+              "Grasshopper",
+              "Ooma Office",
+              "Quo",
+              "8x8 Work"
+            ],
+            "links": [
+              "Phone hand-off RingCentral Forward RingCentral calls to a…",
+              "Phone hand-off Nextiva Forward a Nextiva user's calls to a…",
+              "Phone hand-off Dialpad Send callers from a Dialpad IVR menu…",
+              "Phone hand-off Grasshopper Forward a Grasshopper extension to a…",
+              "Phone hand-off Ooma Office Forward an Ooma Office user's calls…",
+              "Phone hand-off Quo Forward a Quo number, formerly OpenPhone, to…",
+              "Phone hand-off 8x8 Work Forward an 8x8 Work user's calls to a…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Real-time audio and video",
+          "observation": "This section exposes subsections such as Tencent RTC, Daily, Agora and links including Built in Tencent RTC Build voice agents on Tencent RTC's global…, Guide Daily Run a Cartesia-powered Pipecat bot in a Daily WebRTC…, Built in Agora Set Cartesia as the text to speech vendor for an…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16749,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 28927,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "realtime-rtc-title",
+          "elements": {
+            "headings": [
+              "Tencent RTC",
+              "Daily",
+              "Agora",
+              "VideoSDK"
+            ],
+            "links": [
+              "Built in Tencent RTC Build voice agents on Tencent RTC's global…",
+              "Guide Daily Run a Cartesia-powered Pipecat bot in a Daily WebRTC…",
+              "Built in Agora Set Cartesia as the text to speech vendor for an…",
+              "Built in VideoSDK Install VideoSDK's Cartesia plugin to give a…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Real-time avatars",
+          "observation": "This section exposes subsections such as LiveAvatar by HeyGen, Tavus, Anam and links including Built in LiveAvatar by HeyGen Give a LiveAvatar streaming avatar…, Built in Tavus Set Cartesia as the text to speech engine for a…, Built in Anam Give an Anam avatar a Cartesia voice and tune its…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17526,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 30353,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "realtime-avatars-title",
+          "elements": {
+            "headings": [
+              "LiveAvatar by HeyGen",
+              "Tavus",
+              "Anam",
+              "D-ID"
+            ],
+            "links": [
+              "Built in LiveAvatar by HeyGen Give a LiveAvatar streaming avatar…",
+              "Built in Tavus Set Cartesia as the text to speech engine for a…",
+              "Built in Anam Give an Anam avatar a Cartesia voice and tune its…",
+              "Built in D-ID Choose a Cartesia voice and model for D-ID agents…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Scheduling",
+          "observation": "This section exposes subsections such as Calendly, Cal.com, Google Calendar and links including Webhook tool Calendly Webhook tools that let a Cartesia voice…, Webhook tool Cal.com Two webhook tools for Cal.com's API: read…, Webhook tool Google Calendar A voice agent that checks free time…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 18277,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 31694,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "scheduling-title",
+          "elements": {
+            "headings": [
+              "Calendly",
+              "Cal.com",
+              "Google Calendar",
+              "Outlook Calendar",
+              "Acuity Scheduling",
+              "Square Appointments",
+              "Mindbody"
+            ],
+            "links": [
+              "Webhook tool Calendly Webhook tools that let a Cartesia voice…",
+              "Webhook tool Cal.com Two webhook tools for Cal.com's API: read…",
+              "Webhook tool Google Calendar A voice agent that checks free time…",
+              "Webhook tool Outlook Calendar Check free time and book events on…",
+              "Webhook tool Acuity Scheduling Read open Acuity times and book…",
+              "Webhook tool Square Appointments Find open Square Appointments…",
+              "Webhook tool Mindbody Read a studio's Mindbody class schedule…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Spreadsheets and work management",
+          "observation": "This section exposes subsections such as Google Sheets, Airtable, Notion and links including Webhook tool Google Sheets Log each call or lead as a row in…, Webhook tool Airtable Log each call or lead as an Airtable…, Webhook tool Notion File each call as a page in a Notion…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 19706,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 33966,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "work-management-title",
+          "elements": {
+            "headings": [
+              "Google Sheets",
+              "Airtable",
+              "Notion",
+              "monday.com"
+            ],
+            "links": [
+              "Webhook tool Google Sheets Log each call or lead as a row in…",
+              "Webhook tool Airtable Log each call or lead as an Airtable…",
+              "Webhook tool Notion File each call as a page in a Notion…",
+              "Webhook tool monday.com Turn phone requests into items on a…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Testing and evals",
+          "observation": "This section exposes subsections such as Cekura, DeepEval and links including Built in Cekura Give Cekura's simulated test personas Cartesia…, Built in DeepEval Have DeepEval's simulated users speak to your…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20482,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 35366,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "testing-title",
+          "elements": {
+            "headings": [
+              "Cekura",
+              "DeepEval"
+            ],
+            "links": [
+              "Built in Cekura Give Cekura's simulated test personas Cartesia…",
+              "Built in DeepEval Have DeepEval's simulated users speak to your…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Voice agent platforms",
+          "observation": "This section exposes subsections such as Vapi, Retell AI, Thoughtly and links including Built in Vapi Pick a Cartesia voice or transcriber for a Vapi…, Built in Retell AI Choose Cartesia voices for Retell phone…, Built in Thoughtly New Thoughtly phone agents use Cartesia…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20894,
+              "wrapperWidthPx": 959,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 36095,
+              "wrapperWidthPx": 356
+            }
+          },
+          "anchor": "voice-agent-platforms-title",
+          "elements": {
+            "headings": [
+              "Vapi",
+              "Retell AI",
+              "Thoughtly",
+              "Bolna",
+              "Ultravox",
+              "Voiceflow"
+            ],
+            "links": [
+              "Built in Vapi Pick a Cartesia voice or transcriber for a Vapi…",
+              "Built in Retell AI Choose Cartesia voices for Retell phone…",
+              "Built in Thoughtly New Thoughtly phone agents use Cartesia…",
+              "Built in Bolna Choose Cartesia as the voice provider for a Bolna…",
+              "Built in Ultravox Add your Cartesia API key to Ultravox and set…",
+              "Built in Voiceflow Choose a Cartesia voice and language in a…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Building an integration?",
+          "observation": "This section exposes links including Contact us. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22081,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 38147,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Contact us"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started today",
+          "observation": "This section exposes links including Contact Sales, Try Cartesia. A measured desktop group uses 2 columns.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22278,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 38380,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Contact Sales",
+              "Try Cartesia"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English and links including Cartesia home, LinkedIn, GitHub. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22622,
+              "wrapperWidthPx": 1278,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 38867,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia home",
+              "LinkedIn",
+              "GitHub",
+              "Ask ChatGPT about Cartesia (opens in a new tab)",
+              "Ask Claude about Cartesia (opens in a new tab)",
+              "Ask Perplexity about Cartesia (opens in a new tab)",
+              "Ask Google AI about Cartesia (opens in a new tab)"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.cartesia.ai/contact",
+      "title": "Talk to sales",
+      "summary": "Contact or demo page with Talk to sales, The #1 platform for production voice..",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Cartesia, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia",
+              "Customers",
+              "Pricing",
+              "Sign in",
+              "Contact Sales",
+              "Try Cartesia"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Talk to sales",
+          "observation": "This section exposes fields for Work email, First name, Last name, Your use case (optional) and controls such as Get in touch.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "email",
+            "text",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 151,
+              "wrapperWidthPx": 452
+            },
+            "mobile": {
+              "anchorY": 553,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Privacy Policy",
+              "Help Center",
+              "-89% customer wait time",
+              "<0.1% error rate on production calls",
+              "42% of dropped-off applicants at a major lender returned to…"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "First name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Last name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Your use case (optional)",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get in touch"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "The #1 platform for production voice.",
+          "observation": "This section exposes fields for Work email, First name, Last name, Your use case (optional) and controls such as Get in touch. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "email",
+            "text",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 260,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 138,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Privacy Policy",
+              "Help Center",
+              "-89% customer wait time",
+              "<0.1% error rate on production calls",
+              "42% of dropped-off applicants at a major lender returned to…"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "First name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Last name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Your use case (optional)",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get in touch"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English and links including Cartesia home, LinkedIn, GitHub. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 901,
+              "wrapperWidthPx": 1278,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1501,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia home",
+              "LinkedIn",
+              "GitHub",
+              "Ask ChatGPT about Cartesia (opens in a new tab)",
+              "Ask Claude about Cartesia (opens in a new tab)",
+              "Ask Perplexity about Cartesia (opens in a new tab)",
+              "Ask Google AI about Cartesia (opens in a new tab)"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.cartesia.ai/customers",
+      "title": "Built with Cartesia.",
+      "summary": "Customer stories with Built with Cartesia..",
+      "discoveredFrom": "https://www.cartesia.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Products, Solutions, Resources and links including Cartesia, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia",
+              "Customers",
+              "Pricing",
+              "Sign in",
+              "Contact Sales",
+              "Try Cartesia"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Products"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Built with Cartesia.",
+          "observation": "This section exposes controls such as Talk to Cartesia and subsections such as 2X Solutions Builds Secure, TCPA-Compliant Voice AI with Cartesia, Fundamento Runs Millions of Financial Services Calls on Cartesia, Together AI Chooses Cartesia as Dedicated Model Partner for…. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 179,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "2X Solutions Builds Secure, TCPA-Compliant Voice AI with Cartesia",
+              "Fundamento Runs Millions of Financial Services Calls on Cartesia",
+              "Together AI Chooses Cartesia as Dedicated Model Partner for…",
+              "Cartesia is the Default Voice Provider for Thoughtly’s GTM Agents",
+              "Lorikeet's AI Concierge Resolves Complex Customer Issues with…",
+              "Blue Machines AI and Cartesia Partner to Bring India-Resident,…",
+              "Bolna Scales Production-Grade Voice AI Across India with…"
+            ],
+            "links": [
+              "Read story",
+              "2X Solutions Builds Secure, TCPA-Compliant Voice AI with…",
+              "Fundamento Runs Millions of Financial Services Calls on Cartesia…",
+              "Together AI Chooses Cartesia as Dedicated Model Partner for…",
+              "Cartesia is the Default Voice Provider for Thoughtly’s GTM…",
+              "Lorikeet's AI Concierge Resolves Complex Customer Issues with…",
+              "Blue Machines AI and Cartesia Partner to Bring India-Resident,…"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Talk to Cartesia"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English and links including Cartesia home, LinkedIn, GitHub. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5191,
+              "wrapperWidthPx": 1278,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12623,
+              "wrapperWidthPx": 356
+            }
+          },
+          "elements": {
+            "links": [
+              "Cartesia home",
+              "LinkedIn",
+              "GitHub",
+              "Ask ChatGPT about Cartesia (opens in a new tab)",
+              "Ask Claude about Cartesia (opens in a new tab)",
+              "Ask Perplexity about Cartesia (opens in a new tab)",
+              "Ask Google AI about Cartesia (opens in a new tab)"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

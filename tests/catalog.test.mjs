@@ -20,9 +20,13 @@ test('the catalog command runs from a linked skill directory outside the repo', 
 });
 
 test('the seed includes fifty complete page inventories', () => {
-  const { sites, sections } = validateCatalog(catalog);
+  const { sites, pages, sections, loginPages, signupPages } = validateCatalog(catalog);
   assert.equal(sites, 50);
-  assert.ok(sections >= 400);
+  assert.ok(pages >= 300);
+  assert.ok(sections >= 2000);
+  assert.ok(loginPages >= 20);
+  assert.ok(signupPages >= 15);
+  assert.ok(catalog.sites.every(site => site.pages.length >= 2 && site.access.login && site.access.signup));
   const types = new Set(catalog.sites.flatMap(({ sections }) => sections.map(({ type }) => type)));
   assert.ok(types.has('Hero') && types.has('Pricing comparison') && types.has('Integration directory'));
 });
@@ -40,8 +44,32 @@ test('section searches prefer the requested job and return original page URLs', 
   const pricing = searchCatalog(catalog, 'pricing comparison table billing', 4);
   assert.ok(pricing.length === 4);
   assert.equal(pricing[0].type, 'Pricing comparison');
-  assert.ok(pricing.every(result => catalog.sites.some(site => site.name === result.site && site.pageUrl === result.pageUrl)));
+  assert.ok(pricing.every(result => catalog.sites.some(site =>
+    site.name === result.site && (site.pageUrl === result.pageUrl || site.pages.some(page => page.url === result.pageUrl))
+  )));
   assert.ok(pricing.every(({ discoveryUrl }) => discoveryUrl === undefined));
   assert.equal(searchCatalog(catalog, 'integration directories by category', 1)[0].type, 'Integration directory');
   assert.deepEqual(searchCatalog(catalog, 'zymurgy'), []);
+});
+
+test('lookup distinguishes public account entry from unavailable access', () => {
+  const index = describeSite(catalog, 'Cal.com', { pages: true });
+  assert.match(index, /login — observed/);
+  assert.match(index, /signup — observed/);
+  const login = describeSite(catalog, 'Cal.com', { page: '/auth/login' });
+  assert.match(login, /https:\/\/app\.cal\.com\/auth\/login/);
+  assert.match(login, /fields — Email \(email\), Password \(password\)/);
+  assert.match(login, /Sign in with Google/);
+  const blocked = describeSite(catalog, 'Cloudflare', { pages: true });
+  assert.match(blocked, /login — blocked/);
+  assert.throws(() => describeSite(catalog, 'Cloudflare', { page: 'login' }), /Use --pages to see coverage/);
+});
+
+test('page-aware search returns only the requested site and page type', () => {
+  const results = searchCatalog(catalog, 'email password provider', 8, { page: 'login', site: 'cal-com' });
+  assert.ok(results.length >= 2);
+  assert.ok(results.every(row => row.site === 'Cal.com' && row.pageType === 'login' && row.pageUrl === 'https://app.cal.com/auth/login'));
+  const fields = results.flatMap(result => result.fields ?? []).map(field => field.type);
+  assert.ok(fields.includes('email') && fields.includes('password'));
+  assert.deepEqual(searchCatalog(catalog, 'login form', 8, { page: 'login', site: 'Cloudflare' }), []);
 });

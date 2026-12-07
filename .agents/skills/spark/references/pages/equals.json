@@ -1,0 +1,1344 @@
+{
+  "siteId": "equals",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://go.equals.com/"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://go.equals.com/",
+      "title": "Sign in to Equals",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://equals.com/about/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to Equals",
+          "observation": "This section exposes fields for Email and links including Request a demo.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 317,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 289,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Request a demo"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://go.equals.com/auth/new"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://equals.com/pricing/",
+      "title": "Pricing",
+      "summary": "Pricing with Pricing, Compare plans, Some numbers can’t be wrong. See why teams choose Equals for….",
+      "discoveredFrom": "https://equals.com/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Use cases, Get a demo and links including Equals home, ARR Daily Pulse, ARR Dashboard.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Equals home",
+              "ARR Daily Pulse",
+              "ARR Dashboard",
+              "ARR Spreadsheet",
+              "Average Contract Value",
+              "Customer Dashboard",
+              "Customer Retention Cohorts"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Use cases"
+            },
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing",
+          "observation": "This section exposes fields for Enter your work email and controls such as Get a demo.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 132,
+              "wrapperWidthPx": 1266
+            },
+            "mobile": {
+              "anchorY": 117,
+              "wrapperWidthPx": 358
+            }
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your work email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Compare plans",
+          "observation": "This section exposes fields for Enter email and controls such as Get a demo.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1259,
+              "wrapperWidthPx": 1266
+            },
+            "mobile": {
+              "anchorY": 2183,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "tables",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Some numbers can’t be wrong. See why teams choose Equals for…",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2933,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6755,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4621,
+              "wrapperWidthPx": 1266
+            },
+            "mobile": {
+              "anchorY": 8813,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Stop vibe-coding your numbers. Start trusting them.",
+          "observation": "This section exposes fields for Enter your work email and controls such as Get a demo.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5528,
+              "wrapperWidthPx": 1306
+            },
+            "mobile": {
+              "anchorY": 9698,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your work email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including The Ultimate Guide to ARR, The Guide to SaaS Metrics, Customers. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5796,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9938,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "The Ultimate Guide to ARR",
+              "The Guide to SaaS Metrics",
+              "Customers",
+              "Launches",
+              "Pricing",
+              "Use cases",
+              "About"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://equals.com/",
+      "title": "What’s after Excel?",
+      "summary": "Homepage with What’s after Excel?, A single source of truth for the entire team. Same question?…, Understand your pipeline, ARR, engagement, and more. Build once,….",
+      "discoveredFrom": "https://equals.com/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Use cases, Get a demo and links including Equals home, ARR Daily Pulse, ARR Dashboard.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Equals home",
+              "ARR Daily Pulse",
+              "ARR Dashboard",
+              "ARR Spreadsheet",
+              "Average Contract Value",
+              "Customer Dashboard",
+              "Customer Retention Cohorts"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Use cases"
+            },
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "What’s after Excel?",
+          "observation": "This section exposes fields for Enter your work email and controls such as Get a demo. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 162,
+              "wrapperWidthPx": 1306,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 101,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your work email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "A single source of truth for the entire team. Same question?…",
+          "observation": "This section exposes controls such as Used Equals integration and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1122,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 815,
+              "wrapperWidthPx": 358,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Used Equals integration"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Understand your pipeline, ARR, engagement, and more. Build once,…",
+          "observation": "This section exposes controls such as RevOps Analyst at a Series C startup Build a daily pipeline…, Head of RevOps at an AI company Which customers are dragging…, Founder at a Series A startup Build a weekly ARR dashboard with… and video. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2312,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2015,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "RevOps Analyst at a Series C startup Build a daily pipeline…"
+            },
+            {
+              "type": "button",
+              "label": "Head of RevOps at an AI company Which customers are dragging…"
+            },
+            {
+              "type": "button",
+              "label": "Founder at a Series A startup Build a weekly ARR dashboard with…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Wire your numbers into how your company operates. A system, not…",
+          "observation": "This section exposes controls such as Used Equals MCP. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3692,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4182,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Used Equals MCP"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Equals syncs your team’s tools to a managed warehouse. No data…",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5778,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7404,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How serious teams use AI to deliver trusted answers to their…",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7100,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8118,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Stop vibe-coding your numbers. Start trusting them.",
+          "observation": "This section exposes fields for Enter your work email and controls such as Get a demo.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8589,
+              "wrapperWidthPx": 1306
+            },
+            "mobile": {
+              "anchorY": 9875,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your work email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including The Ultimate Guide to ARR, The Guide to SaaS Metrics, Customers. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8857,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10115,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "The Ultimate Guide to ARR",
+              "The Guide to SaaS Metrics",
+              "Customers",
+              "Launches",
+              "Pricing",
+              "Use cases",
+              "About"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.equals.com/",
+      "title": "Welcome to Equals Documentation",
+      "summary": "Documentation with Welcome to Equals Documentation, Get Up and Running, Explore the Documentation.",
+      "discoveredFrom": "https://equals.com/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search..., Ask Assistant, Change theme preference and links including Concepts home page, Home, Documentation.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Concepts home page",
+              "Home",
+              "Documentation"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search..."
+            },
+            {
+              "type": "button",
+              "label": "Ask Assistant"
+            },
+            {
+              "type": "disclosure",
+              "label": "Change theme preference"
+            },
+            {
+              "type": "button",
+              "label": "Toggle assistant panel"
+            },
+            {
+              "type": "button",
+              "label": "Navigation Equals Documentation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Welcome to Equals Documentation",
+          "observation": "This section exposes controls such as Search docs, endpoints, guides… ⌘ K, Search docs, endpoints, guides….",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 293,
+              "wrapperWidthPx": 1472
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 422
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search docs, endpoints, guides… ⌘ K"
+            },
+            {
+              "type": "button",
+              "label": "Search docs, endpoints, guides…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Get Up and Running",
+          "observation": "This section exposes controls such as Copy the contents from the code block, Ask Assistant and links including workspace, Settings > Workspace, databases and warehouses.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 840,
+              "wrapperWidthPx": 1120
+            },
+            "mobile": {
+              "anchorY": 505,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "workspace",
+              "Settings > Workspace",
+              "databases and warehouses",
+              "Stripe",
+              "Equals Warehouse",
+              "SQL editor",
+              "query builder"
+            ],
+            "present": [
+              "code blocks"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy the contents from the code block"
+            },
+            {
+              "type": "button",
+              "label": "Ask Assistant"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Explore the Documentation",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1738,
+              "wrapperWidthPx": 1120
+            },
+            "mobile": {
+              "anchorY": 1903,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Connect Data",
+          "observation": "This section exposes controls such as View datasources, Learn about Views and subsections such as Transform Data. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1895,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2084,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_7barmhkd74t9_",
+          "elements": {
+            "headings": [
+              "Transform Data"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "View datasources"
+            },
+            {
+              "type": "button",
+              "label": "Learn about Views"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Explore Data",
+          "observation": "This section exposes controls such as View datasources, Learn about Views, Start querying and subsections such as Analyze Data. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2121,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2584,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_fbarmhkd74t9_",
+          "elements": {
+            "headings": [
+              "Analyze Data"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "View datasources"
+            },
+            {
+              "type": "button",
+              "label": "Learn about Views"
+            },
+            {
+              "type": "button",
+              "label": "Start querying"
+            },
+            {
+              "type": "button",
+              "label": "Build analyses"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Connect Your Data",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2342,
+              "wrapperWidthPx": 1120
+            },
+            "mobile": {
+              "anchorY": 3079,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "AWS RDS",
+          "observation": "This section exposes subsections such as AWS Redshift, BigQuery, Snowflake. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2499,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3260,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_bfarmhkd74t9_",
+          "elements": {
+            "headings": [
+              "AWS Redshift",
+              "BigQuery",
+              "Snowflake"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "PostgreSQL",
+          "observation": "This section exposes subsections such as Supabase, PlanetScale, Azure SQL and links including View all datasources →. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2625,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3764,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_1bfarmhkd74t9_",
+          "elements": {
+            "headings": [
+              "Supabase",
+              "PlanetScale",
+              "Azure SQL"
+            ],
+            "links": [
+              "View all datasources →"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Learn to Build Analyses",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2794,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4311,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Organizing Workbooks",
+          "observation": "This section exposes subsections such as Preparing Data, Building Analyses. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2951,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4516,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "_R_7jarmhkd74t9_",
+          "elements": {
+            "headings": [
+              "Preparing Data",
+              "Building Analyses"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "This section exposes controls such as How do you keep my credentials secure?, Do you connect from a static IP?, What datasources are supported?.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "docs",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3096,
+              "wrapperWidthPx": 1120
+            },
+            "mobile": {
+              "anchorY": 4961,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How do you keep my credentials secure?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you connect from a static IP?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What datasources are supported?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is the Equals Warehouse?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Need help?",
+          "observation": "This section exposes links including Tutorials, Email Support. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3494,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5407,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Tutorials",
+              "Email Support"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://equals.com/customers/",
+      "title": "Customers",
+      "summary": "Customer stories with Customers, Stop vibe-coding your numbers. Start trusting them..",
+      "discoveredFrom": "https://equals.com/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Use cases, Get a demo and links including Equals home, ARR Daily Pulse, ARR Dashboard.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Equals home",
+              "ARR Daily Pulse",
+              "ARR Dashboard",
+              "ARR Spreadsheet",
+              "Average Contract Value",
+              "Customer Dashboard",
+              "Customer Retention Cohorts"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Use cases"
+            },
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Customers",
+          "observation": "This section exposes subsections such as 4.8 out of 5 and links including Read case study →, Read G2 reviews. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 132,
+              "wrapperWidthPx": 1306,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 101,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "4.8 out of 5"
+            ],
+            "links": [
+              "Read case study →",
+              "Read G2 reviews"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Stop vibe-coding your numbers. Start trusting them.",
+          "observation": "This section exposes fields for Enter your work email and controls such as Get a demo.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5454,
+              "wrapperWidthPx": 1306
+            },
+            "mobile": {
+              "anchorY": 7391,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your work email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get a demo"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including The Ultimate Guide to ARR, The Guide to SaaS Metrics, Customers. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5722,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7631,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "The Ultimate Guide to ARR",
+              "The Guide to SaaS Metrics",
+              "Customers",
+              "Launches",
+              "Pricing",
+              "Use cases",
+              "About"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

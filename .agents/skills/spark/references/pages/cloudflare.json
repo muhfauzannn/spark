@@ -1,0 +1,1773 @@
+{
+  "siteId": "cloudflare",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "blocked",
+      "url": "https://dash.cloudflare.com/login",
+      "resolvedUrl": "https://dash.cloudflare.com/login",
+      "httpStatus": 403
+    },
+    "signup": {
+      "status": "blocked",
+      "url": "https://dash.cloudflare.com/sign-up",
+      "resolvedUrl": "https://dash.cloudflare.com/sign-up",
+      "httpStatus": 403
+    }
+  },
+  "pages": [
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.cloudflare.com/plans/",
+      "title": "Scale predictably",
+      "summary": "Pricing with Scale predictably, Get more from Cloudflare, Cloudflare powers 1 in 5 sites on the Internet.",
+      "discoveredFrom": "https://www.cloudflare.com/products/browser-run/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search Cloudflare, Open menu and links including Cloudflare logo, Products, Solutions.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cloudflare logo",
+              "Products",
+              "Solutions",
+              "Resources",
+              "Pricing",
+              "Login",
+              "Contact sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search Cloudflare"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Scale predictably",
+          "observation": "This section exposes controls such as Network & CDN tab, SASE / Zero Trust tab, Compute & Storage tab and subsections such as Free, Pro, Business.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "tab",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 203,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 99,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pricing-title",
+          "elements": {
+            "headings": [
+              "Free",
+              "Pro",
+              "Business",
+              "Contract"
+            ],
+            "links": [
+              "Get started",
+              "See plans"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Network & CDN tab"
+            },
+            {
+              "type": "tab",
+              "label": "SASE / Zero Trust tab"
+            },
+            {
+              "type": "tab",
+              "label": "Compute & Storage tab"
+            },
+            {
+              "type": "button",
+              "label": "Expand all"
+            },
+            {
+              "type": "disclosure",
+              "label": "Core Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Support"
+            },
+            {
+              "type": "disclosure",
+              "label": "Rules & Routing"
+            },
+            {
+              "type": "disclosure",
+              "label": "Security"
+            },
+            {
+              "type": "disclosure",
+              "label": "Platform"
+            },
+            {
+              "type": "disclosure",
+              "label": "Platform categories"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Get more from Cloudflare",
+          "observation": "This section exposes links including Activate, Speed Up My Site, Register. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2065,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2915,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Activate",
+              "Speed Up My Site",
+              "Register",
+              "Get started"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Cloudflare powers 1 in 5 sites on the Internet",
+          "observation": "This section exposes controls such as Currently showing the Shopify customer story, Show the Intercom customer story, Show the DoorDash customer story and subsections such as “ For Shopify, the real challenge is not about how many…, Powerful primitives, seamlessly integrated.. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3063,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4842,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "“ For Shopify, the real challenge is not about how many…",
+              "Powerful primitives, seamlessly integrated."
+            ],
+            "links": [
+              "Compute",
+              "Browser Run Automated browsers",
+              "Containers Any language, anywhere",
+              "Durable Objects Stateful compute",
+              "Sandboxes Secure code execution",
+              "Workers Global serverless functions",
+              "Workers for Platforms Programmable Platform Solutions"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Currently showing the Shopify customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Intercom customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the DoorDash customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Discord customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Zendesk customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Lovable customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the npm customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the SiteGPT customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Liveblocks customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Leagued customer story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build without boundaries",
+          "observation": "This section exposes links including Start building for free, View docs. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5661,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9631,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start building for free",
+              "View docs"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Your privacy choices and links including Plans, Contact sales, Partners. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6068,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10357,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Plans",
+              "Contact sales",
+              "Partners",
+              "Find a partner",
+              "Startups",
+              "Under attack?",
+              "Domain name search"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Your privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.cloudflare.com/",
+      "title": "Everything we learned from powering 20% of the Internet—yours by default",
+      "summary": "Homepage with Everything we learned from powering 20% of the Internet—yours by…, Region: Earth, Cloudflare powers 45% of the Fortune 500.",
+      "discoveredFrom": "https://www.cloudflare.com/products/browser-run/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search Cloudflare, Open menu and links including Cloudflare logo, Products, Solutions.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cloudflare logo",
+              "Products",
+              "Solutions",
+              "Resources",
+              "Pricing",
+              "Under attack?",
+              "Login"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search Cloudflare"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Everything we learned from powering 20% of the Internet—yours by…",
+          "observation": "This section exposes links including Start building for free and images, video.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 289,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 150,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start building for free"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Region: Earth",
+          "observation": "This section exposes subsections such as Run everywhere, Run anywhere, Run at massive scale. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 892,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 792,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Run everywhere",
+              "Run anywhere",
+              "Run at massive scale"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Cloudflare powers 45% of the Fortune 500",
+          "observation": "This section exposes controls such as Currently showing the Shopify customer story, Show the Intercom customer story, Show the DoorDash customer story and subsections such as “ For Shopify, the real challenge is not about how many…. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1803,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2050,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "“ For Shopify, the real challenge is not about how many…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Currently showing the Shopify customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Intercom customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the DoorDash customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Discord customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Zendesk customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Lovable customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the npm customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the SiteGPT customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Liveblocks customer story"
+            },
+            {
+              "type": "button",
+              "label": "Show the Leagued customer story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Why choose Cloudflare",
+          "observation": "This section exposes subsections such as Fighting infra with “cloud”, Shipping with Cloudflare.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2712,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Fighting infra with “cloud”",
+              "Shipping with Cloudflare"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Pay only when your code runs",
+          "observation": "This section exposes controls such as Network & CDN tab, SASE / Zero Trust tab, Compute & Storage tab and subsections such as Pay for clean traffic, Tailored to your team, One network for users, apps, and data.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3499,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4285,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pay for clean traffic",
+              "Tailored to your team",
+              "One network for users, apps, and data",
+              "Fits into your existing workflows",
+              "Fast path to AI adoption",
+              "Secure by default"
+            ],
+            "links": [
+              "See Free plan",
+              "See Pro plan",
+              "See Business plan",
+              "See Contract plan"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Network & CDN tab"
+            },
+            {
+              "type": "tab",
+              "label": "SASE / Zero Trust tab"
+            },
+            {
+              "type": "tab",
+              "label": "Compute & Storage tab"
+            },
+            {
+              "type": "button",
+              "label": "Enter"
+            },
+            {
+              "type": "disclosure",
+              "label": "Platform categories"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build without boundaries",
+          "observation": "This section exposes links including Start building for free, View docs. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5633,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7711,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start building for free",
+              "View docs"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Your privacy choices and links including Plans, Contact sales, Partners. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6040,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8436,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Plans",
+              "Contact sales",
+              "Partners",
+              "Find a partner",
+              "Startups",
+              "Under attack?",
+              "Domain name search"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Your privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.cloudflare.com/solutions/",
+      "title": "Cloudflare Solutions",
+      "summary": "Product page with Cloudflare Solutions, Agentic Commerce Make your store agent-ready — on your terms See, Build without boundaries.",
+      "discoveredFrom": "https://www.cloudflare.com/products/browser-run/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search Cloudflare, Open menu and links including Cloudflare logo, Products, Solutions.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cloudflare logo",
+              "Products",
+              "Solutions",
+              "Resources",
+              "Pricing",
+              "Login",
+              "Contact sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search Cloudflare"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Cloudflare Solutions",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 172,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 127,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Agentic Commerce Make your store agent-ready — on your terms See",
+          "observation": "This section exposes links including See solution about Agentic Commerce, See solution about AI, See solution about AI Security. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 408,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 316,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "solutions-page-benefits",
+          "elements": {
+            "links": [
+              "See solution about Agentic Commerce",
+              "See solution about AI",
+              "See solution about AI Security",
+              "See solution about Financial Services",
+              "See solution about Frontends",
+              "See solution about Healthcare",
+              "See solution about Network"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build without boundaries",
+          "observation": "This section exposes links including Start building for free, View docs. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1751,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3763,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start building for free",
+              "View docs"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Your privacy choices and links including Plans, Contact sales, Partners. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2159,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4489,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Plans",
+              "Contact sales",
+              "Partners",
+              "Find a partner",
+              "Startups",
+              "Under attack?",
+              "Domain name search"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Your privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://developers.cloudflare.com/",
+      "title": "Cloudflare Developer Docs",
+      "summary": "Documentation with Cloudflare Developer Docs, Powerful primitives, seamlessly integrated, Build with your favorite AI agent.",
+      "discoveredFrom": "https://www.cloudflare.com/products/browser-run/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search, Theme: system. Activate to switch to light., Open navigation and links including Cloudflare Docs, Directory, API.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cloudflare Docs",
+              "Directory",
+              "API",
+              "SDKs",
+              "Changelog",
+              "GitHub",
+              "Log in"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search"
+            },
+            {
+              "type": "button",
+              "label": "Theme: system. Activate to switch to light."
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Cloudflare Developer Docs",
+          "observation": "This section exposes controls such as Copy prompt and links including Get started.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 139,
+              "wrapperWidthPx": 1025
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy prompt"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Powerful primitives, seamlessly integrated",
+          "observation": "This section exposes controls such as Wrangler, CF, Compute and subsections such as Deploy with one command.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 467,
+              "wrapperWidthPx": 1025
+            },
+            "mobile": {
+              "anchorY": 425,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "build-heading",
+          "elements": {
+            "headings": [
+              "Deploy with one command"
+            ],
+            "links": [
+              "Create your first Worker",
+              "Workers",
+              "Containers",
+              "Durable Objects",
+              "Queues",
+              "Flagship"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Wrangler"
+            },
+            {
+              "type": "button",
+              "label": "CF"
+            },
+            {
+              "type": "tab",
+              "label": "Compute"
+            },
+            {
+              "type": "tab",
+              "label": "AI"
+            },
+            {
+              "type": "tab",
+              "label": "Storage & Databases"
+            },
+            {
+              "type": "tab",
+              "label": "Media"
+            },
+            {
+              "type": "button",
+              "label": "Copy to clipboard"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Build with your favorite AI agent",
+          "observation": "This section exposes controls such as Copy prompt and subsections such as Browse all agent setup guides.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 989,
+              "wrapperWidthPx": 1025,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1042,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "agents-heading",
+          "elements": {
+            "headings": [
+              "Browse all agent setup guides"
+            ],
+            "links": [
+              "All agents"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy prompt"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Guides",
+          "observation": "This section exposes subsections such as Stop malicious bots while allowing legitimate traffic, Stop account takeover attacks, Get your storefront ready for AI shopping agents and links including View all guides, E-COMMERCE Get your storefront ready for AI shopping agents Find…, SECURITY Stop malicious bots while allowing legitimate traffic…. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1233,
+              "wrapperWidthPx": 1025,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1384,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "guides-heading",
+          "elements": {
+            "headings": [
+              "Stop malicious bots while allowing legitimate traffic",
+              "Stop account takeover attacks",
+              "Get your storefront ready for AI shopping agents",
+              "Protect your forms from spam and abuse",
+              "Enforce HTTPS and encrypt all traffic"
+            ],
+            "links": [
+              "View all guides",
+              "E-COMMERCE Get your storefront ready for AI shopping agents Find…",
+              "SECURITY Stop malicious bots while allowing legitimate traffic…",
+              "SECURITY Stop account takeover attacks Block credential stuffing…",
+              "SECURITY Protect your forms from spam and abuse Block spam…",
+              "WEBSITES Enforce HTTPS and encrypt all traffic Configure SSL/TLS…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "What's new",
+          "observation": "This section exposes subsections such as Kitesurf adds WebMCP updates, custom elements, and rendering…, Control spend and model access with AI Gateway policies, Recover access to your User Profile after losing your 2FA device. and links including View Changelog, Dec 04, 2026 AI GATEWAY Control spend and model access with AI…, Dec 04 BROWSER RUN Kitesurf adds WebMCP updates, custom…. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1938,
+              "wrapperWidthPx": 1025,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2700,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "changelog-heading",
+          "elements": {
+            "headings": [
+              "Kitesurf adds WebMCP updates, custom elements, and rendering…",
+              "Control spend and model access with AI Gateway policies",
+              "Recover access to your User Profile after losing your 2FA device.",
+              "Lower latency and higher throughput for K2 Consume",
+              "Basin Catalog now supports object-level role-based access control",
+              "Basin SQL JSON functions now support documents up to 16 MiB",
+              "Subscribe to Stream events with Queues"
+            ],
+            "links": [
+              "View Changelog",
+              "Dec 04, 2026 AI GATEWAY Control spend and model access with AI…",
+              "Dec 04 BROWSER RUN Kitesurf adds WebMCP updates, custom…",
+              "Dec 04 CLOUDFLARE FUNDAMENTALS Recover access to your User…",
+              "Dec 04 K2 Lower latency and higher throughput for K2 Consume…",
+              "Dec 03 BASIN CATALOG Basin Catalog now supports object-level…",
+              "Dec 03 BASIN SQL Basin SQL JSON functions now support documents…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Security that scales",
+          "observation": "This section exposes subsections such as PUBLIC WEBSITES & APPS, CORPORATE AND HOME NETWORKS and links including WAF Protect your applications without sacrificing performance…, SSL/TLS Encrypt your site in minutes Streamline TLS Certificate…, TURNSTILE Verify visitors without CAPTCHA Confirm web visitors…. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2865,
+              "wrapperWidthPx": 1025,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4727,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "secure-heading",
+          "elements": {
+            "headings": [
+              "PUBLIC WEBSITES & APPS",
+              "CORPORATE AND HOME NETWORKS"
+            ],
+            "links": [
+              "WAF Protect your applications without sacrificing performance…",
+              "SSL/TLS Encrypt your site in minutes Streamline TLS Certificate…",
+              "TURNSTILE Verify visitors without CAPTCHA Confirm web visitors…",
+              "TUNNEL Securely connect origins with post-quantum encrypted…",
+              "ACCESS Secure internal applications with Cloudflare Access…",
+              "GATEWAY Secure Internet browsing without disruptions…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Faster web performance",
+          "observation": "This section exposes subsections such as Fast, reliable and resilient DNS queries, Minimize origin load and accelerate dynamic content, Default caching for static assets, with cache rules for full… and links including Explore Directory, DNS Fast, reliable and resilient DNS queries World's fastest…, SMART SHIELD Minimize origin load and accelerate dynamic content…. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3730,
+              "wrapperWidthPx": 1025,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6476,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "accelerate-heading",
+          "elements": {
+            "headings": [
+              "Fast, reliable and resilient DNS queries",
+              "Minimize origin load and accelerate dynamic content",
+              "Default caching for static assets, with cache rules for full…",
+              "Assess your site speed and apply recommended optimizations",
+              "Transform, optimize, and deliver images worldwide",
+              "Understand the performance of your web pages"
+            ],
+            "links": [
+              "Explore Directory",
+              "DNS Fast, reliable and resilient DNS queries World's fastest…",
+              "SMART SHIELD Minimize origin load and accelerate dynamic content…",
+              "CDN Default caching for static assets, with cache rules for full…",
+              "SPEED Assess your site speed and apply recommended optimizations…",
+              "IMAGES Transform, optimize, and deliver images worldwide…",
+              "WEB ANALYTICS Understand the performance of your web pages…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Connect with Cloudflare",
+          "observation": "This section exposes subsections such as Join the conversation, View the source, Read the latest and links including Discord, Forum, GitHub. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4588,
+              "wrapperWidthPx": 1025,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8233,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "community-heading",
+          "elements": {
+            "headings": [
+              "Join the conversation",
+              "View the source",
+              "Read the latest"
+            ],
+            "links": [
+              "Discord",
+              "Forum",
+              "GitHub",
+              "Sponsors",
+              "Style guide",
+              "blog.cloudflare.com"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Your privacy choices and links including Plans, Contact sales, Partners. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4971,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8967,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Plans",
+              "Contact sales",
+              "Partners",
+              "Find a partner",
+              "Startups",
+              "Under attack?",
+              "Domain name search"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Your privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+      "title": "Contact Enterprise Sales",
+      "summary": "Contact or demo page with Contact Enterprise Sales, Argentina 0800 222 0652 Call now Brazil +55 11 91086-1380 Call no, Australia +61 1300 748 959 Call now China 400 028 0226 Call now H.",
+      "discoveredFrom": "https://www.cloudflare.com/products/browser-run/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search Cloudflare, Open menu and links including Cloudflare logo, Products, Solutions.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cloudflare logo",
+              "Products",
+              "Solutions",
+              "Resources",
+              "Pricing",
+              "Login",
+              "Contact sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search Cloudflare"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Contact Enterprise Sales",
+          "observation": "This section exposes subsections such as International sales phone numbers and links including 00180349248340049. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 207,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 131,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "International sales phone numbers"
+            ],
+            "links": [
+              "00180349248340049"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Argentina 0800 222 0652 Call now Brazil +55 11 91086-1380 Call no",
+          "observation": "This section exposes links including Call now about Argentina, Call now about Brazil, Call now about Bolivia. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1314,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1983,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "contact-enterprise-sales-benefits",
+          "elements": {
+            "links": [
+              "Call now about Argentina",
+              "Call now about Brazil",
+              "Call now about Bolivia",
+              "Call now about Canada",
+              "Call now about Chile",
+              "Call now about Colombia",
+              "Call now about Costa Rica"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Australia +61 1300 748 959 Call now China 400 028 0226 Call now H",
+          "observation": "This section exposes links including Call now about Australia, Call now about China, Call now about Hong Kong. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2402,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4711,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "contact-enterprise-sales-benefits",
+          "elements": {
+            "links": [
+              "Call now about Australia",
+              "Call now about China",
+              "Call now about Hong Kong",
+              "Call now about India",
+              "Call now about Indonesia",
+              "Call now about Japan",
+              "Call now about Malaysia"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "France +33 1 73 01 52 44 Call now Germany +49 89 2555 2276 Call n",
+          "observation": "This section exposes subsections such as Take the fast path to safe AI adoption, Run the modern enterprise on one network, Unified by design and links including Call now about France, Call now about Germany, Call now about Italy. A measured desktop group uses 3 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3165,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6557,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "contact-enterprise-sales-benefits",
+          "elements": {
+            "headings": [
+              "Take the fast path to safe AI adoption",
+              "Run the modern enterprise on one network",
+              "Unified by design",
+              "Built for safe AI adoption",
+              "Hybrid work, anywhere",
+              "Ship faster on a programmable edge",
+              "Proven at the enterprise tier"
+            ],
+            "links": [
+              "Call now about France",
+              "Call now about Germany",
+              "Call now about Italy",
+              "Call now about Netherlands",
+              "Call now about Poland",
+              "Call now about Portugal",
+              "Call now about Romania"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build without boundaries",
+          "observation": "This section exposes links including Start building for free, View docs. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5411,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10447,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start building for free",
+              "View docs"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Discord \" Knowing that we don’t have to worry about DDoS attacks",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5899,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11221,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "testimony",
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Your privacy choices and links including Plans, Contact sales, Partners. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6261,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11915,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Plans",
+              "Contact sales",
+              "Partners",
+              "Find a partner",
+              "Startups",
+              "Under attack?",
+              "Domain name search"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Your privacy choices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.cloudflare.com/case-studies/",
+      "title": "You're in good company",
+      "summary": "Customer stories with You're in good company.",
+      "discoveredFrom": "https://www.cloudflare.com/products/browser-run/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Search Cloudflare, Open menu and links including Cloudflare logo, Products, Solutions.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Cloudflare logo",
+              "Products",
+              "Solutions",
+              "Resources",
+              "Pricing",
+              "Login",
+              "Contact sales"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search Cloudflare"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "You're in good company",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 176,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 116,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

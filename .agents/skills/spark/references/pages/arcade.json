@@ -1,0 +1,1154 @@
+{
+  "siteId": "arcade",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.arcade.software/auth"
+    },
+    "signup": {
+      "status": "shared-destination",
+      "url": "https://app.arcade.software/auth",
+      "resolvedUrl": "https://app.arcade.software/auth",
+      "pageId": "login"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.arcade.software/auth",
+      "title": "Welcome back",
+      "summary": "Sign-in page with text fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.arcade.software/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Welcome back",
+          "observation": "This section exposes fields for Email address and controls such as Continue.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "text",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 224,
+              "wrapperWidthPx": 300
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Email address",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google, Continue with Microsoft, Continue with Apple.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 288,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 260,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "Continue with Apple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.arcade.software/pricing",
+      "title": "Pricing",
+      "summary": "Pricing with Pricing, Frequently asked questions.",
+      "discoveredFrom": "https://www.arcade.software/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Product, Pricing, Resources.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Product",
+              "Pricing",
+              "Resources",
+              "Enterprise",
+              "Log in",
+              "Sign up"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing",
+          "observation": "This section exposes links including Choose Free, Choose Pro, Contact us.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Choose Free",
+              "Choose Pro",
+              "Contact us",
+              "View demo plans"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes controls such as How do credits work?, What is a credit?, What uses credits? and subsections such as How do credits work?, What is a credit?, What uses credits?.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1076,
+              "wrapperWidthPx": 1436
+            },
+            "mobile": {
+              "anchorY": 2141,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How do credits work?",
+              "What is a credit?",
+              "What uses credits?",
+              "How do different AI models impact credit usage?",
+              "Do credits roll over? Do they expire?",
+              "What happens when I run out of credits mid-month?",
+              "Do AI-generated video clips cost extra?"
+            ],
+            "links": [
+              "Sign up",
+              "Talk to sales",
+              "Arcade",
+              "AI Videos",
+              "Enterprise",
+              "Pricing",
+              "Chrome Extension"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How do credits work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is a credit?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What uses credits?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do different AI models impact credit usage?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do credits roll over? Do they expire?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens when I run out of credits mid-month?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do AI-generated video clips cost extra?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens if a request fails or I stop it?"
+            },
+            {
+              "type": "disclosure",
+              "label": "I was on a paid plan before November 18, 2026. When does this…"
+            },
+            {
+              "type": "disclosure",
+              "label": "How does this work for a team?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.arcade.software/",
+      "title": "The AI video playground for marketing teams",
+      "summary": "Homepage with The AI video playground for marketing teams, Made to be seen, Arcade combines the quality and control of motion design with….",
+      "discoveredFrom": "https://www.arcade.software/product/interactive-demo",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Menu and links including home, Product, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "home",
+              "Product",
+              "Pricing",
+              "Resources",
+              "Enterprise",
+              "Log in",
+              "Sign up"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The AI video playground for marketing teams",
+          "observation": "This section exposes fields for Describe the video you want to create and controls such as Create video from prompt, Launch video, Changelog.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 251,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 210,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Trusted by 40,000+ teams to make AI video that doesn’t look like…"
+            ],
+            "links": [
+              "Open Arcade"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "textarea",
+              "label": "Describe the video you want to create",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Create video from prompt"
+            },
+            {
+              "type": "button",
+              "label": "Launch video"
+            },
+            {
+              "type": "button",
+              "label": "Changelog"
+            },
+            {
+              "type": "button",
+              "label": "Talking head"
+            },
+            {
+              "type": "button",
+              "label": "How-to tutorial"
+            },
+            {
+              "type": "button",
+              "label": "Article to video"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Made to be seen",
+          "observation": "This section exposes links including Explore examples.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1443,
+              "wrapperWidthPx": 1436
+            },
+            "mobile": {
+              "anchorY": 1168,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore examples"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Arcade combines the quality and control of motion design with…",
+          "observation": "This section exposes controls such as Change Arcade logo, Spin the ring and images.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2286,
+              "wrapperWidthPx": 536
+            },
+            "mobile": {
+              "anchorY": 1580,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Change Arcade logo"
+            },
+            {
+              "type": "button",
+              "label": "Spin the ring"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Unlike generative video tools, the output stays editable and…",
+          "observation": "This section exposes controls such as Change Arcade logo, Spin the ring, Flip the cursor and images.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2479,
+              "wrapperWidthPx": 1436
+            },
+            "mobile": {
+              "anchorY": 1772,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Change Arcade logo"
+            },
+            {
+              "type": "button",
+              "label": "Spin the ring"
+            },
+            {
+              "type": "button",
+              "label": "Flip the cursor"
+            },
+            {
+              "type": "button",
+              "label": "Shuffle brand colors"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "You describe. Arcade builds. You shape.",
+          "observation": "This section exposes controls such as On-brand every time Arcade isn’t a generic AI tool. It starts…, Learns from day one Arcade remembers your tone, your product…, Edit anything with AI Your first cut arrives in minutes. Then… and links including Get started. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3158,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2542,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "On-brand every time Arcade isn’t a generic AI tool. It starts…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Learns from day one Arcade remembers your tone, your product…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Edit anything with AI Your first cut arrives in minutes. Then…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Arcade, wherever you work",
+          "observation": "This section exposes links including Install Extension, Connect Arcade, Explore Apps. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4120,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3228,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Install Extension",
+              "Connect Arcade",
+              "Explore Apps",
+              "Previous quote",
+              "Next quote",
+              "Sign up",
+              "Talk to sales"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.arcade.software/kb/ai-video",
+      "title": "Welcome to AI Video",
+      "summary": "Documentation with Welcome to AI Video, How this relates to Interactive Demos.",
+      "discoveredFrom": "https://www.arcade.software/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Open table of contents, More and links including Logo, Login, Sign up for free.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Logo",
+              "Login",
+              "Sign up for free"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open table of contents"
+            },
+            {
+              "type": "button",
+              "label": "More"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Welcome to AI Video",
+          "observation": "This section exposes controls such as Copy, More, On this page and subsections such as Where to start.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 128,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 128,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Where to start"
+            ],
+            "links": [
+              "AI Video",
+              "Direct link to heading",
+              "Templates",
+              "Use Cases",
+              "Brand Kit"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy"
+            },
+            {
+              "type": "button",
+              "label": "More"
+            },
+            {
+              "type": "button",
+              "label": "On this page"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "How this relates to Interactive Demos",
+          "observation": "This section exposes controls such as Yes, it was!, Not sure, No and subsections such as Where did my interactive demos go?.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 645,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 857,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "how-this-relates-to-interactive-demos",
+          "elements": {
+            "headings": [
+              "Where did my interactive demos go?"
+            ],
+            "links": [
+              "Direct link to heading",
+              "Plans, Credits & Pricing",
+              "Next AI Video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Yes, it was!"
+            },
+            {
+              "type": "button",
+              "label": "Not sure"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://www.arcade.software/integrations",
+      "title": "Integrations",
+      "summary": "Integration directory with Integrations, Amplitude Track and analyze audience behavior in Amplitude. Clear.",
+      "discoveredFrom": "https://www.arcade.software/product/interactive-demo",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as menu and subsections such as Integrations.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "nav-wrapper",
+          "elements": {
+            "headings": [
+              "Integrations"
+            ],
+            "links": [
+              "Enterprise",
+              "Pricing",
+              "Talk to sales",
+              "Sign up for free"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Integrations",
+          "observation": "This section exposes links including Get started for free, Talk to a GTM expert.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 176,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 80,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get started for free",
+              "Talk to a GTM expert"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Amplitude Track and analyze audience behavior in Amplitude. Clear",
+          "observation": "This section exposes fields for Enter your email and links including Amplitude Track and analyze audience behavior in Amplitude., Clearbit Uncover high intent companies who are playing with your…, Google Analytics Track and analyze audience behavior in Google…. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "email"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 408,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 383,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Amplitude Track and analyze audience behavior in Amplitude.",
+              "Clearbit Uncover high intent companies who are playing with your…",
+              "Google Analytics Track and analyze audience behavior in Google…",
+              "Google Tag Manager Send Arcade events to Google Tag Manager.",
+              "HubSpot Generate leads, sync behavior data, and drive action in…",
+              "Intercom Add Intercom Messenger inside an Arcade for ongoing…",
+              "Mixpanel Track and analyze audience behavior in Mixpanel."
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your email",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.arcade.software/contact-sales",
+      "title": "Book a demo of Arcade AI video",
+      "summary": "Contact or demo page with Book a demo of Arcade AI video, Trusted by 40,000+ teams to make AI video that doesn’t look like…, \"When a new feature comes out, we want to whip up a video in….",
+      "discoveredFrom": "https://www.arcade.software/product/interactive-demo",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Product, Pricing, Resources.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "navbar",
+          "elements": {
+            "links": [
+              "Product",
+              "Pricing",
+              "Resources",
+              "Enterprise",
+              "Log in",
+              "Sign up"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Book a demo of Arcade AI video",
+          "observation": "This section exposes fields for First name, Last name, Work email, Company and controls such as Talk to sales. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "text",
+            "email",
+            "select",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 128,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "First name",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Last name",
+              "required": true
+            },
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": true
+            },
+            {
+              "type": "text",
+              "label": "Company",
+              "required": true
+            },
+            {
+              "type": "select",
+              "label": "Company size",
+              "required": false
+            },
+            {
+              "type": "textarea",
+              "label": "How can we help?",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Talk to sales"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by 40,000+ teams to make AI video that doesn’t look like…",
+          "observation": "This section exposes images.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 874,
+              "wrapperWidthPx": 1436
+            },
+            "mobile": {
+              "anchorY": 1396,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "\"When a new feature comes out, we want to whip up a video in…",
+          "observation": "This section exposes links including Sign up, Talk to sales, Arcade and images.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1402,
+              "wrapperWidthPx": 1436
+            },
+            "mobile": {
+              "anchorY": 1789,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up",
+              "Talk to sales",
+              "Arcade",
+              "AI Videos",
+              "Enterprise",
+              "Pricing",
+              "Chrome Extension"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.arcade.software/category/case-study",
+      "title": "Case Study",
+      "summary": "Customer stories with Case Study.",
+      "discoveredFrom": "https://www.arcade.software/product/interactive-demo",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as menu and links including Enterprise, Pricing, Talk to sales.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "nav-wrapper",
+          "elements": {
+            "links": [
+              "Enterprise",
+              "Pricing",
+              "Talk to sales",
+              "Sign up for free"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Case Study",
+          "observation": "This section exposes fields for Enter your email and links including How SpotOn Transformed Product Enablement with Arcade’s…, How SightCall Doubled Pipeline in One Quarter With Arcade…, How Zapier Increased Booked Meetings by 70% with Arcade November…. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers",
+            "email"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 144,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "How SpotOn Transformed Product Enablement with Arcade’s…",
+              "How SightCall Doubled Pipeline in One Quarter With Arcade…",
+              "How Zapier Increased Booked Meetings by 70% with Arcade November…",
+              "How Shopmonkey cut announcement launch time by over 50% with…",
+              "How Labelbox Increased MQLs by 30% with Arcade November 4, 2026",
+              "How RudderStack’s GTM Team Saw 2X Pipeline From Launches and…",
+              "How Wrike’s Onboarding Arcades Boosted Conversion by 65%…"
+            ],
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your email",
+              "required": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

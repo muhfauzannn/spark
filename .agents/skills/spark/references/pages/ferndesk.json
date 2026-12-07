@@ -1,0 +1,2428 @@
+{
+  "siteId": "ferndesk",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://ferndesk.com/app"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://ferndesk.com/app/signup"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://ferndesk.com/app",
+      "title": "Sign in to Ferndesk",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to Ferndesk",
+          "observation": "This section exposes fields for Email, Password and controls such as Sign in.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 227,
+              "wrapperWidthPx": 392
+            },
+            "mobile": {
+              "anchorY": 197,
+              "wrapperWidthPx": 306
+            }
+          },
+          "elements": {
+            "links": [
+              "Forgot password?",
+              "Create an account"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 309,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 281,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings and links including Privacy policy.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 864,
+              "wrapperWidthPx": 720
+            },
+            "mobile": {
+              "anchorY": 808,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Privacy policy"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://ferndesk.com/app/signin"
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://ferndesk.com/app/signup",
+      "title": "Create your account",
+      "summary": "Account creation with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Create your account",
+          "observation": "This section exposes fields for Work email, Password and controls such as Create account.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 204,
+              "wrapperWidthPx": 400
+            },
+            "mobile": {
+              "anchorY": 168,
+              "wrapperWidthPx": 310
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms",
+              "Privacy Policy",
+              "Sign in"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Create account"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 289,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 252,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings and links including Privacy policy.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 864,
+              "wrapperWidthPx": 720
+            },
+            "mobile": {
+              "anchorY": 808,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Privacy policy"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://ferndesk.com/pricing",
+      "title": "One plan. No per-resolution fees.",
+      "summary": "Pricing with One plan. No per-resolution fees., Starting out? Pay $75 a month for year one., Frequently asked questions.",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Features, Resources, Open menu and links including Ferndesk, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Customers",
+              "Pricing",
+              "Migrate",
+              "Sign in",
+              "Start free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "One plan. No per-resolution fees.",
+          "observation": "This section exposes controls such as Monthly, Annual 2 months free, Calculate your savings Your hours and tickets against the plan. and subsections such as Pro. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 201,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 169,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pro"
+            ],
+            "links": [
+              "Start your 7-day trial",
+              "Talk to sales",
+              "How it works"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Monthly"
+            },
+            {
+              "type": "button",
+              "label": "Annual 2 months free"
+            },
+            {
+              "type": "disclosure",
+              "label": "Calculate your savings Your hours and tickets against the plan."
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Starting out? Pay $75 a month for year one.",
+          "observation": "This section exposes controls such as Apply in a minute and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1424,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2436,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Apply in a minute"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes controls such as How does the AI write articles?, What if the AI writes something incorrect?, What are automatic PR screenings? and links including Ferndesk.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2194,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3626,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How does the AI write articles?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What if the AI writes something incorrect?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What are automatic PR screenings?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How many conversations do I get?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do I migrate my existing help center?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I use my own domain?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is my codebase safe?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you offer SSO and enterprise security?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is there a free trial?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I switch between monthly and yearly?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "01 Automate your docs. 02 Automate your support. 03 $0 per…",
+          "observation": "This section exposes links including Ferndesk, Book a demo, Start free trial and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3461,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4896,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Book a demo",
+              "Start free trial"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings, Light, Dark and links including Helpdesk, Self-updating documentation, Help center.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing",
+            "button",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3956,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5767,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Helpdesk",
+              "Self-updating documentation",
+              "Help center",
+              "AI agent",
+              "Automated screenshots",
+              "Self-service widget",
+              "Code to help docs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            },
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://ferndesk.com/",
+      "title": "AI support is only as good as your docs. Ferndesk runs both.",
+      "summary": "Homepage with AI support is only as good as your docs. Ferndesk runs both., AI support has a dirty secret., Your docs will never go stale again..",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Features, Resources, Open menu and links including Ferndesk, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Customers",
+              "Pricing",
+              "Migrate",
+              "Sign in",
+              "Start free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "AI support is only as good as your docs. Ferndesk runs both.",
+          "observation": "This section exposes controls such as Shared inbox, Self-updating docs, Help center and links including “I have seen a 50% decrease in support tickets.” Taylor Diem,…, Start free trial, Book a demo. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 161,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 129,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "“I have seen a 50% decrease in support tickets.” Taylor Diem,…",
+              "Start free trial",
+              "Book a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Shared inbox"
+            },
+            {
+              "type": "tab",
+              "label": "Self-updating docs"
+            },
+            {
+              "type": "tab",
+              "label": "Help center"
+            },
+            {
+              "type": "tab",
+              "label": "Changelog"
+            },
+            {
+              "type": "tab",
+              "label": "In-app widget"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "AI support has a dirty secret.",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1428,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1185,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Your docs will never go stale again.",
+          "observation": "This section exposes subsections such as Connect your tools., Fern verifies every article., New releases document themselves. and links including Read Cleverific’s story. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2189,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2552,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Connect your tools.",
+              "Fern verifies every article.",
+              "New releases document themselves."
+            ],
+            "links": [
+              "Read Cleverific’s story"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Your help desk is stuck in 2010. Your team doesn’t have to be.",
+          "observation": "This section exposes controls such as 01 Every channel, one queue Email, chat and Slack land in the…, 02 Billing beside the ticket See the plan and charges without…, 03 Fast by keyboard Assign, snooze and close without touching… and subsections such as Email, chat and Slack in one inbox., Customer context., Triage from the keyboard.. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3463,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4960,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Email, chat and Slack in one inbox.",
+              "Customer context.",
+              "Triage from the keyboard.",
+              "Internal notes and live presence.",
+              "Saved views, rules and SLAs.",
+              "Every gap becomes an article."
+            ],
+            "links": [
+              "Read TrackFlo’s story"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "01 Every channel, one queue Email, chat and Slack land in the…"
+            },
+            {
+              "type": "button",
+              "label": "02 Billing beside the ticket See the plan and charges without…"
+            },
+            {
+              "type": "button",
+              "label": "03 Fast by keyboard Assign, snooze and close without touching…"
+            },
+            {
+              "type": "button",
+              "label": "04 Your team in the loop Private notes, mentions and linked…"
+            },
+            {
+              "type": "button",
+              "label": "05 Fixes go back into the docs When a ticket reveals a gap,…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Tickets arrive solved, or already investigated.",
+          "observation": "This section exposes controls such as 01 Customer asks, 02 Agent refunds, 03 Hands off and images, lists.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5858,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9110,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "01 Customer asks"
+            },
+            {
+              "type": "button",
+              "label": "02 Agent refunds"
+            },
+            {
+              "type": "button",
+              "label": "03 Hands off"
+            },
+            {
+              "type": "button",
+              "label": "04 Fern investigates"
+            },
+            {
+              "type": "button",
+              "label": "05 Your team replies"
+            },
+            {
+              "type": "button",
+              "label": "Customer"
+            },
+            {
+              "type": "button",
+              "label": "Your team"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Everything your customers need to help themselves.",
+          "observation": "This section exposes controls such as Help center, API reference, Changelog and subsections such as Custom domain or /help, Product changelog, Automatic translation. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7018,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10295,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Custom domain or /help",
+              "Product changelog",
+              "Automatic translation",
+              "Private and gated docs",
+              "Search and gap analytics",
+              "CSAT and reporting",
+              "MCP server and API"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Help center"
+            },
+            {
+              "type": "tab",
+              "label": "API reference"
+            },
+            {
+              "type": "tab",
+              "label": "Changelog"
+            },
+            {
+              "type": "tab",
+              "label": "Self-serve widget"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Switch in ten minutes, or start beside your current inbox.",
+          "observation": "This section exposes controls such as 1 Paste your help center address, 2 Import, 3 Ready and links including Start free trial, Book a demo.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8991,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11728,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Book a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "1 Paste your help center address"
+            },
+            {
+              "type": "tab",
+              "label": "2 Import"
+            },
+            {
+              "type": "tab",
+              "label": "3 Ready"
+            },
+            {
+              "type": "tab",
+              "label": "4 Import your support history"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Save 20 hours a week on support and docs.",
+          "observation": "This section exposes controls such as Play Taylor Diem’s story about TrackFlo and links including Read their stories, Book a demo, Read the story. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10329,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13528,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read their stories",
+              "Book a demo",
+              "Read the story",
+              "Client Portal “My support requests have dropped significantly…",
+              "“When they want human support we can give that to them. But at…",
+              "“It has total knowledge of my code base, all of my support…",
+              "20+ hours saved every week “Ferndesk easily saves us 20+ hours…"
+            ],
+            "present": [
+              "images",
+              "video",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play Taylor Diem’s story about TrackFlo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One plan. No per-resolution fees.",
+          "observation": "This section exposes controls such as Monthly, Annual 2 months free, Calculate your savings Your hours and tickets against the plan. and subsections such as Pro. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11817,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 16349,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pro"
+            ],
+            "links": [
+              "Start your 7-day trial",
+              "Talk to sales",
+              "How it works"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Monthly"
+            },
+            {
+              "type": "button",
+              "label": "Annual 2 months free"
+            },
+            {
+              "type": "disclosure",
+              "label": "Calculate your savings Your hours and tickets against the plan."
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes controls such as Do we have to leave Zendesk, Intercom or Help Scout right away?, How do we move our help center over, and who does the work?, Is it one flat price, or do you charge per AI resolution? and links including Ferndesk.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13040,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18615,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Do we have to leave Zendesk, Intercom or Help Scout right away?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do we move our help center over, and who does the work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is it one flat price, or do you charge per AI resolution?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Our docs go stale every time we ship. How does Ferndesk keep up?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Will we lose our Google rankings? Can it live on our own domain…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do we still need a separate chat widget or changelog tool?"
+            },
+            {
+              "type": "disclosure",
+              "label": "We already use Claude. Does Ferndesk work with it?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Will the AI make up answers when it does not know?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can it keep our screenshots up to date?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can some docs be private, only for logged-in customers?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "01 Automate your docs. 02 Automate your support. 03 $0 per…",
+          "observation": "This section exposes links including Ferndesk, Book a demo, Start free trial and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14267,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 20051,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Book a demo",
+              "Start free trial"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings, Light, Dark and links including Helpdesk, Self-updating documentation, Help center.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "button",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14763,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 20923,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Helpdesk",
+              "Self-updating documentation",
+              "Help center",
+              "AI agent",
+              "Automated screenshots",
+              "Self-service widget",
+              "Code to help docs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            },
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://ferndesk.com/ai-documentation-agent",
+      "title": "Save 12 hours per month writing help articles",
+      "summary": "Product page with Save 12 hours per month writing help articles, Your customers want answers now, but your help center can't keep, Publish incredible help articles in seconds, not hours.",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Features, Resources, Open menu and links including Ferndesk, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Customers",
+              "Pricing",
+              "Migrate",
+              "Sign in",
+              "Start free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Save 12 hours per month writing help articles",
+          "observation": "This section exposes fields for Ask Fern and controls such as Attach a file, Write my docs / try it!. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 161,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 129,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What can I help with?"
+            ],
+            "links": [
+              "Get started for free",
+              "Book a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "textarea",
+              "label": "Ask Fern",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Attach a file"
+            },
+            {
+              "type": "button",
+              "label": "Write my docs / try it!"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Your customers want answers now, but your help center can't keep",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 906,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1599,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Publish incredible help articles in seconds, not hours",
+          "observation": "This section exposes links including Ask Fern to draft an article and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1269,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2055,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ask Fern to draft an article"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Human-smart, machine-fast",
+          "observation": "This section exposes controls such as Review and publish and images, lists. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2462,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2747,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Review and publish"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Identify gaps before they become a problem",
+          "observation": "This section exposes links including Get your free audit, How the self-updating help center works and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3385,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3560,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get your free audit",
+              "How the self-updating help center works"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "CUSTOMER STORY “If you struggle to keep your help docs up to date",
+          "observation": "This section exposes controls such as Play the RightMessage story and links including Read the customer story →, Ferndesk. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4450,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4215,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read the customer story →",
+              "Ferndesk"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play the RightMessage story"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "01 Automate your docs. 02 Automate your support. 03 $0 per…",
+          "observation": "This section exposes links including Ferndesk, Book a demo, Start free trial and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5191,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5039,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Book a demo",
+              "Start free trial"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings, Light, Dark and links including Helpdesk, Self-updating documentation, Help center.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "button",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5687,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5910,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Helpdesk",
+              "Self-updating documentation",
+              "Help center",
+              "AI agent",
+              "Automated screenshots",
+              "Self-service widget",
+              "Code to help docs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            },
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://ferndesk.com/ai-help-center",
+      "title": "A beautiful help center that never goes out of date.",
+      "summary": "Documentation with A beautiful help center that never goes out of date., You need more than just a list of articles. You need a great self, Get discovered by humans and AI chatbots.",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Features, Resources, Open menu and links including Ferndesk, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Customers",
+              "Pricing",
+              "Migrate",
+              "Sign in",
+              "Start free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "A beautiful help center that never goes out of date.",
+          "observation": "This section exposes links including Start free trial, See it live and images.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 257,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 161,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "See it live"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "You need more than just a list of articles. You need a great self",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1350,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 863,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Get discovered by humans and AI chatbots",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1715,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1370,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Continuously improve your help center",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2575,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2928,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "The self-maintaining knowledge base",
+          "observation": "This section exposes images.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3457,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4483,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "The AI agent that keeps your help center up to date",
+          "observation": "This section exposes controls such as Review and publish and links including Ferndesk. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4571,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5120,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Review and publish"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "01 Automate your docs. 02 Automate your support. 03 $0 per…",
+          "observation": "This section exposes links including Ferndesk, Book a demo, Start free trial and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5591,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6015,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Book a demo",
+              "Start free trial"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings, Light, Dark and links including Helpdesk, Self-updating documentation, Help center.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "button",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6087,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6887,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Helpdesk",
+              "Self-updating documentation",
+              "Help center",
+              "AI agent",
+              "Automated screenshots",
+              "Self-service widget",
+              "Code to help docs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            },
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://ferndesk.com/book-a-demo",
+      "title": "See how easy it is to get set up.",
+      "summary": "Contact or demo page with See how easy it is to get set up., Founders who stopped rewriting docs..",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Features, Resources, Open menu and links including Ferndesk, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Customers",
+              "Pricing",
+              "Migrate",
+              "Sign in",
+              "Start free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "See how easy it is to get set up.",
+          "observation": "This section exposes images, lists.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 197,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 161,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Founders who stopped rewriting docs.",
+          "observation": "This section exposes controls such as Show quote 1 of 5, Show quote 2 of 5, Show quote 3 of 5 and links including All case studies →, RightMessage · Case study →, Ferndesk. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 978,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1164,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "links": [
+              "All case studies →",
+              "RightMessage · Case study →",
+              "Ferndesk",
+              "Book a demo",
+              "Start free trial"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Show quote 1 of 5"
+            },
+            {
+              "type": "button",
+              "label": "Show quote 2 of 5"
+            },
+            {
+              "type": "button",
+              "label": "Show quote 3 of 5"
+            },
+            {
+              "type": "button",
+              "label": "Show quote 4 of 5"
+            },
+            {
+              "type": "button",
+              "label": "Show quote 5 of 5"
+            },
+            {
+              "type": "button",
+              "label": "Previous quote"
+            },
+            {
+              "type": "button",
+              "label": "Next quote"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings, Light, Dark and links including Helpdesk, Self-updating documentation, Help center.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "button",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2023,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2747,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Helpdesk",
+              "Self-updating documentation",
+              "Help center",
+              "AI agent",
+              "Automated screenshots",
+              "Self-service widget",
+              "Code to help docs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            },
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://ferndesk.com/customers",
+      "title": "Fewer tickets. Hours back. Docs they trust.",
+      "summary": "Customer stories with Fewer tickets. Hours back. Docs they trust., 50% fewer tickets, 01 Automate your docs. 02 Automate your support. 03 $0 per….",
+      "discoveredFrom": "https://ferndesk.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Features, Resources, Open menu and links including Ferndesk, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Customers",
+              "Pricing",
+              "Migrate",
+              "Sign in",
+              "Start free"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Features"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Fewer tickets. Hours back. Docs they trust.",
+          "observation": "This section exposes links including FEATURED STORY 50% fewer tickets “I have seen a 50% decrease in….",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 189,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 165,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "FEATURED STORY 50% fewer tickets “I have seen a 50% decrease in…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "50% fewer tickets",
+          "observation": "This section exposes links including FEATURED STORY 50% fewer tickets “I have seen a 50% decrease in…, Cleverific NEW Shopify app 1 wk saved “I’m mind-blown by what it…, Metricool Social media management Smarter AI “We were trying to… and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 538,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 725,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "links": [
+              "FEATURED STORY 50% fewer tickets “I have seen a 50% decrease in…",
+              "Cleverific NEW Shopify app 1 wk saved “I’m mind-blown by what it…",
+              "Metricool Social media management Smarter AI “We were trying to…",
+              "SEO Gets SEO analytics New organic clicks “We've even started to…",
+              "Mallow Agency invoicing Zero to full docs “Many tools slap on…",
+              "ISMS Copilot Compliance SaaS 20 h saved / mo “I do in 5 minutes…",
+              "RightMessage Personalization Gaps found in git “It sees in our…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "01 Automate your docs. 02 Automate your support. 03 $0 per…",
+          "observation": "This section exposes links including Ferndesk, Book a demo, Start free trial and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2707,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5680,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Ferndesk",
+              "Book a demo",
+              "Start free trial"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Cookie settings, Light, Dark and links including Helpdesk, Self-updating documentation, Help center.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers",
+            "button",
+            "radio"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3203,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6552,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Helpdesk",
+              "Self-updating documentation",
+              "Help center",
+              "AI agent",
+              "Automated screenshots",
+              "Self-service widget",
+              "Code to help docs"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            },
+            {
+              "type": "radio",
+              "label": "Light"
+            },
+            {
+              "type": "radio",
+              "label": "Dark"
+            },
+            {
+              "type": "radio",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

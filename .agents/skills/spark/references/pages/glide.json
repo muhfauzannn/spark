@@ -1,0 +1,2297 @@
+{
+  "siteId": "glide",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://os.glideapps.dev/"
+    },
+    "signup": {
+      "status": "shared-destination",
+      "url": "https://os.glideapps.dev/",
+      "resolvedUrl": "https://id.glideapps.dev/",
+      "pageId": "login"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://os.glideapps.dev/",
+      "title": "Welcome to GlideOS",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Welcome to GlideOS",
+          "observation": "This section exposes fields for Enter your work email and controls such as Continue with email.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 211,
+              "wrapperWidthPx": 368
+            },
+            "mobile": {
+              "anchorY": 169,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your work email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google, Continue with Microsoft.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 372,
+              "wrapperWidthPx": 464
+            },
+            "mobile": {
+              "anchorY": 330,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with Microsoft"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://id.glideapps.dev/"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.glideapps.com/classic/pricing",
+      "title": "Plans and Pricing",
+      "summary": "Pricing with Plans and Pricing, Pricing Calculator, Compare features.",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Resources and links including Glide — home, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Glide — home",
+              "Customers",
+              "Pricing",
+              "Log in"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Plans and Pricing",
+          "observation": "This section exposes controls such as For Individuals, For Businesses, Monthly and subsections such as Flexible plans and solutions for businesses of all sizes., Usage, Data Sources.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 180,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 132,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Flexible plans and solutions for businesses of all sizes.",
+              "Usage",
+              "Data Sources",
+              "All Business features, plus",
+              "Key Features",
+              "All Free features, plus"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "For Individuals"
+            },
+            {
+              "type": "button",
+              "label": "For Businesses"
+            },
+            {
+              "type": "button",
+              "label": "Monthly"
+            },
+            {
+              "type": "button",
+              "label": "Yearly"
+            },
+            {
+              "type": "disclosure",
+              "label": "Unlimited drafts"
+            },
+            {
+              "type": "disclosure",
+              "label": "1 editor"
+            },
+            {
+              "type": "disclosure",
+              "label": "No updates needed"
+            },
+            {
+              "type": "disclosure",
+              "label": "Up to 25k rows"
+            },
+            {
+              "type": "disclosure",
+              "label": "Glide Tables"
+            },
+            {
+              "type": "disclosure",
+              "label": "Unlimited apps"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing Calculator",
+          "observation": "This section exposes fields for 30, 500, users-range, updates-range and controls such as Monthly, Yearly, Maker. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "range",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1356,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2619,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "See what they're saying"
+            ]
+          },
+          "fields": [
+            {
+              "type": "range",
+              "label": "30",
+              "required": false
+            },
+            {
+              "type": "range",
+              "label": "500",
+              "required": false
+            },
+            {
+              "type": "range",
+              "label": "users-range",
+              "required": false
+            },
+            {
+              "type": "range",
+              "label": "updates-range",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Monthly"
+            },
+            {
+              "type": "button",
+              "label": "Yearly"
+            },
+            {
+              "type": "button",
+              "label": "Maker"
+            },
+            {
+              "type": "button",
+              "label": "Business"
+            },
+            {
+              "type": "disclosure",
+              "label": "Users included"
+            },
+            {
+              "type": "disclosure",
+              "label": "Price per additional user"
+            },
+            {
+              "type": "disclosure",
+              "label": "Updates included"
+            },
+            {
+              "type": "disclosure",
+              "label": "Price per additional update"
+            },
+            {
+              "type": "disclosure",
+              "label": "Editors"
+            },
+            {
+              "type": "disclosure",
+              "label": "Published apps"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Compare features",
+          "observation": "This section exposes controls such as Users included, Price per additional user, Updates included and links including See what they're saying.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2260,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "links": [
+              "See what they're saying"
+            ],
+            "present": [
+              "tables"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Users included"
+            },
+            {
+              "type": "disclosure",
+              "label": "Price per additional user"
+            },
+            {
+              "type": "disclosure",
+              "label": "Updates included"
+            },
+            {
+              "type": "disclosure",
+              "label": "Price per additional update"
+            },
+            {
+              "type": "disclosure",
+              "label": "Editors"
+            },
+            {
+              "type": "disclosure",
+              "label": "Published apps"
+            },
+            {
+              "type": "disclosure",
+              "label": "Data Sources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Spreadsheet data source rows"
+            },
+            {
+              "type": "disclosure",
+              "label": "High-scale data source rows"
+            },
+            {
+              "type": "disclosure",
+              "label": "File Storage"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Still have additional questions?",
+          "observation": "This section exposes links including Read our docs, Explore our community.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6936,
+              "wrapperWidthPx": 1024
+            },
+            "mobile": {
+              "anchorY": 8435,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read our docs",
+              "Explore our community"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Platform, Security, Changelog and lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7182,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8751,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Platform",
+              "Security",
+              "Changelog",
+              "Inventory",
+              "Logistics",
+              "Procurement",
+              "Vendor Management"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.glideapps.com/",
+      "title": "Build your first app in minutes",
+      "summary": "Homepage with Build your first app in minutes, Got spreadsheets full of data? Turn them into software., The best software is not bought, it’s built by the people….",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Glide — switch site, Product, Resources and links including Enterprise, Customers, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Enterprise",
+              "Customers",
+              "Pricing",
+              "Log in",
+              "Contact sales",
+              "Start for free",
+              "Glide — home"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Glide — switch site"
+            },
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Build your first app in minutes",
+          "observation": "This section exposes controls such as Discover how.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 148,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 132,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Discover how"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Got spreadsheets full of data? Turn them into software.",
+          "observation": "This section exposes controls such as Start, SheetSense, Build.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1077,
+              "wrapperWidthPx": 1336
+            },
+            "mobile": {
+              "anchorY": 859,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Start"
+            },
+            {
+              "type": "button",
+              "label": "SheetSense"
+            },
+            {
+              "type": "button",
+              "label": "Build"
+            },
+            {
+              "type": "button",
+              "label": "Inspect"
+            },
+            {
+              "type": "button",
+              "label": "Share"
+            },
+            {
+              "type": "button",
+              "label": "Stay synced"
+            },
+            {
+              "type": "button",
+              "label": "Ask"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The best software is not bought, it’s built by the people…",
+          "observation": "This section exposes controls such as Previous cards, Next cards and images, lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2293,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1588,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous cards"
+            },
+            {
+              "type": "button",
+              "label": "Next cards"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Stop switching tabs 1,200 times a day Glide becomes your base of…",
+          "observation": "This section exposes controls such as Show Field Operations, Show Inventory, Show Internal Operations.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3453,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2614,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Show Field Operations"
+            },
+            {
+              "type": "button",
+              "label": "Show Inventory"
+            },
+            {
+              "type": "button",
+              "label": "Show Internal Operations"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Unify your data & tools to create your source of truth.",
+          "observation": "This section exposes links including Map routes from Google Sheets in Google Maps, Build it, Explore integrations and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4795,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3303,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Map routes from Google Sheets in Google Maps",
+              "Build it",
+              "Explore integrations"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Ship new apps safely with governance built in.",
+          "observation": "This section exposes links including Explore Glide Enterprise and images, lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5702,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4131,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore Glide Enterprise"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Start with an app template, then make it yours",
+          "observation": "This section exposes links including Explore the App Store.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6770,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5492,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Explore the App Store"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Made for people who know their business",
+          "observation": "This section exposes controls such as Previous testimonial, Next testimonial, Show the testimonial from Alan King and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7227,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5880,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous testimonial"
+            },
+            {
+              "type": "button",
+              "label": "Next testimonial"
+            },
+            {
+              "type": "button",
+              "label": "Show the testimonial from Alan King"
+            },
+            {
+              "type": "button",
+              "label": "Show the testimonial from Marc Walford"
+            },
+            {
+              "type": "button",
+              "label": "Show the testimonial from Ron Heims"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "We can’t wait to see what you’ll build We can’t wait to see what…",
+          "observation": "This section exposes images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8756,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7097,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Platform, Bring your own agent, Inventory and lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9129,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7445,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Platform",
+              "Bring your own agent",
+              "Inventory",
+              "Logistics",
+              "Procurement",
+              "Vendor Management",
+              "Warehouse Management"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.glideapps.com/solutions/business",
+      "title": "Create software that helps your business run smoothly, without coding",
+      "summary": "Product page with Create software that helps your business run smoothly, without…, Build the tools that are essential for your business, Meet the companies leveling up with Glide.",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources, Menu and links including Glide — home, Enterprise, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Glide — home",
+              "Enterprise",
+              "Customers",
+              "Pricing",
+              "Log in",
+              "Contact sales",
+              "Start for free"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Create software that helps your business run smoothly, without…",
+          "observation": "This section exposes controls such as Field Sales, Portals, Dashboards and links including Build for me, Start building, Discover templates.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 250,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 148,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Build for me",
+              "Start building",
+              "Discover templates",
+              "See use case"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Field Sales"
+            },
+            {
+              "type": "button",
+              "label": "Portals"
+            },
+            {
+              "type": "button",
+              "label": "Dashboards"
+            },
+            {
+              "type": "button",
+              "label": "CRM"
+            },
+            {
+              "type": "button",
+              "label": "Inventory"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Build the tools that are essential for your business",
+          "observation": "This section exposes links including Learn more, Get Solutions and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2347,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2295,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Learn more",
+              "Get Solutions"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Meet the companies leveling up with Glide",
+          "observation": "This section exposes links including Read more stories, $120K Saved by digitizing processes Read the story, 80 hrs Saved per week Read the story and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6487,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6261,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more stories",
+              "$120K Saved by digitizing processes Read the story",
+              "80 hrs Saved per week Read the story",
+              "See what they're saying",
+              "40K Tickets replaced with a Glide App Read the story"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Custom Software for Business",
+          "observation": "This section exposes links including Portal, Customer Portal, Delivery Management.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7560,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8627,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Portal",
+              "Customer Portal",
+              "Delivery Management",
+              "Inventory Management",
+              "Field Service Management"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "We'll help you get started",
+          "observation": "This section exposes controls such as What types of apps can I build with Glide? Glide makes it easy…, Toggle FAQ, Can I try Glide for free? Yes. The Free plan lets you start… and subsections such as What types of apps can I build with Glide?, Can I try Glide for free?, Can I use the data I already have?.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7933,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9081,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What types of apps can I build with Glide?",
+              "Can I try Glide for free?",
+              "Can I use the data I already have?",
+              "Can Glide help me build my app?",
+              "Where can I learn more about Glide’s approach to data security…"
+            ],
+            "links": [
+              "Start with a template Explore 400+ customizable templates for…",
+              "What is No Code? Learn how no code is changing the way we build…",
+              "Hire a Glide Expert Find an Expert from our community to help…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "What types of apps can I build with Glide? Glide makes it easy…"
+            },
+            {
+              "type": "button",
+              "label": "Toggle FAQ"
+            },
+            {
+              "type": "button",
+              "label": "Can I try Glide for free? Yes. The Free plan lets you start…"
+            },
+            {
+              "type": "button",
+              "label": "Can I use the data I already have? Yes. Upload a spreadsheet…"
+            },
+            {
+              "type": "button",
+              "label": "Can Glide help me build my app? Yes. Glide Solutions delivers…"
+            },
+            {
+              "type": "button",
+              "label": "Where can I learn more about Glide’s approach to data security…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Accelerate your operations with AI-powered apps, today.",
+          "observation": "This section exposes links including Build for me, Start building.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9671,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10959,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Build for me",
+              "Start building"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Platform, Bring your own agent, Inventory and lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9999,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11318,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Platform",
+              "Bring your own agent",
+              "Inventory",
+              "Logistics",
+              "Procurement",
+              "Vendor Management",
+              "Warehouse Management"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://www.glideapps.com/docs",
+      "title": "What is GlideOS?",
+      "summary": "Documentation with What is GlideOS?, How you work with GlideOS, Where to go next.",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as GlideOS, Search, Ask AI and links including Logo, Glide Homepage, Open Glide.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "fern-header",
+          "elements": {
+            "links": [
+              "Logo",
+              "Glide Homepage",
+              "Open Glide"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "GlideOS"
+            },
+            {
+              "type": "button",
+              "label": "Search"
+            },
+            {
+              "type": "button",
+              "label": "Ask AI"
+            },
+            {
+              "type": "disclosure",
+              "label": "Theme"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "What is GlideOS?",
+          "observation": "This section exposes controls such as Copy page.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 104,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 104,
+              "wrapperWidthPx": 330
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy page"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "How you work with GlideOS",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 755,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 721,
+              "wrapperWidthPx": 330
+            }
+          },
+          "anchor": "how-you-work-with-glideos"
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Where to go next",
+          "observation": "This section exposes links including Projects Every app lives inside a project: one or more apps plus…, Apps The software your team uses day to day. GlideOS builds apps…, Data Data tables that a project’s apps read and write. Connect….",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1097,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 1299,
+              "wrapperWidthPx": 330
+            }
+          },
+          "anchor": "where-to-go-next",
+          "elements": {
+            "links": [
+              "Projects Every app lives inside a project: one or more apps plus…",
+              "Apps The software your team uses day to day. GlideOS builds apps…",
+              "Data Data tables that a project’s apps read and write. Connect…",
+              "Workflows Routines GlideOS runs for you on a schedule, from a…",
+              "Integrations Connections to the services you already use.…"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Yes, No and links including Next: Home, Built with.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2055,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 2939,
+              "wrapperWidthPx": 330
+            }
+          },
+          "elements": {
+            "links": [
+              "Next: Home",
+              "Built with"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Yes"
+            },
+            {
+              "type": "button",
+              "label": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.glideapps.com/customers",
+      "title": "Creating better ways to work",
+      "summary": "Customer stories with Creating better ways to work, Explore 48 customer stories, The numbers speak for themselves.",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources, Menu and links including Glide — home, Enterprise, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Glide — home",
+              "Enterprise",
+              "Customers",
+              "Pricing",
+              "Log in",
+              "Contact sales",
+              "Start for free"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Creating better ways to work",
+          "observation": "This section exposes images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 256,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 174,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Explore 48 customer stories",
+          "observation": "This section exposes controls such as Reset, All Industries, Agency and subsections such as TTR Sotheby's International Realty, YetiPay, BW: Workplace Experts. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 991,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 723,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "TTR Sotheby's International Realty",
+              "YetiPay",
+              "BW: Workplace Experts",
+              "Catapult",
+              "CarboNet",
+              "RDG Planning & Design"
+            ],
+            "links": [
+              "TTR Sotheby's International Realty TTR Sotheby’s International…",
+              "BW: Workplace Experts BW: Workplace Experts runs a 9-figure…",
+              "YetiPay Yetipay grew revenue by 750% using a field sales app…",
+              "Catapult Catapult Sports saved over $10K in Salesforce licenses…",
+              "CarboNet CarboNet created a custom enterprise management system…",
+              "RDG Planning & Design RDG Planning & Design builds more…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Reset"
+            },
+            {
+              "type": "button",
+              "label": "All Industries"
+            },
+            {
+              "type": "button",
+              "label": "Agency"
+            },
+            {
+              "type": "button",
+              "label": "Technology"
+            },
+            {
+              "type": "button",
+              "label": "Events"
+            },
+            {
+              "type": "button",
+              "label": "Ecommerce"
+            },
+            {
+              "type": "button",
+              "label": "Logistics"
+            },
+            {
+              "type": "button",
+              "label": "Construction"
+            },
+            {
+              "type": "button",
+              "label": "Hospitality and Food"
+            },
+            {
+              "type": "button",
+              "label": "Non-profit"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The numbers speak for themselves",
+          "observation": "This section exposes controls such as William Schonbrun I jumped over to Glide, and I was like, okay,…, Oliver Pugh The field sales team added close to 2 million…, Jack Foley We've been scaling like crazy, and a big part of our… and subsections such as 7M, 1.5K, 100+. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3270,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5249,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "7M",
+              "1.5K",
+              "100+",
+              "1M",
+              "10x",
+              "100K"
+            ],
+            "links": [
+              "Read case study",
+              "See what they're saying",
+              "Keep operations moving forward with Glide. Start Building"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "William Schonbrun I jumped over to Glide, and I was like, okay,…"
+            },
+            {
+              "type": "button",
+              "label": "Oliver Pugh The field sales team added close to 2 million…"
+            },
+            {
+              "type": "button",
+              "label": "Jack Foley We've been scaling like crazy, and a big part of our…"
+            },
+            {
+              "type": "button",
+              "label": "Jesse Engle I don't even know where I'd be without Glide.…"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Platform, Bring your own agent, Inventory and lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6113,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8754,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Platform",
+              "Bring your own agent",
+              "Inventory",
+              "Logistics",
+              "Procurement",
+              "Vendor Management",
+              "Warehouse Management"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.glideapps.com/blog",
+      "title": "The Column",
+      "summary": "Resources or changelog with The Column, What’s new in Glide: November 2026, Inspiration.",
+      "discoveredFrom": "https://www.glideapps.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Resources, Menu and links including Glide — home, Enterprise, Customers.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Glide — home",
+              "Enterprise",
+              "Customers",
+              "Pricing",
+              "Log in",
+              "Contact sales",
+              "Start for free"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The Column",
+          "observation": "This section exposes fields for Email address and controls such as Subscribe.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "What’s new in Glide: November 2026",
+          "observation": "This section exposes controls such as Recent, Inspiration, Tech and links including Jack Vaughan, Read article, Giving Our Agents the Tacit Knowledge of a Teammate. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 508,
+              "wrapperWidthPx": 1344,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 717,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Jack Vaughan",
+              "Read article",
+              "Giving Our Agents the Tacit Knowledge of a Teammate",
+              "Simon Fletcher",
+              "Claude builds it, GlideOS runs it: using the Glide MCP server",
+              "Andy Claremont",
+              "Turn your ChatGPT chats into apps with the Glide MCP server"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Recent"
+            },
+            {
+              "type": "button",
+              "label": "Inspiration"
+            },
+            {
+              "type": "button",
+              "label": "Tech"
+            },
+            {
+              "type": "button",
+              "label": "Experts"
+            },
+            {
+              "type": "button",
+              "label": "AI"
+            },
+            {
+              "type": "button",
+              "label": "News"
+            },
+            {
+              "type": "button",
+              "label": "Learn"
+            },
+            {
+              "type": "button",
+              "label": "Operations"
+            },
+            {
+              "type": "button",
+              "label": "Tools"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Inspiration",
+          "observation": "This section exposes links including Simon Fletcher, Wren, Read More and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1852,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4019,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Simon Fletcher",
+              "Wren",
+              "Read More",
+              "The natural evolution of the spreadsheet",
+              "Evan Furniss",
+              "Your employees have stopped having ideas",
+              "Interview: Filmmakers of A Billion to One, The Excel World…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Tech",
+          "observation": "This section exposes links including Wren Noble, Read More, Intro to the new Agent Mode in Excel and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2422,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5173,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Wren Noble",
+              "Read More",
+              "Intro to the new Agent Mode in Excel",
+              "How to build internal tools in 2026",
+              "5 best AI tools to improve knowledge sharing at work",
+              "What is Tailwind CSS, and why is it important for AI coding?",
+              "What is No Code? The Definitive Guide to No Code App Development…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Experts",
+          "observation": "This section exposes links including Wren Noble, Read More, How Glide Experts can take on the role of fractional CTO or CPO… and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3440,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7326,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Wren Noble",
+              "Read More",
+              "How Glide Experts can take on the role of fractional CTO or CPO…",
+              "Gideon Lahav",
+              "Glide data sources: How to choose the right data source for…",
+              "The S.T.A.R.T. Framework: How to professionally develop Glide…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "AI",
+          "observation": "This section exposes links including Gideon Lahav, Read More, Creating Slipstream: How we rebuilt our software engineering… and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4009,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8479,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Gideon Lahav",
+              "Read More",
+              "Creating Slipstream: How we rebuilt our software engineering…",
+              "Simon Fletcher",
+              "AI engineering is the next wave after no-code: Here is how…",
+              "Glide vs. Vibe coding: What happens after the first impressive…",
+              "How to reduce AI hallucinations when building custom business…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "News",
+          "observation": "This section exposes links including Gideon Lahav, Shivani Shah, Wren Noble and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5115,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10331,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Gideon Lahav",
+              "Shivani Shah",
+              "Wren Noble",
+              "Read More",
+              "New GlideOS feature launches: August 2026",
+              "Wren",
+              "Build software using your personal AI agent: GlideOS now…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Learn",
+          "observation": "This section exposes links including Glide, Mark Probst, Read More and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6093,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12508,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Glide",
+              "Mark Probst",
+              "Read More",
+              "How to turn an Excel spreadsheet into an app in 2026",
+              "Wren Noble",
+              "How to build a custom event attendee app using no-code",
+              "How to create a mobile expense tracker app with Glide"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Keep Reading",
+          "observation": "This section exposes subsections such as Operations, Tools and links including Wren Noble, Why your e-commerce spreadsheets should be custom apps, The ultimate guide to custom AI apps for your e-commerce…. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7111,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 14707,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Operations",
+              "Tools"
+            ],
+            "links": [
+              "Wren Noble",
+              "Why your e-commerce spreadsheets should be custom apps",
+              "The ultimate guide to custom AI apps for your e-commerce…",
+              "How to build custom software for e-commerce operations with AI",
+              "What is AI citizen development? A guide for 2026",
+              "Read More",
+              "Why GlideOS is the best Airtable alternative for businesses in…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Get the latest tips, tutorials, and insight on no code…",
+          "observation": "This section exposes fields for Email address and controls such as Subscribe.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7991,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 15919,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email address",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subscribe"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Platform, Bring your own agent, Inventory and lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8455,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 16375,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Platform",
+              "Bring your own agent",
+              "Inventory",
+              "Logistics",
+              "Procurement",
+              "Vendor Management",
+              "Warehouse Management"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

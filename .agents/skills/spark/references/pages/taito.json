@@ -1,0 +1,2303 @@
+{
+  "siteId": "taito",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://hris.taito.ai/auth/login"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://hris.taito.ai/signup"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://hris.taito.ai/auth/login",
+      "title": "Sign in",
+      "summary": "Sign-in page with visible account-entry controls. The inventory covers the public entry state.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in",
+          "observation": "This section exposes controls such as Sign in with Google, Sign in with Microsoft, Sign in with email and links including Taito.ai, Recover your account, Log in at app.taito.ai.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 293,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 255,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai",
+              "Recover your account",
+              "Log in at app.taito.ai"
+            ],
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign in with Google"
+            },
+            {
+              "type": "button",
+              "label": "Sign in with Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "Sign in with email"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://hris.taito.ai/signup",
+      "title": "Sign up",
+      "summary": "Account creation with visible account-entry controls. The inventory covers the public entry state.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Sign up",
+          "observation": "This section exposes controls such as Sign up with Google, Sign up with Microsoft and links including Terms of Service, Sign in, Taito.ai.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 323,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 285,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Sign in",
+              "Taito.ai"
+            ],
+            "present": [
+              "forms",
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign up with Google"
+            },
+            {
+              "type": "button",
+              "label": "Sign up with Microsoft"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://hris.taito.ai/auth/registration"
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://taito.ai/",
+      "title": "Agentic HRIS made for builders",
+      "summary": "Homepage with Agentic HRIS made for builders, Trusted by modern growth companies for their HR, Legacy HRIS records the work. Taito.ai completes it..",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Menu and links including Taito.ai home, Pricing, Blog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai home",
+              "Pricing",
+              "Blog",
+              "Company",
+              "Log in",
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Agentic HRIS made for builders",
+          "observation": "This section exposes links including Case study: Inven keeps up with doubling headcount with Taito.ai, Start free trial and images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 181,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 105,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "hero-h",
+          "elements": {
+            "links": [
+              "Case study: Inven keeps up with doubling headcount with Taito.ai",
+              "Start free trial"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by modern growth companies for their HR",
+          "observation": "This section exposes lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1373,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 869,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "logos-l",
+          "elements": {
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Legacy HRIS records the work. Taito.ai completes it.",
+          "observation": "This section exposes controls such as Previous card, Next card and subsections such as Ready on day one, HR agents do the routine, Yours to extend. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1862,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1352,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "why-h",
+          "elements": {
+            "headings": [
+              "Ready on day one",
+              "HR agents do the routine",
+              "Yours to extend",
+              "Safe with people data"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous card"
+            },
+            {
+              "type": "button",
+              "label": "Next card"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Automated HR basics in under 30 minutes",
+          "observation": "This section exposes subsections such as 01 People directory, 02 Time off and attendance, 03 Performance and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2827,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2227,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "hris-h",
+          "elements": {
+            "headings": [
+              "01 People directory",
+              "02 Time off and attendance",
+              "03 Performance",
+              "04 Engagement",
+              "05 Documents and eSign",
+              "06 People analytics"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Works with the tools your team already uses",
+          "observation": "This section exposes links including See all integrations and images, lists.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3833,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3615,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "int-h",
+          "elements": {
+            "links": [
+              "See all integrations"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Fully operate and extend using AI",
+          "observation": "This section exposes subsections such as Hundreds of actions in a single prompt, Agents for HR use cases and custom workflows, Reports and tools, built from a description and links including ISO 27001 certified.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4515,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4313,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "agents-h",
+          "elements": {
+            "headings": [
+              "Hundreds of actions in a single prompt",
+              "Agents for HR use cases and custom workflows",
+              "Reports and tools, built from a description"
+            ],
+            "links": [
+              "ISO 27001 certified"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Enterprise‑grade security, by default",
+          "observation": "This section exposes links including More about security, ISO 27001 certified, GDPR compliant and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7504,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7480,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "sec-h",
+          "elements": {
+            "links": [
+              "More about security",
+              "ISO 27001 certified",
+              "GDPR compliant",
+              "EU hosting, opt-in EU AI processing",
+              "Field-level permissions"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by modern growth companies to run their HR",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8182,
+              "wrapperWidthPx": 1260,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8421,
+              "wrapperWidthPx": 357
+            }
+          },
+          "anchor": "cu-h"
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Customer quotes",
+          "observation": "This section exposes controls such as Previous quote, Next quote and links including Customer story: Inven. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8322,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8693,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Customer story: Inven"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous quote"
+            },
+            {
+              "type": "button",
+              "label": "Next quote"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One price, everything included",
+          "observation": "This section exposes subsections such as Set up in under 30 minutes and links including Start free trial.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9071,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9721,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "pr-h",
+          "elements": {
+            "headings": [
+              "Set up in under 30 minutes"
+            ],
+            "links": [
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "More time for the people side of HR",
+          "observation": "This section exposes subsections such as What is an agentic HRIS, and how is it different from a legacy… and lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9915,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10988,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "mt-h",
+          "elements": {
+            "headings": [
+              "What is an agentic HRIS, and how is it different from a legacy…"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Questions about Taito.ai",
+          "observation": "This section exposes subsections such as Do I have to build anything before Taito.ai is useful?, Is Taito.ai a good HRIS for startups?, Does Taito.ai run payroll?. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10391,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11588,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "faq-h",
+          "elements": {
+            "headings": [
+              "Do I have to build anything before Taito.ai is useful?",
+              "Is Taito.ai a good HRIS for startups?",
+              "Does Taito.ai run payroll?",
+              "Why not connect Claude to our current HRIS?",
+              "Will Taito.ai replace our HR person?",
+              "Can we trust AI with salaries and health data?",
+              "How much does Taito.ai cost?"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Start free trial, Taito.ai home, People directory and lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11467,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12823,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Taito.ai home",
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance",
+              "Engagement"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://taito.ai/solutions/small-business",
+      "title": "HR for SMBs, handled",
+      "summary": "Product page with HR for SMBs, handled, How small and mid-sized companies use Taito.ai, Customer testimonial.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Menu and links including Taito.ai home, Pricing, Blog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai home",
+              "Pricing",
+              "Blog",
+              "Company",
+              "Log in",
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "HR for SMBs, handled",
+          "observation": "This section exposes images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "hero-heading",
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How small and mid-sized companies use Taito.ai",
+          "observation": "This section exposes subsections such as Employee self-serve workflows, Onboarding and offboarding, Compliance and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1499,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 998,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "small-business-use-cases",
+          "elements": {
+            "headings": [
+              "Employee self-serve workflows",
+              "Onboarding and offboarding",
+              "Compliance"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Customer testimonial",
+          "observation": "This section exposes links including Customer story and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2253,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1983,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Customer story"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "HR that runs without a dedicated team",
+          "observation": "This section exposes subsections such as Time off, Attendance, Agents and links including Time off, Attendance, Agents. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3209,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3135,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "small-business-features",
+          "elements": {
+            "headings": [
+              "Time off",
+              "Attendance",
+              "Agents",
+              "Performance",
+              "Knowledge",
+              "Integrations"
+            ],
+            "links": [
+              "Time off",
+              "Attendance",
+              "Agents",
+              "Performance",
+              "Integrations"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Enterprise‑grade security, by default",
+          "observation": "This section exposes links including More about security, ISO 27001 certified, GDPR compliant and lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4390,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4935,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "security",
+          "elements": {
+            "links": [
+              "More about security",
+              "ISO 27001 certified",
+              "GDPR compliant",
+              "EU data residency",
+              "Field-level permissions"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Guides for growing teams",
+          "observation": "This section exposes subsections such as What are the top performance management software for small and…, How to automate employee onboarding (without a 6-week IT project), How Zero's Chief of Staff built HR ahead of a $10M seed round… and links including What are the top performance management software for small and…, How to automate employee onboarding (without a 6-week IT project), How Zero's Chief of Staff built HR ahead of a $10M seed round…. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5123,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5945,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "small-business-reading",
+          "elements": {
+            "headings": [
+              "What are the top performance management software for small and…",
+              "How to automate employee onboarding (without a 6-week IT project)",
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round…"
+            ],
+            "links": [
+              "What are the top performance management software for small and…",
+              "How to automate employee onboarding (without a 6-week IT project)",
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Start free trial, Taito.ai home, People directory and lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5713,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7298,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Taito.ai home",
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance",
+              "Engagement"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://taito.ai/integrations",
+      "title": "Connect people data to any tool",
+      "summary": "Integration directory with Connect people data to any tool, Collaboration, ATS.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Menu and links including Taito.ai home, Pricing, Blog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai home",
+              "Pricing",
+              "Blog",
+              "Company",
+              "Log in",
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Connect people data to any tool",
+          "observation": "This section exposes links including Collaboration, ATS, Payroll and images.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "hero-heading",
+          "elements": {
+            "links": [
+              "Collaboration",
+              "ATS",
+              "Payroll",
+              "Documents and eSign",
+              "AI and automation"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Collaboration",
+          "observation": "This section exposes subsections such as Slack, Gmail, Google Calendar and links including Slack, Gmail, Google Calendar.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1643,
+              "wrapperWidthPx": 936,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1397,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "collaboration",
+          "elements": {
+            "headings": [
+              "Slack",
+              "Gmail",
+              "Google Calendar"
+            ],
+            "links": [
+              "Slack",
+              "Gmail",
+              "Google Calendar"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "ATS",
+          "observation": "This section exposes subsections such as Ashby, Teamtailor and links including Ashby, Teamtailor.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2264,
+              "wrapperWidthPx": 936,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2072,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "ats",
+          "elements": {
+            "headings": [
+              "Ashby",
+              "Teamtailor"
+            ],
+            "links": [
+              "Ashby",
+              "Teamtailor"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Payroll",
+          "observation": "This section exposes subsections such as Netvisor, Fortnox, Xero and links including Netvisor, Fortnox, Xero.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2637,
+              "wrapperWidthPx": 936,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2567,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "payroll",
+          "elements": {
+            "headings": [
+              "Netvisor",
+              "Fortnox",
+              "Xero",
+              "PowerOffice"
+            ],
+            "links": [
+              "Netvisor",
+              "Fortnox",
+              "Xero",
+              "PowerOffice"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Documents and eSign",
+          "observation": "This section exposes subsections such as Dropbox Sign, Docusign and links including Dropbox Sign, Docusign.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3257,
+              "wrapperWidthPx": 936,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3422,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "documents",
+          "elements": {
+            "headings": [
+              "Dropbox Sign",
+              "Docusign"
+            ],
+            "links": [
+              "Dropbox Sign",
+              "Docusign"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "AI and automation",
+          "observation": "This section exposes subsections such as Taito.ai MCP and links including Taito.ai MCP.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3609,
+              "wrapperWidthPx": 936
+            },
+            "mobile": {
+              "anchorY": 3878,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "ai",
+          "elements": {
+            "headings": [
+              "Taito.ai MCP"
+            ],
+            "links": [
+              "Taito.ai MCP"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Secure people data in the AI tools you already use",
+          "observation": "This section exposes subsections such as Search people data in workflows, Connect compensation to financial models, Update employee data from external signals and links including See more use cases. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4200,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4333,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "mcp",
+          "elements": {
+            "headings": [
+              "Search people data in workflows",
+              "Connect compensation to financial models",
+              "Update employee data from external signals"
+            ],
+            "links": [
+              "See more use cases"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Customer testimonial",
+          "observation": "This section exposes links including Customer story and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4964,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5447,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Customer story"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Detailed integration use cases",
+          "observation": "This section exposes subsections such as ATS integrations: Ashby and Teamtailor, Payroll sync for Xero, Fortnox, and Netvisor, Taito.ai MCP is now generally available and links including ATS integrations: Ashby and Teamtailor, Payroll sync for Xero, Fortnox, and Netvisor, Taito.ai MCP is now generally available. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5920,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6599,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "integration-reading",
+          "elements": {
+            "headings": [
+              "ATS integrations: Ashby and Teamtailor",
+              "Payroll sync for Xero, Fortnox, and Netvisor",
+              "Taito.ai MCP is now generally available"
+            ],
+            "links": [
+              "ATS integrations: Ashby and Teamtailor",
+              "Payroll sync for Xero, Fortnox, and Netvisor",
+              "Taito.ai MCP is now generally available"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Start free trial, Taito.ai home, People directory and lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6510,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7899,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Taito.ai home",
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance",
+              "Engagement"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://taito.ai/contact",
+      "title": "Contact Taito.ai",
+      "summary": "Contact or demo page with Contact Taito.ai, Taito.hr Oy.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Menu and links including Taito.ai home, Pricing, Blog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai home",
+              "Pricing",
+              "Blog",
+              "Company",
+              "Log in",
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Contact Taito.ai",
+          "observation": "This section exposes subsections such as Security and links including Security.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "contact-heading",
+          "elements": {
+            "headings": [
+              "Security"
+            ],
+            "links": [
+              "Security"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Taito.hr Oy",
+          "observation": "This section exposes subsections such as Trust center, Privacy, Start free trial and links including Security, Trust center, Privacy. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 625,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 538,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "contact-company",
+          "elements": {
+            "headings": [
+              "Trust center",
+              "Privacy",
+              "Start free trial",
+              "Security"
+            ],
+            "links": [
+              "Security",
+              "Trust center",
+              "Privacy",
+              "Start free trial"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Start free trial, Taito.ai home, People directory and lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1178,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1306,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Taito.ai home",
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance",
+              "Engagement"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://taito.ai/company",
+      "title": "We're building the HRIS you wish you'd had",
+      "summary": "About or company page with We're building the HRIS you wish you'd had, Built from personal experience, Mission, values + goals.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Menu and links including Taito.ai home, Pricing, Blog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai home",
+              "Pricing",
+              "Blog",
+              "Company",
+              "Log in",
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "We're building the HRIS you wish you'd had",
+          "observation": "This section exposes images.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "hero-heading",
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Built from personal experience",
+          "observation": "This section exposes links including Accel — investor in Taito.ai, Illusian — investor in Taito.ai and lists.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1463,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 976,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "our-story",
+          "elements": {
+            "links": [
+              "Accel — investor in Taito.ai",
+              "Illusian — investor in Taito.ai"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Mission, values + goals",
+          "observation": "This section exposes subsections such as Automate all manual work, Build products users love, Get the right stuff done and lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2225,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1751,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "mission",
+          "elements": {
+            "headings": [
+              "Automate all manual work",
+              "Build products users love",
+              "Get the right stuff done",
+              "You are trusted. Be bold."
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Meet the team building Taito.ai",
+          "observation": "This section exposes subsections such as Kristo Ovaska, Mikko Kivelä, Juho Eräste and links including careers@taito.ai. A measured desktop group uses 3 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2947,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2832,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "team",
+          "elements": {
+            "headings": [
+              "Kristo Ovaska",
+              "Mikko Kivelä",
+              "Juho Eräste",
+              "Reeta Kari",
+              "Antti Pitkänen",
+              "Miikka Kataja",
+              "Niko Kosonen"
+            ],
+            "links": [
+              "careers@taito.ai"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Start free trial, Taito.ai home, People directory and lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4354,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4997,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Taito.ai home",
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance",
+              "Engagement"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://taito.ai/blog",
+      "title": "Insights on people operations",
+      "summary": "Resources or changelog with Insights on people operations, Deel alternatives for companies that need HR operations, not…, How to turn Claude HR skills into agents.",
+      "discoveredFrom": "https://taito.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Solutions, Menu and links including Taito.ai home, Pricing, Blog.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Taito.ai home",
+              "Pricing",
+              "Blog",
+              "Company",
+              "Log in",
+              "Start free trial"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Insights on people operations",
+          "observation": "This section exposes links including All, Guides, Case studies. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 219,
+              "wrapperWidthPx": 1260,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 172,
+              "wrapperWidthPx": 357
+            }
+          },
+          "anchor": "blog-heading",
+          "elements": {
+            "links": [
+              "All",
+              "Guides",
+              "Case studies",
+              "News",
+              "Product",
+              "Subscribe to the Taito.ai blog RSS feed",
+              "Deel alternatives for companies that need HR operations, not…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Deel alternatives for companies that need HR operations, not…",
+          "observation": "This section exposes subsections such as How Inven's two-person People team keeps up with a doubling…, How to govern Claude and AI agents in HR and links including How Inven's two-person People team keeps up with a doubling…, How to govern Claude and AI agents in HR, How to turn Claude HR skills into agents.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 702,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 729,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Inven's two-person People team keeps up with a doubling…",
+              "How to govern Claude and AI agents in HR"
+            ],
+            "links": [
+              "How Inven's two-person People team keeps up with a doubling…",
+              "How to govern Claude and AI agents in HR",
+              "How to turn Claude HR skills into agents",
+              "How to build Claude skills for HR workflows",
+              "Annual leave tracking software for UK employers: four things to…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to turn Claude HR skills into agents",
+          "observation": "This section exposes subsections such as How to build Claude skills for HR workflows, Annual leave tracking software for UK employers: four things to… and links including How to build Claude skills for HR workflows, Annual leave tracking software for UK employers: four things to….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1152,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 1935,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to build Claude skills for HR workflows",
+              "Annual leave tracking software for UK employers: four things to…"
+            ],
+            "links": [
+              "How to build Claude skills for HR workflows",
+              "Annual leave tracking software for UK employers: four things to…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Latest product announcements",
+          "observation": "This section exposes subsections such as Canvases, Engagement surveys, Introducing custom agents and links including Canvases Describe a report or tool, and Taito.ai builds it as a…, Engagement surveys Anonymous AI-assisted engagement surveys now…, Introducing custom agents Describe the HR workflow you need and…. A measured desktop group uses 4 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1403,
+              "wrapperWidthPx": 1260,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2938,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "product-announcements-heading",
+          "elements": {
+            "headings": [
+              "Canvases",
+              "Engagement surveys",
+              "Introducing custom agents",
+              "Payroll sync for Xero, Fortnox, and Netvisor"
+            ],
+            "links": [
+              "Canvases Describe a report or tool, and Taito.ai builds it as a…",
+              "Engagement surveys Anonymous AI-assisted engagement surveys now…",
+              "Introducing custom agents Describe the HR workflow you need and…",
+              "Payroll sync for Xero, Fortnox, and Netvisor Payroll data now…",
+              "View all product announcements",
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round…",
+              "How Huuva's solo HR turned a hundred-click job into one prompt…"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How Zero's Chief of Staff built HR ahead of a $10M seed round…",
+          "observation": "This section exposes subsections such as How Huuva's solo HR turned a hundred-click job into one prompt…, How many annual leave days and how much holiday pay must Dutch… and links including How Huuva's solo HR turned a hundred-click job into one prompt…, How many annual leave days and how much holiday pay must Dutch…, Background checks and candidate privacy in Finland: what….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2060,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 3579,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Huuva's solo HR turned a hundred-click job into one prompt…",
+              "How many annual leave days and how much holiday pay must Dutch…"
+            ],
+            "links": [
+              "How Huuva's solo HR turned a hundred-click job into one prompt…",
+              "How many annual leave days and how much holiday pay must Dutch…",
+              "Background checks and candidate privacy in Finland: what…",
+              "Dismissal in the Netherlands: the complete employer's guide",
+              "Employment contracts in the Netherlands: when does a fixed-term…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Background checks and candidate privacy in Finland: what…",
+          "observation": "This section exposes subsections such as Dismissal in the Netherlands: the complete employer's guide, Employment contracts in the Netherlands: when does a fixed-term… and links including Dismissal in the Netherlands: the complete employer's guide, Employment contracts in the Netherlands: when does a fixed-term…, Rippling alternatives: 9 competitors compared on price and setup….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2511,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 4785,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Dismissal in the Netherlands: the complete employer's guide",
+              "Employment contracts in the Netherlands: when does a fixed-term…"
+            ],
+            "links": [
+              "Dismissal in the Netherlands: the complete employer's guide",
+              "Employment contracts in the Netherlands: when does a fixed-term…",
+              "Rippling alternatives: 9 competitors compared on price and setup…",
+              "Sick pay in the Netherlands: how much employers owe, and for how…",
+              "The Working Hours Act in the Netherlands: shift limits, breaks…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Rippling alternatives: 9 competitors compared on price and setup…",
+          "observation": "This section exposes subsections such as Sick pay in the Netherlands: how much employers owe, and for how…, The Working Hours Act in the Netherlands: shift limits, breaks… and links including Sick pay in the Netherlands: how much employers owe, and for how…, The Working Hours Act in the Netherlands: shift limits, breaks…, How many days of annual leave are employees entitled to in….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2961,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 5992,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Sick pay in the Netherlands: how much employers owe, and for how…",
+              "The Working Hours Act in the Netherlands: shift limits, breaks…"
+            ],
+            "links": [
+              "Sick pay in the Netherlands: how much employers owe, and for how…",
+              "The Working Hours Act in the Netherlands: shift limits, breaks…",
+              "How many days of annual leave are employees entitled to in…",
+              "Employment contracts in Estonia: an employer's guide to terms,…",
+              "Sick pay in Estonia: how many days and how much the employer pays"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How many days of annual leave are employees entitled to in…",
+          "observation": "This section exposes subsections such as Employment contracts in Estonia: an employer's guide to terms,…, Sick pay in Estonia: how many days and how much the employer pays and links including Employment contracts in Estonia: an employer's guide to terms,…, Sick pay in Estonia: how many days and how much the employer pays.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3412,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 7198,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Employment contracts in Estonia: an employer's guide to terms,…",
+              "Sick pay in Estonia: how many days and how much the employer pays"
+            ],
+            "links": [
+              "Employment contracts in Estonia: an employer's guide to terms,…",
+              "Sick pay in Estonia: how many days and how much the employer pays"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Archive",
+          "observation": "This section exposes links including Terminating employment in Estonia: a guide for employers Miikka…, Working time and overtime: an employer's guide to Estonia Miikka…, The true cost of an employee in Finland: a guide to employer… and lists.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3636,
+              "wrapperWidthPx": 1260
+            },
+            "mobile": {
+              "anchorY": 8204,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "links": [
+              "Terminating employment in Estonia: a guide for employers Miikka…",
+              "Working time and overtime: an employer's guide to Estonia Miikka…",
+              "The true cost of an employee in Finland: a guide to employer…",
+              "Collective agreements in Norway: coverage and mandatory…",
+              "Non-compete agreements in Finland: what employers should know…",
+              "The day-one written statement: what UK employers owe every…",
+              "Sick leave during annual leave in Sweden: what employers should…"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Start free trial, Taito.ai home, People directory and lists.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9737,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 17901,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start free trial",
+              "Taito.ai home",
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance",
+              "Engagement"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

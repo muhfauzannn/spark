@@ -1,0 +1,474 @@
+{
+  "siteId": "blueprint",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://blueprint.page/login"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://blueprint.page/login",
+      "title": "Sign in · Blueprint",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://blueprint.page/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in · Blueprint",
+          "observation": "This section exposes fields for Email, Password and controls such as Sign in, Create an account.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 370,
+              "wrapperWidthPx": 300
+            },
+            "mobile": {
+              "anchorY": 342,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "links": [
+              "Legal notice"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign in"
+            },
+            {
+              "type": "button",
+              "label": "Create an account"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 370,
+              "wrapperWidthPx": 300
+            },
+            "mobile": {
+              "anchorY": 342,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Account links",
+          "locate": "Account help and alternate entry",
+          "observation": "This section exposes controls such as Forgot password? and links including Terms, Privacy.",
+          "bestFor": "Locating recovery or account switching affordances near sign-in.",
+          "tags": [
+            "forgot password",
+            "account help",
+            "account recovery",
+            "signup",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 598,
+              "wrapperWidthPx": 107
+            },
+            "mobile": {
+              "anchorY": 570,
+              "wrapperWidthPx": 107
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms",
+              "Privacy"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Forgot password?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://blueprint.page/support",
+      "title": "Support",
+      "summary": "Documentation with Support.",
+      "discoveredFrom": "https://blueprint.page/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Back to projects.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Back to projects"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Support",
+          "observation": "This section exposes links including Sign in, hello@blueprint.page.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 100,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 100,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign in",
+              "hello@blueprint.page"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including System status, Support, Terms.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 826,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 749,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "System status",
+              "Support",
+              "Terms",
+              "Privacy",
+              "Legal notice"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://blueprint.page/blog",
+      "title": "Blog",
+      "summary": "Resources or changelog with Blog, Build Blueprint tools with Claude Code, Codex or Cursor, What is a generative design tool?.",
+      "discoveredFrom": "https://blueprint.page/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Tools, Blog, Pricing.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Tools",
+              "Blog",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Blog",
+          "observation": "This section exposes links including Blueprint, Build Blueprint tools with Claude Code, Codex or Cursor Connect….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 142,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 142,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Blueprint",
+              "Build Blueprint tools with Claude Code, Codex or Cursor Connect…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Build Blueprint tools with Claude Code, Codex or Cursor",
+          "observation": "This section exposes links including Build Blueprint tools with Claude Code, Codex or Cursor Connect…, What is a generative design tool? A generative design tool makes….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 333,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 365,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Build Blueprint tools with Claude Code, Codex or Cursor Connect…",
+              "What is a generative design tool? A generative design tool makes…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "What is a generative design tool?",
+          "observation": "This section exposes links including What is a generative design tool? A generative design tool makes…, Dithering explained: Bayer, Floyd–Steinberg and Atkinson How….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 511,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 617,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "What is a generative design tool? A generative design tool makes…",
+              "Dithering explained: Bayer, Floyd–Steinberg and Atkinson How…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Dithering explained: Bayer, Floyd–Steinberg and Atkinson",
+          "observation": "This section exposes links including Dithering explained: Bayer, Floyd–Steinberg and Atkinson How…, How to make your own halftone generator, without code A….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 688,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 865,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Dithering explained: Bayer, Floyd–Steinberg and Atkinson How…",
+              "How to make your own halftone generator, without code A…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to make your own halftone generator, without code",
+          "observation": "This section exposes links including How to make your own halftone generator, without code A….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 866,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 1117,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "How to make your own halftone generator, without code A…"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Feedback and links including System status, Examples, Features. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1093,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1441,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "System status",
+              "Examples",
+              "Features",
+              "Pricing",
+              "Tools",
+              "Blog",
+              "FAQ"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Feedback"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

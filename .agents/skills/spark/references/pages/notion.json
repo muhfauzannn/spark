@@ -1,0 +1,3194 @@
+{
+  "siteId": "notion",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://www.notion.com/signup"
+    },
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://www.notion.com/login"
+    }
+  },
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://www.notion.com/signup",
+      "title": "Notion: your AI workspace.",
+      "summary": "Account creation with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.notion.com/en-gb/product/dev",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Notion: your AI workspace.",
+          "observation": "This section exposes fields for Work email, current-password and controls such as Continue, Google, Microsoft.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "email",
+            "password",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 204,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 167,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Sign up with your work email"
+            ],
+            "links": [
+              "Log in",
+              "Terms & Conditions",
+              "Privacy Policy"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Work email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "current-password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            },
+            {
+              "type": "button",
+              "label": "Google"
+            },
+            {
+              "type": "button",
+              "label": "Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "ChatGPT"
+            },
+            {
+              "type": "disclosure",
+              "label": "Help"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://app.notion.com/signup"
+    },
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://www.notion.com/login",
+      "title": "Your AI workspace.",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.notion.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Your AI workspace.",
+          "observation": "This section exposes fields for Email, current-password and controls such as Continue, ChatGPT, Language: English (US).",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 320
+            },
+            "mobile": {
+              "anchorY": 148,
+              "wrapperWidthPx": 320
+            }
+          },
+          "elements": {
+            "headings": [
+              "Log in to your Notion account"
+            ],
+            "links": [
+              "Terms & Conditions",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "current-password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            },
+            {
+              "type": "button",
+              "label": "ChatGPT"
+            },
+            {
+              "type": "disclosure",
+              "label": "Language: English (US)"
+            },
+            {
+              "type": "disclosure",
+              "label": "Help"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Google, Apple, Microsoft.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 567,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 647,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Google"
+            },
+            {
+              "type": "button",
+              "label": "Apple"
+            },
+            {
+              "type": "button",
+              "label": "Microsoft"
+            },
+            {
+              "type": "button",
+              "label": "Passkey"
+            },
+            {
+              "type": "button",
+              "label": "SSO"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://app.notion.com/login"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.notion.com/pricing",
+      "title": "One tool to run your company.",
+      "summary": "Pricing with One tool to run your company., The AI workspace for work that matters., Plans and features.",
+      "discoveredFrom": "https://www.notion.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Resources, Open navigation and links including Notion homepage, Product, How to.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Notion homepage",
+              "Product",
+              "How to",
+              "Enterprise",
+              "Pricing",
+              "Request a demo",
+              "Try Notion"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "One tool to run your company.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 144,
+              "wrapperWidthPx": 1252
+            },
+            "mobile": {
+              "anchorY": 104,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "The AI workspace for work that matters.",
+          "observation": "This section exposes controls such as Trial of Notion AI, Basic forms, Basic sites and subsections such as Essentials for staying organized., Free, Plus*. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 442,
+              "wrapperWidthPx": 1252,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1508,
+              "wrapperWidthPx": 294
+            }
+          },
+          "elements": {
+            "headings": [
+              "Essentials for staying organized.",
+              "Free",
+              "Plus*",
+              "Business Recommended",
+              "Enterprise*",
+              "Notion Credits"
+            ],
+            "links": [
+              "Sign up",
+              "Get started",
+              "Watch video",
+              "Contact Sales",
+              "Learn more→"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Trial of Notion AI"
+            },
+            {
+              "type": "button",
+              "label": "Basic forms"
+            },
+            {
+              "type": "button",
+              "label": "Basic sites"
+            },
+            {
+              "type": "button",
+              "label": "Notion Calendar"
+            },
+            {
+              "type": "button",
+              "label": "Databases including subtasks, dependencies, custom properties…"
+            },
+            {
+              "type": "button",
+              "label": "Custom forms"
+            },
+            {
+              "type": "button",
+              "label": "Custom sites"
+            },
+            {
+              "type": "button",
+              "label": "Charts"
+            },
+            {
+              "type": "button",
+              "label": "Collaborative blocks"
+            },
+            {
+              "type": "button",
+              "label": "File uploads"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Plans and features",
+          "observation": "This section exposes links including Sign up, Get started, Contact us.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1620,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up",
+              "Get started",
+              "Contact us"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Content Block storage Limited File uploads Up to 5 MB Up to 5 GB",
+          "observation": "This section exposes controls such as Block storage, File uploads, File storage.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1812,
+              "wrapperWidthPx": 1252,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Block storage"
+            },
+            {
+              "type": "button",
+              "label": "File uploads"
+            },
+            {
+              "type": "button",
+              "label": "File storage"
+            },
+            {
+              "type": "button",
+              "label": "Page history"
+            },
+            {
+              "type": "button",
+              "label": "Verify any page"
+            },
+            {
+              "type": "button",
+              "label": "Offline"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Sharing & collaboration External guest limit 10 Teamspaces (open",
+          "observation": "This section exposes controls such as External guest limit, Teamspaces (open & closed), Teamspaces (private).",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2274,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "External guest limit"
+            },
+            {
+              "type": "button",
+              "label": "Teamspaces (open & closed)"
+            },
+            {
+              "type": "button",
+              "label": "Teamspaces (private)"
+            },
+            {
+              "type": "button",
+              "label": "Permission groups"
+            },
+            {
+              "type": "button",
+              "label": "Advanced teamspace permissions"
+            },
+            {
+              "type": "button",
+              "label": "Granular database permissions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Notion AI Standard Credits Limited Trial Limited Trial 1500 per s",
+          "observation": "This section exposes controls such as Standard Credits, Select Credits, Notion Agent (chat, generate, autofill, translate).",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2668,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Standard Credits"
+            },
+            {
+              "type": "button",
+              "label": "Select Credits"
+            },
+            {
+              "type": "button",
+              "label": "Notion Agent (chat, generate, autofill, translate)"
+            },
+            {
+              "type": "button",
+              "label": "Notetaker"
+            },
+            {
+              "type": "button",
+              "label": "Skills library"
+            },
+            {
+              "type": "button",
+              "label": "Enterprise Search"
+            },
+            {
+              "type": "button",
+              "label": "Custom Agents"
+            },
+            {
+              "type": "button",
+              "label": "WorkersBeta"
+            },
+            {
+              "type": "button",
+              "label": "Data retention"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Database features Subtasks and dependencies Custom properties and",
+          "observation": "This section exposes controls such as Subtasks and dependencies, Custom properties and filtering, Charts.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3197,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Subtasks and dependencies"
+            },
+            {
+              "type": "button",
+              "label": "Custom properties and filtering"
+            },
+            {
+              "type": "button",
+              "label": "Charts"
+            },
+            {
+              "type": "button",
+              "label": "Forms"
+            },
+            {
+              "type": "button",
+              "label": "Dashboards"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "API automations & connections Public API Webhooks Embeds and link",
+          "observation": "This section exposes controls such as Public API, Webhooks, Embeds and link previews.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3566,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Public API"
+            },
+            {
+              "type": "button",
+              "label": "Webhooks"
+            },
+            {
+              "type": "button",
+              "label": "Embeds and link previews"
+            },
+            {
+              "type": "button",
+              "label": "Connected properties"
+            },
+            {
+              "type": "button",
+              "label": "Automations"
+            },
+            {
+              "type": "button",
+              "label": "1-way database syncs"
+            },
+            {
+              "type": "button",
+              "label": "Advanced MCP tools"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Web publishing Published pages notion.site domains 1 5 5 5 Search",
+          "observation": "This section exposes controls such as Published pages, notion.site domains, Search engine indexing (SEO).",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4025,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Published pages"
+            },
+            {
+              "type": "button",
+              "label": "notion.site domains"
+            },
+            {
+              "type": "button",
+              "label": "Search engine indexing (SEO)"
+            },
+            {
+              "type": "button",
+              "label": "Site customizations"
+            },
+            {
+              "type": "button",
+              "label": "Custom domains and branding"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Admin & security Export entire workspace as HTML, Markdown, & CSV",
+          "observation": "This section exposes controls such as Export entire workspace as HTML, Markdown, & CSV, 2-step verification, Export entire workspace as PDF.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4374,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Export entire workspace as HTML, Markdown, & CSV"
+            },
+            {
+              "type": "button",
+              "label": "2-step verification"
+            },
+            {
+              "type": "button",
+              "label": "Export entire workspace as PDF"
+            },
+            {
+              "type": "button",
+              "label": "SAML single sign-on (SSO)"
+            },
+            {
+              "type": "button",
+              "label": "User provisioning (SCIM)"
+            },
+            {
+              "type": "button",
+              "label": "Advanced workspace & teamspace security controls"
+            },
+            {
+              "type": "button",
+              "label": "Organization level controls"
+            },
+            {
+              "type": "button",
+              "label": "Workspace analytics"
+            },
+            {
+              "type": "button",
+              "label": "Granular admin roles"
+            },
+            {
+              "type": "button",
+              "label": "Audit log"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Support Priority support Premium support Custom Customer success",
+          "observation": "This section exposes controls such as Priority support, Premium support, Customer success manager.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5308,
+              "wrapperWidthPx": 1252
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Priority support"
+            },
+            {
+              "type": "button",
+              "label": "Premium support"
+            },
+            {
+              "type": "button",
+              "label": "Customer success manager"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Questions & answers",
+          "observation": "This section exposes controls such as How does Notion AI use my data?, Where can I find my invoices?, What are your accepted payment methods? and links including help center.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5747,
+              "wrapperWidthPx": 1252
+            },
+            "mobile": {
+              "anchorY": 3461,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "help center"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How does Notion AI use my data?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Where can I find my invoices?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What are your accepted payment methods?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is a block?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens when I go over the block storage limit on a Free…"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do AI credits work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you offer student discounts?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What do the different analytics tiers mean?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How is pricing calculated for the paid plans?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do I get charged when I add members to my workspace?"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English (US), Cookie settings and links including Notion – Home, Features, What's New. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7038,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4862,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "site-footer",
+          "elements": {
+            "links": [
+              "Notion – Home",
+              "Features",
+              "What's New",
+              "Notion AI",
+              "Pricing",
+              "Request a demo",
+              "Download"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English (US)"
+            },
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.notion.com/",
+      "title": "A shared brain for your team and agents.",
+      "summary": "Homepage with A shared brain for your team and agents., Notion knows what your agents don’t., All your context, in one place..",
+      "discoveredFrom": "https://www.notion.com/en-gb/product/dev",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Resources, Open navigation and links including Notion homepage, Product, How to.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Notion homepage",
+              "Product",
+              "How to",
+              "Enterprise",
+              "Pricing",
+              "Request a demo",
+              "Try Notion"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "A shared brain for your team and agents.",
+          "observation": "This section exposes controls such as Pause animation and links including Get Notion free, Request a demo.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 144,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 104,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "dollywood-hero-heading",
+          "elements": {
+            "links": [
+              "Get Notion free",
+              "Request a demo"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Pause animation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Notion knows what your agents don’t.",
+          "observation": "This section exposes subsections such as Bring all your context together, Make any agent smarter, More control, lower cost. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1429,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 936,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "dollywood-agents-heading",
+          "elements": {
+            "headings": [
+              "Bring all your context together",
+              "Make any agent smarter",
+              "More control, lower cost"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "All your context, in one place.",
+          "observation": "This section exposes subsections such as Know what everyone knows, Do the work once, Have more “aha!” moments and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2285,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1906,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "dollywood-brain-heading",
+          "elements": {
+            "headings": [
+              "Know what everyone knows",
+              "Do the work once",
+              "Have more “aha!” moments"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The smartest teams already work this way.",
+          "observation": "This section exposes controls such as Previous customer workspace, Next customer workspace and links including How they work, Read OpenAI customer story, See how A24 and other teams work. A measured desktop group uses 6 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3238,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2911,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "dollywood-teams-heading",
+          "elements": {
+            "links": [
+              "How they work",
+              "Read OpenAI customer story",
+              "See how A24 and other teams work",
+              "Read Figma customer story",
+              "Read Ramp customer story",
+              "Read Cursor customer story",
+              "See how Substack and other teams work"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous customer workspace"
+            },
+            {
+              "type": "button",
+              "label": "Next customer workspace"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Join the new way of working.",
+          "observation": "This section exposes links including Get Notion free, Request a demo.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4100,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3617,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "dollywood-cta-heading",
+          "elements": {
+            "links": [
+              "Get Notion free",
+              "Request a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English (US), Cookie settings and links including Notion – Home, Features, What's New. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4422,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3888,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "site-footer",
+          "elements": {
+            "links": [
+              "Notion – Home",
+              "Features",
+              "What's New",
+              "Notion AI",
+              "Pricing",
+              "Request a demo",
+              "Download"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English (US)"
+            },
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.notion.com/product/all-features",
+      "title": "Everything Notion can do.",
+      "summary": "Product page with Everything Notion can do., A, B.",
+      "discoveredFrom": "https://www.notion.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Resources, Open navigation and links including Notion homepage, Product, How to.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Notion homepage",
+              "Product",
+              "How to",
+              "Enterprise",
+              "Pricing",
+              "Request a demo",
+              "Try Notion"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Everything Notion can do.",
+          "observation": "This section exposes fields for Search features and links including Alphabetical, Group.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product",
+            "search"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 1252
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Alphabetical",
+              "Group"
+            ]
+          },
+          "fields": [
+            {
+              "type": "search",
+              "label": "Search features",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "A",
+          "observation": "This section exposes subsections such as Account settings, Action item extraction Beta, Add page and links including Account settings, Action item extraction, Add page.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 526,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 491,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Account settings",
+              "Action item extraction Beta",
+              "Add page",
+              "Advanced filters",
+              "Agent connected-app actions",
+              "Agent instructions",
+              "Agent knowledge"
+            ],
+            "links": [
+              "Account settings",
+              "Action item extraction",
+              "Add page",
+              "Advanced filters",
+              "Agent connected-app actions",
+              "Agent instructions",
+              "Agent knowledge"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "B",
+          "observation": "This section exposes subsections such as Automation conditions, Availability sharing, Backlinks and links including Automation conditions, Availability sharing, Backups.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3397,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 4838,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Automation conditions",
+              "Availability sharing",
+              "Backlinks",
+              "Backups",
+              "Bar charts",
+              "Basic blocks",
+              "Block action"
+            ],
+            "links": [
+              "Automation conditions",
+              "Availability sharing",
+              "Backups",
+              "Bar charts",
+              "Basic blocks",
+              "Block action",
+              "Block drag and drop"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "C",
+          "observation": "This section exposes subsections such as Button property, Button trigger, Calculations and links including Button property, Button trigger, Calculations.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4673,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 6633,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Button property",
+              "Button trigger",
+              "Calculations",
+              "Calendar command menu",
+              "Calendar mobile apps",
+              "Calendar view",
+              "Chart axes and colors"
+            ],
+            "links": [
+              "Button property",
+              "Button trigger",
+              "Calculations",
+              "Calendar command menu",
+              "Calendar mobile apps",
+              "Calendar view",
+              "Chart axes and colors"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "D",
+          "observation": "This section exposes subsections such as Dark mode and themes, Dashboard view New, Dashboard widgets and links including Dark mode and themes, Dashboard view, Dashboard widgets.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7225,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 10052,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Dark mode and themes",
+              "Dashboard view New",
+              "Dashboard widgets",
+              "Data loss prevention",
+              "Data residency",
+              "Data retention",
+              "Database automations"
+            ],
+            "links": [
+              "Dark mode and themes",
+              "Dashboard view",
+              "Dashboard widgets",
+              "Data loss prevention",
+              "Data residency",
+              "Data retention",
+              "Database automations"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "E",
+          "observation": "This section exposes subsections such as Edit pages, Edit property, Email notifications and links including Edit pages, Edit property, Email notifications.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9458,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 13383,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Edit pages",
+              "Edit property",
+              "Email notifications",
+              "Embeds",
+              "Emoji reactions",
+              "Enterprise key management Beta",
+              "Enterprise search"
+            ],
+            "links": [
+              "Edit pages",
+              "Edit property",
+              "Email notifications",
+              "Embeds",
+              "Emoji reactions",
+              "Enterprise key management",
+              "Enterprise search"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "F",
+          "observation": "This section exposes subsections such as Favorites, Feed view, Figma embed and links including Favorites, Feed view, Figma embed.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10415,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 14762,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Favorites",
+              "Feed view",
+              "Figma embed",
+              "File and image chat",
+              "File uploads",
+              "Find in page",
+              "Form builder"
+            ],
+            "links": [
+              "Favorites",
+              "Feed view",
+              "Figma embed",
+              "File and image chat",
+              "File uploads",
+              "Find in page",
+              "Form builder"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "G",
+          "observation": "This section exposes subsections such as Full-width pages, Gallery view, Generic embed block and links including Full-width pages, Gallery view, Generic embed block.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11691,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 16685,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Full-width pages",
+              "Gallery view",
+              "Generic embed block",
+              "Google Docs importer",
+              "Google Drive embed",
+              "Guest",
+              "Guest invites"
+            ],
+            "links": [
+              "Full-width pages",
+              "Gallery view",
+              "Generic embed block",
+              "Google Docs importer",
+              "Google Drive embed",
+              "Guest",
+              "Guest invites"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "H",
+          "observation": "This section exposes subsections such as Guest management controls, Help, HIPAA compliance and links including Guest management controls, Help, HIPAA compliance.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12329,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 17576,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guest management controls",
+              "Help",
+              "HIPAA compliance",
+              "HTML import"
+            ],
+            "links": [
+              "Guest management controls",
+              "Help",
+              "HIPAA compliance",
+              "HTML import"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "I",
+          "observation": "This section exposes subsections such as HTML import, Icon picker, Image editing and captions and links including HTML import, Icon picker, Image editing and captions.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12648,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 18051,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "HTML import",
+              "Icon picker",
+              "Image editing and captions",
+              "Inbox",
+              "Inbox management with Notion Agent",
+              "Inline comments",
+              "Inline database"
+            ],
+            "links": [
+              "HTML import",
+              "Icon picker",
+              "Image editing and captions",
+              "Inbox",
+              "Inbox management with Notion Agent",
+              "Inline comments",
+              "Inline database"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "K",
+          "observation": "This section exposes subsections such as IP address restrictions, Keyboard shortcuts, Legal hold and links including IP address restrictions, Keyboard shortcuts, Legal hold.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13605,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 19434,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "IP address restrictions",
+              "Keyboard shortcuts",
+              "Legal hold",
+              "Library",
+              "Line charts",
+              "Link previews",
+              "Link to page block"
+            ],
+            "links": [
+              "IP address restrictions",
+              "Keyboard shortcuts",
+              "Legal hold",
+              "Library",
+              "Line charts",
+              "Link previews",
+              "Link to page block"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "M",
+          "observation": "This section exposes subsections such as Login methods, Loom embed, Map embed and links including Login methods, Loom embed, Map embed.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14881,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 21440,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Login methods",
+              "Loom embed",
+              "Map embed",
+              "Map view",
+              "Markdown import",
+              "Markdown shortcuts",
+              "MCP"
+            ],
+            "links": [
+              "Login methods",
+              "Loom embed",
+              "Map embed",
+              "Map view",
+              "Markdown import",
+              "Markdown shortcuts",
+              "MCP"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "N",
+          "observation": "This section exposes subsections such as Multi-block selection, Multi-source databases, Multiple calendars and links including Multi-block selection, Multi-source databases, Multiple calendars.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16795,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 24267,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Multi-block selection",
+              "Multi-source databases",
+              "Multiple calendars",
+              "Navigation",
+              "Nested pages",
+              "Network control",
+              "No training on your data"
+            ],
+            "links": [
+              "Multi-block selection",
+              "Multi-source databases",
+              "Multiple calendars",
+              "Navigation",
+              "Nested pages",
+              "Network control",
+              "No training on your data"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "O",
+          "observation": "This section exposes subsections such as Number format options, OAuth for public integrations, Offline access and links including Number format options, OAuth for public integrations, Offline access.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 18071,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 25950,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Number format options",
+              "OAuth for public integrations",
+              "Offline access",
+              "Open access",
+              "Open page, form, or URL",
+              "Open pages in preview mode",
+              "Owners"
+            ],
+            "links": [
+              "Number format options",
+              "OAuth for public integrations",
+              "Offline access",
+              "Open access",
+              "Open page, form, or URL",
+              "Open pages in preview mode",
+              "Owners"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "P",
+          "observation": "This section exposes subsections such as Page added trigger, Page analytics, Page cover and links including Page added trigger, Page analytics, Page cover.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 18709,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 26761,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Page added trigger",
+              "Page analytics",
+              "Page cover",
+              "Page export",
+              "Page font options",
+              "Page icons and covers customization",
+              "Page layout"
+            ],
+            "links": [
+              "Page added trigger",
+              "Page analytics",
+              "Page cover",
+              "Page export",
+              "Page font options",
+              "Page icons and covers customization",
+              "Page layout"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Q",
+          "observation": "This section exposes subsections such as Quick capture, Quick filters, Quick find and links including Quick capture, Quick filters, Quick find.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20623,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 29508,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Quick capture",
+              "Quick filters",
+              "Quick find",
+              "Quip importer"
+            ],
+            "links": [
+              "Quick capture",
+              "Quick filters",
+              "Quick find",
+              "Quip importer"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "R",
+          "observation": "This section exposes subsections such as Quip importer, Recent pages, Recurring templates and links including Quip importer, Recent pages, Recurring templates.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20942,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 30039,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Quip importer",
+              "Recent pages",
+              "Recurring templates",
+              "Relation",
+              "Reminders",
+              "Remove Notion branding",
+              "Request access"
+            ],
+            "links": [
+              "Quip importer",
+              "Recent pages",
+              "Recurring templates",
+              "Relation",
+              "Reminders",
+              "Remove Notion branding",
+              "Request access"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "S",
+          "observation": "This section exposes subsections such as Role-based access, Rollup, Row page templates and links including Role-based access, Rollup, Row page templates.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 21899,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 31674,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Role-based access",
+              "Rollup",
+              "Row page templates",
+              "SAML SSO",
+              "Scheduled trigger",
+              "Scheduling",
+              "SCIM API"
+            ],
+            "links": [
+              "Role-based access",
+              "Rollup",
+              "Row page templates",
+              "SAML SSO",
+              "Scheduled trigger",
+              "Scheduling",
+              "SCIM API"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "T",
+          "observation": "This section exposes subsections such as Suggested edits, Synced block updates, Synced blocks and links including Suggested edits, Synced block updates, Synced blocks.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 24770,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 35789,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Suggested edits",
+              "Synced block updates",
+              "Synced blocks",
+              "Tabbed view",
+              "Table",
+              "Table of contents",
+              "Table view"
+            ],
+            "links": [
+              "Suggested edits",
+              "Synced block updates",
+              "Synced blocks",
+              "Tabbed view",
+              "Table",
+              "Table of contents",
+              "Table view"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "U",
+          "observation": "This section exposes subsections such as Two-step verification, Two-way relations, Typeform embed and links including Two-step verification, Two-way relations, Typeform embed.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 26365,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 38072,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Two-step verification",
+              "Two-way relations",
+              "Typeform embed",
+              "User Group"
+            ],
+            "links": [
+              "Two-step verification",
+              "Two-way relations",
+              "Typeform embed",
+              "User Group"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "V",
+          "observation": "This section exposes subsections such as User Group, Version history, Video meeting join and links including User Group, Version history, Video meeting join.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 26684,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 38315,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "User Group",
+              "Version history",
+              "Video meeting join",
+              "View controls"
+            ],
+            "links": [
+              "User Group",
+              "Version history",
+              "Video meeting join",
+              "View controls"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "W",
+          "observation": "This section exposes subsections such as View controls, Web bookmark, Web Clipper and links including View controls, Web bookmark, Web Clipper.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 27003,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 38814,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "View controls",
+              "Web bookmark",
+              "Web Clipper",
+              "Webhook actions",
+              "Wiki",
+              "Word importer",
+              "Workers"
+            ],
+            "links": [
+              "View controls",
+              "Web bookmark",
+              "Web Clipper",
+              "Webhook actions",
+              "Wiki",
+              "Word importer",
+              "Workers"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Z",
+          "observation": "This section exposes subsections such as Workspace settings, Workspace switcher, Wrap cell content and links including Workspace settings, Workspace switcher, Wrap cell content.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 27960,
+              "wrapperWidthPx": 295
+            },
+            "mobile": {
+              "anchorY": 40521,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Workspace settings",
+              "Workspace switcher",
+              "Wrap cell content",
+              "ZIP/universal importer"
+            ],
+            "links": [
+              "Workspace settings",
+              "Workspace switcher",
+              "Wrap cell content",
+              "ZIP/universal importer"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English (US), Cookie settings and links including Notion – Home, Features, What's New. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 28838,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 40976,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "site-footer",
+          "elements": {
+            "links": [
+              "Notion – Home",
+              "Features",
+              "What's New",
+              "Notion AI",
+              "Pricing",
+              "Request a demo",
+              "Download"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English (US)"
+            },
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://www.notion.com/help",
+      "title": "Hi, how can we help you?",
+      "summary": "Documentation with Hi, how can we help you?, Popular topics, Browse by use case.",
+      "discoveredFrom": "https://www.notion.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes fields for Search help center and controls such as Resources, Open navigation.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "text",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Hi, how can we help you?"
+            ],
+            "links": [
+              "Notion homepage",
+              "Product",
+              "Enterprise",
+              "Pricing",
+              "Request a demo",
+              "Try Notion",
+              "Log in"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search help center",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Hi, how can we help you?",
+          "observation": "This section exposes fields for Search help center and links including Billing, Dashboards view, Restoring content.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 112,
+              "wrapperWidthPx": 804
+            },
+            "mobile": {
+              "anchorY": 88,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "_R_1lcbm_",
+          "elements": {
+            "links": [
+              "Billing",
+              "Dashboards view",
+              "Restoring content",
+              "Sharing & permissions"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search help center",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Popular topics",
+          "observation": "This section exposes links including Getting started, Notion AI, Custom Agents and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 348,
+              "wrapperWidthPx": 804,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 400,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "_R_6lcbm_",
+          "elements": {
+            "links": [
+              "Getting started",
+              "Notion AI",
+              "Custom Agents",
+              "Notion Credits",
+              "Sharing & permissions",
+              "Databases"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Browse by use case",
+          "observation": "This section exposes links including Project management, Engineering, Design. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 804,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1644,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "_R_alcbm_",
+          "elements": {
+            "links": [
+              "Project management",
+              "Engineering",
+              "Design",
+              "Marketing",
+              "Startup",
+              "Enterprise"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Notion Academy",
+          "observation": "This section exposes links including Start learning and images.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1210,
+              "wrapperWidthPx": 804
+            },
+            "mobile": {
+              "anchorY": 2476,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Start learning"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "What’s new",
+          "observation": "This section exposes links including View more, Use Claude agents in Notion (beta), Connect Cursor to Notion (beta) and images.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1508,
+              "wrapperWidthPx": 804,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2732,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "_R_ilcbm_",
+          "elements": {
+            "links": [
+              "View more",
+              "Use Claude agents in Notion (beta)",
+              "Connect Cursor to Notion (beta)"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Still have questions?",
+          "observation": "This section exposes controls such as Get in touch Reach out to Notion support and links including Talk with sales Explore how Notion can work for your team, Find a consultant Hire an expert for your needs, Join the community Sign up for webinars. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2003,
+              "wrapperWidthPx": 804,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3316,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "_R_mlcbm_",
+          "elements": {
+            "links": [
+              "Talk with sales Explore how Notion can work for your team",
+              "Find a consultant Hire an expert for your needs",
+              "Join the community Sign up for webinars"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Get in touch Reach out to Notion support"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English (US), Cookie settings and links including Notion – Home, Features, What's New. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2301,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3726,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "site-footer",
+          "elements": {
+            "links": [
+              "Notion – Home",
+              "Features",
+              "What's New",
+              "Notion AI",
+              "Pricing",
+              "Request a demo",
+              "Download"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English (US)"
+            },
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.notion.com/customers",
+      "title": "Remote Built a World-Class IT Help Desk with Orchestrated Notion Custom Agents",
+      "summary": "Customer stories with Remote Built a World-Class IT Help Desk with Orchestrated Notion…, Customers, The Digital Double: How Baseten Scaled Its Most-Asked Expert.",
+      "discoveredFrom": "https://www.notion.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Resources, Open navigation and links including Notion homepage, Product, How to.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Notion homepage",
+              "Product",
+              "How to",
+              "Enterprise",
+              "Pricing",
+              "Request a demo",
+              "Try Notion"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Remote Built a World-Class IT Help Desk with Orchestrated Notion…",
+          "observation": "This section exposes images. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 732,
+              "wrapperWidthPx": 1190,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1009,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Customers",
+          "observation": "This section exposes controls such as Team sizes, Industries and links including Clay’s New Default: Workflows That Happen in the Background.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1102,
+              "wrapperWidthPx": 1190
+            },
+            "mobile": {
+              "anchorY": 1277,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "gallery",
+          "elements": {
+            "links": [
+              "Clay’s New Default: Workflows That Happen in the Background"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Team sizes"
+            },
+            {
+              "type": "disclosure",
+              "label": "Industries"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The Digital Double: How Baseten Scaled Its Most-Asked Expert",
+          "observation": "This section exposes subsections such as How the world's fastest-growing startup stays fast with Notion and links including Clay’s New Default: Workflows That Happen in the Background, Ramp runs on Notion: How they built an AI operating system for….",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1505,
+              "wrapperWidthPx": 381
+            },
+            "mobile": {
+              "anchorY": 1711,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How the world's fastest-growing startup stays fast with Notion"
+            ],
+            "links": [
+              "Clay’s New Default: Workflows That Happen in the Background",
+              "Ramp runs on Notion: How they built an AI operating system for…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "How Vercel Uses Notion to Scale Launches Across the Company",
+          "observation": "This section exposes subsections such as How OpenAI turns shared knowledge into faster workflows with… and links including Ramp runs on Notion: How they built an AI operating system for…, How RoomPriceGenie turned 70,000+ sales calls into coaching….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1990,
+              "wrapperWidthPx": 381
+            },
+            "mobile": {
+              "anchorY": 3526,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How OpenAI turns shared knowledge into faster workflows with…"
+            ],
+            "links": [
+              "Ramp runs on Notion: How they built an AI operating system for…",
+              "How RoomPriceGenie turned 70,000+ sales calls into coaching…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How Render turns shared inbox noise into coordinated action with…",
+          "observation": "This section exposes subsections such as How Brainlabs turns client calls into action and links including How RoomPriceGenie turned 70,000+ sales calls into coaching…, Next page.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2475,
+              "wrapperWidthPx": 381
+            },
+            "mobile": {
+              "anchorY": 4467,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Brainlabs turns client calls into action"
+            ],
+            "links": [
+              "How RoomPriceGenie turned 70,000+ sales calls into coaching…",
+              "Next page"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Get pricing help, demos, use-cases, and more.",
+          "observation": "This section exposes links including Request a demo.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3052,
+              "wrapperWidthPx": 1190
+            },
+            "mobile": {
+              "anchorY": 5794,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Request a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English (US), Cookie settings and links including Notion – Home, Features, What's New. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3446,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6000,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "site-footer",
+          "elements": {
+            "links": [
+              "Notion – Home",
+              "Features",
+              "What's New",
+              "Notion AI",
+              "Pricing",
+              "Request a demo",
+              "Download"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English (US)"
+            },
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.notion.com/about",
+      "title": "About Notion",
+      "summary": "About or company page with About Notion, Join us, In the news.",
+      "discoveredFrom": "https://www.notion.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Resources, Open navigation and links including Notion homepage, Product, How to.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Notion homepage",
+              "Product",
+              "How to",
+              "Enterprise",
+              "Pricing",
+              "Request a demo",
+              "Try Notion"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Open navigation"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About Notion",
+          "observation": "This section exposes controls such as Play and subsections such as A story of tools and the future of work. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 1267,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 124,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "A story of tools and the future of work"
+            ],
+            "present": [
+              "images",
+              "embedded content"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Join us",
+          "observation": "This section exposes links including Learn more here.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5119,
+              "wrapperWidthPx": 1267
+            },
+            "mobile": {
+              "anchorY": 6002,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Learn more here"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "In the news",
+          "observation": "This section exposes fields for Enter your email... and controls such as Sign up. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5468,
+              "wrapperWidthPx": 1267,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6307,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "$10 Billion Productivity Startup Notion Wants To Build Your AI…",
+              "The most innovative workplace companies of 2024",
+              "Okta's 8th 'Businesses at Work' cloud usage report",
+              "Notion, Maker of Collaboration Software, Raises $50 Million",
+              "The Only App You Need for Work-Life Productivity",
+              "Notion just removed the biggest limit on its free plan"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Enter your email...",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Sign up"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as English (US), Cookie settings and links including Notion – Home, Features, What's New. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "about",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6177,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7415,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "site-footer",
+          "elements": {
+            "links": [
+              "Notion – Home",
+              "Features",
+              "What's New",
+              "Notion AI",
+              "Pricing",
+              "Request a demo",
+              "Download"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "English (US)"
+            },
+            {
+              "type": "button",
+              "label": "Cookie settings"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

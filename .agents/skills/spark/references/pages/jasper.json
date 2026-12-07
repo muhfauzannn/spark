@@ -1,0 +1,3082 @@
+{
+  "siteId": "jasper",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://app.jasper.ai/auth/signup"
+    },
+    "login": {
+      "status": "unavailable",
+      "url": "https://app.jasper.ai/",
+      "resolvedUrl": "https://app.jasper.ai/auth/login"
+    }
+  },
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://app.jasper.ai/auth/signup",
+      "title": "Create your free account",
+      "summary": "Account creation with text fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Create your free account",
+          "observation": "This section exposes fields for Email and controls such as Continue with email, Log in.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 124,
+              "wrapperWidthPx": 432
+            },
+            "mobile": {
+              "anchorY": 92,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Terms of Service",
+              "Privacy policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Email",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            },
+            {
+              "type": "button",
+              "label": "Log in"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.jasper.ai/pricing",
+      "title": "Enterprise-grade security, quality outputs",
+      "summary": "Pricing with Enterprise-grade security, quality outputs, Questions about Jasper Basics, Common Billing Questions.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Enterprise-grade security, quality outputs",
+          "observation": "This section exposes controls such as How much does Jasper cost? and subsections such as Enterprise-grade security, quality outputs, How much does Jasper cost?.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8872,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12276,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Enterprise-grade security, quality outputs",
+              "How much does Jasper cost?"
+            ],
+            "links": [
+              "Explore Trust & Safety"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How much does Jasper cost?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Questions about Jasper Basics",
+          "observation": "This section exposes controls such as How much does Jasper cost?, What is Jasper?, Why should I choose Jasper? and subsections such as Questions about Jasper Basics, What is Jasper?, Why should I choose Jasper?. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9575,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12903,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Questions about Jasper Basics",
+              "What is Jasper?",
+              "Why should I choose Jasper?",
+              "How much does Jasper cost?"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How much does Jasper cost?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is Jasper?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Why should I choose Jasper?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Common Billing Questions",
+          "observation": "This section exposes controls such as How do Jasper credits work?, What’s the cost of additional users?, What payment methods do you support? and subsections such as Common Billing Questions, How do Jasper credits work?, What’s the cost of additional users?. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10024,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13911,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Common Billing Questions",
+              "How do Jasper credits work?",
+              "What’s the cost of additional users?",
+              "What payment methods do you support?",
+              "What’s the cancellation policy?",
+              "What’s the commitment?",
+              "What currencies does Jasper accept?"
+            ],
+            "links": [
+              "Jasper credits rate card"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How do Jasper credits work?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What’s the cost of additional users?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What payment methods do you support?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What’s the cancellation policy?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What’s the commitment?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What currencies does Jasper accept?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you offer yearly price plans?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you offer free trials?"
+            },
+            {
+              "type": "disclosure",
+              "label": "I am a nonprofit. Do you offer any discounts?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you offer Enterprise plans?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Common Product Questions",
+          "observation": "This section exposes controls such as Does Jasper support SSO and SAML?, What security and compliance certifications does Jasper have?, What does Jasper do with my data? and subsections such as Common Product Questions, Does Jasper support SSO and SAML?, What security and compliance certifications does Jasper have?. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11132,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 15616,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Common Product Questions",
+              "Does Jasper support SSO and SAML?",
+              "What security and compliance certifications does Jasper have?",
+              "What does Jasper do with my data?",
+              "What is Jasper’s Fair Use Policy?",
+              "Can I use Jasper for my client’s sites?"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Does Jasper support SSO and SAML?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What security and compliance certifications does Jasper have?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What does Jasper do with my data?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is Jasper’s Fair Use Policy?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I use Jasper for my client’s sites?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Have additional questions?",
+          "observation": "This section exposes subsections such as Have additional questions?.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11742,
+              "wrapperWidthPx": 398
+            },
+            "mobile": {
+              "anchorY": 16603,
+              "wrapperWidthPx": 280
+            }
+          },
+          "elements": {
+            "headings": [
+              "Have additional questions?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Read help articles & FAQs",
+          "observation": "This section exposes subsections such as Read help articles & FAQs, Get customer support, Learn more about Jasper. A measured desktop group uses 3 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11937,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 16765,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Read help articles & FAQs",
+              "Get customer support",
+              "Learn more about Jasper"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Start creating with Jasper today",
+          "observation": "This section exposes controls such as Open demo popup modal and links including Start Free Trial, Platform, Strategy.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12884,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 18217,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start Free Trial",
+              "Platform",
+              "Strategy",
+              "GEO & AI Optimization",
+              "Agents",
+              "Research",
+              "Translation"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open demo popup modal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.jasper.ai/platform",
+      "title": "World-class marketing teams trust Jasper",
+      "summary": "Product page with World-class marketing teams trust Jasper, Jasper is AI built to execute marketing end to end, Agents execute real marketing work.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "World-class marketing teams trust Jasper",
+          "observation": "This section exposes images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 929,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Jasper is AI built to execute marketing end to end",
+          "observation": "This section exposes subsections such as Jasper is AI built to execute marketing end to end, Agents and links including Personalization, Campaigns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1209,
+              "wrapperWidthPx": 557
+            },
+            "mobile": {
+              "anchorY": 1086,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Jasper is AI built to execute marketing end to end",
+              "Agents"
+            ],
+            "links": [
+              "Personalization",
+              "Campaigns"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Agents execute real marketing work",
+          "observation": "This section exposes subsections such as Content Pipelines and links including Campaigns. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1380,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1566,
+              "wrapperWidthPx": 324
+            }
+          },
+          "elements": {
+            "headings": [
+              "Content Pipelines"
+            ],
+            "links": [
+              "Campaigns"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Content Pipelines define how work flows",
+          "observation": "This section exposes subsections such as Jasper IQ and links including Campaigns. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1480,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1666,
+              "wrapperWidthPx": 324
+            }
+          },
+          "elements": {
+            "headings": [
+              "Jasper IQ"
+            ],
+            "links": [
+              "Campaigns"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "IQ embeds governance, context, and trust from the start",
+          "observation": "This section exposes links including Campaigns and lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1580,
+              "wrapperWidthPx": 617
+            },
+            "mobile": {
+              "anchorY": 1766,
+              "wrapperWidthPx": 324
+            }
+          },
+          "elements": {
+            "links": [
+              "Campaigns"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Get cited by AI. Win the new front door of search.",
+          "observation": "This section exposes subsections such as Get cited by AI. Win the new front door of search. and links including Explore GEO. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2025,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2103,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get cited by AI. Win the new front door of search."
+            ],
+            "links": [
+              "Explore GEO"
+            ],
+            "present": [
+              "embedded content"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Structured systems for repeatable execution",
+          "observation": "This section exposes subsections such as Structured systems for repeatable execution and links including Explore Content Pipelines.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2941,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 3046,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Structured systems for repeatable execution"
+            ],
+            "links": [
+              "Explore Content Pipelines"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Every Jasper Content Pipeline follows a shared lifecycle:",
+          "observation": "This section exposes subsections such as Every Jasper Content Pipeline follows a shared lifecycle:.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3301,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3388,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Every Jasper Content Pipeline follows a shared lifecycle:"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "01. Plan",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3411,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3498,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "02. Create",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3581,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3668,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "03. Adapt",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3750,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3838,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "04. Activate",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3920,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 4007,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "05. Optimize",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4090,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 4177,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Create, edit, and collaborate in real time",
+          "observation": "This section exposes subsections such as Create, edit, and collaborate in real time and links including Explore.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4545,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4587,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Create, edit, and collaborate in real time"
+            ],
+            "links": [
+              "Explore"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Governance, context, and control—built in",
+          "observation": "This section exposes subsections such as Governance, context, and control—built in and links including Explore Jasper IQ. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6446,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5628,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Governance, context, and control—built in"
+            ],
+            "links": [
+              "Explore Jasper IQ"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The keys to building AI workflows that actually work for your…",
+          "observation": "This section exposes subsections such as The keys to building AI workflows that actually work for your… and links including Explore.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7153,
+              "wrapperWidthPx": 982
+            },
+            "mobile": {
+              "anchorY": 7229,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "The keys to building AI workflows that actually work for your…"
+            ],
+            "links": [
+              "Explore"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "No-Code Agent Builder",
+          "observation": "This section exposes subsections such as No-Code Agent Builder, The Jasper API, The Jasper and links including Explore The Agent Builder, Explore Integrations, Explore The API. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7675,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7670,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "No-Code Agent Builder",
+              "The Jasper API",
+              "The Jasper",
+              "Integrations & Extensions",
+              "API"
+            ],
+            "links": [
+              "Explore The Agent Builder",
+              "Explore Integrations",
+              "Explore The API"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Purpose-built agents for every stage of execution",
+          "observation": "This section exposes subsections such as Purpose-built agents for every stage of execution and links including Explore our Agents, Explore GEO Agent, Explore Personalization Agent.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8120,
+              "wrapperWidthPx": 994
+            },
+            "mobile": {
+              "anchorY": 8821,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Purpose-built agents for every stage of execution"
+            ],
+            "links": [
+              "Explore our Agents",
+              "Explore GEO Agent",
+              "Explore Personalization Agent",
+              "Explore Research Agent"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "GEO Agent",
+          "observation": "This section exposes subsections such as GEO Agent, Research Agent, Personalization and links including Explore GEO Agent, Explore Personalization Agent, Explore Research Agent. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8429,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9182,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "GEO Agent",
+              "Research Agent",
+              "Personalization"
+            ],
+            "links": [
+              "Explore GEO Agent",
+              "Explore Personalization Agent",
+              "Explore Research Agent"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "From system to impact",
+          "observation": "This section exposes controls such as Explore Customer Stories and subsections such as From system to impact. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9115,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10737,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "From system to impact"
+            ],
+            "links": [
+              "Read Story"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Explore Customer Stories"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "5.6",
+          "observation": "This section exposes subsections such as 83% and links including Read Story. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9635,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11304,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "83%"
+            ],
+            "links": [
+              "Read Story"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Start creating with Jasper today",
+          "observation": "This section exposes controls such as Open demo popup modal and links including Start Free Trial, Platform, Strategy.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10193,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 11656,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Start Free Trial",
+              "Platform",
+              "Strategy",
+              "GEO & AI Optimization",
+              "Agents",
+              "Research",
+              "Translation"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open demo popup modal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://www.jasper.ai/integrations",
+      "title": "Your marketing stack, connected to AI that knows your brand",
+      "summary": "Integration directory with Your marketing stack, connected to AI that knows your brand, Google Drive, Semrush.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Your marketing stack, connected to AI that knows your brand",
+          "observation": "This section exposes controls such as Logo options, Get A Demo Get A Demo and subsections such as Your marketing stack, connected to AI that knows your brand.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 180,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 143,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your marketing stack, connected to AI that knows your brand"
+            ],
+            "links": [
+              "Jasper.ai Homepage",
+              "Platform",
+              "Solutions",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Log in to Jasper"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Logo options"
+            },
+            {
+              "type": "disclosure",
+              "label": "Get A Demo Get A Demo"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Google Drive",
+          "observation": "This section exposes subsections such as Microsoft SharePoint, Adobe Workfront and links including Documentation, Brand IQ, Brand Voice.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 723,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 770,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Microsoft SharePoint",
+              "Adobe Workfront"
+            ],
+            "links": [
+              "Documentation",
+              "Brand IQ",
+              "Brand Voice",
+              "Visual Guidelines",
+              "Style Guide",
+              "Product IQ",
+              "Knowledge"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Semrush",
+          "observation": "This section exposes subsections such as Box, Salesforce and links including Documentation, Learn More.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 989,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 1589,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Box",
+              "Salesforce"
+            ],
+            "links": [
+              "Documentation",
+              "Learn More"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Monday.com",
+          "observation": "This section exposes subsections such as Asana, Google BigQuery and links including Documentation.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1255,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 2383,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Asana",
+              "Google BigQuery"
+            ],
+            "links": [
+              "Documentation"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Slack",
+          "observation": "This section exposes subsections such as Webflow, Microsoft Word Add-In and links including Documentation, Learn More.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1543,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3177,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Webflow",
+              "Microsoft Word Add-In"
+            ],
+            "links": [
+              "Documentation",
+              "Learn More"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Google Sheets",
+          "observation": "This section exposes subsections such as Google Docs, Google Chrome and links including Learn More, Documentation.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1810,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3974,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Google Docs",
+              "Google Chrome"
+            ],
+            "links": [
+              "Learn More",
+              "Documentation"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Zapier",
+          "observation": "This section exposes subsections such as Make, Pabbly Connect and links including Documentation, Learn More.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2076,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 4793,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Make",
+              "Pabbly Connect"
+            ],
+            "links": [
+              "Documentation",
+              "Learn More"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Blog posts about Jasper Integrations",
+          "observation": "This section exposes subsections such as Blog posts about Jasper Integrations and links including View All Blogs, Read this blog.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2446,
+              "wrapperWidthPx": 663
+            },
+            "mobile": {
+              "anchorY": 5671,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Blog posts about Jasper Integrations"
+            ],
+            "links": [
+              "View All Blogs",
+              "Read this blog"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "How to Use the Jasper Slack Agent",
+          "observation": "This section exposes subsections such as How To Use Jasper's Knowledge Base Connectors, How To Use the Jasper × Adobe Workfront Integration and links including Read this blog. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2906,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6055,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How To Use Jasper's Knowledge Base Connectors",
+              "How To Use the Jasper × Adobe Workfront Integration"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started with Jasper today",
+          "observation": "This section exposes controls such as Open demo popup modal and subsections such as Get started with Jasper today.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "integrations",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3630,
+              "wrapperWidthPx": 1360
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get started with Jasper today"
+            ],
+            "links": [
+              "Start Free Trial",
+              "Platform",
+              "Strategy",
+              "GEO & AI Optimization",
+              "Agents",
+              "Research",
+              "Translation"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open demo popup modal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.jasper.ai/demo",
+      "title": "Join the 20% of Fortune 500 companies already putting Jasper to work",
+      "summary": "Contact or demo page with Join the 20% of Fortune 500 companies already putting Jasper to…, World-class marketing teams trust Jasper.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Join the 20% of Fortune 500 companies already putting Jasper to…",
+          "observation": "This section exposes controls such as Logo options and subsections such as Join the 20% of Fortune 500 companies already putting Jasper to….",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 140,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 103,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Join the 20% of Fortune 500 companies already putting Jasper to…"
+            ],
+            "links": [
+              "Jasper.ai Homepage",
+              "Platform",
+              "Solutions",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Log in to Jasper"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Logo options"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "World-class marketing teams trust Jasper",
+          "observation": "This section exposes links including Platform, Strategy, GEO & AI Optimization and images. A measured desktop group uses 6 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 896,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 761,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Platform",
+              "Strategy",
+              "GEO & AI Optimization",
+              "Agents",
+              "Research",
+              "Translation",
+              "Content Pipelines"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.jasper.ai/customer-stories",
+      "title": "Jasper helps 100,000+ customers transform how they work",
+      "summary": "Customer stories with Jasper helps 100,000+ customers transform how they work, How BMC Software Made Its Content Discoverable to Both Humans…, 2.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Jasper helps 100,000+ customers transform how they work",
+          "observation": "This section exposes controls such as Logo options, Open demo popup window and subsections such as Jasper helps 100,000+ customers transform how they work.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 159,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Jasper helps 100,000+ customers transform how they work"
+            ],
+            "links": [
+              "Jasper.ai Homepage",
+              "Platform",
+              "Solutions",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Log in to Jasper"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Logo options"
+            },
+            {
+              "type": "button",
+              "label": "Open demo popup window"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How BMC Software Made Its Content Discoverable to Both Humans…",
+          "observation": "This section exposes subsections such as Brand Compliance Diagnostic and links including Read Story, Brand IQ, Brand Voice. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 670,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 675,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Brand Compliance Diagnostic"
+            ],
+            "links": [
+              "Read Story",
+              "Brand IQ",
+              "Brand Voice",
+              "Visual Guidelines",
+              "Style Guide",
+              "Product IQ",
+              "Knowledge"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "2",
+          "observation": "This section exposes controls such as Industry, Company size, Reset filters and links including Read Story, Knowledge, Personalization.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 988,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 1031,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read Story",
+              "Knowledge",
+              "Personalization",
+              "Campaigns"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Industry"
+            },
+            {
+              "type": "disclosure",
+              "label": "Company size"
+            },
+            {
+              "type": "button",
+              "label": "Reset filters"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "=",
+          "observation": "This section exposes subsections such as 5.6, 1 day and links including Read Story, Campaigns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1366,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 1695,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "5.6",
+              "1 day"
+            ],
+            "links": [
+              "Read Story",
+              "Campaigns"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "83%",
+          "observation": "This section exposes subsections such as 37.5% and links including Read Story.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1659,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 2708,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "37.5%"
+            ],
+            "links": [
+              "Read Story"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "10,000+",
+          "observation": "This section exposes subsections such as 50% and links including Read Story.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1929,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3564,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "50%"
+            ],
+            "links": [
+              "Read Story"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "9x",
+          "observation": "This section exposes subsections such as 166%, 3,000+ and links including Read Story.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2200,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 4397,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "166%",
+              "3,000+"
+            ],
+            "links": [
+              "Read Story"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "50%",
+          "observation": "This section exposes subsections such as 40% and links including Read Story.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2470,
+              "wrapperWidthPx": 443
+            },
+            "mobile": {
+              "anchorY": 3834,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "40%"
+            ],
+            "links": [
+              "Read Story"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started with Jasper today",
+          "observation": "This section exposes controls such as Open demo popup modal and subsections such as Get started with Jasper today.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3028,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 5898,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get started with Jasper today"
+            ],
+            "links": [
+              "Start Free Trial",
+              "Platform",
+              "Strategy",
+              "GEO & AI Optimization",
+              "Agents",
+              "Research",
+              "Translation"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open demo popup modal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.jasper.ai/blog",
+      "title": "Resources for AI in Marketing",
+      "summary": "Resources or changelog with Resources for AI in Marketing, How AI Marketing Agents Are Automating Multi-Channel Campaign…, How to Ground AI in Enterprise Knowledge at Scale.",
+      "discoveredFrom": "https://www.jasper.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Resources for AI in Marketing",
+          "observation": "This section exposes controls such as Logo options and subsections such as Resources for AI in Marketing.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 192,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 155,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Resources for AI in Marketing"
+            ],
+            "links": [
+              "Jasper.ai Homepage",
+              "Platform",
+              "Solutions",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Log in to Jasper"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Logo options"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How AI Marketing Agents Are Automating Multi-Channel Campaign…",
+          "observation": "This section exposes links including Read this blog, Brand IQ, Brand Voice.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 545,
+              "wrapperWidthPx": 463
+            },
+            "mobile": {
+              "anchorY": 913,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read this blog",
+              "Brand IQ",
+              "Brand Voice",
+              "Visual Guidelines",
+              "Style Guide",
+              "Product IQ",
+              "Knowledge"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Ground AI in Enterprise Knowledge at Scale",
+          "observation": "This section exposes links including Read this blog, Personalization.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 757,
+              "wrapperWidthPx": 463
+            },
+            "mobile": {
+              "anchorY": 1134,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read this blog",
+              "Personalization"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Enterprise Marketing Has Solved for Volume. What Comes Next?",
+          "observation": "This section exposes subsections such as The Complete Answer Engine Optimization (AEO) Playbook for… and links including Read this blog, Learn more about Jasper's GEO & AI Optimization capabilities, Strategy.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 860,
+              "wrapperWidthPx": 832
+            },
+            "mobile": {
+              "anchorY": 470,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "The Complete Answer Engine Optimization (AEO) Playbook for…"
+            ],
+            "links": [
+              "Read this blog",
+              "Learn more about Jasper's GEO & AI Optimization capabilities",
+              "Strategy",
+              "Context",
+              "Brand IQ",
+              "Agents",
+              "GEO"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "All posts",
+          "observation": "This section exposes fields for Search and links including Clear Filters, Visit Now, Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1309,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 1635,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Clear Filters",
+              "Visit Now",
+              "Read this blog"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Visit the Jasper Success Center",
+          "observation": "This section exposes fields for Search and subsections such as Visit the Jasper Success Center.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1589,
+              "wrapperWidthPx": 310
+            }
+          },
+          "elements": {
+            "headings": [
+              "Visit the Jasper Success Center"
+            ],
+            "links": [
+              "Clear Filters",
+              "Visit Now",
+              "Read this blog"
+            ],
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Jasper Appoints Alex Rindels as CEO to Lead Next Phase of…",
+          "observation": "This section exposes fields for Search and subsections such as Scaling Go-to-Market Workflows with AI: A Step-by-Step Guide for….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1679,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 2071,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Scaling Go-to-Market Workflows with AI: A Step-by-Step Guide for…"
+            ],
+            "links": [
+              "Clear Filters",
+              "Visit Now",
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Generative AI for Financial Services Marketing: Compliance-First…",
+          "observation": "This section exposes subsections such as Scaling Enterprise ABM: Using AI to Personalize Hyper-Targeted…, How AI Marketing Agents Are Automating Multi-Channel Campaign…, New in Jasper GEO Hub: Know Where You Stand, Understand What… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2171,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 2989,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Scaling Enterprise ABM: Using AI to Personalize Hyper-Targeted…",
+              "How AI Marketing Agents Are Automating Multi-Channel Campaign…",
+              "New in Jasper GEO Hub: Know Where You Stand, Understand What…",
+              "How to Ground AI in Enterprise Knowledge at Scale",
+              "The Complete Answer Engine Optimization (AEO) Playbook for…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Expanding Jasper’s Forward-Deployed Model for Enterprise…",
+          "observation": "This section exposes subsections such as What is Agentic Marketing? How AI Agents are Changing Enterprise… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3649,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 5681,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "What is Agentic Marketing? How AI Agents are Changing Enterprise…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The 80% Draft: Why Context Matters More Than the Model in…",
+          "observation": "This section exposes subsections such as Governance First: How Financial Services Marketing Teams Scale… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4125,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 6551,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Governance First: How Financial Services Marketing Teams Scale…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "When AI Gets Your Brand Wrong: The Accuracy Problem Nobody Is…",
+          "observation": "This section exposes subsections such as Monitor, Decide, Act, Measure: Where Humans Stay in the Loop on… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4617,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 7531,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Monitor, Decide, Act, Measure: Where Humans Stay in the Loop on…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Branded vs. Non-Branded Prompts: Why Your AI Visibility Score…",
+          "observation": "This section exposes subsections such as Where Jasper Fits in Financial Services Marketing (and Why It… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5062,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 8432,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Where Jasper Fits in Financial Services Marketing (and Why It…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "What Financial Services Teams Actually Need from an AI Content…",
+          "observation": "This section exposes subsections such as Introducing Multiple Audiences: Write for the Whole Buying… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5555,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 9350,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Introducing Multiple Audiences: Write for the Whole Buying…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Audit and Analyze AI Crawler Traffic on Your Website",
+          "observation": "This section exposes subsections such as Enterprise GEO Platforms: Evaluation Criteria for Marketing Teams and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6031,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 10224,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Enterprise GEO Platforms: Evaluation Criteria for Marketing Teams"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Track Brand Citations and Share of Voice Across ChatGPT,…",
+          "observation": "This section exposes subsections such as New in Jasper GEO Hub: Connect the Questions Buyers Ask to the… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6493,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 11097,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "New in Jasper GEO Hub: Connect the Questions Buyers Ask to the…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "What the 2026 State of AI in Marketing Data Means for Financial…",
+          "observation": "This section exposes subsections such as Optimizing Product Content for AI Search Engine Recommendations and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6985,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 12032,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Optimizing Product Content for AI Search Engine Recommendations"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Measure AI Referral Traffic and Find Competitive…",
+          "observation": "This section exposes subsections such as How to Monitor and Prevent AI Hallucinations About Your Brand and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7478,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 12888,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to Monitor and Prevent AI Hallucinations About Your Brand"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "What's New in September 2026",
+          "observation": "This section exposes subsections such as How Agencies Can Build AI Search Visibility Reports for Clients and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7923,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 13711,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Agencies Can Build AI Search Visibility Reports for Clients"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Measure AI Brand Sentiment Across AI Search Models",
+          "observation": "This section exposes controls such as Open demo popup modal and subsections such as Crawl, Walk, Run: How to Sequence Your AI Search Program, New Models in Jasper Agent Studio: GPT-6 Sol, GPT-6 Luna, and…, From GEO Insight to Action: 5 Takeaways from Jasper + BCG X.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8368,
+              "wrapperWidthPx": 497
+            },
+            "mobile": {
+              "anchorY": 14486,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Crawl, Walk, Run: How to Sequence Your AI Search Program",
+              "New Models in Jasper Agent Studio: GPT-6 Sol, GPT-6 Luna, and…",
+              "From GEO Insight to Action: 5 Takeaways from Jasper + BCG X",
+              "How To Use the Jasper × Jira Integration: Keep the Work on the…",
+              "9 AEO/GEO workflows for your new AI search team",
+              "Jasper Webflow Integration: Publish GEO Agent Content Straight…",
+              "What’s New in August 2026"
+            ],
+            "links": [
+              "Read this blog",
+              "Visit Now",
+              "Next Page",
+              "Clear Filters",
+              "Start Free Trial",
+              "Platform",
+              "Strategy"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open demo popup modal"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "New Models in Jasper Agent Studio: GPT-6 Sol, GPT-6 Luna, and…",
+          "observation": "This section exposes subsections such as From GEO Insight to Action: 5 Takeaways from Jasper + BCG X and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8829,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "From GEO Insight to Action: 5 Takeaways from Jasper + BCG X"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How To Use the Jasper × Jira Integration: Keep the Work on the…",
+          "observation": "This section exposes subsections such as 9 AEO/GEO workflows for your new AI search team and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9322,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "9 AEO/GEO workflows for your new AI search team"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Jasper Webflow Integration: Publish GEO Agent Content Straight…",
+          "observation": "This section exposes subsections such as What’s New in August 2026 and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9814,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "What’s New in August 2026"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Introducing Product IQ",
+          "observation": "This section exposes subsections such as The Governance Gap Behind AI Slop and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10307,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "The Governance Gap Behind AI Slop"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Jasper Google Search Console Integration: Ground Your GEO Agent…",
+          "observation": "This section exposes subsections such as Introducing the Jasper MCP Claude Connector and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10721,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "Introducing the Jasper MCP Claude Connector"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Create Pillar Pages for AI Search Visibility",
+          "observation": "This section exposes subsections such as Jasper + Semrush: Give Your GEO Agent Live Search Data to Work… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11214,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "Jasper + Semrush: Give Your GEO Agent Live Search Data to Work…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "What’s New in July 2026",
+          "observation": "This section exposes subsections such as How To Use the Jasper × Wrike Integration and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11676,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "How To Use the Jasper × Wrike Integration"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Use Jasper’s GEO and Brand Compliance Diagnostic Tools",
+          "observation": "This section exposes subsections such as How Executive Leaders Unlock Brand Authority on AI Search and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12121,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Executive Leaders Unlock Brand Authority on AI Search"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Earn Citations Across Off-Domain AI Search Sources",
+          "observation": "This section exposes subsections such as Why Generic AI Translation Fails Enterprise Marketing and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12565,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "Why Generic AI Translation Fails Enterprise Marketing"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to Create the Non-Commodity Content That Wins AI Search",
+          "observation": "This section exposes subsections such as What’s New in June 2026 and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13027,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "What’s New in June 2026"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Cannes 2026: We are in the third era of brand",
+          "observation": "This section exposes subsections such as How To Use the Jasper + monday.com Integration: Close the Gap… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13472,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "How To Use the Jasper + monday.com Integration: Close the Gap…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How To Use the Jasper + Asana Integration: Move Marketing…",
+          "observation": "This section exposes subsections such as Jasper + Claude: Bringing Marketing Intelligence Into Your… and links including Read this blog.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13965,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "Jasper + Claude: Bringing Marketing Intelligence Into Your…"
+            ],
+            "links": [
+              "Read this blog"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Introducing Jasper GEO Agent and GEO Hub: End-to-End AI Search…",
+          "observation": "This section exposes controls such as Open demo popup modal and subsections such as What’s New in May 2026, 5 Steps to Set Up Jasper IQ for AI Search Success, Monet Lowering the Barrier to World Class Image Generation….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14457,
+              "wrapperWidthPx": 497
+            }
+          },
+          "elements": {
+            "headings": [
+              "What’s New in May 2026",
+              "5 Steps to Set Up Jasper IQ for AI Search Success",
+              "Monet Lowering the Barrier to World Class Image Generation…",
+              "Google's Guide to AI Search: 5 Must-Know Takeaways for Marketers",
+              "How to Use the Jasper Slack Agent",
+              "Why Content Freshness Matters for AI Search Visibility (and How…",
+              "3 Agentic Workflows for Gaining AI Search Visibility Today (and…"
+            ],
+            "links": [
+              "Read this blog",
+              "Next Page",
+              "Clear Filters",
+              "Start Free Trial",
+              "Platform",
+              "Strategy",
+              "GEO & AI Optimization"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open demo popup modal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

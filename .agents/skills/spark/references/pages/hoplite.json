@@ -1,0 +1,1783 @@
+{
+  "siteId": "hoplite",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://hoplite.sh/login"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://hoplite.sh/login",
+      "title": "Sign in to Hoplite",
+      "summary": "Sign-in page with email fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Sign in to Hoplite",
+          "observation": "This section exposes fields for Email and controls such as Continue with email, Create an account.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 316,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 265,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "links": [
+              "terms",
+              "privacy policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with email"
+            },
+            {
+              "type": "button",
+              "label": "Create an account"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google, Continue with GitHub.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 422,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 371,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            },
+            {
+              "type": "button",
+              "label": "Continue with GitHub"
+            }
+          ]
+        }
+      ],
+      "resolvedUrl": "https://app.hoplite.sh/login"
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://hoplite.sh/pricing",
+      "title": "Stay at the frontier of agentic coding.",
+      "summary": "Pricing with Stay at the frontier of agentic coding., Free, Compare every plan.",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Resources and links including Hoplite home, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Hoplite home",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Stay at the frontier of agentic coding.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pg-title"
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Free",
+          "observation": "This section exposes subsections such as Team, Enterprise and links including Start free, Start team, Book a call. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 508,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 476,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Team",
+              "Enterprise"
+            ],
+            "links": [
+              "Start free",
+              "Start team",
+              "Book a call"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Compare every plan",
+          "observation": "This section exposes tables.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 980,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1608,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pr-compare-title",
+          "elements": {
+            "present": [
+              "tables"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How usage is billed",
+          "observation": "This section exposes links including Billing details →.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2992,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4259,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pr-billing-title",
+          "elements": {
+            "links": [
+              "Billing details →"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing, answered",
+          "observation": "This section exposes controls such as What counts as usage?, What happens when I reach a limit?, Can I use my own Claude or ChatGPT subscription?. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3657,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4996,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "faq-title",
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What counts as usage?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens when I reach a limit?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I use my own Claude or ChatGPT subscription?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How many agents run at once?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Does the Platform API cost extra?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I switch plans or cancel?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How much does yearly billing save?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What does Enterprise add?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Start free, add seats later",
+          "observation": "This section exposes links including Get started, Book a call.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4607,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6010,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "closing-title",
+          "elements": {
+            "links": [
+              "Get started",
+              "Book a call"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Multiplayer, Slack agent, Automations and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4935,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6422,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Multiplayer",
+              "Slack agent",
+              "Automations",
+              "PR Auto-fix",
+              "Cloud sandboxes",
+              "Mac app",
+              "iPhone app"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://hoplite.sh/product/automations",
+      "title": "Coding agents that start before you ask",
+      "summary": "Product page with Coding agents that start before you ask, Hoplite desktop app, interactive preview, Replace the cron script with an agent.",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Resources and links including Hoplite home, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Hoplite home",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Coding agents that start before you ask",
+          "observation": "This section exposes links including Get started, Read the docs.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1408
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pg-title",
+          "elements": {
+            "links": [
+              "Get started",
+              "Read the docs"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Hoplite desktop app, interactive preview",
+          "observation": "This section exposes controls such as Morning standup digest, Sentry alert triage, Nightly dependency patrol and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "switch"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 568,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 564,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "switch",
+              "label": "Morning standup digest"
+            },
+            {
+              "type": "switch",
+              "label": "Sentry alert triage"
+            },
+            {
+              "type": "switch",
+              "label": "Nightly dependency patrol"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Replace the cron script with an agent",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1316,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1124,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pg-usp-title"
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Schedule runs, filter events, and land the fix",
+          "observation": "This section exposes subsections such as Run it every weekday at 09:00, Wake only on the events you meant, Turn a Sentry alert into a pull request and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2356,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pg-features-title",
+          "elements": {
+            "headings": [
+              "Run it every weekday at 09:00",
+              "Wake only on the events you meant",
+              "Turn a Sentry alert into a pull request",
+              "Switch on a template in one click"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Automations, answered",
+          "observation": "This section exposes controls such as What is a coding agent automation?, What can trigger an automation?, Can an automation open a pull request?. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3866,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4772,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "faq-title",
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "What is a coding agent automation?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What can trigger an automation?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can an automation open a pull request?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Is there a template to start from?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Who can create and edit automations?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens if the same event arrives twice?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What if a run fails to start?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I test an automation without waiting for its trigger?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Let the agent take the first shift",
+          "observation": "This section exposes links including Get started, Read the docs.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4840,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5858,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "closing-title",
+          "elements": {
+            "links": [
+              "Get started",
+              "Read the docs"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Multiplayer, Slack agent, Automations and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5168,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6270,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Multiplayer",
+              "Slack agent",
+              "Automations",
+              "PR Auto-fix",
+              "Cloud sandboxes",
+              "Mac app",
+              "iPhone app"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://hoplite.sh/docs/cli",
+      "title": "CLI",
+      "summary": "Documentation with CLI, Install#, Upgrade#.",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Resources and links including Hoplite home, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Hoplite home",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "CLI",
+          "observation": "This section exposes controls such as Search docs Ctrl K, Copy page, More page actions and links including Interactive sessions, CLI slash commands, hoplite ask.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 242,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 306,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Interactive sessions",
+              "CLI slash commands",
+              "hoplite ask",
+              "CLI configuration",
+              "Hand off a session",
+              "Hoplite MCP server",
+              "Hoplite ACP endpoint"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Search docs Ctrl K"
+            },
+            {
+              "type": "button",
+              "label": "Copy page"
+            },
+            {
+              "type": "button",
+              "label": "More page actions"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Install#",
+          "observation": "This section exposes controls such as Copy terminal code, Copy PowerShell code and subsections such as Windows#, Verify a download#.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 726,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 918,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "install",
+          "elements": {
+            "headings": [
+              "Windows#",
+              "Verify a download#"
+            ],
+            "links": [
+              "download page",
+              "Windows#",
+              "Verify a download#"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy terminal code"
+            },
+            {
+              "type": "button",
+              "label": "Copy PowerShell code"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Upgrade#",
+          "observation": "This section exposes controls such as Copy terminal code and subsections such as Upgrading from 2.x#.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2990,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 3492,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "upgrade",
+          "elements": {
+            "headings": [
+              "Upgrading from 2.x#"
+            ],
+            "links": [
+              "Network",
+              "Upgrading from 2.x#",
+              "interactive session",
+              "Windows"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy terminal code"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Start a session#",
+          "observation": "This section exposes controls such as Copy terminal code and links including Configuration, Interactive sessions, hoplite ask.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4533,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 5558,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "start-a-session",
+          "elements": {
+            "links": [
+              "Configuration",
+              "Interactive sessions",
+              "hoplite ask"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy terminal code"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Sign in#",
+          "observation": "This section exposes controls such as Copy terminal code and subsections such as Use an existing API key#.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5088,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 6213,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "sign-in",
+          "elements": {
+            "headings": [
+              "Use an existing API key#"
+            ],
+            "links": [
+              "Use an existing API key#"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy terminal code"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Commands#",
+          "observation": "This section exposes links including interactive session, Resume a thread, Run one request.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6968,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 8592,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "commands",
+          "elements": {
+            "links": [
+              "interactive session",
+              "Resume a thread",
+              "Run one request",
+              "local ACP agent",
+              "Run a command in a thread's sandbox",
+              "Open a shell in a thread's sandbox",
+              "Send your uncommitted local changes to a thread's sandbox"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Use Hoplite in Zed or Paseo#",
+          "observation": "This section exposes links including Agent Client Protocol, Local ACP clients.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8642,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 10957,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "use-hoplite-in-zed-or-paseo",
+          "elements": {
+            "links": [
+              "Agent Client Protocol",
+              "Local ACP clients"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "What's in this section#",
+          "observation": "This section exposes links including Interactive sessions, Slash commands, hoplite ask.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8890,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 11245,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "whats-in-this-section",
+          "elements": {
+            "links": [
+              "Interactive sessions",
+              "Slash commands",
+              "hoplite ask",
+              "Configuration",
+              "Hand off a session",
+              "Hoplite MCP server",
+              "Hoplite ACP endpoint"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Acknowledgements#",
+          "observation": "This section exposes links including fx.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9584,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 12155,
+              "wrapperWidthPx": 342
+            }
+          },
+          "anchor": "acknowledgements",
+          "elements": {
+            "links": [
+              "fx"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "RELATED",
+          "observation": "This section exposes links including Interactive sessions Prompt, queue, steer, and resume Hoplite…, CLI slash commands Every slash command in the Hoplite CLI, from…, hoplite ask Run one Hoplite request from a script or another… and lists.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10180,
+              "wrapperWidthPx": 680
+            },
+            "mobile": {
+              "anchorY": 12868,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "links": [
+              "Interactive sessions Prompt, queue, steer, and resume Hoplite…",
+              "CLI slash commands Every slash command in the Hoplite CLI, from…",
+              "hoplite ask Run one Hoplite request from a script or another…",
+              "Hoplite ACP endpoint Build ACP clients on persistent Hoplite…",
+              "Import from another tool Bring your Claude Code, Codex,…",
+              "NEXT Interactive sessions"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Multiplayer, Slack agent, Automations and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10912,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 13705,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Multiplayer",
+              "Slack agent",
+              "Automations",
+              "PR Auto-fix",
+              "Cloud sandboxes",
+              "Mac app",
+              "iPhone app"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://hoplite.sh/blog",
+      "title": "Field notes and announcements",
+      "summary": "Resources or changelog with Field notes and announcements, Start running swarms of agents today..",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Resources and links including Hoplite home, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Hoplite home",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Field notes and announcements",
+          "observation": "This section exposes subsections such as Hoplite raises $5.5M for a new era of software development, Fix production errors while you sleep, Announcing Automations and links including We raised $5.5M to build swarms →, PINNED Hoplite raises $5.5M for a new era of software…, RSS. A measured desktop group uses 3 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 267,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 199,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "pg-title",
+          "elements": {
+            "headings": [
+              "Hoplite raises $5.5M for a new era of software development",
+              "Fix production errors while you sleep",
+              "Announcing Automations",
+              "Introducing Hoplite"
+            ],
+            "links": [
+              "We raised $5.5M to build swarms →",
+              "PINNED Hoplite raises $5.5M for a new era of software…",
+              "RSS",
+              "PINNED ANNOUNCEMENTS NOV 23, 2026 Hoplite raises $5.5M for a new…",
+              "New error 02:14 Failing test then a fix PR ready by morning…",
+              "Weekdays 09:00 Fresh sandbox every run Pull request for review…",
+              "Hoplite Sandbox 1 running Sandbox 2 tests pass Sandbox 3 PR…"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Start running swarms of agents today.",
+          "observation": "This section exposes links including Download for macOS, Book a demo.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1634,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2749,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "closing-title",
+          "elements": {
+            "links": [
+              "Download for macOS",
+              "Book a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Multiplayer, Slack agent, Automations and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1962,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3189,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Multiplayer",
+              "Slack agent",
+              "Automations",
+              "PR Auto-fix",
+              "Cloud sandboxes",
+              "Mac app",
+              "iPhone app"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://hoplite.sh/contact",
+      "title": "Talk with Hoplite",
+      "summary": "Contact or demo page with Talk with Hoplite, Product support, Privacy and security.",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Resources and links including Hoplite home, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Hoplite home",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Talk with Hoplite",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Product support",
+          "observation": "This section exposes links including support@hoplite.sh, sales@hoplite.sh. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 504,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 424,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "support@hoplite.sh",
+              "sales@hoplite.sh"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Privacy and security",
+          "observation": "This section exposes links including support@hoplite.sh. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 868,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 924,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "support@hoplite.sh"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Company correspondence",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1160,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1351,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Multiplayer, Slack agent, Automations and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1464,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1647,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Multiplayer",
+              "Slack agent",
+              "Automations",
+              "PR Auto-fix",
+              "Cloud sandboxes",
+              "Mac app",
+              "iPhone app"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://hoplite.sh/about",
+      "title": "About Hoplite",
+      "summary": "About or company page with About Hoplite, What we build, How we work.",
+      "discoveredFrom": "https://hoplite.sh/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Use cases, Resources and links including Hoplite home, Pricing, Sign in.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "about",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Hoplite home",
+              "Pricing",
+              "Sign in",
+              "Get started"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Use cases"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About Hoplite",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "What we build",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 504,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 424,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How we work",
+          "observation": "This section exposes its heading and surrounding layout. A measured desktop group uses 2 columns.",
+          "bestFor": "Structuring company information and supporting evidence.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 768,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 824,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Multiplayer, Slack agent, Automations and lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1312,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1527,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Multiplayer",
+              "Slack agent",
+              "Automations",
+              "PR Auto-fix",
+              "Cloud sandboxes",
+              "Mac app",
+              "iPhone app"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

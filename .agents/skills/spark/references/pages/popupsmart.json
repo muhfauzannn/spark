@@ -1,0 +1,2203 @@
+{
+  "siteId": "popupsmart",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://app.popupsmart.com/login"
+    },
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://app.popupsmart.com/register"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.popupsmart.com/login",
+      "title": "Login - Popupsmart: A Better Popup Builder",
+      "summary": "Sign-in page with text, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Login - Popupsmart: A Better Popup Builder",
+          "observation": "This section exposes fields for email, password and controls such as signIn, login.shopifyButton.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "text",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 102,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 366,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "login.registerLinkText",
+              "login.forgotPassword",
+              "form-sharing-accordion.documentationLinkText",
+              "ab-testing-how-its-work.documentationLinkText"
+            ],
+            "present": [
+              "lists",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "signIn"
+            },
+            {
+              "type": "button",
+              "label": "login.shopifyButton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://app.popupsmart.com/register",
+      "title": "Register - Popupsmart: A Better Popup Builder",
+      "summary": "Account creation with text, select, tel, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Public account-creation panel",
+          "observation": "This section exposes fields for firstName, lastName, register.businessEmail, select-one and controls such as next, register.registerWithShopify.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "select",
+            "tel",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 249,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 185,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Katelyn S. B."
+            ],
+            "links": [
+              "signIn",
+              "★★★★★ 4.5/5",
+              "★★★★★ 4.9/5",
+              "trustpilot",
+              "capterra"
+            ],
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "firstName",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "lastName",
+              "required": false
+            },
+            {
+              "type": "text",
+              "label": "register.businessEmail",
+              "required": false
+            },
+            {
+              "type": "select",
+              "label": "select-one",
+              "required": false
+            },
+            {
+              "type": "tel",
+              "label": "phoneNumber (optional)",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "next"
+            },
+            {
+              "type": "button",
+              "label": "register.registerWithShopify"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://popupsmart.com/pricing",
+      "title": "Plans that fit you",
+      "summary": "Pricing with Plans that fit you, Annually · SAVE 20% Monthly Get a 20% discount by choosing the an, Need enterprise services?.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Why Popupsmart?, Solutions and links including Pricing, Sign in, Get started free.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "Sign in",
+              "Get started free",
+              "Get started"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Why Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Shopify"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Dark theme"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Plans that fit you",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 139,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 187,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Annually · SAVE 20% Monthly Get a 20% discount by choosing the an",
+          "observation": "This section exposes controls such as Annually · SAVE 20%, Monthly, See all features and links including Get Started. A measured desktop group uses 5 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 298,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 343,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get Started"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Annually · SAVE 20%"
+            },
+            {
+              "type": "button",
+              "label": "Monthly"
+            },
+            {
+              "type": "button",
+              "label": "See all features"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Need enterprise services?",
+          "observation": "This section exposes links including Get a Custom Quote, Schedule Meeting. A measured desktop group uses 2 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1346,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3222,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Get a Custom Quote",
+              "Schedule Meeting"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Detailed Features",
+          "observation": "This section exposes controls such as What this means and tables.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1699,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3720,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "tables"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "What this means"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "You are fully protected.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6893,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10305,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "FAQ",
+          "observation": "This section exposes controls such as How we calculate the pricing?, Do you have special plans for educators or non-profit…, What happens if my monthly quotas will not enough for pageview… and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "pricing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7290,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10649,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How we calculate the pricing?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do you have special plans for educators or non-profit…"
+            },
+            {
+              "type": "disclosure",
+              "label": "What happens if my monthly quotas will not enough for pageview…"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do I need coding skills?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is the Page view limit and is it monthly?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What's required to use Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I cancel my account at any time?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can a Popup Affect Your SEO?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Customer Stories",
+          "observation": "This section exposes subsections such as Gemplers Grows Shopify Email List with Popupsmart & HubSpot…, How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…, How BermudAir Boosts Seasonal Campaign Conversions with… and links including Gemplers Grows Shopify Email List with Popupsmart & HubSpot…, How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…, How BermudAir Boosts Seasonal Campaign Conversions with…. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8138,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11718,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Gemplers Grows Shopify Email List with Popupsmart & HubSpot…",
+              "How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…",
+              "How BermudAir Boosts Seasonal Campaign Conversions with…",
+              "How RP Strength Optimizes Lead Generation with Popupsmart",
+              "How Somfy Drives Conversions Across 10 Countries with Popupsmart",
+              "BellaTentazione's Popup Campaigns: A Remarkable Success Story"
+            ],
+            "links": [
+              "Gemplers Grows Shopify Email List with Popupsmart & HubSpot…",
+              "How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…",
+              "How BermudAir Boosts Seasonal Campaign Conversions with…",
+              "How RP Strength Optimizes Lead Generation with Popupsmart",
+              "How Somfy Drives Conversions Across 10 Countries with Popupsmart",
+              "BellaTentazione's Popup Campaigns: A Remarkable Success Story",
+              "See All Customer Stories"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Create a Free Account, Popupsmart on Facebook, Popupsmart on Instagram and images, lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9704,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 14083,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Create a Free Account",
+              "Popupsmart on Facebook",
+              "Popupsmart on Instagram",
+              "Popupsmart on X",
+              "Popupsmart on LinkedIn",
+              "Popupsmart on YouTube",
+              "Popupsmart on Reddit"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://popupsmart.com/",
+      "title": "Popup builder that boosts conversions.",
+      "summary": "Homepage with Popup builder that boosts conversions., Trusted by 20,000+ websites, AI Popup Builder: Your wish, our magic.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Why Popupsmart?, Solutions and links including Pricing, Sign in, Get started free.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "Sign in",
+              "Get started free",
+              "Get started"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Why Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Shopify"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Dark theme"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Popup builder that boosts conversions.",
+          "observation": "This section exposes controls such as Play and links including Get Popupsmart Free, Book a demo with an expert, Sign in with your.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 181,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "Get Popupsmart Free",
+              "Book a demo with an expert",
+              "Sign in with your",
+              "Somfy, Customer story: 47.27% conversion rate on the US cart…",
+              "RP Strength, Customer story: 14% average conversion rate across…",
+              "BermudAir, Customer story: 13% average conversion rate",
+              "Gemplers, Customer story: 5.83% conversion rate on the welcome…"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Trusted by 20,000+ websites",
+          "observation": "This section exposes links including G2 reviews for Popupsmart, Shopify reviews for Popupsmart, Capterra reviews for Popupsmart and images, lists. A measured desktop group uses 4 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1463,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2175,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "home-rated",
+          "elements": {
+            "links": [
+              "G2 reviews for Popupsmart",
+              "Shopify reviews for Popupsmart",
+              "Capterra reviews for Popupsmart",
+              "Trustpilot reviews for Popupsmart"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "AI Popup Builder: Your wish, our magic",
+          "observation": "This section exposes fields for Describe the popup you want and controls such as Generate Popup with AI, Exit offer, Spin to win.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "textarea",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2027,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3238,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "anchor": "ai-popup-builder-title",
+          "elements": {
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "textarea",
+              "label": "Describe the popup you want",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Generate Popup with AI"
+            },
+            {
+              "type": "button",
+              "label": "Exit offer"
+            },
+            {
+              "type": "button",
+              "label": "Spin to win"
+            },
+            {
+              "type": "button",
+              "label": "Free shipping bar"
+            },
+            {
+              "type": "button",
+              "label": "SMS restock alert"
+            },
+            {
+              "type": "button",
+              "label": "NPS survey"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How popup builder works?",
+          "observation": "This section exposes controls such as Playbook & AI Generator, Customize, Style and subsections such as Playbook & AI Generator, Customize, Style.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2673,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3849,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "how-it-works-title",
+          "elements": {
+            "headings": [
+              "Playbook & AI Generator",
+              "Customize",
+              "Style",
+              "Segment",
+              "Publish"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Playbook & AI Generator"
+            },
+            {
+              "type": "disclosure",
+              "label": "Customize"
+            },
+            {
+              "type": "disclosure",
+              "label": "Style"
+            },
+            {
+              "type": "disclosure",
+              "label": "Segment"
+            },
+            {
+              "type": "disclosure",
+              "label": "Publish"
+            },
+            {
+              "type": "button",
+              "label": "Play"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Smarter Popup Campaigns. Higher Conversions",
+          "observation": "This section exposes controls such as Email & SMS, Gamification, Feedback and subsections such as Convert Visitors Before They Leave. A measured desktop group uses 2 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3635,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5167,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Convert Visitors Before They Leave"
+            ],
+            "links": [
+              "See how to activate exit-intent campaigns"
+            ],
+            "present": [
+              "video",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Email & SMS"
+            },
+            {
+              "type": "button",
+              "label": "Gamification"
+            },
+            {
+              "type": "button",
+              "label": "Feedback"
+            },
+            {
+              "type": "button",
+              "label": "Boost Conversions"
+            },
+            {
+              "type": "button",
+              "label": "Cart Abandonment"
+            },
+            {
+              "type": "button",
+              "label": "Exit Intent"
+            },
+            {
+              "type": "button",
+              "label": "Shopify Conversion"
+            },
+            {
+              "type": "button",
+              "label": "AI Popups"
+            },
+            {
+              "type": "button",
+              "label": "A/B Testing"
+            },
+            {
+              "type": "button",
+              "label": "Personalization"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Companies grow for the better when they work with Popupsmart.",
+          "observation": "This section exposes controls such as UserGuiding, Blanco y Negro, Reward Deals and links including G2 High Performer EMEA badge for Popupsmart, G2 High Performer Small Business badge for Popupsmart, G2 High Performer Small Business Europe badge for Popupsmart. A measured desktop group uses 5 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4563,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6197,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "G2 High Performer EMEA badge for Popupsmart",
+              "G2 High Performer Small Business badge for Popupsmart",
+              "G2 High Performer Small Business Europe badge for Popupsmart",
+              "G2 Momentum Leader badge for Popupsmart",
+              "G2 Most Implementable badge for Popupsmart"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "UserGuiding"
+            },
+            {
+              "type": "tab",
+              "label": "Blanco y Negro"
+            },
+            {
+              "type": "tab",
+              "label": "Reward Deals"
+            },
+            {
+              "type": "tab",
+              "label": "Pulse Agency"
+            },
+            {
+              "type": "tab",
+              "label": "Gemplers"
+            },
+            {
+              "type": "tab",
+              "label": "VNTR Capital"
+            },
+            {
+              "type": "tab",
+              "label": "Wolfe"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Flawless integrations with your favorite tools",
+          "observation": "This section exposes controls such as Play and links including See all tools. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5461,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7543,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "anchor": "integrations-title",
+          "elements": {
+            "links": [
+              "See all tools"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Play"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "This section exposes fields for Search questions and controls such as All 34, Getting started 7, Product and plans 7.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "landing",
+            "search",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6232,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8584,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "search",
+              "label": "Search questions",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "All 34"
+            },
+            {
+              "type": "button",
+              "label": "Getting started 7"
+            },
+            {
+              "type": "button",
+              "label": "Product and plans 7"
+            },
+            {
+              "type": "button",
+              "label": "Popup strategy 9"
+            },
+            {
+              "type": "button",
+              "label": "Platforms 5"
+            },
+            {
+              "type": "button",
+              "label": "Email and ROI 6"
+            },
+            {
+              "type": "disclosure",
+              "label": "Who should use Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What is required to use Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do I need to have coding skills to use Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Do I need to have design skills to design popups with…"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Free & Smart Popup Builder",
+          "observation": "This section exposes controls such as Read more and subsections such as A Growth Engine for Every Stage of the Customer Journey.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6891,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9589,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "home-seo-title",
+          "elements": {
+            "headings": [
+              "A Growth Engine for Every Stage of the Customer Journey"
+            ],
+            "links": [
+              "popup builder"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Read more"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Latest from the blog",
+          "observation": "This section exposes subsections such as Popup conversion by traffic source: email vs search, social vs…, Popup best practices: we analyzed 1.98 billion page views and…, How to Increase Average Order Value: 12 Tactics (2026) and links including Popup conversion by traffic source: email vs search, social vs…, Emre Elbeyoğlu, Popup best practices: we analyzed 1.98 billion page views and…. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7472,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10532,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "home-latest-title",
+          "elements": {
+            "headings": [
+              "Popup conversion by traffic source: email vs search, social vs…",
+              "Popup best practices: we analyzed 1.98 billion page views and…",
+              "How to Increase Average Order Value: 12 Tactics (2026)"
+            ],
+            "links": [
+              "Popup conversion by traffic source: email vs search, social vs…",
+              "Emre Elbeyoğlu",
+              "Popup best practices: we analyzed 1.98 billion page views and…",
+              "How to Increase Average Order Value: 12 Tactics (2026)",
+              "Mert Özeren",
+              "All blog posts"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Get started for free",
+          "observation": "This section exposes links including Create a Free Account and images, lists.",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8231,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11972,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "get-started-title",
+          "elements": {
+            "links": [
+              "Create a Free Account"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Popupsmart on Facebook, Popupsmart on Instagram, Popupsmart on X and images. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8692,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12458,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Popupsmart on Facebook",
+              "Popupsmart on Instagram",
+              "Popupsmart on X",
+              "Popupsmart on LinkedIn",
+              "Popupsmart on YouTube",
+              "Popupsmart on Reddit",
+              "Popupsmart on Pinterest"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://popupsmart.com/explore-features",
+      "title": "AI popups, A/B tests, segmentation, analytics — all in one platform.",
+      "summary": "Product page with AI popups, A/B tests, segmentation, analytics — all in one…, “Setup took just a few minutes. We tested timing and targeting si, Customer Stories.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Why Popupsmart?, Solutions and links including Pricing, Sign in, Get started free.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "Sign in",
+              "Get started free",
+              "Get started"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Why Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Shopify"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Dark theme"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "AI popups, A/B tests, segmentation, analytics — all in one…",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 203,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 251,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "“Setup took just a few minutes. We tested timing and targeting si",
+          "observation": "This section exposes links including A/B test popups in minutes—no code., How to Create A/B Test Popups, Analytics: Know what works. Fix what doesn't. and images.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 546,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 672,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "A/B test popups in minutes—no code.",
+              "How to Create A/B Test Popups",
+              "Analytics: Know what works. Fix what doesn't.",
+              "Explore Analytics",
+              "AI Popup Builder — Create magic in seconds",
+              "Explore AI Popup Builder",
+              "Segment visitors by who they are and what they do."
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Customer Stories",
+          "observation": "This section exposes subsections such as How BermudAir Boosts Seasonal Campaign Conversions with…, How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…, Gemplers Grows Shopify Email List with Popupsmart & HubSpot… and links including How BermudAir Boosts Seasonal Campaign Conversions with…, How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…, Gemplers Grows Shopify Email List with Popupsmart & HubSpot…. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6205,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10089,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How BermudAir Boosts Seasonal Campaign Conversions with…",
+              "How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…",
+              "Gemplers Grows Shopify Email List with Popupsmart & HubSpot…",
+              "How RP Strength Optimizes Lead Generation with Popupsmart",
+              "How Somfy Drives Conversions Across 10 Countries with Popupsmart",
+              "Popupsmart Impact on Pharmacy Supplies Limited's Engagement"
+            ],
+            "links": [
+              "How BermudAir Boosts Seasonal Campaign Conversions with…",
+              "How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…",
+              "Gemplers Grows Shopify Email List with Popupsmart & HubSpot…",
+              "How RP Strength Optimizes Lead Generation with Popupsmart",
+              "How Somfy Drives Conversions Across 10 Countries with Popupsmart",
+              "Popupsmart Impact on Pharmacy Supplies Limited's Engagement",
+              "See All Customer Stories"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Create a Free Account, Popupsmart on Facebook, Popupsmart on Instagram and images, lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7771,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12478,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Create a Free Account",
+              "Popupsmart on Facebook",
+              "Popupsmart on Instagram",
+              "Popupsmart on X",
+              "Popupsmart on LinkedIn",
+              "Popupsmart on YouTube",
+              "Popupsmart on Reddit"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://popupsmart.com/help",
+      "title": "Introduction",
+      "summary": "Documentation with Introduction, Explore More, FAQ.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Open Search, Open Sidebar and subsections such as Introduction.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 131
+            }
+          },
+          "anchor": "nd-subnav",
+          "elements": {
+            "headings": [
+              "Introduction"
+            ],
+            "links": [
+              "Popupsmart Logo"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open Search"
+            },
+            {
+              "type": "button",
+              "label": "Open Sidebar"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Introduction",
+          "observation": "This section exposes controls such as Collapse Sidebar, Open Search and links including Getting Started Learn the basics and create your first popup…, Popup Campaign Builder Customize popups, forms, and design…, Targeting Show popups to the right audience at the right time..",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 56,
+              "wrapperWidthPx": 836
+            },
+            "mobile": {
+              "anchorY": 80,
+              "wrapperWidthPx": 99
+            }
+          },
+          "elements": {
+            "links": [
+              "Getting Started Learn the basics and create your first popup…",
+              "Popup Campaign Builder Customize popups, forms, and design…",
+              "Targeting Show popups to the right audience at the right time.",
+              "Integrations Connect with Mailchimp, Klaviyo, HubSpot, and more.",
+              "Quick Start"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Collapse Sidebar"
+            },
+            {
+              "type": "button",
+              "label": "Open Search"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Explore More",
+          "observation": "This section exposes links including Shopify Popup features designed for Shopify stores., Analytics Track and measure your campaign performance., Account Subscription, billing, and team management..",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 610,
+              "wrapperWidthPx": 836
+            },
+            "mobile": {
+              "anchorY": 2218,
+              "wrapperWidthPx": 99
+            }
+          },
+          "elements": {
+            "links": [
+              "Shopify Popup features designed for Shopify stores.",
+              "Analytics Track and measure your campaign performance.",
+              "Account Subscription, billing, and team management.",
+              "Advanced Custom CSS, JavaScript, and advanced features."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "FAQ",
+          "observation": "This section exposes controls such as How do I install Popupsmart on my website?, Copy Link, Can I use Popupsmart with Shopify? and subsections such as How do I install Popupsmart on my website?, Can I use Popupsmart with Shopify?, How do I connect my email marketing tool?.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "docs",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1006,
+              "wrapperWidthPx": 836
+            },
+            "mobile": {
+              "anchorY": 3514,
+              "wrapperWidthPx": 99
+            }
+          },
+          "elements": {
+            "headings": [
+              "How do I install Popupsmart on my website?",
+              "Can I use Popupsmart with Shopify?",
+              "How do I connect my email marketing tool?",
+              "What targeting options are available?"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "How do I install Popupsmart on my website?"
+            },
+            {
+              "type": "button",
+              "label": "Copy Link"
+            },
+            {
+              "type": "disclosure",
+              "label": "Can I use Popupsmart with Shopify?"
+            },
+            {
+              "type": "disclosure",
+              "label": "How do I connect my email marketing tool?"
+            },
+            {
+              "type": "disclosure",
+              "label": "What targeting options are available?"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Additional Resources",
+          "observation": "This section exposes links including Video Tutorials Watch step-by-step video guides on our YouTube…, Contact Support Our support team is ready to assist you., contact our support team.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1355,
+              "wrapperWidthPx": 836
+            },
+            "mobile": {
+              "anchorY": 4395,
+              "wrapperWidthPx": 99
+            }
+          },
+          "elements": {
+            "links": [
+              "Video Tutorials Watch step-by-step video guides on our YouTube…",
+              "Contact Support Our support team is ready to assist you.",
+              "contact our support team"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://popupsmart.com/contact",
+      "title": "Get in touch",
+      "summary": "Contact or demo page with Get in touch, Sales, Contact Information.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Why Popupsmart?, Solutions and links including Pricing, Sign in, Get started free.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "Sign in",
+              "Get started free",
+              "Get started"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Why Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Shopify"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Dark theme"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Get in touch",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 195,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 243,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Sales",
+          "observation": "This section exposes subsections such as Help & Support and links including Contact Sales, Contact Support. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 543,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 622,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Help & Support"
+            ],
+            "links": [
+              "Contact Sales",
+              "Contact Support"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Contact form",
+          "locate": "Contact Information",
+          "observation": "This section exposes fields for Your Name, Your Work Email*, Anything else? and subsections such as Get in touch. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "contact",
+            "form",
+            "demo",
+            "text",
+            "email",
+            "textarea"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 952,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1374,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get in touch"
+            ],
+            "links": [
+              "hello@popupsmart.com"
+            ],
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Your Name",
+              "required": false
+            },
+            {
+              "type": "email",
+              "label": "Your Work Email*",
+              "required": true
+            },
+            {
+              "type": "textarea",
+              "label": "Anything else?",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Popupsmart on Facebook, Popupsmart on Instagram, Popupsmart on X and images. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1640,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2523,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Popupsmart on Facebook",
+              "Popupsmart on Instagram",
+              "Popupsmart on X",
+              "Popupsmart on LinkedIn",
+              "Popupsmart on YouTube",
+              "Popupsmart on Reddit",
+              "Popupsmart on Pinterest"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://popupsmart.com/customer-stories",
+      "title": "Customer Stories",
+      "summary": "Customer stories with Customer Stories, Testimonials, More Case Studies.",
+      "discoveredFrom": "https://popupsmart.com/integrations/mailchimp-popup",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Product, Why Popupsmart?, Solutions and links including Pricing, Sign in, Get started free.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers",
+            "disclosure",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Pricing",
+              "Sign in",
+              "Get started free",
+              "Get started"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Product"
+            },
+            {
+              "type": "disclosure",
+              "label": "Why Popupsmart?"
+            },
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Shopify"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "button",
+              "label": "Dark theme"
+            },
+            {
+              "type": "disclosure",
+              "label": "Menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Customer Stories",
+          "observation": "This section exposes links including Request a demo, Let's discover and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 197,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 244,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Request a demo",
+              "Let's discover"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "Testimonials",
+          "observation": "This section exposes controls such as Julie Rempel, Tonia Nguyen, Nick Shaw and images.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 739,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1457,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Julie Rempel"
+            },
+            {
+              "type": "tab",
+              "label": "Tonia Nguyen"
+            },
+            {
+              "type": "tab",
+              "label": "Nick Shaw"
+            },
+            {
+              "type": "tab",
+              "label": "Mert Hacıosmanoğlu"
+            },
+            {
+              "type": "tab",
+              "label": "Martin F."
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Case studies",
+          "locate": "More Case Studies",
+          "observation": "This section exposes subsections such as How BermudAir Boosts Seasonal Campaign Conversions with…, How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…, Gemplers Grows Shopify Email List with Popupsmart & HubSpot… and links including How BermudAir Boosts Seasonal Campaign Conversions with…, How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…, Gemplers Grows Shopify Email List with Popupsmart & HubSpot…. A measured desktop group uses 3 columns.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "customer stories",
+            "testimonials",
+            "case studies",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1442,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2289,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How BermudAir Boosts Seasonal Campaign Conversions with…",
+              "How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…",
+              "Gemplers Grows Shopify Email List with Popupsmart & HubSpot…",
+              "How RP Strength Optimizes Lead Generation with Popupsmart",
+              "How Somfy Drives Conversions Across 10 Countries with Popupsmart",
+              "Popupsmart Impact on Pharmacy Supplies Limited's Engagement",
+              "How Popupsmart Enhanced Baskimo's Digital Journey"
+            ],
+            "links": [
+              "How BermudAir Boosts Seasonal Campaign Conversions with…",
+              "How EuroDNS Boosts Lead Generation and Seasonal Campaign Success…",
+              "Gemplers Grows Shopify Email List with Popupsmart & HubSpot…",
+              "How RP Strength Optimizes Lead Generation with Popupsmart",
+              "How Somfy Drives Conversions Across 10 Countries with Popupsmart",
+              "Popupsmart Impact on Pharmacy Supplies Limited's Engagement",
+              "How Popupsmart Enhanced Baskimo's Digital Journey"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Create a Free Account, Popupsmart on Facebook, Popupsmart on Instagram and images, lists. A measured desktop group uses 5 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4521,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8352,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Create a Free Account",
+              "Popupsmart on Facebook",
+              "Popupsmart on Instagram",
+              "Popupsmart on X",
+              "Popupsmart on LinkedIn",
+              "Popupsmart on YouTube",
+              "Popupsmart on Reddit"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

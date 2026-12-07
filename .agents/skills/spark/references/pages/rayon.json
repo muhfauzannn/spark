@@ -1,0 +1,1487 @@
+{
+  "siteId": "rayon",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "signup": {
+      "status": "observed",
+      "pageId": "signup",
+      "url": "https://www.rayon.design/app/auth/signup"
+    },
+    "login": {
+      "status": "unavailable",
+      "url": "https://www.rayon.design/app/auth/signin",
+      "resolvedUrl": "https://www.rayon.design/app/auth/signin"
+    }
+  },
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://www.rayon.design/app/auth/signup",
+      "title": "Rayon",
+      "summary": "Account creation with text, email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Rayon",
+          "observation": "This section exposes fields for Name, Email, Password and controls such as Create free account, English.",
+          "bestFor": "Designing the initial account-creation surface.",
+          "tags": [
+            "signup",
+            "registration",
+            "authentication",
+            "account creation",
+            "text",
+            "email",
+            "password",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 286,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 188,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Sign up as student",
+              "Sign in",
+              "Terms of Service",
+              "Privacy Policy"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Name",
+              "required": false
+            },
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "button",
+              "label": "Create free account"
+            },
+            {
+              "type": "disclosure",
+              "label": "English"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Continue with Google.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "signup",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 603,
+              "wrapperWidthPx": 360
+            },
+            "mobile": {
+              "anchorY": 537,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue with Google"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.rayon.design/pricing",
+      "title": "Design Without Limits",
+      "summary": "Pricing with Design Without Limits, Free, The people shaping the places we live, work, and play.",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Rayon, Product, Resources and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Rayon",
+              "Product",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Download",
+              "Login"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Design Without Limits",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 150,
+              "wrapperWidthPx": 874
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Free",
+          "observation": "This section exposes subsections such as Solo, Studio, Business and links including Start free, Start 14-day Trial, or buy Solo now. A measured desktop group uses 4 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 665,
+              "wrapperWidthPx": 1376,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 549,
+              "wrapperWidthPx": 334
+            }
+          },
+          "elements": {
+            "headings": [
+              "Solo",
+              "Studio",
+              "Business"
+            ],
+            "links": [
+              "Start free",
+              "Start 14-day Trial",
+              "or buy Solo now",
+              "or buy Studio now",
+              "Talk to sales",
+              "Read the FAQ →"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "The people shaping the places we live, work, and play",
+          "observation": "This section exposes links including The Engine logo, Morning logo, Virgin Atlantic logo and images. A measured desktop group uses 5 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1757,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3883,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "links": [
+              "The Engine logo",
+              "Morning logo",
+              "Virgin Atlantic logo",
+              "Amazon logo",
+              "JLL logo"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Compare every plan",
+          "observation": "This section exposes controls such as Free, Solo, Studio and subsections such as Editing and sharing, Files and history, Libraries and templates. A measured desktop group uses 3 columns.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "pricing",
+            "plans",
+            "billing",
+            "tab"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2508,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4783,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Editing and sharing",
+              "Files and history",
+              "Libraries and templates",
+              "AI and 3D",
+              "Support and billing"
+            ]
+          },
+          "controls": [
+            {
+              "type": "tab",
+              "label": "Free"
+            },
+            {
+              "type": "tab",
+              "label": "Solo"
+            },
+            {
+              "type": "tab",
+              "label": "Studio"
+            },
+            {
+              "type": "tab",
+              "label": "Business"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Any questions?",
+          "observation": "This section exposes subsections such as Is Rayon free?, What's the difference between Solo and Studio?, Can I export DWG, DXF and PDF files on Free?.",
+          "bestFor": "Explaining plan choices, constraints, or purchase details.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5139,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8062,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Is Rayon free?",
+              "What's the difference between Solo and Studio?",
+              "Can I export DWG, DXF and PDF files on Free?",
+              "Will my Models be deleted on Free?",
+              "How does the 14-day Trial work?",
+              "What happens when my Trial ends?",
+              "Who counts as a seat in Rayon?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready to design your next project?",
+          "observation": "This section exposes subsections such as Try it for free, Book a demo and links including Try it for free Start designing with no commitment. Explore the…, Book a demo See how Rayon can support your team, projects, and….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8154,
+              "wrapperWidthPx": 874
+            },
+            "mobile": {
+              "anchorY": 10872,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Try it for free",
+              "Book a demo"
+            ],
+            "links": [
+              "Try it for free Start designing with no commitment. Explore the…",
+              "Book a demo See how Rayon can support your team, projects, and…"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Try Rayon for free, Book a demo, Features.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9058,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11916,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Try Rayon for free",
+              "Book a demo",
+              "Features",
+              "Pricing",
+              "Roles",
+              "Customers",
+              "Documentation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.rayon.design/features",
+      "title": "Everything You Need To Design Spaces",
+      "summary": "Product page with Everything You Need To Design Spaces, Draw every plan, from first layout to last detail., Visualize your idea with clarity and style..",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Rayon, Product, Resources and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Rayon",
+              "Product",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Download",
+              "Login"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Everything You Need To Design Spaces",
+          "observation": "This section exposes links including Try Rayon for free, Book a demo and lists.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 170,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Try Rayon for free",
+              "Book a demo"
+            ],
+            "present": [
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Draw every plan, from first layout to last detail.",
+          "observation": "This section exposes subsections such as Rayon AI, Levels & Sections and links including Learn more. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 894,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 623,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Rayon AI",
+              "Levels & Sections"
+            ],
+            "links": [
+              "Learn more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Visualize your idea with clarity and style.",
+          "observation": "This section exposes subsections such as AI Rendering and links including Learn more. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3200,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4896,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI Rendering"
+            ],
+            "links": [
+              "Learn more"
+            ],
+            "present": [
+              "images",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Collaborate, review, share and deliver together.",
+          "observation": "This section exposes subsections such as Create Presentations, Import & export, Multiplayer editing and links including Learn more. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4866,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7459,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Create Presentations",
+              "Import & export",
+              "Multiplayer editing",
+              "Creating schedules",
+              "Comment & markup",
+              "Mobile support",
+              "Version history"
+            ],
+            "links": [
+              "Learn more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "CTA",
+          "locate": "Ready to design your next project?",
+          "observation": "This section exposes subsections such as Try it for free, Book a demo and links including Try it for free Start designing with no commitment. Explore the…, Book a demo See how Rayon can support your team, projects, and….",
+          "bestFor": "Providing a clear next action within this page.",
+          "tags": [
+            "cta",
+            "conversion",
+            "next step",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7726,
+              "wrapperWidthPx": 874
+            },
+            "mobile": {
+              "anchorY": 12183,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Try it for free",
+              "Book a demo"
+            ],
+            "links": [
+              "Try it for free Start designing with no commitment. Explore the…",
+              "Book a demo See how Rayon can support your team, projects, and…"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Try Rayon for free, Book a demo, Features.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8630,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13228,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Try Rayon for free",
+              "Book a demo",
+              "Features",
+              "Pricing",
+              "Roles",
+              "Customers",
+              "Documentation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.rayon.design/documentation/design/blocks",
+      "title": "Blocks",
+      "summary": "Documentation with Blocks, Creating blocks, Editing vs overriding blocks.",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Open table of contents, More and links including Rayon Docs, Open Rayon, Book a demo.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "docs",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Rayon Docs",
+              "Open Rayon",
+              "Book a demo"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Open table of contents"
+            },
+            {
+              "type": "button",
+              "label": "More"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Blocks",
+          "observation": "This section exposes controls such as Copy, More, On this page and links including 🇺🇸 English, Core concepts, Design in 2D.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 128,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 147,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "🇺🇸 English",
+              "Core concepts",
+              "Design in 2D"
+            ],
+            "present": [
+              "lists"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Copy"
+            },
+            {
+              "type": "button",
+              "label": "More"
+            },
+            {
+              "type": "button",
+              "label": "On this page"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Creating blocks",
+          "observation": "This section exposes links including Direct link to heading.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 283,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 321,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "creating-blocks",
+          "elements": {
+            "links": [
+              "Direct link to heading"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Editing vs overriding blocks",
+          "observation": "This section exposes links including Direct link to heading.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 792,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 1095,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "editing-vs-overriding-blocks",
+          "elements": {
+            "links": [
+              "Direct link to heading"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Using the block panel",
+          "observation": "This section exposes links including Direct link to heading, libraries in 3D, the AI toolbox.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4060,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 4578,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "using-the-block-panel",
+          "elements": {
+            "links": [
+              "Direct link to heading",
+              "libraries in 3D",
+              "the AI toolbox",
+              "libraries"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Updating blocks from a library",
+          "observation": "This section exposes links including Direct link to heading.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6493,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 9161,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "updating-blocks-from-a-library",
+          "elements": {
+            "links": [
+              "Direct link to heading"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Block families",
+          "observation": "This section exposes links including Direct link to heading.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6998,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 9909,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "h_bc50d77b6b",
+          "elements": {
+            "links": [
+              "Direct link to heading"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Hosted blocks",
+          "observation": "This section exposes links including Direct link to heading, libraries in 3D.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7917,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 10767,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "h_bc50d77b6b-1",
+          "elements": {
+            "links": [
+              "Direct link to heading",
+              "libraries in 3D"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Block bounding box controls",
+          "observation": "This section exposes links including Direct link to heading, parametric.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9460,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 12046,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "h_bc50d77b6b-2",
+          "elements": {
+            "links": [
+              "Direct link to heading",
+              "parametric"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "Blocks in practice",
+          "observation": "This section exposes links including Direct link to heading.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10272,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 12772,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "blocks-in-practice",
+          "elements": {
+            "links": [
+              "Direct link to heading"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Technical guide",
+          "locate": "We are always available",
+          "observation": "This section exposes links including Direct link to heading, right here, our support policy right here.",
+          "bestFor": "Organizing technical explanation and supporting examples.",
+          "tags": [
+            "docs",
+            "documentation",
+            "developer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10686,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 13066,
+              "wrapperWidthPx": 358
+            }
+          },
+          "anchor": "we-are-always-available",
+          "elements": {
+            "links": [
+              "Direct link to heading",
+              "right here",
+              "our support policy right here",
+              "Previous Text",
+              "Next Parametric blocks"
+            ]
+          }
+        }
+      ],
+      "resolvedUrl": "https://docs.rayon.design/core-concepts/design/blocks"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://b1kzip68v9f.typeform.com/to/Hgr0eQ4k",
+      "title": "Looking for a demo of Rayon? You are in the right place!",
+      "summary": "Contact or demo page with Looking for a demo of Rayon? You are in the right place!.",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Looking for a demo of Rayon? You are in the right place!",
+          "observation": "This section exposes controls such as Continue and images.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 313,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 243,
+              "wrapperWidthPx": 390
+            }
+          },
+          "anchor": "welcome-screen-title",
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes controls such as Continue.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "contact",
+            "button"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 754,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Continue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.rayon.design/customers",
+      "title": "The Design Software Behind Thousands Of Companies",
+      "summary": "Customer stories with The Design Software Behind Thousands Of Companies, Get the most out of Rayon, Why they all chose Rayon..",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Rayon, Product, Resources and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Rayon",
+              "Product",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Download",
+              "Login"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The Design Software Behind Thousands Of Companies",
+          "observation": "This section exposes links including The Engine logo, Morning logo, Virgin Atlantic logo.",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 150,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "The Engine logo",
+              "Morning logo",
+              "Virgin Atlantic logo",
+              "Amazon logo"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Get the most out of Rayon",
+          "observation": "This section exposes subsections such as How Rayon helps Adrien Dupuy create architectural drawings x3…, Passive House Building with Charlie Luxton Design, How CityHub saves 10K€/month on feasibility studies with Rayon and links including How Rayon helps Adrien Dupuy create architectural drawings x3…, Passive House Building with Charlie Luxton Design New A look at…, How CityHub saves 10K€/month on feasibility studies with Rayon….",
+          "bestFor": "Presenting customer evidence and relevant outcomes.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 912,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 788,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Rayon helps Adrien Dupuy create architectural drawings x3…",
+              "Passive House Building with Charlie Luxton Design",
+              "How CityHub saves 10K€/month on feasibility studies with Rayon",
+              "How Rayon helped Live Light boost sales & streamline shipping",
+              "How Coloc Cuts €11K/Month in Feasibility Costs with Rayon",
+              "How a global design team found its rhythm with Rayon",
+              "How Rayon helped The Engine streamline its facility management"
+            ],
+            "links": [
+              "How Rayon helps Adrien Dupuy create architectural drawings x3…",
+              "Passive House Building with Charlie Luxton Design New A look at…",
+              "How CityHub saves 10K€/month on feasibility studies with Rayon…",
+              "How Rayon helped Live Light boost sales & streamline shipping…",
+              "How Coloc Cuts €11K/Month in Feasibility Costs with Rayon…",
+              "How a global design team found its rhythm with Rayon Inside a…",
+              "How Rayon helped The Engine streamline its facility management…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Why they all chose Rayon.",
+          "observation": "This section exposes controls such as Previous testimonial, Next testimonial and images.",
+          "bestFor": "Showing how content and its associated actions are grouped.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "customers",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4460,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7831,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Previous testimonial"
+            },
+            {
+              "type": "button",
+              "label": "Next testimonial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.rayon.design/blog",
+      "title": "Stay Updated With Our Latest Ongoings.",
+      "summary": "Resources or changelog with Stay Updated With Our Latest Ongoings., All posts, Ready to design your next project?.",
+      "discoveredFrom": "https://www.rayon.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Rayon, Product, Resources and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Rayon",
+              "Product",
+              "Resources",
+              "Company",
+              "Pricing",
+              "Download",
+              "Login"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Stay Updated With Our Latest Ongoings.",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 150,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "All posts",
+          "observation": "This section exposes subsections such as Rayon V4, Tooling the Ordinary, Fit and Finish - December 26 and links including Rayon V4 NEW Becoming the only software interior designers need…, Fit and Finish - December 26 V4 refinements, and the small…, Tooling the Ordinary A Manifesto for Rayon November 7, 2026.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 468,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 344,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Rayon V4",
+              "Tooling the Ordinary",
+              "Fit and Finish - December 26",
+              "Announcing Rayon's €10 million Series A",
+              "Fit and Finish - October 26",
+              "Wrapping 2025",
+              "Rayon V3"
+            ],
+            "links": [
+              "Rayon V4 NEW Becoming the only software interior designers need…",
+              "Fit and Finish - December 26 V4 refinements, and the small…",
+              "Tooling the Ordinary A Manifesto for Rayon November 7, 2026",
+              "Fit and Finish - October 26 Small fixes, big impact October 9,…",
+              "Announcing Rayon's €10 million Series A Building the drawing…",
+              "Wrapping 2025 What changed in 12 months December 29, 2025",
+              "Rayon V3 The effortless CAD November 18, 2025"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Ready to design your next project?",
+          "observation": "This section exposes subsections such as Try it for free, Book a demo and links including Try it for free Start designing with no commitment. Explore the…, Book a demo See how Rayon can support your team, projects, and….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4679,
+              "wrapperWidthPx": 874
+            },
+            "mobile": {
+              "anchorY": 6255,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Try it for free",
+              "Book a demo"
+            ],
+            "links": [
+              "Try it for free Start designing with no commitment. Explore the…",
+              "Book a demo See how Rayon can support your team, projects, and…"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including Try Rayon for free, Book a demo, Features.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5583,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7300,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "links": [
+              "Try Rayon for free",
+              "Book a demo",
+              "Features",
+              "Pricing",
+              "Roles",
+              "Customers",
+              "Documentation"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

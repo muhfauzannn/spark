@@ -1,0 +1,1300 @@
+{
+  "siteId": "reveni",
+  "reviewedOn": "2026-12-07",
+  "access": {
+    "login": {
+      "status": "observed",
+      "pageId": "login",
+      "url": "https://merchants.reveni.io/login"
+    },
+    "signup": {
+      "status": "not-linked"
+    }
+  },
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://merchants.reveni.io/login",
+      "title": "Log in",
+      "summary": "Sign-in page with email, password fields. The inventory covers the public entry state.",
+      "discoveredFrom": "https://www.reveni.com/integrations",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Log in",
+          "observation": "This section exposes fields for Email, Password and controls such as emmett@brown.com, I forgot my password.",
+          "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
+          "tags": [
+            "login",
+            "sign in",
+            "authentication",
+            "account access",
+            "email",
+            "password",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 436
+            },
+            "mobile": {
+              "anchorY": 233,
+              "wrapperWidthPx": 277
+            }
+          },
+          "elements": {
+            "present": [
+              "images",
+              "forms"
+            ]
+          },
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "type": "password",
+              "label": "Password",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "type": "email",
+              "label": "emmett@brown.com"
+            },
+            {
+              "type": "button",
+              "label": "I forgot my password"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Provider buttons",
+          "locate": "Provider sign-in controls",
+          "observation": "This section exposes controls such as Log in with passkey.",
+          "bestFor": "Presenting alternative identity providers alongside the account method.",
+          "tags": [
+            "sso",
+            "social login",
+            "provider selection",
+            "authentication",
+            "login",
+            "button"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 690,
+              "wrapperWidthPx": 370
+            },
+            "mobile": {
+              "anchorY": 662,
+              "wrapperWidthPx": 211
+            }
+          },
+          "controls": [
+            {
+              "type": "button",
+              "label": "Log in with passkey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "type": "landing",
+      "url": "https://www.reveni.com/",
+      "title": "Control every moment of your e-commerce operations",
+      "summary": "Homepage with Control every moment of your e-commerce operations, Growth shouldn’t mean more complexity, One system across the entire journey.",
+      "discoveredFrom": "https://www.reveni.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Solutions, Platform, Partners and links including Book a demo, EN, ES.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "landing",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a demo",
+              "EN",
+              "ES"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Platform"
+            },
+            {
+              "type": "disclosure",
+              "label": "Partners"
+            },
+            {
+              "type": "disclosure",
+              "label": "Success Stories"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Control every moment of your e-commerce operations",
+          "observation": "This section exposes links including Book a demo.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 372,
+              "wrapperWidthPx": 590
+            },
+            "mobile": {
+              "anchorY": 380,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a demo"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Growth shouldn’t mean more complexity",
+          "observation": "This section exposes subsections such as Grow profitably, Take control of your global expansion, Turn returns into a loyalty lever and links including PRE-PURCHASE, DELIVERY & CHECKOUT, POST-PURCHASE. A measured desktop group uses 2 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1113,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 995,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Grow profitably",
+              "Take control of your global expansion",
+              "Turn returns into a loyalty lever"
+            ],
+            "links": [
+              "PRE-PURCHASE",
+              "DELIVERY & CHECKOUT",
+              "POST-PURCHASE",
+              "Grow profitably",
+              "Expand globally",
+              "Retain customers"
+            ],
+            "present": [
+              "embedded content",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One system across the entire journey",
+          "observation": "This section exposes links including TAILOR AI built into every stage, with the data always yours, ATLAS Sell in any market without the operational complexity, PROTECT Shipping protection and returns that build buying… and images. A measured desktop group uses 3 columns.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3187,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3731,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "TAILOR AI built into every stage, with the data always yours",
+              "ATLAS Sell in any market without the operational complexity",
+              "PROTECT Shipping protection and returns that build buying…",
+              "LOGISTICS Your logistics on autopilot, with great rates and zero…",
+              "TRACKING Keep customers informed from warehouse to delivery, all…",
+              "RETURNS Control the full returns cycle from a single platform",
+              "INSTANT Instant refunds and exchanges, no waiting, no risk"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Streamline your business with Reveni's connected end-to-end opera",
+          "observation": "This section exposes images.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4684,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7081,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "A secure modern platform built for global e-commerce operations",
+          "observation": "This section exposes links including A returns experience like never before Powered by a proprietary…, Full operational control Orders, returns and logistics unified…, Global-ready infrastructure End-to-end logistics, shipping and… and embedded content.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5396,
+              "wrapperWidthPx": 1284
+            },
+            "mobile": {
+              "anchorY": 7725,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "A returns experience like never before Powered by a proprietary…",
+              "Full operational control Orders, returns and logistics unified…",
+              "Global-ready infrastructure End-to-end logistics, shipping and…",
+              "Reduce complexity Your team runs the entire operation without…"
+            ],
+            "present": [
+              "embedded content"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How Reveni impacts revenue and customer behavior",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6548,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8849,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "See how brands improve operations and customer experience with…",
+          "observation": "This section exposes subsections such as Returns used to live on a spreadsheet. Reveni made them instant…, Scuffers automates its returns with Reveni: instant refunds and… and links including See all stories, Returns used to live on a spreadsheet. Reveni made them instant…, Scuffers automates its returns with Reveni: instant refunds and….",
+          "bestFor": "Organizing first-visit product information and primary actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7164,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9403,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Returns used to live on a spreadsheet. Reveni made them instant…",
+              "Scuffers automates its returns with Reveni: instant refunds and…"
+            ],
+            "links": [
+              "See all stories",
+              "Returns used to live on a spreadsheet. Reveni made them instant…",
+              "Scuffers automates its returns with Reveni: instant refunds and…",
+              "Tariffs closed Patta's US market. Reveni's Atlas reopened it and…",
+              "Book a demo"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including About, Success Stories, Integrations. A measured desktop group uses 6 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8739,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11145,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About",
+              "Success Stories",
+              "Integrations",
+              "E-commerce partners",
+              "Contact us",
+              "Reduce returns",
+              "Improve conversion"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "type": "product",
+      "url": "https://www.reveni.com/platform/agentic-ai",
+      "title": "AI that works for your customers and for your team",
+      "summary": "Product page with AI that works for your customers and for your team, One AI platform for your customers and for your team, AI that drives real results across the operation.",
+      "discoveredFrom": "https://www.reveni.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Success Stories, Book a demo, EN.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Success Stories",
+              "Book a demo",
+              "EN",
+              "ES"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "AI that works for your customers and for your team",
+          "observation": "This section exposes links including Book a demo.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 330,
+              "wrapperWidthPx": 1284
+            },
+            "mobile": {
+              "anchorY": 162,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a demo"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "One AI platform for your customers and for your team",
+          "observation": "This section exposes subsections such as Your team, Discovery, Conversion. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1170,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1379,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your team",
+              "Discovery",
+              "Conversion",
+              "Support",
+              "Shoppers don't leave because the product doesn't exist. They…",
+              "Every conversation captures real intent signals, and gets…",
+              "The store that speaks with your brand's voice, chat or voice,…"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "AI that drives real results across the operation",
+          "observation": "This section exposes subsections such as Higher conversion through smarter product discovery, Fewer returns through better size recommendations, Faster decisions through real-time operational insights and images. A measured desktop group uses 4 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10844,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11161,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Higher conversion through smarter product discovery",
+              "Fewer returns through better size recommendations",
+              "Faster decisions through real-time operational insights",
+              "Lower support cost through automation"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Better customer experience, less unnecessary work for your CS…",
+          "observation": "This section exposes subsections such as \"Customers are very pleased that when they ask for a refund,…, \"Already 40% of Morrison's sales come from international…, \"13% of our customers who make a return buy again, and nearly… and links including Read full case.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11638,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12415,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "\"Customers are very pleased that when they ask for a refund,…",
+              "\"Already 40% of Morrison's sales come from international…",
+              "\"13% of our customers who make a return buy again, and nearly…",
+              "\"Don't underestimate how much instant gratification matters. It…"
+            ],
+            "links": [
+              "Read full case"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Part of a broader system",
+          "observation": "This section exposes subsections such as Global Returns, Instant Solutions, Atlas and links including Global Returns Full visibility and control over every return…, Instant Solutions Refunds and exchanges in seconds View solutions, Atlas Sell in any market without operational friction View…. A measured desktop group uses 3 columns.",
+          "bestFor": "Showing a product capability with its supporting content and actions.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14033,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 15684,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Global Returns",
+              "Instant Solutions",
+              "Atlas"
+            ],
+            "links": [
+              "Global Returns Full visibility and control over every return…",
+              "Instant Solutions Refunds and exchanges in seconds View solutions",
+              "Atlas Sell in any market without operational friction View…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "This section exposes links including Book a demo. A measured desktop group uses 2 columns.",
+          "bestFor": "Grouping common questions and answer controls.",
+          "tags": [
+            "faq",
+            "accordion",
+            "questions",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14955,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 17252,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including About, Success Stories, Integrations. A measured desktop group uses 6 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16631,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 18866,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About",
+              "Success Stories",
+              "Integrations",
+              "E-commerce partners",
+              "Contact us",
+              "Reduce returns",
+              "Improve conversion"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.reveni.com/book-a-demo",
+      "title": "See how Reveni can transform your operation",
+      "summary": "Contact or demo page with See how Reveni can transform your operation, How Reveni impacts revenue and customer behavior, Why Reveni.",
+      "discoveredFrom": "https://www.reveni.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes links including Success Stories, Book a demo, EN.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Success Stories",
+              "Book a demo",
+              "EN",
+              "ES"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "See how Reveni can transform your operation",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 240,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 168,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "How Reveni impacts revenue and customer behavior",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 734,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 594,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature section",
+          "locate": "Why Reveni",
+          "observation": "This section exposes lists. A measured desktop group uses 2 columns.",
+          "bestFor": "Routing visitors to the right inquiry or public form.",
+          "tags": [
+            "features",
+            "product capabilities",
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1188,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1090,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "present": [
+              "lists"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.reveni.com/blog",
+      "title": "Blog",
+      "summary": "Resources or changelog with Blog, The Advent calendar for e-commerce teams, with 24 wishes and one…, The customer pays before they receive. Why should they wait to….",
+      "discoveredFrom": "https://www.reveni.com/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The navigation exposes controls such as Solutions, Platform, Partners and links including Book a demo, EN, ES.",
+          "bestFor": "Designing entry links and navigation for this page type.",
+          "tags": [
+            "navigation",
+            "header",
+            "menus",
+            "resources",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a demo",
+              "EN",
+              "ES"
+            ]
+          },
+          "controls": [
+            {
+              "type": "disclosure",
+              "label": "Solutions"
+            },
+            {
+              "type": "disclosure",
+              "label": "Platform"
+            },
+            {
+              "type": "disclosure",
+              "label": "Partners"
+            },
+            {
+              "type": "disclosure",
+              "label": "Success Stories"
+            },
+            {
+              "type": "disclosure",
+              "label": "Resources"
+            },
+            {
+              "type": "disclosure",
+              "label": "menu"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Blog",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 176,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 104,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The Advent calendar for e-commerce teams, with 24 wishes and one…",
+          "observation": "This section exposes links including Read more and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 498,
+              "wrapperWidthPx": 1284,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 687,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The customer pays before they receive. Why should they wait to…",
+          "observation": "This section exposes links including Read more and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 887,
+              "wrapperWidthPx": 1284,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1299,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "From a point to a line: the Reveni story",
+          "observation": "This section exposes links including Read more and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1275,
+              "wrapperWidthPx": 1284,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1912,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The minimis is over. The real cost isn't the duty",
+          "observation": "This section exposes links including Read more and images. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1664,
+              "wrapperWidthPx": 1284,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2521,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "links": [
+              "Read more"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Fashion return reasons: why customers return and what to do",
+          "observation": "This section exposes fields for Search by keyword... and subsections such as The Advent calendar for e-commerce teams, with 24 wishes and one…, What makes a supplier a partner, and why it's a long-term…, How do luxury brands approach their Black Friday strategy?. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library",
+            "text"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2053,
+              "wrapperWidthPx": 1284,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3129,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "The Advent calendar for e-commerce teams, with 24 wishes and one…",
+              "What makes a supplier a partner, and why it's a long-term…",
+              "How do luxury brands approach their Black Friday strategy?"
+            ],
+            "links": [
+              "Read more",
+              "All",
+              "REVENI COMMUNITY The Advent calendar for e-commerce teams, with…",
+              "REVENI COMMUNITY What makes a supplier a partner, and why it's a…",
+              "IMPROVE CUSTOMER EXPERIENCE How do luxury brands approach their…",
+              "RETURNS AND EXCHANGES Mind the Trust Gap: post-purchase decides…",
+              "SHIPPING, LOGISTICS AND CLAIMS How to tell your customer their…"
+            ],
+            "present": [
+              "images"
+            ]
+          },
+          "fields": [
+            {
+              "type": "text",
+              "label": "Search by keyword...",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Mind the Trust Gap: post-purchase decides who comes back after…",
+          "observation": "This section exposes subsections such as How to tell your customer their order is delayed, Five changes to convert more on Black Friday that you still have… and links including LOGISTICS Notify the customer and claim from the carrier at the…, RETURNS AND EXCHANGES The gift is bought in November and…, REVENI COMMUNITY Black Friday doesn't end in November Cillian of….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3767,
+              "wrapperWidthPx": 380
+            },
+            "mobile": {
+              "anchorY": 5712,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to tell your customer their order is delayed",
+              "Five changes to convert more on Black Friday that you still have…"
+            ],
+            "links": [
+              "LOGISTICS Notify the customer and claim from the carrier at the…",
+              "RETURNS AND EXCHANGES The gift is bought in November and…",
+              "REVENI COMMUNITY Black Friday doesn't end in November Cillian of…",
+              "RETURNS AND EXCHANGES Mind the Trust Gap: post-purchase decides…",
+              "SHIPPING, LOGISTICS AND CLAIMS How to tell your customer their…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Notify the customer and claim from the carrier at the same time",
+          "observation": "This section exposes subsections such as The gift is bought in November and returned in January, Black Friday doesn't end in November and links including SHIPPING, LOGISTICS AND CLAIMS The forgotten page on your site…, RETURNS AND EXCHANGES The customer pays before they receive. Why…, AGENTIC COMMERCE AND AI What the costume photo doesn't tell you….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4352,
+              "wrapperWidthPx": 380
+            },
+            "mobile": {
+              "anchorY": 7459,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "The gift is bought in November and returned in January",
+              "Black Friday doesn't end in November"
+            ],
+            "links": [
+              "SHIPPING, LOGISTICS AND CLAIMS The forgotten page on your site…",
+              "RETURNS AND EXCHANGES The customer pays before they receive. Why…",
+              "AGENTIC COMMERCE AND AI What the costume photo doesn't tell you…",
+              "LOGISTICS Notify the customer and claim from the carrier at the…",
+              "RETURNS AND EXCHANGES The gift is bought in November and…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "The forgotten page on your site",
+          "observation": "This section exposes subsections such as The customer pays before they receive. Why should they wait to…, What the costume photo doesn't tell you and links including Next Page, SHIPPING, LOGISTICS AND CLAIMS The forgotten page on your site…, RETURNS AND EXCHANGES The customer pays before they receive. Why….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4938,
+              "wrapperWidthPx": 380
+            },
+            "mobile": {
+              "anchorY": 9154,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "The customer pays before they receive. Why should they wait to…",
+              "What the costume photo doesn't tell you"
+            ],
+            "links": [
+              "Next Page",
+              "SHIPPING, LOGISTICS AND CLAIMS The forgotten page on your site…",
+              "RETURNS AND EXCHANGES The customer pays before they receive. Why…",
+              "AGENTIC COMMERCE AND AI What the costume photo doesn't tell you…"
+            ],
+            "present": [
+              "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Get the latest insights",
+          "observation": "This section exposes links including Book a demo.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5564,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10830,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "Book a demo"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The footer exposes links including About, Success Stories, Integrations. A measured desktop group uses 6 columns.",
+          "bestFor": "Organizing secondary destinations and legal or product links.",
+          "tags": [
+            "footer",
+            "legal",
+            "secondary navigation",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6576,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11748,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "links": [
+              "About",
+              "Success Stories",
+              "Integrations",
+              "E-commerce partners",
+              "Contact us",
+              "Reduce returns",
+              "Improve conversion"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
