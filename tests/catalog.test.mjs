@@ -1,8 +1,23 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdtemp, rm, symlink } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 import { describeSite, readCatalog, searchCatalog, validateCatalog } from '../.agents/skills/spark/scripts/catalog.mjs';
 
 const catalog = readCatalog();
+
+test('the catalog command runs from a linked skill directory outside the repo', async (t) => {
+  const installRoot = await mkdtemp(join(tmpdir(), 'spark-skill-test-'));
+  t.after(() => rm(installRoot, { recursive: true, force: true }));
+  const skillDir = fileURLToPath(new URL('../.agents/skills/spark/', import.meta.url));
+  const installed = join(installRoot, 'spark');
+  await symlink(skillDir, installed, 'junction');
+  const output = execFileSync(process.execPath, [join(installed, 'scripts', 'catalog.mjs'), 'validate'], { cwd: installRoot, encoding: 'utf8' });
+  assert.deepEqual(JSON.parse(output), validateCatalog(catalog));
+});
 
 test('the seed includes fifty complete page inventories', () => {
   const { sites, sections } = validateCatalog(catalog);

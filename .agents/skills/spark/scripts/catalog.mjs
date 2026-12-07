@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const catalogUrl = new URL('../references/catalog.json', import.meta.url);
@@ -126,7 +126,7 @@ export function describeSite(catalog, name) {
   return lines.join('\n');
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   try {
     const [, , command, ...args] = process.argv;
     const catalog = readCatalog();

@@ -1,3 +1,4 @@
+import { existsSync, realpathSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -84,7 +85,7 @@ export async function compareCaptures(beforeDir, afterDir, diffDir, overrides = 
   return result;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   try {
     const [, , before, after, diff, toleranceFile] = process.argv;
     if (!before || !after || !diff) throw new Error('Usage: node compare.mjs <baseline-dir> <implementation-dir> <diff-dir> [tolerances.json]');

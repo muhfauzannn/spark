@@ -1,3 +1,4 @@
+import { existsSync, realpathSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -147,7 +148,7 @@ export async function captureScenario(scenario, outputDir, { channel = process.e
   return report;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   try {
     const [, , scenarioFile, output] = process.argv;
     if (!scenarioFile || !output) throw new Error('Usage: node capture.mjs <scenario.json> <new-output-directory>');
