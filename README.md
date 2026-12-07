@@ -4,6 +4,8 @@ Spark is an English-language Codex skill for finding, inspecting, and implementi
 
 Spark preserves the chosen section's hierarchy, responsive flow, interaction states, and motion. It implements that structure with the target project's design system.
 
+The [implementation guide](.agents/skills/spark/references/implementation.md) covers semantic components, keyboard and touch behavior, responsive layout, and motion. Spark uses CSS for simple effects and can choose GSAP timelines or ScrollTrigger for coordinated or scroll-linked motion when appropriate.
+
 ## Install
 
 Run this command from your project directory with Node.js 22.20 or later.
