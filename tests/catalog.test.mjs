@@ -1,15 +1,24 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readCatalog, searchCatalog, validateCatalog } from '../.agents/skills/spark/scripts/catalog.mjs';
+import { describeSite, readCatalog, searchCatalog, validateCatalog } from '../.agents/skills/spark/scripts/catalog.mjs';
 
 const catalog = readCatalog();
 
-test('the seed meets the fifty unique live destinations target', () => {
+test('the seed includes fifty complete page inventories', () => {
   const { sites, sections } = validateCatalog(catalog);
   assert.equal(sites, 50);
-  assert.ok(sections >= 50);
+  assert.ok(sections >= 400);
   const types = new Set(catalog.sites.flatMap(({ sections }) => sections.map(({ type }) => type)));
   assert.ok(types.has('Hero') && types.has('Pricing comparison') && types.has('Integration directory'));
+});
+
+test('a site outline preserves section order and shows the layout and controls', () => {
+  const outline = describeSite(catalog, 'CodeRabbit');
+  const headings = [...outline.matchAll(/^## \d+\. (.+) \(/gm)].map(match => match[1]);
+  const site = catalog.sites.find(site => site.id === 'coderabbit');
+  assert.deepEqual(headings, site.sections.map(section => section.locate));
+  assert.match(outline, /4 headings in one row/);
+  assert.match(outline, /Annual Plans saves 20% \(button\)/);
 });
 
 test('section searches prefer the requested job and return original page URLs', () => {

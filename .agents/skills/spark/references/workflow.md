@@ -19,4 +19,6 @@ Record the source URL and resolved URL, section heading or locator, capture date
 
 ## Maintain the catalog
 
-Each bundled site has the original page URL and one or more section entries with a locator, observation, use case, and search tags. Use locator text to find the section and derive current selectors from the rendered page. During maintenance, confirm the original URL and add notes only for page sections you can observe there.
+Each bundled site has the original page URL, page purpose, and an ordered inventory of major regions in the default published page. Keep repeated cards, individual directory items, and accordion questions within their parent section. Record the locator, purpose, suitable use case, visible elements, exposed controls, and layout evidence for each section. Use locator text to find the section and derive current selectors from the rendered page.
+
+The inventory's layout fields record observed geometry at the viewport sizes in the catalog metadata. `anchorY` is the document-relative position of the heading, control, or landmark. The wrapper width and column indicators describe inspected containers and rows where the evidence supports them. A section might have evidence from one viewport only. Control records describe what visitors can find on screen. Trigger behavior and animation timing come from the live inspection above.

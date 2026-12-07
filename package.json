@@ -6,6 +6,7 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "catalog:check": "node .agents/skills/spark/scripts/catalog.mjs validate",
+    "catalog:site": "node .agents/skills/spark/scripts/catalog.mjs site",
     "catalog:search": "node .agents/skills/spark/scripts/catalog.mjs search",
     "test": "node --test",
     "test:e2e": "node --test tests/workflow.test.mjs"

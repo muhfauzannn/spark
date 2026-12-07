@@ -1,6 +1,6 @@
 # Spark
 
-Spark is an English-language Codex skill for finding, inspecting, and implementing one reference-led web component or section. It ships with a ready-to-search catalog of 50 websites and 98 section annotations. Each entry includes the original page URL and notes on where to find the section and what the pattern suits.
+Spark is an English-language Codex skill for finding, inspecting, and implementing one reference-led web component or section. It ships with a ready-to-search catalog of 50 websites and 435 section entries. Each site has a purpose summary, its original page URL, and an ordered outline from navigation through footer. Section entries include a locator, design use case, observed layout, and visible elements or controls where available.
 
 ## Use the skill
 
@@ -17,10 +17,11 @@ With Node.js 22 or newer, catalog search and validation run without installing d
 ```sh
 npm run catalog:search -- "pricing comparison table" --limit 5
 npm run catalog:search -- "integration directory category filters"
+npm run catalog:site -- "CodeRabbit"
 npm run catalog:check
 ```
 
-Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) locally and opens the selected original website directly. The notes reflect what was observed on December 7, 2026. Use the live inspection workflow to confirm current layout, responsive behavior, and motion for the selected section.
+Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.json) locally and opens the selected original website directly. The inventory describes the default rendered view of each listed page as observed on December 7, 2026, from desktop and mobile captures. Individual cards and headings are grouped with their parent section. Use the live inspection workflow to confirm current layout, interaction states, and motion for the selected section.
 
 SaaSPO was used once to curate the initial list. The [seed file](sources/saaspo-seed.json) links directly to the original websites.
 
