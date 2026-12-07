@@ -4,16 +4,12 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
+  "workspaces": [".agents/skills/spark"],
   "scripts": {
     "catalog:check": "node .agents/skills/spark/scripts/catalog.mjs validate",
     "catalog:site": "node .agents/skills/spark/scripts/catalog.mjs site",
     "catalog:search": "node .agents/skills/spark/scripts/catalog.mjs search",
     "test": "node --test",
     "test:e2e": "node --test tests/workflow.test.mjs"
-  },
-  "devDependencies": {
-    "pixelmatch": "7.1.0",
-    "playwright": "1.65.1",
-    "pngjs": "7.0.0"
   }
 }

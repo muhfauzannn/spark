@@ -4,13 +4,35 @@ Spark is an English-language Codex skill for finding, inspecting, and implementi
 
 Spark preserves the chosen section's hierarchy, responsive flow, interaction states, and motion. It implements that structure with the target project's design system.
 
-## Use the skill
+## Install
 
-Open this repository as a Codex project. You can start with this request.
+Run this command from your project directory with Node.js 22.20 or later.
+
+```sh
+npx skills add muhfauzannn/spark --skill spark -a codex -a claude-code
+```
+
+Add `-g` to install across projects. Open a new agent session, then use `$spark` in Codex or `/spark` in Claude Code. [Skills CLI documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
+
+You can start with this request.
 
 > Use $spark to find a pricing comparison section with an annual billing control. Inspect the original on desktop and mobile, then implement that section with my app's existing design system.
 
-The skill entry point is [.agents/skills/spark/SKILL.md](.agents/skills/spark/SKILL.md). Codex can use its available browser and computer-use tools to open the original, observe interactions, and collect evidence. Those tools use the access granted by the host. A separate Playwright harness supports repeatable geometry and motion comparisons.
+The skill entry point is [.agents/skills/spark/SKILL.md](.agents/skills/spark/SKILL.md). Spark uses the browser and computer-use tools available in your agent session to inspect the original. Its Playwright harness supports repeatable geometry and motion comparisons.
+
+## Set up the optional browser harness
+
+Run these commands from the project where you installed Spark.
+
+```sh
+(
+  cd .agents/skills/spark &&
+  npm ci &&
+  PLAYWRIGHT_SKIP_BROWSER_GC=1 npm exec -- playwright install chromium
+)
+```
+
+For a global installation, substitute the path printed by the installer. The catalog works immediately after installing the skill.
 
 ## Search the catalog
 
@@ -27,7 +49,7 @@ Spark searches its [bundled catalog](.agents/skills/spark/references/catalog.jso
 
 SaaSPO was used once to curate the initial list. The [seed file](sources/saaspo-seed.json) links directly to the original websites.
 
-## Run browser verification
+## Develop and test Spark
 
 ```sh
 npm ci

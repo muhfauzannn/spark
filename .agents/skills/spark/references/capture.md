@@ -38,7 +38,7 @@ node "$SKILL_DIR/scripts/capture.mjs" implementation.scenario.json artifacts/imp
 node "$SKILL_DIR/scripts/compare.mjs" artifacts/baseline artifacts/implementation artifacts/diff
 ```
 
-Install the pinned dependencies and matched Chromium from the repository before using these scripts. Set `SPARK_BROWSER_CHANNEL=chrome` for local Chrome. The baseline and implementation must use the same browser version. Use the browser controls directly when the harness is unavailable.
+For an installed skill, change into the skill directory and run `npm ci` followed by `PLAYWRIGHT_SKIP_BROWSER_GC=1 npm exec -- playwright install chromium`. In the Spark source repository, install dependencies with `npm ci` from the repo root. Set `SPARK_BROWSER_CHANNEL=chrome` to use local Chrome. The baseline and implementation must use the same browser version. Use the host's browser tools directly when the harness is unavailable.
 
 ## Interpret the comparison
 
