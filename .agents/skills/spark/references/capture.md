@@ -2,6 +2,8 @@
 
 Use this harness for a section with uniquely identifiable elements and a repeatable interaction. It runs in isolated Chromium contexts and measures geometry relative to the section. Use the browser/DevTools workflow in [live inspection](workflow.md) for script-driven animation, WebGL, scroll timelines, sequences spanning several triggers, and interruptions.
 
+For the default design-system adaptation, use captures to compare section structure, responsive changes, and motion. Judge planned changes in typography, color, and spacing against the project's design system. Use strict visual differences as an acceptance check for explicitly requested, authorized pixel-level reproduction.
+
 ## Define comparable scenarios
 
 Create one JSON scenario for the source and one for the implementation. Keep target names, viewport names and dimensions, interaction semantics, and offsets aligned. The actual CSS selectors may differ. Each target and the section must resolve to exactly one element. Use a matching browser build, theme, locale, and device scale. Set `hasTouch` and use `tap` for a touch-specific scenario.

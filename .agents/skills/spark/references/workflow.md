@@ -17,6 +17,10 @@ Record the source URL and resolved URL, section heading or locator, capture date
 4. Keep a baseline outside the implementation before modifying the project. Record what will be compared and the expected tolerances. Use per-section crops, stable inputs, identical viewport conditions, and frame offsets relative to the trigger.
 5. When the implementation is ready, verify its active states, layout transitions, and motion. Treat font differences, dynamic content, masks, and frame-sampling uncertainty as explicit limits of the evidence. Spot-check each mask so it covers only the replaceable asset. Confirm that the asset slot still measures correctly.
 
+## Map the section to the project
+
+Before coding, map the reference's component roles to existing project components and match its layout to the project's typography, spacing scale, tokens, and breakpoints. Keep the same section boundary, content hierarchy, element order, and interaction states. For example, a three-card pricing section with a billing toggle keeps the three cards and billing control while using the project's Card, toggle, and type styles. Replay the same toggle sequence and compare its pacing, direction, and focus behavior. Record any differences introduced by project components, responsive rules, or accessibility settings.
+
 ## Maintain the catalog
 
 Each bundled site has the original page URL, page purpose, and an ordered inventory of major regions in the default published page. Keep repeated cards, individual directory items, and accordion questions within their parent section. Record the locator, purpose, suitable use case, visible elements, exposed controls, and layout evidence for each section. Use locator text to find the section and derive current selectors from the rendered page.

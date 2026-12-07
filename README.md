@@ -2,11 +2,13 @@
 
 Spark is an English-language Codex skill for finding, inspecting, and implementing one reference-led web component or section. It ships with a ready-to-search catalog of 50 websites and 435 section entries. Each site has a purpose summary, its original page URL, and an ordered outline from navigation through footer. Section entries include a locator, design use case, observed layout, and visible elements or controls where available.
 
+Spark preserves the chosen section's hierarchy, responsive flow, interaction states, and motion. It implements that structure with the target project's design system.
+
 ## Use the skill
 
 Open this repository as a Codex project. You can start with this request.
 
-> Use $spark to find a pricing comparison section with an annual billing control. Inspect the original on desktop and mobile before implementing the section in my app. Keep the scope to that section.
+> Use $spark to find a pricing comparison section with an annual billing control. Inspect the original on desktop and mobile, then implement that section with my app's existing design system.
 
 The skill entry point is [.agents/skills/spark/SKILL.md](.agents/skills/spark/SKILL.md). Codex can use its available browser and computer-use tools to open the original, observe interactions, and collect evidence. Those tools use the access granted by the host. A separate Playwright harness supports repeatable geometry and motion comparisons.
 
