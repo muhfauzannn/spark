@@ -9,5 +9,255 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://props.studiolumio.com/contact",
+      "title": "CONTACT",
+      "summary": "Public contact page with media section sections.",
+      "discoveredFrom": "https://props.studiolumio.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 15 recorded controls. Contains canvas. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "PROPS",
+              "type": "link"
+            },
+            {
+              "label": "CLOSE MENU",
+              "type": "button"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "CART (0)",
+              "type": "button"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "LOOKBOOK",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO LUMIO",
+              "type": "link"
+            },
+            {
+              "label": "GOOGLE FONTS",
+              "type": "link"
+            },
+            {
+              "label": "FREEPIK,",
+              "type": "link"
+            },
+            {
+              "label": "ENVATO",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS & CONDITIONS",
+              "type": "link"
+            },
+            {
+              "label": "CONTINUE SHOPPING",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "GET IN TOUCH Thanks for your interest in our project! Please note this is a",
+          "observation": "Exposes 17 recorded controls. Contains canvas, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "contact",
+            "canvas",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Check out Props on awwwards.com",
+              "type": "link"
+            },
+            {
+              "label": "PROPS",
+              "type": "link"
+            },
+            {
+              "label": "CLOSE MENU",
+              "type": "button"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "CART (0)",
+              "type": "button"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "LOOKBOOK",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO LUMIO",
+              "type": "link"
+            },
+            {
+              "label": "GOOGLE FONTS",
+              "type": "link"
+            },
+            {
+              "label": "FREEPIK,",
+              "type": "link"
+            },
+            {
+              "label": "ENVATO",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS & CONDITIONS",
+              "type": "link"
+            },
+            {
+              "label": "CONTINUE SHOPPING",
+              "type": "link"
+            },
+            {
+              "label": "HELLO@STUDIOLUMIO.COM",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://props.studiolumio.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://props.studiolumio.com/about",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://props.studiolumio.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

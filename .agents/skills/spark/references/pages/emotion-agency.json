@@ -9,5 +9,136 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://emotion-agency.com/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero sections.",
+      "discoveredFrom": "https://emotion-agency.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About Emotion Agency — Design & Engineering Since 2018",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "work",
+      "url": "https://emotion-agency.com/contact",
+      "title": "Start project",
+      "summary": "Public work page with hero sections.",
+      "discoveredFrom": "https://emotion-agency.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Contact — Start a Project with Emotion Agency",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://emotion-agency.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://emotion-agency.com/projects",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://emotion-agency.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://emotion-agency.com/contact",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://emotion-agency.com/contact",
+            "type": "work",
+            "outcome": "already-indexed",
+            "pageId": "contact"
+          }
+        ]
+      }
+    }
+  }
 }

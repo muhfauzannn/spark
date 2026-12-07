@@ -3,10 +3,12 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://linear.app/login"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://linear.app/signup"
     }
   },
   "pages": [
@@ -40,40 +42,40 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Navigate to home"
+              "label": "Navigate to home",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Product"
+              "label": "Product",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Resources"
+              "label": "Resources",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Customers"
+              "label": "Customers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Now"
+              "label": "Now",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Contact"
+              "label": "Contact",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Log in"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Sign up"
+              "label": "Sign up",
+              "type": "link"
             }
           ]
         },
@@ -90,12 +92,96 @@
           "layout": {
             "desktop": {
               "anchorY": 152,
-              "wrapperWidthPx": 1344
+              "wrapperWidthPx": 1436,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 144,
               "wrapperWidthPx": 358
             }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Customer stories →",
+              "type": "link"
+            },
+            {
+              "label": "More info about Members",
+              "type": "button"
+            },
+            {
+              "label": "More info about File upload",
+              "type": "button"
+            },
+            {
+              "label": "More info about Issues",
+              "type": "button"
+            },
+            {
+              "label": "More info about Teams",
+              "type": "button"
+            },
+            {
+              "label": "More info about Issues, projects, cycles, initiatives",
+              "type": "button"
+            },
+            {
+              "label": "More info about Customer requests",
+              "type": "button"
+            },
+            {
+              "label": "More info about API and webhook access",
+              "type": "button"
+            },
+            {
+              "label": "More info about API rate limits",
+              "type": "button"
+            },
+            {
+              "label": "More info about Import and export",
+              "type": "button"
+            },
+            {
+              "label": "More info about Triage",
+              "type": "button"
+            },
+            {
+              "label": "More info about Pulse",
+              "type": "button"
+            },
+            {
+              "label": "More info about Issue sync",
+              "type": "button"
+            },
+            {
+              "label": "More info about Diffs",
+              "type": "button"
+            },
+            {
+              "label": "More info about Guided reviews",
+              "type": "button"
+            },
+            {
+              "label": "More info about Issue SLAs",
+              "type": "button"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Free",
+              "Basic",
+              "Business",
+              "Enterprise"
+            ]
           }
         },
         {
@@ -124,13 +210,14 @@
             "headings": [
               "Basic",
               "Business",
-              "Enterprise"
+              "Enterprise",
+              "Free"
             ]
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Get started"
+              "label": "Get started",
+              "type": "link"
             },
             {
               "type": "link",
@@ -156,10 +243,15 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Get started"
+              "label": "Get started",
+              "type": "link"
             }
-          ]
+          ],
+          "elements": {
+            "headings": [
+              "Basic"
+            ]
+          }
         },
         {
           "type": "Editorial section",
@@ -179,14 +271,19 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Get started"
+              "label": "Get started",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Contact sales"
+              "label": "Contact sales",
+              "type": "link"
             }
-          ]
+          ],
+          "elements": {
+            "headings": [
+              "Business"
+            ]
+          }
         },
         {
           "type": "Editorial section",
@@ -206,10 +303,19 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Contact sales"
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
             }
-          ]
+          ],
+          "elements": {
+            "headings": [
+              "Enterprise"
+            ]
+          }
         },
         {
           "type": "Editorial section",
@@ -233,12 +339,16 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Get started"
+              "label": "Get started",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Contact sales"
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
             }
           ]
         },
@@ -264,56 +374,706 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Intake"
+              "label": "Intake",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Plan"
+              "label": "Plan",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "AI"
+              "label": "AI",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Build"
+              "label": "Build",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Security"
+              "label": "Security",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Asks"
+              "label": "Asks",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Agents"
+              "label": "Agents",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Cloud Coding Agent"
+              "label": "Cloud Coding Agent",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Customer Requests"
+              "label": "Customer Requests",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Insights"
+              "label": "Insights",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Mobile"
+              "label": "Mobile",
+              "type": "link"
+            },
+            {
+              "label": "Reviews",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6265,
+          "mobileHeightPx": 7712
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://linear.app/contact",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section, content grid sections.",
+      "discoveredFrom": "https://linear.app/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Now",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How can we help?",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Sales Speak to our sales team about plans, pricing, enterprise contracts, or request a demo. Tal",
+              "type": "link"
+            },
+            {
+              "label": "Support We are here to help. Ask product questions, report problems, or leave feedback. Contact ",
+              "type": "link"
+            },
+            {
+              "label": "Other inquiries Get in touch with our team for press inquiries, partnerships, or other questions",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Sales",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 283,
+              "wrapperWidthPx": 1344,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 298,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Support"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sales Speak to our sales team about plans, pricing, enterprise contracts, or request a demo. Tal",
+              "type": "link"
+            },
+            {
+              "label": "Support We are here to help. Ask product questions, report problems, or leave feedback. Contact ",
+              "type": "link"
+            },
+            {
+              "label": "Other inquiries Get in touch with our team for press inquiries, partnerships, or other questions",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Support",
+          "observation": "Groups 7 supporting headings or labels. Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 283,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 469,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Sales",
+              "Resources",
+              "Community",
+              "Documentation",
+              "Developers",
+              "System",
+              "Other"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sales Speak to our sales team about plans, pricing, enterprise contracts, or request a demo. Tal",
+              "type": "link"
+            },
+            {
+              "label": "Support We are here to help. Ask product questions, report problems, or leave feedback. Contact ",
+              "type": "link"
+            },
+            {
+              "label": "Other inquiries Get in touch with our team for press inquiries, partnerships, or other questions",
+              "type": "button"
+            },
+            {
+              "label": "Join Slack ↗",
+              "type": "link"
+            },
+            {
+              "label": "Linear Docs →",
+              "type": "link"
+            },
+            {
+              "label": "Developer Docs →",
+              "type": "link"
+            },
+            {
+              "label": "Check status ↗",
+              "type": "link"
+            },
+            {
+              "label": "hello@linear.app ​",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1068,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1532,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Intake",
+              "type": "link"
+            },
+            {
+              "label": "Plan",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Build",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Asks",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Cloud Coding Agent",
+              "type": "link"
+            },
+            {
+              "label": "Customer Requests",
+              "type": "link"
+            },
+            {
+              "label": "Insights",
+              "type": "link"
+            },
+            {
+              "label": "Mobile",
+              "type": "link"
+            },
+            {
+              "label": "Reviews",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1592,
+          "mobileHeightPx": 2469
+        }
+      }
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://linear.app/docs",
+      "title": "Documentation",
+      "summary": "Public docs page with editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://linear.app/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 279
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Search",
+              "type": "button"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Linear Docs",
+          "observation": "The visible landmark starts around y=112 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 112,
+              "wrapperWidthPx": 976
+            },
+            "mobile": {
+              "anchorY": 176,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Popular",
+          "observation": "Groups 4 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 240,
+              "wrapperWidthPx": 976,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 328,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Start Guide",
+              "Import",
+              "Linear Agent",
+              "MCP"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start Guide Learn the essentials and start working in Linear",
+              "type": "link"
+            },
+            {
+              "label": "Import Quickly bring in data from your existing tools",
+              "type": "link"
+            },
+            {
+              "label": "Linear Agent Work across Linear, from first idea to finished project",
+              "type": "link"
+            },
+            {
+              "label": "MCP Connect to your AI tools and workflows",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Explore Linear",
+          "observation": "Groups 8 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 627,
+              "wrapperWidthPx": 976
+            },
+            "mobile": {
+              "anchorY": 1603,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Linear Code",
+              "Linear Reviews",
+              "Automations",
+              "GitHub",
+              "Projects",
+              "Initiatives",
+              "Slack",
+              "Triage"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Linear Code Turn ideas and issues into code with agents",
+              "type": "link"
+            },
+            {
+              "label": "Linear Reviews Review code changes and move work forward",
+              "type": "link"
+            },
+            {
+              "label": "Automations Automate recurring work with agents in Linear",
+              "type": "link"
+            },
+            {
+              "label": "GitHub Link issues and automate pull request workflows",
+              "type": "link"
+            },
+            {
+              "label": "Projects Shape your product ideas and plan what to build next",
+              "type": "link"
+            },
+            {
+              "label": "Initiatives Align projects around company-level goals",
+              "type": "link"
+            },
+            {
+              "label": "Slack Bring conversations and work together in Linear",
+              "type": "link"
+            },
+            {
+              "label": "Triage Manage unplanned work from integrations and other teams",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 8 supporting headings or labels. Exposes 4 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 715,
+              "wrapperWidthPx": 279
+            }
+          },
+          "elements": {
+            "headings": [
+              "Linear Code",
+              "Linear Reviews",
+              "Automations",
+              "GitHub",
+              "Projects",
+              "Initiatives",
+              "Slack",
+              "Triage"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Contact support",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1309,
+          "mobileHeightPx": 4061
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://linear.app/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://linear.app/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://linear.app/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://linear.app/signup",
+            "type": "signup",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://linear.app/about",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://linear.app/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://linear.app/docs",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { describeSite, readCatalog, searchCatalog, validateCatalog } from '../.agents/skills/spark/scripts/catalog.mjs';
+import { describeSite, readCatalog, searchCatalog, summarizeCoverage, validateCatalog } from '../.agents/skills/spark/scripts/catalog.mjs';
 
 const catalog = readCatalog();
 
@@ -110,6 +110,16 @@ test('page-aware search returns only the requested site and page type', () => {
   const fields = results.flatMap(result => result.fields ?? []).map(field => field.type);
   assert.ok(fields.includes('email') && fields.includes('password'));
   assert.deepEqual(searchCatalog(catalog, 'login form', 8, { page: 'login', site: 'Cloudflare' }), []);
+});
+
+test('the public page audit covers the catalog and indexes secondary case studies', () => {
+  const coverage = summarizeCoverage(catalog);
+  assert.equal(coverage.phases.primary.attempted, coverage.sites);
+  assert.ok(coverage.phases.linked.attempted > 0 && coverage.phases.deeper.attempted > 0);
+  assert.ok(coverage.sitesWithSecondaryPages > 61);
+  const cases = searchCatalog(catalog, 'project case study', 5, { page: 'case-study', explore: true });
+  assert.ok(cases.length > 0);
+  assert.ok(cases.every(result => result.pageType === 'case-study' && result.pageId !== 'primary'));
 });
 
 test('exploration keeps a strong match and surfaces a relevant section below the fold', () => {

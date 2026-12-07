@@ -3,11 +3,140 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://truekindskincare.com/login",
+      "pageId": "login"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://truekindskincare.com/login",
+      "title": "Login",
+      "summary": "Public login page with sign-in form sections.",
+      "discoveredFrom": "https://truekindskincare.com/",
+      "resolvedUrl": "https://truekindskincare.com/login/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "LOGIN",
+          "observation": "Shows 2 form fields. Exposes 2 recorded controls.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 194,
+              "wrapperWidthPx": 552
+            },
+            "mobile": {
+              "anchorY": 181,
+              "wrapperWidthPx": 360
+            }
+          },
+          "controls": [
+            {
+              "label": "LOGIN",
+              "type": "button"
+            },
+            {
+              "label": "Return to Store",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "FORGOT PASSWORD",
+          "observation": "Shows 1 form fields.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 535,
+              "wrapperWidthPx": 552
+            },
+            "mobile": {
+              "anchorY": 599,
+              "wrapperWidthPx": 360
+            }
+          },
+          "fields": [
+            {
+              "label": "EMAIL ADDRESS",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://truekindskincare.com/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://truekindskincare.com/login",
+            "type": "login",
+            "outcome": "verified",
+            "resolvedUrl": "https://truekindskincare.com/login/",
+            "pageId": "login"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

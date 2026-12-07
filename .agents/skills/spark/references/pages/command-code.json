@@ -6,7 +6,8 @@
       "status": "not-reviewed"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://commandcode.ai/signup"
     }
   },
   "pages": [
@@ -40,38 +41,351 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Docs"
+              "label": "Docs",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Features"
+              "label": "Features",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Contact"
+              "label": "Contact",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "MOAT"
+              "label": "MOAT",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "GOAT"
+              "label": "GOAT",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Sign Up"
+              "label": "Sign Up",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Open main menu"
+              "label": "Open main menu",
+              "type": "button"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tracking notice",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 670,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "// CLI Experience",
+              "type": "button"
+            },
+            {
+              "label": "Taste Learning",
+              "type": "button"
+            },
+            {
+              "label": "Run Modes",
+              "type": "button"
+            },
+            {
+              "label": "Code Tools",
+              "type": "button"
+            },
+            {
+              "label": "MCP & Skills",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "A CLI built for speed. And taste. //A CLI built for speed. And taste. Beaut",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 883,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 775,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Your taste. Learned. `npx taste` //Your taste. Learned. `npx taste`. Every ",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3472,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4946,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "A mode for every moment //A mode for every moment. Interactive chat. Headle",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5325,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7939,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Pro tools. Built in. //Pro tools. Built in. File ops, shell, grep/glob, ext",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7546,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11297,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Hackable. Out of the box. //Hackable. Out of the box. Connect external tool",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10135,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 15442,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "It remembers. So you don't have to. //It remembers. So you don't have to. P",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11988,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 18325,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Any frontier model. Any provider. Zero lock-in. //Any frontier model. Any p",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13473,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 20591,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Even better, together. //Even better, together. `/share` conversations. `/p",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14590,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 22296,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Your design partner. `/design` //Your design partner. `/design`. One comman",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16075,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 24618,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Until coding feels like thinking. //Until coding feels like thinking. Keybo",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17560,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 27024,
+              "wrapperWidthPx": 351
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Studio — your Command Code control plane //Studio — your Command Code contr",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 19413,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 29905,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "type": "Work gallery",
@@ -88,11 +402,11 @@
           "layout": {
             "desktop": {
               "anchorY": 21306,
-              "wrapperWidthPx": 1152
+              "wrapperWidthPx": 1150
             },
             "mobile": {
-              "anchorY": 32501,
-              "wrapperWidthPx": 351
+              "anchorY": 32699,
+              "wrapperWidthPx": 349
             }
           },
           "elements": {
@@ -135,6 +449,164 @@
           ]
         },
         {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Projects.",
+          "observation": "Groups 1 supporting headings or labels. Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 21468,
+              "wrapperWidthPx": 1150,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 32915,
+              "wrapperWidthPx": 349
+            }
+          },
+          "elements": {
+            "headings": [
+              "Projects."
+            ]
+          },
+          "controls": [
+            {
+              "label": "New thread",
+              "type": "button"
+            },
+            {
+              "label": "desktop",
+              "type": "button"
+            },
+            {
+              "label": "landing",
+              "type": "button"
+            },
+            {
+              "label": "docs",
+              "type": "button"
+            },
+            {
+              "label": "○ Release docs audit",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Changes.",
+          "observation": "Groups 1 supporting headings or labels. Shows 1 form fields. Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 21877,
+              "wrapperWidthPx": 1150,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 33489,
+              "wrapperWidthPx": 349
+            }
+          },
+          "elements": {
+            "headings": [
+              "Changes."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Commit ⌄",
+              "type": "button"
+            },
+            {
+              "label": "docs",
+              "type": "button"
+            },
+            {
+              "label": "○ Release docs audit",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Workbench view",
+              "type": "select-one",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Tool activity.",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22286,
+              "wrapperWidthPx": 1150,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 34035,
+              "wrapperWidthPx": 349
+            }
+          },
+          "elements": {
+            "headings": [
+              "Tool activity."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built-in terminal.",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22695,
+              "wrapperWidthPx": 1150,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 34609,
+              "wrapperWidthPx": 349
+            }
+          },
+          "elements": {
+            "headings": [
+              "Built-in terminal."
+            ]
+          }
+        },
+        {
           "type": "Editorial section",
           "region": "main",
           "locate": "Questions, answered.",
@@ -152,58 +624,66 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 35160,
+              "anchorY": 35358,
               "wrapperWidthPx": 351
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "docs"
+              "label": "docs",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Discord"
+              "label": "Discord",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "How is Command Code different from Cursor or Copilot?"
+              "label": "How is Command Code different from Cursor or Copilot?",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "taste-1"
+              "label": "taste-1",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Why is Command Code the best coding agent for open models?"
+              "label": "Why is Command Code the best coding agent for open models?",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "token efficiency frontier"
+              "label": "token efficiency frontier",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "What does \"learns my taste\" actually mean?"
+              "label": "What does \"learns my taste\" actually mean?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Which models can I use? Can I bring my own?"
+              "label": "Which models can I use? Can I bring my own?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Where do my skills and memory live?"
+              "label": "Where do my skills and memory live?",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Privacy Policy"
+              "label": "Privacy Policy",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "How do teams share taste?"
+              "label": "How do teams share taste?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "What does it cost?"
+              "label": "What does it cost?",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "FEAT Load Agent Plugins (skills and MCP servers) with cmd plugins or --plugin-dir FEAT The CLI n",
+              "type": "link"
             }
           ]
         },
@@ -225,7 +705,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 36170,
+              "anchorY": 36368,
               "wrapperWidthPx": 351
             }
           },
@@ -233,8 +713,29 @@
             {
               "type": "link",
               "label": "FEAT Load Agent Plugins (skills and MCP servers) with cmd plugins or --plugin-dir FEAT The CLI now calls the A"
+            },
+            {
+              "label": "FEAT Load Agent Plugins (skills and MCP servers) with cmd plugins or --plugin-dir FEAT The CLI n",
+              "type": "link"
+            },
+            {
+              "label": "npm i -g command-code",
+              "type": "button"
+            },
+            {
+              "label": "Read the docs.",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
             }
-          ]
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "type": "Footer",
@@ -252,62 +753,3650 @@
               "wrapperWidthPx": 1152
             },
             "mobile": {
-              "anchorY": 37461,
+              "anchorY": 37659,
               "wrapperWidthPx": 351
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "About"
+              "label": "About",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Mods"
+              "label": "Mods",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Developers"
+              "label": "Developers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Changelog"
+              "label": "Changelog",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Docs"
+              "label": "Docs",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Brand"
+              "label": "Brand",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Security"
+              "label": "Security",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Desktop"
+              "label": "Desktop",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Taste"
+              "label": "Taste",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Blog"
+              "label": "Blog",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Terms"
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "IDE Extensions",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Skills",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 25499,
+          "mobileHeightPx": 38492
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://commandcode.ai/about",
+      "title": "About",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://commandcode.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Features",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "MOAT",
+              "type": "link"
+            },
+            {
+              "label": "GOAT",
+              "type": "link"
+            },
+            {
+              "label": "Sign Up",
+              "type": "link"
+            },
+            {
+              "label": "Open main menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Building the best developers experience for agentic coding. Command Code is the first coding age",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 284,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 214,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tracking notice",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 670,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Reject",
+              "type": "button"
+            },
+            {
+              "label": "Accept",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "//Take Command of your code. The best coding agent for open models, with your coding taste. Inst",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6523,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 7794,
+              "wrapperWidthPx": 351
+            }
+          },
+          "controls": [
+            {
+              "label": "npm i -g command-code",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6846,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 8157,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Mods",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Brand",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Taste",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "IDE Extensions",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Skills",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7319,
+          "mobileHeightPx": 8990
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://commandcode.ai/contact",
+      "title": "Contact",
+      "summary": "Public contact page with content group, content grid, team or story, editorial section sections.",
+      "discoveredFrom": "https://commandcode.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Features",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "MOAT",
+              "type": "link"
+            },
+            {
+              "label": "GOAT",
+              "type": "link"
+            },
+            {
+              "label": "Sign Up",
+              "type": "link"
+            },
+            {
+              "label": "Open main menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Tracking notice",
+          "observation": "Groups 7 supporting headings or labels. Exposes 12 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 670,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get Help",
+              "Talk to Sales",
+              "Become a Provider",
+              "LinkedIn",
+              "Docs",
+              "Follow us",
+              "System Status"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Reject",
+              "type": "button"
+            },
+            {
+              "label": "Accept",
+              "type": "button"
+            },
+            {
+              "label": "Get Support",
+              "type": "link"
+            },
+            {
+              "label": "support@commandcode.ai",
+              "type": "button"
+            },
+            {
+              "label": "Contact Sales",
+              "type": "link"
+            },
+            {
+              "label": "sales@commandcode.ai",
+              "type": "button"
+            },
+            {
+              "label": "Become a provider",
+              "type": "link"
+            },
+            {
+              "label": "Follow on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "View Docs",
+              "type": "link"
+            },
+            {
+              "label": "Follow @CommandCodeAI",
+              "type": "link"
+            },
+            {
+              "label": "All systems operational",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Need help?",
+          "observation": "Groups 2 supporting headings or labels. Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1162,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Talk to sales.",
+              "Serve your models."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get Support",
+              "type": "link"
+            },
+            {
+              "label": "support@commandcode.ai",
+              "type": "button"
+            },
+            {
+              "label": "Contact Sales",
+              "type": "link"
+            },
+            {
+              "label": "sales@commandcode.ai",
+              "type": "button"
+            },
+            {
+              "label": "Become a provider",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "LinkedIn",
+          "observation": "Groups 3 supporting headings or labels. Exposes 9 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1474,
+              "wrapperWidthPx": 1150,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Docs",
+              "Follow us",
+              "System status"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Follow on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "View Docs",
+              "type": "link"
+            },
+            {
+              "label": "Follow @CommandCodeAI",
+              "type": "link"
+            },
+            {
+              "label": "All systems operational",
+              "type": "link"
+            },
+            {
+              "label": "Get Support",
+              "type": "link"
+            },
+            {
+              "label": "support@commandcode.ai",
+              "type": "button"
+            },
+            {
+              "label": "Contact Sales",
+              "type": "link"
+            },
+            {
+              "label": "sales@commandcode.ai",
+              "type": "button"
+            },
+            {
+              "label": "Become a provider",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Developers love it. Founders, too.",
+          "observation": "Exposes 8 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1842,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3007,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "Follow on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Previous testimonials",
+              "type": "button"
+            },
+            {
+              "label": "Next testimonials",
+              "type": "button"
+            },
+            {
+              "label": "Read the quoted post on X",
+              "type": "link"
+            },
+            {
+              "label": "Read Guillermo Rauch's original post on X",
+              "type": "link"
+            },
+            {
+              "label": "Read Alexandr Wang's original post on X",
+              "type": "link"
+            },
+            {
+              "label": "See all the love",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "//Take Command of your code. The best coding agent for open models, with your coding taste. Inst",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2999,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 4965,
+              "wrapperWidthPx": 351
+            }
+          },
+          "controls": [
+            {
+              "label": "npm i -g command-code",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3322,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 5328,
+              "wrapperWidthPx": 351
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Mods",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Brand",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Taste",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "IDE Extensions",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Skills",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3795,
+          "mobileHeightPx": 6161
+        }
+      }
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://commandcode.ai/docs",
+      "title": "Docs",
+      "summary": "Public docs page with call to action, content grid, editorial section, feature overview sections.",
+      "discoveredFrom": "https://commandcode.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Get Started",
+          "observation": "The visible landmark starts around y=41 px in the inspected viewport.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 128
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "// Models. All of them.",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1317,
+              "wrapperWidthPx": 800,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2137,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "110+ models →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "// Take a closer look.",
+          "observation": "Exposes 7 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1677,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 2685,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "01 Command Code. In 74 seconds",
+              "type": "button"
+            },
+            {
+              "label": "02 “We’re building the Costco of AI.” — Ahmad Awais",
+              "type": "button"
+            },
+            {
+              "label": "03 Hooks in Command Code block unsafe commands and enforce project rules",
+              "type": "button"
+            },
+            {
+              "label": "04 Introducing Cloud sessions with sandboxes in Command Code",
+              "type": "button"
+            },
+            {
+              "label": "39 demo videos. More on YouTube →",
+              "type": "link"
+            },
+            {
+              "label": "Scroll videos left",
+              "type": "button"
+            },
+            {
+              "label": "Scroll videos right",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "// Take command. Of your code.",
+          "observation": "Groups 10 supporting headings or labels. Exposes 18 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2123,
+              "wrapperWidthPx": 800,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3105,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Build in anyone's taste.",
+              "Hand off the tedious stuff.",
+              "Review PRs in seconds.",
+              "Commits and PRs. Built in.",
+              "Refactor. Nothing breaks.",
+              "Plan before you build.",
+              "Plug into anything. With MCP.",
+              "Skills. Taste. Yours.",
+              "Tests and docs. On demand.",
+              "Pipe. Script. Automate."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Harness engineering →",
+              "type": "link"
+            },
+            {
+              "label": "//open models Kimi. DeepSeek. GLM. Qwen. 50+",
+              "type": "link"
+            },
+            {
+              "label": "//tool call repairs Per 1T tokens. Free on every plan. 1M",
+              "type": "link"
+            },
+            {
+              "label": "//read tool Of 10 harnesses. All 37 steps. #1",
+              "type": "link"
+            },
+            {
+              "label": "//shell tool Of 10 harnesses. All 23 steps. #1",
+              "type": "link"
+            },
+            {
+              "label": "//cache Hit rate. Best in the industry. 99%+",
+              "type": "link"
+            },
+            {
+              "label": "//scale Tokens served. 30T scale. 130T+",
+              "type": "link"
+            },
+            {
+              "label": "Build in anyone's taste.",
+              "type": "button"
+            },
+            {
+              "label": "Hand off the tedious stuff.",
+              "type": "button"
+            },
+            {
+              "label": "Review PRs in seconds.",
+              "type": "button"
+            },
+            {
+              "label": "Commits and PRs. Built in.",
+              "type": "button"
+            },
+            {
+              "label": "Refactor. Nothing breaks.",
+              "type": "button"
+            },
+            {
+              "label": "Plan before you build.",
+              "type": "button"
+            },
+            {
+              "label": "Plug into anything. With MCP.",
+              "type": "button"
+            },
+            {
+              "label": "Skills. Taste. Yours.",
+              "type": "button"
+            },
+            {
+              "label": "Tests and docs. On demand.",
+              "type": "button"
+            },
+            {
+              "label": "Pipe. Script. Automate.",
+              "type": "button"
+            },
+            {
+              "label": "See common workflows and examples →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "// Taste. How it works.",
+          "observation": "Exposes 4 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow",
+            "img",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3133,
+              "wrapperWidthPx": 800,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4406,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "2026 · THE COSTCO OF AI",
+              "type": "tab"
+            },
+            {
+              "label": "2025 · TASTE",
+              "type": "tab"
+            },
+            {
+              "label": "Play CommandCode.ai — “We’re building the Costco of AI.” Ahmad Awais, 2026",
+              "type": "button"
+            },
+            {
+              "label": "See how taste learns your style →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "// The docs. End to end.",
+          "observation": "Exposes 11 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4066,
+              "wrapperWidthPx": 800,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5416,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Core Concepts Interactive. Headless. Plan.",
+              "type": "link"
+            },
+            {
+              "label": "Taste Learns your style. Applies it everywhere.",
+              "type": "link"
+            },
+            {
+              "label": "Skills Reusable slash commands. Shared with your team.",
+              "type": "link"
+            },
+            {
+              "label": "MCP Connect anything. Tools, services, your own.",
+              "type": "link"
+            },
+            {
+              "label": "Studio Taste profiles. API keys. Teams. All in one place.",
+              "type": "link"
+            },
+            {
+              "label": "Troubleshooting Common issues. FAQs. Errors.",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart Your first real task. Step by step.",
+              "type": "link"
+            },
+            {
+              "label": "Common Workflows Real examples. Real builds.",
+              "type": "link"
+            },
+            {
+              "label": "CLI Reference Every command. Every flag. Every option.",
+              "type": "link"
+            },
+            {
+              "label": "Interactive Mode Commands. Shortcuts. Modes.",
+              "type": "link"
+            },
+            {
+              "label": "Join the community on Discord →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4962,
+              "wrapperWidthPx": 1119
+            },
+            "mobile": {
+              "anchorY": 6901,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "NEXT: Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "PREV: CLI Reference",
+              "type": "link"
+            },
+            {
+              "label": "Join Discord",
+              "type": "link"
+            },
+            {
+              "label": "issue on GitHub",
+              "type": "link"
+            },
+            {
+              "label": "Discord",
+              "type": "link"
+            },
+            {
+              "label": "𝕏",
+              "type": "link"
+            },
+            {
+              "label": "Get help",
+              "type": "link"
+            },
+            {
+              "label": "Follow us on X",
+              "type": "link"
+            },
+            {
+              "label": "Follow on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Join our Discord server",
+              "type": "link"
+            },
+            {
+              "label": "Follow us on GitHub",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5574,
+          "mobileHeightPx": 7908
+        }
+      }
+    },
+    {
+      "id": "docs-reference-cli-models",
+      "type": "docs",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "title": "docs",
+      "summary": "Public docs page with pricing, editorial section sections.",
+      "discoveredFrom": "https://commandcode.ai/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Plans & Pricing",
+          "observation": "The visible landmark starts around y=41 px in the inspected viewport.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 153
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Available models",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 150,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 162,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy Copied!",
+              "type": "button"
+            },
+            {
+              "label": "models overview",
+              "type": "link"
+            },
+            {
+              "label": "Pricing & Limits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Alibaba",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 1254,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Alibaba",
+              "type": "link"
+            },
+            {
+              "label": "Qwen/Qwen3.6-Max-Preview",
+              "type": "link"
+            },
+            {
+              "label": "Copy Qwen/Qwen3.6-Max-Preview",
+              "type": "button"
+            },
+            {
+              "label": "Qwen 3.6 Max Preview",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "Qwen/Qwen3.6-Plus",
+              "type": "link"
+            },
+            {
+              "label": "Copy Qwen/Qwen3.6-Plus",
+              "type": "button"
+            },
+            {
+              "label": "Qwen 3.6 Plus",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "Qwen/Qwen3.7-Flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy Qwen/Qwen3.7-Flash",
+              "type": "button"
+            },
+            {
+              "label": "Qwen 3.7 Flash",
+              "type": "link"
+            },
+            {
+              "label": "Qwen/Qwen3.7-Max",
+              "type": "link"
+            },
+            {
+              "label": "Copy Qwen/Qwen3.7-Max",
+              "type": "button"
+            },
+            {
+              "label": "Qwen 3.7 Max",
+              "type": "link"
+            },
+            {
+              "label": "Qwen/Qwen3.7-Plus",
+              "type": "link"
+            },
+            {
+              "label": "Copy Qwen/Qwen3.7-Plus",
+              "type": "button"
+            },
+            {
+              "label": "Qwen 3.7 Plus",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Amazon",
+          "observation": "Exposes 9 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1643,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 1997,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Amazon",
+              "type": "link"
+            },
+            {
+              "label": "amazon/ergo-1.0",
+              "type": "link"
+            },
+            {
+              "label": "Copy amazon/ergo-1.0",
+              "type": "button"
+            },
+            {
+              "label": "Ergo 1.0",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "Qwen/Qwen4-Max",
+              "type": "link"
+            },
+            {
+              "label": "Copy Qwen/Qwen4-Max",
+              "type": "button"
+            },
+            {
+              "label": "Qwen 4 Max",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Anthropic",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1894,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 2248,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Anthropic",
+              "type": "link"
+            },
+            {
+              "label": "claude-fable-5",
+              "type": "link"
+            },
+            {
+              "label": "Copy claude-fable-5",
+              "type": "button"
+            },
+            {
+              "label": "Claude Fable 5",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "claude-fable-5-1",
+              "type": "link"
+            },
+            {
+              "label": "Copy claude-fable-5-1",
+              "type": "button"
+            },
+            {
+              "label": "Claude Fable 5.1",
+              "type": "link"
+            },
+            {
+              "label": "claude-fable-5-2",
+              "type": "link"
+            },
+            {
+              "label": "Copy claude-fable-5-2",
+              "type": "button"
+            },
+            {
+              "label": "Claude Fable 5.2",
+              "type": "link"
+            },
+            {
+              "label": "claude-haiku-4-5",
+              "type": "link"
+            },
+            {
+              "label": "Copy claude-haiku-4-5",
+              "type": "button"
+            },
+            {
+              "label": "Claude Haiku 4.5",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision",
+              "type": "button"
+            },
+            {
+              "label": "claude-haiku-5-5",
+              "type": "link"
+            },
+            {
+              "label": "Copy claude-haiku-5-5",
+              "type": "button"
+            },
+            {
+              "label": "Claude Haiku 5.5",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DeepSeek",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2640,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 2994,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DeepSeek",
+              "type": "link"
+            },
+            {
+              "label": "deepseek/deepseek-v4-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy deepseek/deepseek-v4-flash",
+              "type": "button"
+            },
+            {
+              "label": "DeepSeek V4 Flash (latest)",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "deepseek/deepseek-v4-flash-fast",
+              "type": "link"
+            },
+            {
+              "label": "Copy deepseek/deepseek-v4-flash-fast",
+              "type": "button"
+            },
+            {
+              "label": "DeepSeek V4 Flash Fast",
+              "type": "link"
+            },
+            {
+              "label": "deepseek/deepseek-v4-flash-vision-exp",
+              "type": "link"
+            },
+            {
+              "label": "Copy deepseek/deepseek-v4-flash-vision-exp",
+              "type": "button"
+            },
+            {
+              "label": "DeepSeek V4 Flash Vision (exp)",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "deepseek/deepseek-v4-pro",
+              "type": "link"
+            },
+            {
+              "label": "Copy deepseek/deepseek-v4-pro",
+              "type": "button"
+            },
+            {
+              "label": "DeepSeek V4 Pro (latest)",
+              "type": "link"
+            },
+            {
+              "label": "deepseek/deepseek-v4.1-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy deepseek/deepseek-v4.1-flash",
+              "type": "button"
+            },
+            {
+              "label": "DeepSeek V4.1 Flash (latest)",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Google",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3155,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 3509,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Google",
+              "type": "link"
+            },
+            {
+              "label": "google/gemini-3.1-flash-lite",
+              "type": "link"
+            },
+            {
+              "label": "Copy google/gemini-3.1-flash-lite",
+              "type": "button"
+            },
+            {
+              "label": "Gemini 3.1 Flash Lite",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "google/gemini-3.5-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy google/gemini-3.5-flash",
+              "type": "button"
+            },
+            {
+              "label": "Gemini 3.5 Flash",
+              "type": "link"
+            },
+            {
+              "label": "google/gemini-3.5-flash-lite",
+              "type": "link"
+            },
+            {
+              "label": "Copy google/gemini-3.5-flash-lite",
+              "type": "button"
+            },
+            {
+              "label": "Gemini 3.5 Flash Lite",
+              "type": "link"
+            },
+            {
+              "label": "google/gemini-3.6-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy google/gemini-3.6-flash",
+              "type": "button"
+            },
+            {
+              "label": "Gemini 3.6 Flash",
+              "type": "link"
+            },
+            {
+              "label": "google/gemini-3.7-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy google/gemini-3.7-flash",
+              "type": "button"
+            },
+            {
+              "label": "Gemini 3.7 Flash",
+              "type": "link"
+            },
+            {
+              "label": "google/gemini-3.8-flash",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "inclusionAI",
+          "observation": "Exposes 12 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3769,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 4123,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "inclusionAI",
+              "type": "link"
+            },
+            {
+              "label": "inclusionai/ling-3.1-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy inclusionai/ling-3.1-flash",
+              "type": "button"
+            },
+            {
+              "label": "Ling 3.1 Flash",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "inclusionai/ling-3.1-flash-1019",
+              "type": "link"
+            },
+            {
+              "label": "Copy inclusionai/ling-3.1-flash-1019",
+              "type": "button"
+            },
+            {
+              "label": "Ling 3.1 Flash 1019",
+              "type": "link"
+            },
+            {
+              "label": "google/gemini-4-neon",
+              "type": "link"
+            },
+            {
+              "label": "Copy google/gemini-4-neon",
+              "type": "button"
+            },
+            {
+              "label": "Gemini 4 Neon",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Meituan",
+          "observation": "Exposes 8 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4062,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 4416,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Meituan",
+              "type": "link"
+            },
+            {
+              "label": "meituan/LongCat-2.0",
+              "type": "link"
+            },
+            {
+              "label": "Copy meituan/LongCat-2.0",
+              "type": "button"
+            },
+            {
+              "label": "LongCat 2.0",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "inclusionai/ling-3.1-flash-1019",
+              "type": "link"
+            },
+            {
+              "label": "Copy inclusionai/ling-3.1-flash-1019",
+              "type": "button"
+            },
+            {
+              "label": "Ling 3.1 Flash 1019",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Meta",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4313,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 4667,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Meta",
+              "type": "link"
+            },
+            {
+              "label": "meta/muse-ember",
+              "type": "link"
+            },
+            {
+              "label": "Copy meta/muse-ember",
+              "type": "button"
+            },
+            {
+              "label": "Muse Ember",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "meta/muse-spark-1.1",
+              "type": "link"
+            },
+            {
+              "label": "Copy meta/muse-spark-1.1",
+              "type": "button"
+            },
+            {
+              "label": "Muse Spark 1.1",
+              "type": "link"
+            },
+            {
+              "label": "meta/muse-spark-1.2",
+              "type": "link"
+            },
+            {
+              "label": "Copy meta/muse-spark-1.2",
+              "type": "button"
+            },
+            {
+              "label": "Muse Spark 1.2",
+              "type": "link"
+            },
+            {
+              "label": "meta/muse-spark-1.2-contributor",
+              "type": "link"
+            },
+            {
+              "label": "Copy meta/muse-spark-1.2-contributor",
+              "type": "button"
+            },
+            {
+              "label": "Muse Spark 1.2 Contributor",
+              "type": "link"
+            },
+            {
+              "label": "meta/muse-spark-1.3",
+              "type": "link"
+            },
+            {
+              "label": "Copy meta/muse-spark-1.3",
+              "type": "button"
+            },
+            {
+              "label": "Muse Spark 1.3",
+              "type": "link"
+            },
+            {
+              "label": "meta/muse-spark-1.3-contributor",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MiniMax",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4882,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 5236,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MiniMax",
+              "type": "link"
+            },
+            {
+              "label": "MiniMaxAI/MiniMax-M2.5",
+              "type": "link"
+            },
+            {
+              "label": "Copy MiniMaxAI/MiniMax-M2.5",
+              "type": "button"
+            },
+            {
+              "label": "MiniMax M2.5",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input",
+              "type": "button"
+            },
+            {
+              "label": "MiniMaxAI/MiniMax-M2.7",
+              "type": "link"
+            },
+            {
+              "label": "Copy MiniMaxAI/MiniMax-M2.7",
+              "type": "button"
+            },
+            {
+              "label": "MiniMax M2.7",
+              "type": "link"
+            },
+            {
+              "label": "MiniMaxAI/MiniMax-M3",
+              "type": "link"
+            },
+            {
+              "label": "Copy MiniMaxAI/MiniMax-M3",
+              "type": "button"
+            },
+            {
+              "label": "MiniMax M3",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "minimax/minimax-m3.1-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy minimax/minimax-m3.1-flash",
+              "type": "button"
+            },
+            {
+              "label": "MiniMax M3.1 Flash",
+              "type": "link"
+            },
+            {
+              "label": "minimax/minimax-m4",
+              "type": "link"
+            },
+            {
+              "label": "Copy minimax/minimax-m4",
+              "type": "button"
+            },
+            {
+              "label": "MiniMax M4",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Mistral AI",
+          "observation": "Exposes 8 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5310,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 5664,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mistral AI",
+              "type": "link"
+            },
+            {
+              "label": "mistral/mistral-large-4",
+              "type": "link"
+            },
+            {
+              "label": "Copy mistral/mistral-large-4",
+              "type": "button"
+            },
+            {
+              "label": "Mistral Large 4",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "minimax/minimax-m4",
+              "type": "link"
+            },
+            {
+              "label": "Copy minimax/minimax-m4",
+              "type": "button"
+            },
+            {
+              "label": "MiniMax M4",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Moonshot AI",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5564,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 5918,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Moonshot AI",
+              "type": "link"
+            },
+            {
+              "label": "moonshotai/Kimi-K2.5",
+              "type": "link"
+            },
+            {
+              "label": "Copy moonshotai/Kimi-K2.5",
+              "type": "button"
+            },
+            {
+              "label": "Kimi K2.5",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision",
+              "type": "button"
+            },
+            {
+              "label": "moonshotai/Kimi-K2.6",
+              "type": "link"
+            },
+            {
+              "label": "Copy moonshotai/Kimi-K2.6",
+              "type": "button"
+            },
+            {
+              "label": "Kimi K2.6",
+              "type": "link"
+            },
+            {
+              "label": "moonshotai/Kimi-K2.7-Code",
+              "type": "link"
+            },
+            {
+              "label": "Copy moonshotai/Kimi-K2.7-Code",
+              "type": "button"
+            },
+            {
+              "label": "Kimi K2.7 Code",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "moonshotai/Kimi-K2.7-Code-Highspeed",
+              "type": "link"
+            },
+            {
+              "label": "Copy moonshotai/Kimi-K2.7-Code-Highspeed",
+              "type": "button"
+            },
+            {
+              "label": "Kimi K2.7 Code HighSpeed",
+              "type": "link"
+            },
+            {
+              "label": "moonshotai/Kimi-K3",
+              "type": "link"
+            },
+            {
+              "label": "Copy moonshotai/Kimi-K3",
+              "type": "button"
+            },
+            {
+              "label": "Kimi K3",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "NVIDIA",
+          "observation": "Exposes 12 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6037,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 6391,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "NVIDIA",
+              "type": "link"
+            },
+            {
+              "label": "nvidia/nemotron-3-ultra-550b-a55b",
+              "type": "link"
+            },
+            {
+              "label": "Copy nvidia/nemotron-3-ultra-550b-a55b",
+              "type": "button"
+            },
+            {
+              "label": "Nemotron 3 Ultra",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "nvidia/nemotron-3.5-super-vl",
+              "type": "link"
+            },
+            {
+              "label": "Copy nvidia/nemotron-3.5-super-vl",
+              "type": "button"
+            },
+            {
+              "label": "Nemotron 3.5 Super VL",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "moonshotai/Kimi-K3.1-Pro",
+              "type": "link"
+            },
+            {
+              "label": "Copy moonshotai/Kimi-K3.1-Pro",
+              "type": "button"
+            },
+            {
+              "label": "Kimi K3.1 Pro",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OpenAI",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6333,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 6687,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "OpenAI",
+              "type": "link"
+            },
+            {
+              "label": "gpt-5.3-codex",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-5.3-codex",
+              "type": "button"
+            },
+            {
+              "label": "GPT-5.3 Codex",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "GPT-5.4",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-5.4",
+              "type": "button"
+            },
+            {
+              "label": "gpt-5.4-mini",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-5.4-mini",
+              "type": "button"
+            },
+            {
+              "label": "GPT-5.4 Mini",
+              "type": "link"
+            },
+            {
+              "label": "GPT-5.5",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-5.5",
+              "type": "button"
+            },
+            {
+              "label": "gpt-5.6-luna",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-5.6-luna",
+              "type": "button"
+            },
+            {
+              "label": "GPT-5.6 Luna",
+              "type": "link"
+            },
+            {
+              "label": "gpt-5.6-sol",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-5.6-sol",
+              "type": "button"
+            },
+            {
+              "label": "GPT-5.6 Sol",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Ornith",
+          "observation": "Exposes 8 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7172,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 7526,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ornith",
+              "type": "link"
+            },
+            {
+              "label": "ornith/ornith-1.5-122b",
+              "type": "link"
+            },
+            {
+              "label": "Copy ornith/ornith-1.5-122b",
+              "type": "button"
+            },
+            {
+              "label": "Ornith 1.5 122B",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "gpt-6.2-sol",
+              "type": "link"
+            },
+            {
+              "label": "Copy gpt-6.2-sol",
+              "type": "button"
+            },
+            {
+              "label": "GPT-6.2 Sol",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Recursive",
+          "observation": "Exposes 9 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7426,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 7780,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Recursive",
+              "type": "link"
+            },
+            {
+              "label": "recursive/flint-v1.1:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy recursive/flint-v1.1:free",
+              "type": "button"
+            },
+            {
+              "label": "Flint 1.1",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "ornith/ornith-1.5-122b",
+              "type": "link"
+            },
+            {
+              "label": "Copy ornith/ornith-1.5-122b",
+              "type": "button"
+            },
+            {
+              "label": "Ornith 1.5 122B",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Reflection AI",
+          "observation": "Exposes 8 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7677,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 8031,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Reflection AI",
+              "type": "link"
+            },
+            {
+              "label": "reflection/beam-contributor:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy reflection/beam-contributor:free",
+              "type": "button"
+            },
+            {
+              "label": "Beam 1.0 Contributor",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "recursive/flint-v1.1:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy recursive/flint-v1.1:free",
+              "type": "button"
+            },
+            {
+              "label": "Flint 1.1",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sakana AI",
+          "observation": "Exposes 9 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7928,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 8282,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sakana AI",
+              "type": "link"
+            },
+            {
+              "label": "sakana/fugu-ultra",
+              "type": "link"
+            },
+            {
+              "label": "Copy sakana/fugu-ultra",
+              "type": "button"
+            },
+            {
+              "label": "Fugu Ultra",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "reflection/beam-contributor:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy reflection/beam-contributor:free",
+              "type": "button"
+            },
+            {
+              "label": "Beam 1.0 Contributor",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Stealth",
+          "observation": "Exposes 12 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8182,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 8536,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Stealth",
+              "type": "link"
+            },
+            {
+              "label": "stealth/glyph-cluster:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy stealth/glyph-cluster:free",
+              "type": "button"
+            },
+            {
+              "label": "Glyph Cluster",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "stealth/tinsel-alpha:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy stealth/tinsel-alpha:free",
+              "type": "button"
+            },
+            {
+              "label": "Tinsel Alpha",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "sakana/fugu-ultra",
+              "type": "link"
+            },
+            {
+              "label": "Copy sakana/fugu-ultra",
+              "type": "button"
+            },
+            {
+              "label": "Fugu Ultra",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "StepFun",
+          "observation": "Exposes 15 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8478,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 8832,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "StepFun",
+              "type": "link"
+            },
+            {
+              "label": "stepfun/Step-3.5-Flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy stepfun/Step-3.5-Flash",
+              "type": "button"
+            },
+            {
+              "label": "Step 3.5 Flash",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "stepfun/Step-3.7-Flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy stepfun/Step-3.7-Flash",
+              "type": "button"
+            },
+            {
+              "label": "Step 3.7 Flash",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "stepfun/Step-5",
+              "type": "link"
+            },
+            {
+              "label": "Copy stepfun/Step-5",
+              "type": "button"
+            },
+            {
+              "label": "Step 5",
+              "type": "link"
+            },
+            {
+              "label": "stealth/tinsel-alpha:free",
+              "type": "link"
+            },
+            {
+              "label": "Copy stealth/tinsel-alpha:free",
+              "type": "button"
+            },
+            {
+              "label": "Tinsel Alpha",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Subquadratic",
+          "observation": "Exposes 8 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8819,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 9173,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subquadratic",
+              "type": "link"
+            },
+            {
+              "label": "subquadratic/subq-savant-1.4",
+              "type": "link"
+            },
+            {
+              "label": "Copy subquadratic/subq-savant-1.4",
+              "type": "button"
+            },
+            {
+              "label": "SubQ Savant 1.4",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "stepfun/Step-5",
+              "type": "link"
+            },
+            {
+              "label": "Copy stepfun/Step-5",
+              "type": "button"
+            },
+            {
+              "label": "Step 5",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tencent",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9073,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 9427,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Tencent",
+              "type": "link"
+            },
+            {
+              "label": "tencent/hy3-paid",
+              "type": "link"
+            },
+            {
+              "label": "Copy tencent/hy3-paid",
+              "type": "button"
+            },
+            {
+              "label": "Tencent Hy3",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "tencent/hy4",
+              "type": "link"
+            },
+            {
+              "label": "Copy tencent/hy4",
+              "type": "button"
+            },
+            {
+              "label": "Tencent Hy4",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "tencent/hy4-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy tencent/hy4-flash",
+              "type": "button"
+            },
+            {
+              "label": "Tencent Hy4 Flash",
+              "type": "link"
+            },
+            {
+              "label": "tencent/hy4-preview",
+              "type": "link"
+            },
+            {
+              "label": "Copy tencent/hy4-preview",
+              "type": "button"
+            },
+            {
+              "label": "Tencent Hy4 Preview",
+              "type": "link"
+            },
+            {
+              "label": "subquadratic/subq-savant-1.4",
+              "type": "link"
+            },
+            {
+              "label": "Copy subquadratic/subq-savant-1.4",
+              "type": "button"
+            },
+            {
+              "label": "SubQ Savant 1.4",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Thinking Machines",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9456,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 9810,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Thinking Machines",
+              "type": "link"
+            },
+            {
+              "label": "thinkingmachines/inkling",
+              "type": "link"
+            },
+            {
+              "label": "Copy thinkingmachines/inkling",
+              "type": "button"
+            },
+            {
+              "label": "Inkling",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "thinkingmachines/inkling-2-mini",
+              "type": "link"
+            },
+            {
+              "label": "Copy thinkingmachines/inkling-2-mini",
+              "type": "button"
+            },
+            {
+              "label": "Inkling 2 Mini",
+              "type": "link"
+            },
+            {
+              "label": "thinkingmachines/inkling-2-small",
+              "type": "link"
+            },
+            {
+              "label": "Copy thinkingmachines/inkling-2-small",
+              "type": "button"
+            },
+            {
+              "label": "Inkling 2 Small",
+              "type": "link"
+            },
+            {
+              "label": "thinkingmachines/inkling-small",
+              "type": "link"
+            },
+            {
+              "label": "Copy thinkingmachines/inkling-small",
+              "type": "button"
+            },
+            {
+              "label": "Inkling Small",
+              "type": "link"
+            },
+            {
+              "label": "tencent/hy4-preview",
+              "type": "link"
+            },
+            {
+              "label": "Copy tencent/hy4-preview",
+              "type": "button"
+            },
+            {
+              "label": "Tencent Hy4 Preview",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "xAI",
+          "observation": "Exposes 14 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9845,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 10199,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "xAI",
+              "type": "link"
+            },
+            {
+              "label": "xai/grok-4.5",
+              "type": "link"
+            },
+            {
+              "label": "Copy xai/grok-4.5",
+              "type": "button"
+            },
+            {
+              "label": "Grok 4.5",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "xai/grok-4.6",
+              "type": "link"
+            },
+            {
+              "label": "Copy xai/grok-4.6",
+              "type": "button"
+            },
+            {
+              "label": "Grok 4.6",
+              "type": "link"
+            },
+            {
+              "label": "xai/grok-4.7",
+              "type": "link"
+            },
+            {
+              "label": "Copy xai/grok-4.7",
+              "type": "button"
+            },
+            {
+              "label": "Grok 4.7",
+              "type": "link"
+            },
+            {
+              "label": "thinkingmachines/inkling-small",
+              "type": "link"
+            },
+            {
+              "label": "Copy thinkingmachines/inkling-small",
+              "type": "button"
+            },
+            {
+              "label": "Inkling Small",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Xiaomi",
+          "observation": "Exposes 15 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10189,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 10543,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Xiaomi",
+              "type": "link"
+            },
+            {
+              "label": "xiaomi/mimo-v2.6-flash",
+              "type": "link"
+            },
+            {
+              "label": "Copy xiaomi/mimo-v2.6-flash",
+              "type": "button"
+            },
+            {
+              "label": "MiMo V2.6 Flash",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision",
+              "type": "button"
+            },
+            {
+              "label": "xiaomi/mimo-v2.6-pro",
+              "type": "link"
+            },
+            {
+              "label": "Copy xiaomi/mimo-v2.6-pro",
+              "type": "button"
+            },
+            {
+              "label": "MiMo V2.6 Pro",
+              "type": "link"
+            },
+            {
+              "label": "xiaomi/mimo-v2.6-pro-ultraspeed",
+              "type": "link"
+            },
+            {
+              "label": "Copy xiaomi/mimo-v2.6-pro-ultraspeed",
+              "type": "button"
+            },
+            {
+              "label": "MiMo V2.6 Pro UltraSpeed",
+              "type": "link"
+            },
+            {
+              "label": "xai/grok-4.7",
+              "type": "link"
+            },
+            {
+              "label": "Copy xai/grok-4.7",
+              "type": "button"
+            },
+            {
+              "label": "Grok 4.7",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Vision, Reasoning",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Z AI",
+          "observation": "Exposes 18 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10524,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 10878,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Z AI",
+              "type": "link"
+            },
+            {
+              "label": "zai-org/GLM-5",
+              "type": "link"
+            },
+            {
+              "label": "Copy zai-org/GLM-5",
+              "type": "button"
+            },
+            {
+              "label": "GLM-5",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input",
+              "type": "button"
+            },
+            {
+              "label": "zai-org/GLM-5.1",
+              "type": "link"
+            },
+            {
+              "label": "Copy zai-org/GLM-5.1",
+              "type": "button"
+            },
+            {
+              "label": "GLM-5.1",
+              "type": "link"
+            },
+            {
+              "label": "zai-org/GLM-5.2",
+              "type": "link"
+            },
+            {
+              "label": "Copy zai-org/GLM-5.2",
+              "type": "button"
+            },
+            {
+              "label": "GLM-5.2",
+              "type": "link"
+            },
+            {
+              "label": "Capabilities: Text input, Reasoning",
+              "type": "button"
+            },
+            {
+              "label": "zai-org/GLM-5.2-Fast",
+              "type": "link"
+            },
+            {
+              "label": "Copy zai-org/GLM-5.2-Fast",
+              "type": "button"
+            },
+            {
+              "label": "GLM-5.2 Fast",
+              "type": "link"
+            },
+            {
+              "label": "zai-org/GLM-5.3",
+              "type": "link"
+            },
+            {
+              "label": "Copy zai-org/GLM-5.3",
+              "type": "button"
+            },
+            {
+              "label": "GLM-5.3",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TypeSafe",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11127,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 11481,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "TypeSafe",
+              "type": "link"
+            },
+            {
+              "label": "Headless",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "Headless section",
+              "type": "link"
+            },
+            {
+              "label": "Provider API endpoint",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Next steps",
+          "observation": "Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11715,
+              "wrapperWidthPx": 799
+            },
+            "mobile": {
+              "anchorY": 12265,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Next steps",
+              "type": "link"
+            },
+            {
+              "label": "Headless section",
+              "type": "link"
+            },
+            {
+              "label": "Provider API endpoint",
+              "type": "link"
+            },
+            {
+              "label": "Pricing & Limits",
+              "type": "link"
+            },
+            {
+              "label": "CLI Reference",
+              "type": "link"
+            },
+            {
+              "label": "Interactive mode",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11913,
+              "wrapperWidthPx": 1119
+            },
+            "mobile": {
+              "anchorY": 12547,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "NEXT: Other payment methods",
+              "type": "link"
+            },
+            {
+              "label": "PREV: MOAT membership",
+              "type": "link"
+            },
+            {
+              "label": "Join Discord",
+              "type": "link"
+            },
+            {
+              "label": "issue on GitHub",
+              "type": "link"
+            },
+            {
+              "label": "Discord",
+              "type": "link"
+            },
+            {
+              "label": "𝕏",
+              "type": "link"
+            },
+            {
+              "label": "Get help",
+              "type": "link"
+            },
+            {
+              "label": "Follow us on X",
+              "type": "link"
+            },
+            {
+              "label": "Follow on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Join our Discord server",
+              "type": "link"
+            },
+            {
+              "label": "Follow us on GitHub",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 12525,
+          "mobileHeightPx": 13554
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://commandcode.ai/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://commandcode.ai/features#cli-experience",
+            "type": "product",
+            "outcome": "verified",
+            "resolvedUrl": "https://commandcode.ai/features",
+            "pageId": "features"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://commandcode.ai/signup",
+            "type": "signup",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://commandcode.ai/pricing",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://commandcode.ai/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://commandcode.ai/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://commandcode.ai/docs",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://commandcode.ai/docs/reference/cli/models",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs-reference-cli-models"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

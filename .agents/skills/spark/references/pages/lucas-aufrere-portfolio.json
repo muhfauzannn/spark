@@ -9,5 +9,362 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.lucas-aufrere.com/contact",
+      "title": "Contact",
+      "summary": "Public contact page with content grid, content group, form sections.",
+      "discoveredFrom": "https://www.lucas-aufrere.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Lucas Aufrère",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Projets",
+              "type": "link"
+            },
+            {
+              "label": "Services",
+              "type": "link"
+            },
+            {
+              "label": "À propos",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Ouvrir le menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "CONTACT",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 257,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 201,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Coordonnées",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 735,
+              "wrapperWidthPx": 479
+            },
+            "mobile": {
+              "anchorY": 629,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Formulaire",
+              "EMAIL",
+              "LOCALISATION",
+              "DISPONIBILITÉ"
+            ]
+          },
+          "controls": [
+            {
+              "label": "lucas@fyconic.fr",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Formulaire",
+          "observation": "Groups 4 supporting headings or labels. Shows 5 form fields. Exposes 2 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 735,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1093,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Coordonnées",
+              "EMAIL",
+              "LOCALISATION",
+              "DISPONIBILITÉ"
+            ],
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "lucas@fyconic.fr",
+              "type": "link"
+            },
+            {
+              "label": "Envoyer le message",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "PRÉNOM",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "NOM",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "EMAIL",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "TÉLÉPHONE (facultatif)",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "MESSAGE",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Pour quels projets",
+          "observation": "Groups 4 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1778,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2303,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "SITES WEB SUR-MESURE",
+              "ANIMATIONS & INTERACTIONS",
+              "FRONT-END WHITE-LABEL",
+              "AUDIT SEO & PERFORMANCE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Comment ça se passe",
+          "observation": "Groups 4 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2626,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3214,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "01 PREMIER ÉCHANGE",
+              "02 DEVIS & CADRAGE",
+              "03 PRODUCTION",
+              "04 LIVRAISON & SUIVI"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3434,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4159,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Projets",
+              "type": "link"
+            },
+            {
+              "label": "Services",
+              "type": "link"
+            },
+            {
+              "label": "À propos",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Mentions légales",
+              "type": "link"
+            },
+            {
+              "label": "lucas@fyconic.fr",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "GitHub",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3861,
+          "mobileHeightPx": 4970
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.lucas-aufrere.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.lucas-aufrere.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

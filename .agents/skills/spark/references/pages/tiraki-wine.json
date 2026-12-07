@@ -9,5 +9,2903 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact-us",
+      "type": "contact",
+      "url": "https://www.tiraki.nz/contact-us",
+      "title": "Contact Us",
+      "summary": "Public contact page with form, editorial section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "GET IN TOUCH",
+          "observation": "Shows 4 form fields. Contains form, img. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 90,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "fields": [
+            {
+              "label": "Your Name*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Email Address*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Subject*",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Your Message*",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE ARE PROUD TO BE NEW ZEALAND’S FIRST B CORP CERTIFIED WINE The efforts of",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1542,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1093,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 15 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2310,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2273,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            },
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4320,
+          "mobileHeightPx": 4688
+        }
+      }
+    },
+    {
+      "id": "journal",
+      "type": "blog",
+      "url": "https://www.tiraki.nz/journal",
+      "title": "Journal",
+      "summary": "Public blog page with content grid, editorial section sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gat",
+          "observation": "Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 90,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+              "type": "link"
+            },
+            {
+              "label": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE ARE PROUD TO BE NEW ZEALAND’S FIRST B CORP CERTIFIED WINE The efforts of",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1588,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2500,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 15 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2356,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3680,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            },
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4366,
+          "mobileHeightPx": 6095
+        }
+      }
+    },
+    {
+      "id": "wine",
+      "type": "collection",
+      "url": "https://www.tiraki.nz/wine",
+      "title": "SHOP WINES",
+      "summary": "Public collection page with content grid, editorial section sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "SAUVIGNON BLANC DETAILS CHARDONNAY DETAILS PINOT NOIR DETAILS",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "collection"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 90,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SAUVIGNON BLANC DETAILS",
+              "type": "link"
+            },
+            {
+              "label": "CHARDONNAY DETAILS",
+              "type": "link"
+            },
+            {
+              "label": "PINOT NOIR DETAILS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE ARE PROUD TO BE NEW ZEALAND’S FIRST B CORP CERTIFIED WINE The efforts of",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "collection"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1330,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1551,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 15 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "collection",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2098,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2731,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            },
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4108,
+          "mobileHeightPx": 5147
+        }
+      }
+    },
+    {
+      "id": "sustainability",
+      "type": "resources",
+      "url": "https://www.tiraki.nz/sustainability",
+      "title": "Sustainability | Tiraki Wines",
+      "summary": "Public resources page with content grid, editorial section sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "WE TREAD LIGHTLY ON THE LAND WE CALL HOME. Our sustainability practices WE ",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3108,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1669,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "LEARN ABOUT BCORP Designed to give We are formally committed to donate the ",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3540,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2468,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LEARN ABOUT BCORP",
+              "type": "link"
+            },
+            {
+              "label": "LEARN MORE ABOUT 1%",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7149,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7142,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9158,
+          "mobileHeightPx": 9559
+        }
+      }
+    },
+    {
+      "id": "the-land",
+      "type": "content",
+      "url": "https://www.tiraki.nz/the-land",
+      "title": "The land",
+      "summary": "Public content page with media section, editorial section sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Francis Hammond plowing the field, 1870’s Planting the first grapes at Long",
+          "observation": "Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2070,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 928,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE ARE PROUD TO BE NEW ZEALAND’S FIRST B CORP CERTIFIED WINE The efforts of",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6288,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5440,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7146,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6704,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9156,
+          "mobileHeightPx": 9121
+        }
+      }
+    },
+    {
+      "id": "the-journey",
+      "type": "content",
+      "url": "https://www.tiraki.nz/the-journey",
+      "title": "The Journey",
+      "summary": "Public content page with editorial section, media section sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The fourth sibling",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3646,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1905,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "JOSH HAMMOND Winemaker TYLER HAMMOND Europe Director CHRIS PRATT Asia Direc",
+          "observation": "The visible landmark starts around y=7283 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7283,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5715,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "KAITIAKITANGA WHANAUNGATANGA KOTAHITANGA MANAAKITANGA KAITIAKITANGA GUARDIA",
+          "observation": "Exposes 2 recorded controls. Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9890,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9031,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "EXPLORE",
+              "type": "link"
+            },
+            {
+              "label": "THE VINEYARD The history of Longfield Farm. Established 1870, Family owned & farmed for 5 genera",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE ARE PROUD TO BE NEW ZEALAND’S FIRST B CORP CERTIFIED WINE The efforts of",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12062,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11031,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12920,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 12295,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 14930,
+          "mobileHeightPx": 14712
+        }
+      }
+    },
+    {
+      "id": "merch",
+      "type": "content",
+      "url": "https://www.tiraki.nz/merch",
+      "title": "Merch",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Merch coming soon! In the meantime, check out our wine. OUR WINES",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 90,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "OUR WINES",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE ARE PROUD TO BE NEW ZEALAND’S FIRST B CORP CERTIFIED WINE The efforts of",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 803,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 665,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 15 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1571,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1845,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            },
+            {
+              "label": "LEARN MORE",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3581,
+          "mobileHeightPx": 4261
+        }
+      }
+    },
+    {
+      "id": "trade",
+      "type": "content",
+      "url": "https://www.tiraki.nz/trade",
+      "title": "Trade",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OUR DISTRIBUTORS Welcome to our exclusive distributor portal, your centrali",
+          "observation": "The visible landmark starts around y=90 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 90,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TIRAKI - CLEARING OF THE SKY At Tiraki, we prioritise transparency and coll",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 813,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 689,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "OUR DRIVE",
+              "type": "link"
+            },
+            {
+              "label": "IMAGERY",
+              "type": "link"
+            },
+            {
+              "label": "VIDEO",
+              "type": "link"
+            },
+            {
+              "label": "WINE SCORES",
+              "type": "link"
+            },
+            {
+              "label": "TASTING NOTES",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OUR VALUES Our values at Tiraki are rooted in Tikanga Māori and shape every",
+          "observation": "The visible landmark starts around y=4573 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4669,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 4920,
+              "wrapperWidthPx": 360
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "FOLLOW THE JOURNEY Join our adventure, and tag us in yours to be featured i",
+          "observation": "Exposes 16 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5587,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6226,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "FOLLOW US",
+              "type": "link"
+            },
+            {
+              "label": "THE SCRAPBOOK",
+              "type": "link"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7597,
+          "mobileHeightPx": 8642
+        }
+      }
+    },
+    {
+      "id": "journal-gather-together-celebrating-matariki",
+      "type": "article",
+      "url": "https://www.tiraki.nz/journal/gather-together-celebrating-matariki",
+      "title": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+      "summary": "Public article page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/journal",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "June 22, 2026",
+          "observation": "Exposes 4 recorded controls. Contains iframe, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article",
+            "iframe",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+              "type": "link"
+            },
+            {
+              "label": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 14 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6679,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7201,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8689,
+          "mobileHeightPx": 9618
+        }
+      }
+    },
+    {
+      "id": "journal-built-with-purpose-tirakis-b-corp-journey",
+      "type": "article",
+      "url": "https://www.tiraki.nz/journal/built-with-purpose-tirakis-b-corp-journey",
+      "title": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+      "summary": "Public article page with media section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/journal",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "March 22, 2026",
+          "observation": "Exposes 4 recorded controls. Contains video, iframe, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "article",
+            "video",
+            "iframe",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "iframe",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+              "type": "link"
+            },
+            {
+              "label": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 14 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7775,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7728,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9784,
+          "mobileHeightPx": 10144
+        }
+      }
+    },
+    {
+      "id": "journal-tiraki-turns-five",
+      "type": "article",
+      "url": "https://www.tiraki.nz/journal/tiraki-turns-five",
+      "title": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+      "summary": "Public article page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/journal",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "July 10, 2025",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+              "type": "link"
+            },
+            {
+              "label": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 14 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5725,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6570,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7735,
+          "mobileHeightPx": 8987
+        }
+      }
+    },
+    {
+      "id": "journal-tiraki-has-landed-in-the-us",
+      "type": "article",
+      "url": "https://www.tiraki.nz/journal/tiraki-has-landed-in-the-us",
+      "title": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+      "summary": "Public article page with editorial section, media section, content grid sections.",
+      "discoveredFrom": "https://www.tiraki.nz/journal",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP WINES",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "0",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tiraki Has Landed: We're Now in the US!",
+          "observation": "The visible landmark starts around y=376 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 376,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "April 7, 2025 TIRAKI IS NOW AVAILABLE IN THE US! We’re stoked to share some",
+          "observation": "Exposes 7 recorded controls. Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "article",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Folio Fine Wine Partners",
+              "type": "link"
+            },
+            {
+              "label": "here",
+              "type": "link"
+            },
+            {
+              "label": "Winetalks",
+              "type": "link"
+            },
+            {
+              "label": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+              "type": "link"
+            },
+            {
+              "label": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "April 7, 2025",
+          "observation": "Exposes 4 recorded controls. Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "article",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GATHER TOGETHER: CELEBRATING MATARIKI A time to reflect, reconnect, and gather together.",
+              "type": "link"
+            },
+            {
+              "label": "WE'RE B CORP CERTIFIED. AGAIN. HERE'S WHY IT MATTERS TO US. A Values-Led Foundation",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI TURNS FIVE It’s hard to believe, but Tiraki has officially turned five.",
+              "type": "link"
+            },
+            {
+              "label": "TIRAKI HAS LANDED: WE'RE NOW IN THE US!",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "FOLLOW THE JOURNEY Join our adventure, and tag us in yours to be featured i",
+          "observation": "Exposes 16 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6592,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "FOLLOW US",
+              "type": "link"
+            },
+            {
+              "label": "THE SCRAPBOOK",
+              "type": "link"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "FOLLOW US THE SCRAPBOOK",
+          "observation": "Exposes 16 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6646,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "FOLLOW US",
+              "type": "link"
+            },
+            {
+              "label": "THE SCRAPBOOK",
+              "type": "link"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "BOTTLES",
+              "type": "link"
+            },
+            {
+              "label": "MERCH",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT TIRAKI",
+              "type": "link"
+            },
+            {
+              "label": "THE JOURNEY",
+              "type": "link"
+            },
+            {
+              "label": "THE LAND",
+              "type": "link"
+            },
+            {
+              "label": "SUSTAINABILITY",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS OF SERVICE",
+              "type": "link"
+            },
+            {
+              "label": "LIQUOR LICENCE N0:5210FF/03612022",
+              "type": "link"
+            },
+            {
+              "label": "www.cheers.org.nz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8655,
+          "mobileHeightPx": 9009
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.tiraki.nz/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 8,
+        "attempts": [
+          {
+            "url": "https://www.tiraki.nz/contact-us",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact-us"
+          },
+          {
+            "url": "https://www.tiraki.nz/journal",
+            "type": "blog",
+            "outcome": "verified",
+            "pageId": "journal"
+          },
+          {
+            "url": "https://www.tiraki.nz/wine",
+            "type": "collection",
+            "outcome": "verified",
+            "pageId": "wine"
+          },
+          {
+            "url": "https://www.tiraki.nz/sustainability",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "sustainability"
+          },
+          {
+            "url": "https://www.tiraki.nz/the-land",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "the-land"
+          },
+          {
+            "url": "https://www.tiraki.nz/the-journey",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "the-journey"
+          },
+          {
+            "url": "https://www.tiraki.nz/merch",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "merch"
+          },
+          {
+            "url": "https://www.tiraki.nz/trade",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "trade"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://www.tiraki.nz/merch",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.tiraki.nz/trade",
+            "type": "content",
+            "outcome": "already-indexed",
+            "pageId": "trade"
+          },
+          {
+            "url": "https://www.tiraki.nz/journal/gather-together-celebrating-matariki",
+            "type": "article",
+            "outcome": "verified",
+            "pageId": "journal-gather-together-celebrating-matariki"
+          },
+          {
+            "url": "https://www.tiraki.nz/journal/built-with-purpose-tirakis-b-corp-journey",
+            "type": "article",
+            "outcome": "verified",
+            "pageId": "journal-built-with-purpose-tirakis-b-corp-journey"
+          },
+          {
+            "url": "https://www.tiraki.nz/journal/tiraki-turns-five",
+            "type": "article",
+            "outcome": "verified",
+            "pageId": "journal-tiraki-turns-five"
+          },
+          {
+            "url": "https://www.tiraki.nz/journal/tiraki-has-landed-in-the-us",
+            "type": "article",
+            "outcome": "verified",
+            "pageId": "journal-tiraki-has-landed-in-the-us"
+          }
+        ]
+      }
+    }
+  }
 }

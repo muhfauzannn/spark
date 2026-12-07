@@ -9,5 +9,844 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://mikevandersanden.com/about",
+      "title": "About",
+      "summary": "Public about page with hero, content grid, media section sections.",
+      "discoveredFrom": "https://mikevandersanden.com/",
+      "resolvedUrl": "https://mikevandersanden.com/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Hi there",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 162,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 657,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Musical influence",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 768,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1036,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Selected cases",
+          "observation": "Exposes 5 recorded controls. Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1675,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2023,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SEE MORE CASES",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE Demo — Design in Motion Festival",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Experimental Type 3",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Ode to Mandelbrot",
+              "type": "link"
+            },
+            {
+              "label": "Cats on Grids",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2396,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2706,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "© 2025 Mike van der Sanden",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3036,
+          "mobileHeightPx": 2926
+        }
+      }
+    },
+    {
+      "id": "cases",
+      "type": "content",
+      "url": "https://mikevandersanden.com/cases",
+      "title": "Cases",
+      "summary": "Public content page with media section sections.",
+      "discoveredFrom": "https://mikevandersanden.com/",
+      "resolvedUrl": "https://mikevandersanden.com/cases/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "CODE EXAMPLE Type Sound CODE EXAMPLE Demo — Design in Motion Festival CODE ",
+          "observation": "Exposes 18 recorded controls. Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 88,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CODE EXAMPLE Type Sound",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE Demo — Design in Motion Festival",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE Living Art Lab",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Air Calligraphy",
+              "type": "link"
+            },
+            {
+              "label": "Cats on Grids",
+              "type": "link"
+            },
+            {
+              "label": "Math Curves",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Hello Fluo",
+              "type": "link"
+            },
+            {
+              "label": "VCV-TD-learning",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Experimental Type 3",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Air Drawings",
+              "type": "link"
+            },
+            {
+              "label": "Arts & Crafts Festival",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Modifier Tool",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Coded Typeface",
+              "type": "link"
+            },
+            {
+              "label": "Generative Lettering",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Ode to Mandelbrot",
+              "type": "link"
+            },
+            {
+              "label": "36 Days of Type 2023",
+              "type": "link"
+            },
+            {
+              "label": "Morph Grid",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE 128kb Challenge",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Cases | Mike van der Sanden",
+          "observation": "Exposes 18 recorded controls. Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 90,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CODE EXAMPLE Type Sound",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE Demo — Design in Motion Festival",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE Living Art Lab",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Air Calligraphy",
+              "type": "link"
+            },
+            {
+              "label": "Cats on Grids",
+              "type": "link"
+            },
+            {
+              "label": "Math Curves",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Hello Fluo",
+              "type": "link"
+            },
+            {
+              "label": "VCV-TD-learning",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Experimental Type 3",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Air Drawings",
+              "type": "link"
+            },
+            {
+              "label": "Arts & Crafts Festival",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Modifier Tool",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Coded Typeface",
+              "type": "link"
+            },
+            {
+              "label": "Generative Lettering",
+              "type": "link"
+            },
+            {
+              "label": "LIVE TOOL Ode to Mandelbrot",
+              "type": "link"
+            },
+            {
+              "label": "36 Days of Type 2023",
+              "type": "link"
+            },
+            {
+              "label": "Morph Grid",
+              "type": "link"
+            },
+            {
+              "label": "CODE EXAMPLE 128kb Challenge",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 382,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 555,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "© 2025 Mike van der Sanden",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1022,
+          "mobileHeightPx": 894
+        }
+      }
+    },
+    {
+      "id": "cases-36-days-of-type-is-a-project-that-invites-designer",
+      "type": "case-study",
+      "url": "https://mikevandersanden.com/cases/36-days-of-type-is-a-project-that-invites-designer",
+      "title": "36 Days of Type 2023",
+      "summary": "Public case-study page with hero, media section, content grid sections.",
+      "discoveredFrom": "https://mikevandersanden.com/cases/",
+      "resolvedUrl": "https://mikevandersanden.com/cases/36-days-of-type-is-a-project-that-invites-designer/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "36 DAYS OF TYPE 2023",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 162,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 108,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "TO CASES",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Specs",
+          "observation": "Groups 1 supporting headings or labels. Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 612,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 242,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Specs"
+            ],
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "The plan was to create a consistent series of letters, all following the sa",
+          "observation": "Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1069,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 937,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Then I got bored. Now there was a decision to make: do I continue day after",
+          "observation": "Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1334,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1359,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "I pushed myself to come up with a new idea every day, learning even faster ",
+          "observation": "Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1500,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1645,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Resources",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1849,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2050,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "TRCC COURSES TIM RODENBRÖKER VIEW",
+              "type": "link"
+            },
+            {
+              "label": "GETTING STARTED GUIDE THE CODING TRAIN VIEW",
+              "type": "link"
+            },
+            {
+              "label": "PROCESSING BEN FRY & CASEY REAS VIEW",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2311,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2348,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "© 2025 Mike van der Sanden",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2951,
+          "mobileHeightPx": 2568
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://mikevandersanden.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://mikevandersanden.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://mikevandersanden.com/about/",
+            "pageId": "about"
+          },
+          {
+            "url": "https://mikevandersanden.com/cases",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://mikevandersanden.com/cases/",
+            "pageId": "cases"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://mikevandersanden.com/cases/36-days-of-type-is-a-project-that-invites-designer",
+            "type": "case-study",
+            "outcome": "verified",
+            "resolvedUrl": "https://mikevandersanden.com/cases/36-days-of-type-is-a-project-that-invites-designer/",
+            "pageId": "cases-36-days-of-type-is-a-project-that-invites-designer"
+          },
+          {
+            "url": "https://mikevandersanden.com/cases/a-poster-about-birds",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

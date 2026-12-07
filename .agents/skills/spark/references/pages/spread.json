@@ -6,8 +6,160 @@
       "status": "not-reviewed"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://joinspread.app/signup",
+      "pageId": "signup"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "signup",
+      "type": "signup",
+      "url": "https://joinspread.app/signup",
+      "title": "Get early access",
+      "summary": "Public signup page with editorial section, account creation form sections.",
+      "discoveredFrom": "https://joinspread.app/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Start finding deals.",
+          "observation": "The visible landmark starts around y=151 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "signup"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 151,
+              "wrapperWidthPx": 380
+            },
+            "mobile": {
+              "anchorY": 321,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Account form",
+          "observation": "Shows 3 form fields. Exposes 7 recorded controls. Contains form. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Collecting account details in a focused entry screen",
+          "tags": [
+            "signup",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 401,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "button"
+            },
+            {
+              "label": "Google",
+              "type": "button"
+            },
+            {
+              "label": "Apple",
+              "type": "button"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Back to home",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Jane",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Smith",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "jane@example.com",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1115
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://joinspread.app/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://joinspread.app/signup",
+            "type": "signup",
+            "outcome": "verified",
+            "pageId": "signup"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

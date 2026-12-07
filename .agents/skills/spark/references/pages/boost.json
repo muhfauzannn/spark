@@ -9,5 +9,462 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://takeboost.com/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero, content group, faq, editorial section sections.",
+      "discoveredFrom": "https://takeboost.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "WHO WE ARE"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CART",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "YOUR IMMUNE SYSTEM WILL THANK YOU LATER.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 218,
+              "wrapperWidthPx": 1348
+            },
+            "mobile": {
+              "anchorY": 111,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "WHO WE ARE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "WE MAKE PRODUCTS TO HELP YOU FEEL GOOD WHILE STILL TASTING 👅 GOOD.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 543,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 663,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "WE MAKE PRODUCTS TO HELP YOU FEEL GOOD WHILE STILL TASTING 👅 GOOD."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "FAQ",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1436,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1362,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "FAQ"
+            ]
+          },
+          "controls": [
+            {
+              "label": "sup@takeboost.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "STAY SICK 🤙🤧 NOT SICK",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1934,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1694,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "sup@takeboost.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2984,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2122,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "TIKTOK",
+              "type": "link"
+            },
+            {
+              "label": "FACEBOOK",
+              "type": "link"
+            },
+            {
+              "label": "+1 (917) 540-8641",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 996,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "type": "collection",
+      "url": "https://takeboost.com/shop",
+      "title": "SHOP",
+      "summary": "Public collection page with media section, content grid sections.",
+      "discoveredFrom": "https://takeboost.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CART",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Canvas scene",
+          "observation": "Contains canvas, form. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "collection",
+            "canvas",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 103,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 91,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas",
+              "form"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "WHAT’S INSIDE? Peep the ingredients",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "collection"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1081,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1672,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "WORD ON THE STREET Trust us with your immunity",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "collection"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1846,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2149,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "WORD ON THE STREET Trust us with your immunity"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3346,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3473,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "SHOP",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "TIKTOK",
+              "type": "link"
+            },
+            {
+              "label": "FACEBOOK",
+              "type": "link"
+            },
+            {
+              "label": "+1 (917) 540-8641",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://takeboost.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://takeboost.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://takeboost.com/shop",
+            "type": "collection",
+            "outcome": "verified",
+            "pageId": "shop"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

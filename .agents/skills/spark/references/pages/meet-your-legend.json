@@ -3,11 +3,2843 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://meetyourlegend.com/login/"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://meetyourlegend.com/contact/",
+      "title": "CONTACT CONTACT",
+      "summary": "Public contact page with call to action, form sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "CONTACT US",
+          "observation": "Shows 8 form fields. Exposes 2 recorded controls. Contains form, img, canvas. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "form",
+            "img",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 130,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 118,
+              "wrapperWidthPx": 318
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img",
+              "canvas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT@MEETYOURLEGEND.COM",
+              "type": "link"
+            },
+            {
+              "label": "SEND",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "STUDENT",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "TALENT",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "COMPANY REPRESENTATIVE",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "SCHOOL REPRESENTATIVE",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "If you are human, leave this field blank.",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "E-mail*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "subscribe",
+              "type": "submit",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Contact - EN Status STUDENT TALENT COMPANY REPRESENTATIVE SCHOOL REPRESENTA",
+          "observation": "Shows 6 form fields. Exposes 1 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 429,
+              "wrapperWidthPx": 318
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SEND",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "STUDENT",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "TALENT",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "COMPANY REPRESENTATIVE",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "SCHOOL REPRESENTATIVE",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "If you are human, leave this field blank.",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1144,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1142,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1574,
+          "mobileHeightPx": 1689
+        }
+      }
+    },
+    {
+      "id": "blog",
+      "type": "blog",
+      "url": "https://meetyourlegend.com/blog/",
+      "title": "BLOG BLOG",
+      "summary": "Public blog page with form sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "OUR LATEST NEWS",
+          "observation": "Shows 2 form fields. Exposes 2 recorded controls. Contains img, canvas. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "blog",
+            "img",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "canvas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ARTICLES 11/06/2024 EXCLUSIVE OPENING OF OUR VFX AND ANIMATION TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "EVENTS 10/06/2024 MEET YOUR LEGEND AT ANNECY: JOIN US AT MIFA!",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "E-mail*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "subscribe",
+              "type": "submit",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1605,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1463,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2034,
+          "mobileHeightPx": 2010
+        }
+      }
+    },
+    {
+      "id": "faq",
+      "type": "support",
+      "url": "https://meetyourlegend.com/faq/",
+      "title": "FAQ",
+      "summary": "Public support page with faq, editorial section sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "FREQUENTLY ASKED QUESTIONS",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 286,
+              "wrapperWidthPx": 989
+            },
+            "mobile": {
+              "anchorY": 272,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "contact our team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MENTORING",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 744,
+              "wrapperWidthPx": 1283
+            },
+            "mobile": {
+              "anchorY": 660,
+              "wrapperWidthPx": 354
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OUR LEGENDS",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2148,
+              "wrapperWidthPx": 1283
+            },
+            "mobile": {
+              "anchorY": 2010,
+              "wrapperWidthPx": 354
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3063,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2581,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3493,
+          "mobileHeightPx": 3128
+        }
+      }
+    },
+    {
+      "id": "legends",
+      "type": "content",
+      "url": "https://meetyourlegend.com/legends/",
+      "title": "LEGENDS LEGENDS",
+      "summary": "Public content page with form sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "OUR LEGENDS YOUR MENTORS",
+          "observation": "Shows 2 form fields. Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CG ENVIRONMENT SUPERVISOR MEET ROMAIN SIMONNET",
+              "type": "link"
+            },
+            {
+              "label": "MOTION DESIGNER MEET ELSA SECCO",
+              "type": "link"
+            },
+            {
+              "label": "VFX SUPERVISOR MEET GREG JENNINGS",
+              "type": "link"
+            },
+            {
+              "label": "ART DIRECTOR MEET DALKHAFINE",
+              "type": "link"
+            },
+            {
+              "label": "HEAD OF LOOK MEET BAPTISTE VAN OPSTAL",
+              "type": "link"
+            },
+            {
+              "label": "LEAD COMPOSITOR MEET KARLA VÁZQUEZ",
+              "type": "link"
+            },
+            {
+              "label": "COMPOSITOR & VFX SUPERVISOR MEET MARKUS KIRCHER",
+              "type": "link"
+            },
+            {
+              "label": "VFX SUPERVISOR MEET ANTONIN SEYDOUX",
+              "type": "link"
+            },
+            {
+              "label": "DEPARTMENT PRODUCTION MANAGER MEET KATERINA MOTYLOVA",
+              "type": "link"
+            },
+            {
+              "label": "VFX & CG SUPERVISOR MEET CHARLES CHOREIN",
+              "type": "link"
+            },
+            {
+              "label": "3D ANIMATION DIRECTOR MEET NICOLAS CHAUVELOT",
+              "type": "link"
+            },
+            {
+              "label": "FX SENIOR ARTIST MEET JOEL BERG",
+              "type": "link"
+            },
+            {
+              "label": "2D ANIMATION DIRECTOR MEET STÉPHANE BERRY",
+              "type": "link"
+            },
+            {
+              "label": "HEAD OF ENVIRONMENT MEET CORENTIN BACHELET",
+              "type": "link"
+            },
+            {
+              "label": "ANIMATION DIRECTOR MEET DENIS COUCHON",
+              "type": "link"
+            },
+            {
+              "label": "COMPOSITING SUPERVISOR MEET MARC CZERWIEC",
+              "type": "link"
+            },
+            {
+              "label": "SENIOR TECHNICAL COMPOSITOR MEET KATRIN FRANTZ",
+              "type": "link"
+            },
+            {
+              "label": "COMPOSITOR - VFX SUPERVISOR MEET FLORIAN GIRARDOT",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search by name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Search by film",
+              "type": "text",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4531,
+          "mobileHeightPx": 17119
+        }
+      }
+    },
+    {
+      "id": "talent-pool-vfx-animation",
+      "type": "content",
+      "url": "https://meetyourlegend.com/talent-pool-vfx-animation/",
+      "title": "TALENT POOL",
+      "summary": "Public content page with editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TALENT POOL IN VFX & ANIMATION",
+          "observation": "The visible landmark starts around y=270 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TRUSTED TALENT POOL WITH PROFILES CERTIFIED AND ENDORSED BY OUR MENTORS",
+          "observation": "The visible landmark starts around y=1050 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1050,
+              "wrapperWidthPx": 1165
+            },
+            "mobile": {
+              "anchorY": 426,
+              "wrapperWidthPx": 354
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "EXPERT ANALYSIS OF YOUR PROFILE",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1533,
+              "wrapperWidthPx": 284
+            },
+            "mobile": {
+              "anchorY": 1097,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "A CREATIVE ENVIRONMENT OF EXCELLENCE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "A CREATIVE ENVIRONMENT OF EXCELLENCE",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1533,
+              "wrapperWidthPx": 1283,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1423,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "EXPERT ANALYSIS OF YOUR PROFILE"
+            ]
+          },
+          "controls": [
+            {
+              "label": "TALENT POOL REGISTRATION",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WOULD YOU LIKE TO USE OUR TALENT POOL FOR HIRING?",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2337,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1989,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2996,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2744,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3426,
+          "mobileHeightPx": 3291
+        }
+      }
+    },
+    {
+      "id": "free-online-conferences",
+      "type": "content",
+      "url": "https://meetyourlegend.com/free-online-conferences/",
+      "title": "CONFERENCES CONFERENCES",
+      "summary": "Public content page with form sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "NO UPCOMING EVENTS AT THIS TIME",
+          "observation": "Shows 2 form fields. Contains img, canvas.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content",
+            "img",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "canvas"
+            ]
+          },
+          "fields": [
+            {
+              "label": "E-mail*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "subscribe",
+              "type": "submit",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 930,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 435,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1360,
+          "mobileHeightPx": 982
+        }
+      }
+    },
+    {
+      "id": "online-courses",
+      "type": "content",
+      "url": "https://meetyourlegend.com/online-courses/",
+      "title": "ONLINE COURSES",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "ONLINE COURSES",
+          "observation": "The visible landmark starts around y=270 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PROFESSIONAL ONLINE COURSES GUIDED BY EXPERTS",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1050,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 426,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OCTOBER 28TH, 29TH, 30TH, 2024",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2149,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1780,
+              "wrapperWidthPx": 287
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MORE INFORMATION",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "STAY TUNED FOR NEXT SESSION",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2960,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2868,
+              "wrapperWidthPx": 287
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MORE INFORMATION",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "INITIATION TO COMPOSITING FOR VFX & FULL CG BOOTCAMP",
+          "observation": "The visible landmark starts around y=5296 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5296,
+              "wrapperWidthPx": 695
+            },
+            "mobile": {
+              "anchorY": 5848,
+              "wrapperWidthPx": 287
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DATES ANNOUNCED SOON",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5466,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6312,
+              "wrapperWidthPx": 287
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MORE INFORMATION",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CREATE YOUR IDEAL BOOTCAMP Our dates don’t fit your schedule? No problem! S",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6056,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6913,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SHARE MY AVAILABILITY",
+              "type": "link"
+            },
+            {
+              "label": "MORE INFORMATION",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6686,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7460,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7115,
+          "mobileHeightPx": 8007
+        }
+      }
+    },
+    {
+      "id": "offers",
+      "type": "content",
+      "url": "https://meetyourlegend.com/offers/",
+      "title": "OFFERS OFFERS",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://meetyourlegend.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OFFERS FOR TALENTS",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 230,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CONTACT US",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OFFERS FOR SCHOOLS & COMPANIES",
+          "observation": "The visible landmark starts around y=1270 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1270,
+              "wrapperWidthPx": 989
+            },
+            "mobile": {
+              "anchorY": 916,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OFFERS TAILORED TO YOUR NEEDS The services offered by Meet Your Legend can ",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1540,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1097,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "QUALIFIED RECRUITMENT FOR COMPANY & SCHOOLS 150 CREDITS OFFERED RECRUITING ",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1642,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "button"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "button"
+            },
+            {
+              "label": "GET IN TOUCH CONTACT US CONTACT US CONTACT US CONTACT US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "QUALIFIED RECRUITMENT FOR COMPANY & SCHOOLS 150 CREDITS OFFERED LAUNCHPAD M",
+          "observation": "Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1981,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "button"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "button"
+            },
+            {
+              "label": "GET IN TOUCH CONTACT US CONTACT US CONTACT US CONTACT US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "GET IN TOUCH",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3364,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2487,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "GET IN TOUCH CONTACT US CONTACT US CONTACT US CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT US",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3779,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2832,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4208,
+          "mobileHeightPx": 3379
+        }
+      }
+    },
+    {
+      "id": "animated-project-development-bootcamp",
+      "type": "work",
+      "url": "https://meetyourlegend.com/animated-project-development-bootcamp/",
+      "title": "MORE INFORMATION",
+      "summary": "Public work page with hero, call to action, editorial section, content grid sections.",
+      "discoveredFrom": "https://meetyourlegend.com/online-courses/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "DEVELOPING A CONCEPT INTO A COMPELLING PITCH BIBLE",
+          "observation": "The visible landmark starts around y=270 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "READY TO LEARN HOW TO DEVELOP A CONCEPT INTO A PITCH BIBLE WITH CAROLINE ATTIA?",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1050,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 457,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "STAY TUNED FOR NEXT SESSION",
+              "WITH CAROLINE ATTIA",
+              "PRICE: 499€!"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "PRE-REGISTRATION ( NO PAYEMENT REQUIRED)",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WITH CAROLINE ATTIA",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2005,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1413,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PRICE: 499€!",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2005,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1621,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2509,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1871,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "PROJECT DEVELOPMENT",
+          "observation": "Groups 3 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3149,
+              "wrapperWidthPx": 1283
+            },
+            "mobile": {
+              "anchorY": 2415,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "OBJECTIVES OF THE BOOTCAMP",
+              "KEY TAKE-AWAYS :",
+              "HOW DOES IT WORK?"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "STAY TUNED FOR NEXT SESSION",
+          "observation": "Groups 12 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4210,
+              "wrapperWidthPx": 1283,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4096,
+              "wrapperWidthPx": 324
+            }
+          },
+          "elements": {
+            "headings": [
+              "EVALUATION & CERTIFICATION",
+              "FINAL PROJECT",
+              "CERTIFICATION",
+              "WHO CAN TAKE PART?",
+              "WELCOME TO",
+              "LANGUAGE",
+              "YOUR MENTOR",
+              "REQUIREMENTS",
+              "PREREQUISITES",
+              "COMPUTER",
+              "PERIPHERALS",
+              "INTERNET"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DISCOVER CAROLINE'S PROFILE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "READY TO JOIN OUR PROJECT DEVELOPMENT BOOTCAMP?",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8328,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8593,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "PRE-REGISTRATION ( NO PAYEMENT REQUIRED)",
+              "type": "link"
+            },
+            {
+              "label": "QUESTION ABOUT BOOTCAMP? CONTACT US CONTACT US CONTACT US CONTACT US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "QUESTION ABOUT BOOTCAMP?",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9070,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9168,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "QUESTION ABOUT BOOTCAMP? CONTACT US CONTACT US CONTACT US CONTACT US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9460,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9503,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9889,
+          "mobileHeightPx": 10051
+        }
+      }
+    },
+    {
+      "id": "meet-your-legend-at-annecy-festival-2024",
+      "type": "community",
+      "url": "https://meetyourlegend.com/meet-your-legend-at-annecy-festival-2024/",
+      "title": "EVENTS 10/06/2024 MEET YOUR LEGEND AT ANNECY: JOIN US AT MIFA!",
+      "summary": "Public community page with editorial section, call to action, content grid sections.",
+      "discoveredFrom": "https://meetyourlegend.com/blog/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 18,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "LEGENDS LEGENDS",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "OFFERS OFFERS",
+              "type": "link"
+            },
+            {
+              "label": "BLOG BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MEET YOUR LEGEND AT ANNECY: JOIN US AT MIFA!",
+          "observation": "The visible landmark starts around y=729 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "community"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 729,
+              "wrapperWidthPx": 636
+            },
+            "mobile": {
+              "anchorY": 513,
+              "wrapperWidthPx": 354
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "READY TO MEET US AT THE ANNECY FESTIVAL 2024?",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 930,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 645,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "BOOK A MEETING WITH US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "MEET US AT OUR STAND D.01",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "community"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1403,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1099,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "BOOK A MEETING WITH US",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "BENEFIT FROM OUR FREE EXCLUSIVE CONFERENCE",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "community"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1908,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1793,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "RESERVE YOUR FREE TICKET",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2504,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2641,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "TALENT POOL",
+              "type": "link"
+            },
+            {
+              "label": "CONFERENCES",
+              "type": "link"
+            },
+            {
+              "label": "ONLINE COURSES",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "BEAUCOUP",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2933,
+          "mobileHeightPx": 3188
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://meetyourlegend.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 9,
+        "attempts": [
+          {
+            "url": "https://meetyourlegend.com/login/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://meetyourlegend.com/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://meetyourlegend.com/blog/",
+            "type": "blog",
+            "outcome": "verified",
+            "pageId": "blog"
+          },
+          {
+            "url": "https://meetyourlegend.com/faq/",
+            "type": "support",
+            "outcome": "verified",
+            "pageId": "faq"
+          },
+          {
+            "url": "https://meetyourlegend.com/legends/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "legends"
+          },
+          {
+            "url": "https://meetyourlegend.com/talent-pool-vfx-animation/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "talent-pool-vfx-animation"
+          },
+          {
+            "url": "https://meetyourlegend.com/free-online-conferences/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "free-online-conferences"
+          },
+          {
+            "url": "https://meetyourlegend.com/online-courses/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "online-courses"
+          },
+          {
+            "url": "https://meetyourlegend.com/offers/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "offers"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://meetyourlegend.com/vfx-animation-talent-pool/",
+            "type": "blog",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://meetyourlegend.com/free-online-conferences/",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://meetyourlegend.com/online-courses/",
+            "type": "content",
+            "outcome": "already-indexed",
+            "pageId": "online-courses"
+          },
+          {
+            "url": "https://meetyourlegend.com/animated-project-development-bootcamp/",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "animated-project-development-bootcamp"
+          },
+          {
+            "url": "https://meetyourlegend.com/meet-your-legend-at-annecy-festival-2024/",
+            "type": "community",
+            "outcome": "verified",
+            "pageId": "meet-your-legend-at-annecy-festival-2024"
+          }
+        ]
+      }
+    }
+  }
 }

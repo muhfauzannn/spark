@@ -9,5 +9,170 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://lisettedonkersloot.com/about/",
+      "title": "About",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://lisettedonkersloot.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About",
+          "observation": "The visible landmark starts around y=82 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "An introvert on the outside, an extrovert on the inside.",
+          "observation": "The visible landmark starts around y=229 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 229,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Lisette Donkersloot is an Amsterdam-based director known for her confident,",
+          "observation": "The visible landmark starts around y=989 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 989,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 845,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1471,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1368,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "eva.vanriet@caviar.tv",
+              "type": "link"
+            },
+            {
+              "label": "nisha.mullea@caviar.tv",
+              "type": "link"
+            },
+            {
+              "label": "avtar@imposter.tv",
+              "type": "link"
+            },
+            {
+              "label": "alfonso@makeitcute.tv",
+              "type": "link"
+            },
+            {
+              "label": "anton@dragonportal.co",
+              "type": "link"
+            },
+            {
+              "label": "Website by",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1862,
+          "mobileHeightPx": 1923
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://lisettedonkersloot.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://lisettedonkersloot.com/about/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

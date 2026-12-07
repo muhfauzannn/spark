@@ -9,5 +9,131 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.thedesignsociety.fr/contact",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://www.thedesignsociety.fr/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "(Pssst) Un message ?",
+          "observation": "Exposes 11 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 230,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 161,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "[INSTAGRAM]",
+              "type": "link"
+            },
+            {
+              "label": "[LINKEDIN]",
+              "type": "link"
+            },
+            {
+              "label": "[EVENTBRITE]",
+              "type": "link"
+            },
+            {
+              "label": "Accueil",
+              "type": "link"
+            },
+            {
+              "label": "Évènements",
+              "type": "link"
+            },
+            {
+              "label": "A propos",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Eventbrite",
+              "type": "link"
+            },
+            {
+              "label": "nous contacter",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.thedesignsociety.fr/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.thedesignsociety.fr/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -9,5 +9,111 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "en-shop",
+      "type": "product",
+      "url": "https://www.ggggarden.com/en/shop",
+      "title": "Shop",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://www.ggggarden.com/en",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Garden",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Garden Home",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "Filter products",
+              "type": "button"
+            },
+            {
+              "label": "Search products",
+              "type": "button"
+            },
+            {
+              "label": "View shopping cart",
+              "type": "button"
+            },
+            {
+              "label": "Play ambient sound",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.ggggarden.com/en",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.ggggarden.com/en/shop",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "en-shop"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

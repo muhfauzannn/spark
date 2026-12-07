@@ -9,5 +9,147 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "en-about",
+      "type": "about",
+      "url": "https://www.jacquesrival.com/en/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero, editorial section, content grid sections.",
+      "discoveredFrom": "https://www.jacquesrival.com/en/",
+      "resolvedUrl": "https://www.jacquesrival.com/en/about/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "JACQUES RIVAL",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 488,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 236,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PRESS SELECTION",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1551,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1037,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "EXHIBITIONS",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3615,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "inline-flex"
+            },
+            "mobile": {
+              "anchorY": 3156,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Big Tree Fête des lumières, FR 2018",
+              "type": "link"
+            },
+            {
+              "label": "Mammuthus Volantes Lim, Strasbourg, FR 2018",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5044,
+          "mobileHeightPx": 5176
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.jacquesrival.com/en/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.jacquesrival.com/en/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://www.jacquesrival.com/en/about/",
+            "pageId": "en-about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

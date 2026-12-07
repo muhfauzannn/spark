@@ -9,5 +9,592 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.feedagency.co/about",
+      "title": "ABOUT (02)",
+      "summary": "Public about page with hero, editorial section, content grid sections.",
+      "discoveredFrom": "https://www.feedagency.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home Page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "FEED AGENCY WAS BORN FROM A SIMPLE TRUTH The feed has evolved and brands de",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "agency for the modern feed.",
+          "observation": "The visible landmark starts around y=1465 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1465,
+              "wrapperWidthPx": 442
+            },
+            "mobile": {
+              "anchorY": 1445,
+              "wrapperWidthPx": 200
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "FEEDtured work",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5333,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "01",
+              "04"
+            ]
+          },
+          "controls": [
+            {
+              "label": "previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Our work",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Meet the FEED",
+          "observation": "Groups 4 supporting headings or labels. Exposes 5 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5517,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1754,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "achi_adamit",
+              "emma_rankins",
+              "ben_morang",
+              "anthony_graceffo"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous",
+              "type": "button"
+            },
+            {
+              "label": "Next",
+              "type": "button"
+            },
+            {
+              "label": "Open WhatsApp conversation",
+              "type": "link"
+            },
+            {
+              "label": "Send email",
+              "type": "link"
+            },
+            {
+              "label": "View Instagram",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "We are more than an agency.",
+          "observation": "Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6470,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4700,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Let's chat",
+              "type": "link"
+            },
+            {
+              "label": "Our services",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "01",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7003,
+              "wrapperWidthPx": 88
+            },
+            "mobile": {
+              "anchorY": 5333,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "04",
+              "FEEDtured work"
+            ]
+          },
+          "controls": [
+            {
+              "label": "previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Our work",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "04",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7003,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5333,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "01",
+              "FEEDtured work"
+            ]
+          },
+          "controls": [
+            {
+              "label": "previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Our work",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "FAQs",
+          "observation": "Exposes 9 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7980,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5942,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "controls": [
+            {
+              "label": "Who is FEED Agency?",
+              "type": "button"
+            },
+            {
+              "label": "Who founded FEED Agency?",
+              "type": "button"
+            },
+            {
+              "label": "What makes a \"people-first\" creative agency different?",
+              "type": "button"
+            },
+            {
+              "label": "What is the advantage of an in-house production studio?",
+              "type": "button"
+            },
+            {
+              "label": "How is FEED Agency different from hiring multiple vendors?",
+              "type": "button"
+            },
+            {
+              "label": "What if the project requires a larger team?",
+              "type": "button"
+            },
+            {
+              "label": "Can I rent The CAVE Studio independently?",
+              "type": "button"
+            },
+            {
+              "label": "What should I expect when working with a nimble creative team?",
+              "type": "button"
+            },
+            {
+              "label": "Why does FEED Agency prioritize long-term client relationships?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8943,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6449,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Contact FEED",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9219,
+          "mobileHeightPx": 6662
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.feedagency.co/contact",
+      "title": "CONTACT (04)",
+      "summary": "Public contact page with content grid sections.",
+      "discoveredFrom": "https://www.feedagency.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Let’s build something worth stopping for."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Home Page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Let’s build something worth stopping for.",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 33,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 91,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Open WhatsApp conversation",
+              "type": "link"
+            },
+            {
+              "label": "Send email",
+              "type": "link"
+            },
+            {
+              "label": "View location",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1252,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Contact FEED",
+              "type": "link"
+            },
+            {
+              "label": "Open WhatsApp conversation",
+              "type": "link"
+            },
+            {
+              "label": "Send email",
+              "type": "link"
+            },
+            {
+              "label": "View Instagram",
+              "type": "link"
+            },
+            {
+              "label": "View LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "View TikTok",
+              "type": "link"
+            },
+            {
+              "label": "View Privacy Policy",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1348,
+          "mobileHeightPx": 1622
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.feedagency.co/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://www.feedagency.co/services",
+            "type": "services",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.feedagency.co/work",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.feedagency.co/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.feedagency.co/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.feedagency.co/project/fuse-ai",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

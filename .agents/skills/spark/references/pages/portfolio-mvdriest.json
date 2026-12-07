@@ -9,5 +9,228 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://mvdriest.nl/contact",
+      "title": "Contact Contact",
+      "summary": "Public contact page with editorial section, form sections.",
+      "discoveredFrom": "https://mvdriest.nl/",
+      "resolvedUrl": "https://mvdriest.nl/contact/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Mijn werkMijn werk",
+              "type": "link"
+            },
+            {
+              "label": "Over mijOver mij",
+              "type": "link"
+            },
+            {
+              "label": "ServicesServices",
+              "type": "link"
+            },
+            {
+              "label": "Contact Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Welk merk mag ik pimpen?",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 296,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 314,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy email to clipboard",
+              "type": "button"
+            },
+            {
+              "label": "[EMAIL PROTECTED]",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Laat een bericht achter",
+          "observation": "Shows 2 form fields.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 636,
+              "wrapperWidthPx": 1100
+            },
+            "mobile": {
+              "anchorY": 654,
+              "wrapperWidthPx": 342
+            }
+          },
+          "fields": [
+            {
+              "label": "John Doe",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "email@email.com",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1913,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1402,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Mijn werk",
+              "type": "link"
+            },
+            {
+              "label": "Over mij",
+              "type": "link"
+            },
+            {
+              "label": "Services",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Copy email to clipboard",
+              "type": "button"
+            },
+            {
+              "label": "[EMAIL PROTECTED]",
+              "type": "link"
+            },
+            {
+              "label": "Linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2271,
+          "mobileHeightPx": 1796
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://mvdriest.nl/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://mvdriest.nl/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "resolvedUrl": "https://mvdriest.nl/contact/",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://mvdriest.nl/cdn-cgi/l/email-protection",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

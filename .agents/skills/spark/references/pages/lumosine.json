@@ -9,5 +9,188 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about-us",
+      "type": "about",
+      "url": "https://lumosine.webflow.io/about-us",
+      "title": "ABOUT US",
+      "summary": "Public about page with hero, media section sections.",
+      "discoveredFrom": "https://lumosine.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "controls": [
+            {
+              "label": "ALL SYSTEMS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "COLLABORATE",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "HELLO, WE'RE",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 653
+            },
+            "mobile": {
+              "anchorY": 187,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "LUMOSINE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "LUMOSINE",
+          "observation": "Groups 1 supporting headings or labels. Exposes 7 recorded controls. Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 292,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "HELLO, WE'RE"
+            ],
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GET IN TOUCH",
+              "type": "link"
+            },
+            {
+              "label": "EXPLORE SYSTEMS",
+              "type": "link"
+            },
+            {
+              "label": "ALL SYSTEMS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "COLLABORATE",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "WEBSITE BY NATA STELMAKH",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9767,
+          "mobileHeightPx": 9290
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://lumosine.webflow.io/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://lumosine.webflow.io/about-us",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about-us"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

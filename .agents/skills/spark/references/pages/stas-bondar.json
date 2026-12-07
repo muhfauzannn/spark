@@ -9,5 +9,281 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.stabondar.com/contact",
+      "title": "CONTACTS",
+      "summary": "Public contact page with editorial section, form sections.",
+      "discoveredFrom": "https://www.stabondar.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Contact Stas Bondar",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8393,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2335,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Loopsii",
+              "type": "link"
+            },
+            {
+              "label": "Awwwards",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X | Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Back Home",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Contact Form",
+          "observation": "Shows 5 form fields. Exposes 1 recorded controls. Contains img, form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 18663,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 5256,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back Home",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "service",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "price",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Write something here if needed",
+              "type": "textarea",
+              "required": false
+            },
+            {
+              "label": "Your Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Your Email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 23507,
+          "mobileHeightPx": 6968
+        }
+      }
+    },
+    {
+      "id": "cases",
+      "type": "content",
+      "url": "https://www.stabondar.com/cases",
+      "title": "CASES",
+      "summary": "Public content page with media section sections.",
+      "discoveredFrom": "https://www.stabondar.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 30,
+              "wrapperWidthPx": 315
+            },
+            "mobile": {
+              "anchorY": 21,
+              "wrapperWidthPx": 348
+            }
+          },
+          "controls": [
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "CASES",
+              "type": "link"
+            },
+            {
+              "label": "CONTACTS",
+              "type": "link"
+            },
+            {
+              "label": "LET'S TALK",
+              "type": "link"
+            },
+            {
+              "label": "Go to home page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Cases | Stas Bondar — Creative Developer",
+          "observation": "Contains canvas.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.stabondar.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.stabondar.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.stabondar.com/cases",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "cases"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://www.stabondar.com/cases/depo-studio",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.stabondar.com/cases/runway",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.stabondar.com/cases/dima-kutsenko",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

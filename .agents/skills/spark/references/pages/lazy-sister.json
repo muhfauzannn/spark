@@ -9,5 +9,332 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.lazysisterchinese.com/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero, content group, content grid, form sections.",
+      "discoveredFrom": "https://www.lazysisterchinese.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "hamburger",
+              "type": "button"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "RESERVATIONS",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "link"
+            },
+            {
+              "label": "TAKEOUT",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "EVENTS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "LAZINESS IS OUR INHERITED TRAIT, WELCOME TO THE FAMILY.",
+          "observation": "The visible landmark starts around y=253 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 253,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 158,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "HOURS",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "HOURS",
+              "120 WASHINGTON ST, NORWALK, CT 06854"
+            ]
+          },
+          "controls": [
+            {
+              "label": "203.286.8831",
+              "type": "link"
+            },
+            {
+              "label": "INFO@LAZYSIS.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "120 WASHINGTON ST, NORWALK, CT 06854",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1012,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "HOURS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "203.286.8831",
+              "type": "link"
+            },
+            {
+              "label": "INFO@LAZYSIS.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1613,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1534,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "controls": [
+            {
+              "label": "203.286.8831",
+              "type": "link"
+            },
+            {
+              "label": "INFO@LAZYSIS.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "GET LAZY IN YOUR INBOX",
+          "observation": "Shows 1 form fields. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2513,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "fields": [
+            {
+              "label": "GET LAZY IN YOUR INBOX",
+              "type": "email",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "120 Washington St, Norwalk, CT 06854 203.286.8831 info@lazysis.com HOURS MO",
+          "observation": "Shows 1 form fields. Exposes 7 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2790,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2738,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "203.286.8831",
+              "type": "link"
+            },
+            {
+              "label": "info@lazysis.com",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "RESERVATIONS",
+              "type": "link"
+            },
+            {
+              "label": "TAKEOUT",
+              "type": "link"
+            },
+            {
+              "label": "EVENTS",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3429,
+          "mobileHeightPx": 3639
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.lazysisterchinese.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.lazysisterchinese.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

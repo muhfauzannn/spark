@@ -9,5 +9,264 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "works",
+      "type": "work",
+      "url": "https://lukebaffait.fr/works/",
+      "title": "Work",
+      "summary": "Public work page with hero, media section sections.",
+      "discoveredFrom": "https://lukebaffait.fr/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Work — Luke Baffait",
+          "observation": "Contains canvas.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual stage",
+          "observation": "Contains canvas. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "work",
+            "canvas"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 422,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://lukebaffait.fr/contact/",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://lukebaffait.fr/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Parlons de votre projet.",
+          "observation": "The visible landmark starts around y=46 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 46,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 46,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Let’s build together.",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 221,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 257,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Mail direct",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "GitHub",
+              "type": "link"
+            },
+            {
+              "label": "Behance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "info",
+      "type": "content",
+      "url": "https://lukebaffait.fr/info/",
+      "title": "Info",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://lukebaffait.fr/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BASÉ À Vannes, France",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Luke Baffait.",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 256,
+              "wrapperWidthPx": 855,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 524,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://lukebaffait.fr/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://lukebaffait.fr/works/",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "works"
+          },
+          {
+            "url": "https://lukebaffait.fr/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://lukebaffait.fr/info/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "info"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

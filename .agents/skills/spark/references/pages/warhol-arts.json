@@ -9,5 +9,96 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "404",
+      "type": "content",
+      "url": "https://warhol-arts.webflow.io/404",
+      "title": "404 ERROR",
+      "summary": "Public content page with content grid sections.",
+      "discoveredFrom": "https://warhol-arts.webflow.io/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "PAGE ( 404 ) ERROR Don't worry, this page just decided to become part of An",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "go-back",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://warhol-arts.webflow.io/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://warhol-arts.webflow.io/404",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "404"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -9,5 +9,254 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.thanks.co/contact",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section, form sections.",
+      "discoveredFrom": "https://www.thanks.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Monetize",
+              "type": "link"
+            },
+            {
+              "label": "Advertise",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "GETO IN TOUCH",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 218,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 129,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "First name Last name Email Phone Company Website Job title Country I’m inte",
+          "observation": "Shows 9 form fields. Contains form, img.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 409,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 269,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "fields": [
+            {
+              "label": "Your first name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Your last name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Your phone number",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "Company name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Company website",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Your job title",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Country",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "What else are you interested in?",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1490,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1356,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Monetize",
+              "type": "link"
+            },
+            {
+              "label": "Advertise",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Terms and Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Subprocessors",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2585,
+          "mobileHeightPx": 2318
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.thanks.co/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.thanks.co/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

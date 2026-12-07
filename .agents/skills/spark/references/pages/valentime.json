@@ -9,5 +9,229 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://valentime.noomoagency.com/about",
+      "title": "ABOUT",
+      "summary": "Public about page with editorial section sections.",
+      "discoveredFrom": "https://valentime.noomoagency.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "NOOMO AGENCY",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "LET’S TALK",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DRIBBBLE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual stage",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "contacts",
+      "type": "content",
+      "url": "https://valentime.noomoagency.com/contacts",
+      "title": "LET’S TALK",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://valentime.noomoagency.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "NOOMO AGENCY",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "LET’S TALK",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DRIBBBLE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual stage",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://valentime.noomoagency.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://valentime.noomoagency.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://valentime.noomoagency.com/contacts",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "contacts"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

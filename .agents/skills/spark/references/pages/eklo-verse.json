@@ -9,5 +9,869 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.ekloverse.com/contact",
+      "title": "Contact",
+      "summary": "Public contact page with form sections.",
+      "discoveredFrom": "https://www.ekloverse.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6,
+              "wrapperWidthPx": 268
+            }
+          },
+          "controls": [
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Q+P SS 9EN4#K",
+          "observation": "Shows 4 form fields. Exposes 6 recorded controls. Contains form, img. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 120,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 115,
+              "wrapperWidthPx": 270
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Send transmission",
+              "type": "button"
+            },
+            {
+              "label": "contact@shyproductions.co.uk",
+              "type": "link"
+            },
+            {
+              "label": "pradeepshahi.com",
+              "type": "link"
+            },
+            {
+              "label": "+44 7517 927542",
+              "type": "link"
+            },
+            {
+              "label": "एक्लो EKLO-Verse — home",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "EMAIL",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "ENQUIRY TYPE",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "MESSAGE",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "FORM·01 ENQUIRY NAME EMAIL ENQUIRY TYPE General enquiry Press & media Distr",
+          "observation": "Shows 4 form fields. Exposes 4 recorded controls. Contains form, img.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 519,
+              "wrapperWidthPx": 333
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Send transmission",
+              "type": "button"
+            },
+            {
+              "label": "contact@shyproductions.co.uk",
+              "type": "link"
+            },
+            {
+              "label": "pradeepshahi.com",
+              "type": "link"
+            },
+            {
+              "label": "+44 7517 927542",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "EMAIL",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "ENQUIRY TYPE",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "MESSAGE",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1199,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1903,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "एक्लो EKLO-Verse — home",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Qriousco Tech Pvt. Ltd.",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1397,
+          "mobileHeightPx": 2163
+        }
+      }
+    },
+    {
+      "id": "gallery",
+      "type": "resources",
+      "url": "https://www.ekloverse.com/gallery",
+      "title": "Gallery",
+      "summary": "Public resources page with content grid sections.",
+      "discoveredFrom": "https://www.ekloverse.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6,
+              "wrapperWidthPx": 268
+            }
+          },
+          "controls": [
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "@:4FGB 0W I06X$",
+          "observation": "Exposes 10 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 120,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Open Production still, descent",
+              "type": "button"
+            },
+            {
+              "label": "Open Set photography, cast portrait",
+              "type": "button"
+            },
+            {
+              "label": "Open Pradeep & Jamie on set",
+              "type": "button"
+            },
+            {
+              "label": "Open On location portrait",
+              "type": "button"
+            },
+            {
+              "label": "Open Production still",
+              "type": "button"
+            },
+            {
+              "label": "Open On location",
+              "type": "button"
+            },
+            {
+              "label": "Open Crew portrait",
+              "type": "button"
+            },
+            {
+              "label": "एक्लो EKLO-Verse — home",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1507,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2230,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "एक्लो EKLO-Verse — home",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Qriousco Tech Pvt. Ltd.",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1705,
+          "mobileHeightPx": 2490
+        }
+      }
+    },
+    {
+      "id": "comics",
+      "type": "content",
+      "url": "https://www.ekloverse.com/comics",
+      "title": "Comics",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.ekloverse.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6,
+              "wrapperWidthPx": 268
+            }
+          },
+          "controls": [
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FH& %IL7/R BG0HU*B QNFWPUJ9",
+          "observation": "The visible landmark starts around y=120 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 120,
+              "wrapperWidthPx": 1376
+            },
+            "mobile": {
+              "anchorY": 124,
+              "wrapperWidthPx": 331
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BETRAYAL AMONG THE STARS",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 404,
+              "wrapperWidthPx": 1376
+            },
+            "mobile": {
+              "anchorY": 402,
+              "wrapperWidthPx": 331
+            }
+          },
+          "controls": [
+            {
+              "label": "Open full-screen reader",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "LOCKDOWN: TRAITOR",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1144,
+              "wrapperWidthPx": 1376
+            },
+            "mobile": {
+              "anchorY": 1546,
+              "wrapperWidthPx": 331
+            }
+          },
+          "controls": [
+            {
+              "label": "Open full-screen reader",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DESCENT: NO RETURN",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1884,
+              "wrapperWidthPx": 1376
+            },
+            "mobile": {
+              "anchorY": 2690,
+              "wrapperWidthPx": 331
+            }
+          },
+          "controls": [
+            {
+              "label": "Open full-screen reader",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2547,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3835,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "एक्लो EKLO-Verse — home",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Qriousco Tech Pvt. Ltd.",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2745,
+          "mobileHeightPx": 4095
+        }
+      }
+    },
+    {
+      "id": "auteur",
+      "type": "content",
+      "url": "https://www.ekloverse.com/auteur",
+      "title": "Auteur",
+      "summary": "Public content page with content grid sections.",
+      "discoveredFrom": "https://www.ekloverse.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6,
+              "wrapperWidthPx": 268
+            }
+          },
+          "controls": [
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "PRADEEP SHAHI",
+          "observation": "Exposes 10 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 268,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 458,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "2017 · FEATURE 1915: LEGEND OF THE GURKHAS Amazon Prime",
+              "type": "link"
+            },
+            {
+              "label": "2022 · FEATURE THE LAST RITUAL Amazon Prime",
+              "type": "link"
+            },
+            {
+              "label": "2025 · TRILOGY · I EKLO — I TBC",
+              "type": "button"
+            },
+            {
+              "label": "▣ 2026 · TRILOGY · II EKLO · II Pre-Production",
+              "type": "button"
+            },
+            {
+              "label": "IMDB — Pradeep Shahi",
+              "type": "link"
+            },
+            {
+              "label": "Deadline — UK·Nepal film EKLO announced",
+              "type": "link"
+            },
+            {
+              "label": "Variety — Nepal sci-fi EKLO release",
+              "type": "link"
+            },
+            {
+              "label": "Gurus — Nepalese cinema, global stage",
+              "type": "link"
+            },
+            {
+              "label": "pradeepshahi.com",
+              "type": "link"
+            },
+            {
+              "label": "contact@shyproductions.co.uk · +44 7517 927542",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1819,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2177,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "एक्लो EKLO-Verse — home",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Comics",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "Auteur",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Qriousco Tech Pvt. Ltd.",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2017,
+          "mobileHeightPx": 2436
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.ekloverse.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 4,
+        "attempts": [
+          {
+            "url": "https://www.ekloverse.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.ekloverse.com/gallery",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "gallery"
+          },
+          {
+            "url": "https://www.ekloverse.com/comics",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "comics"
+          },
+          {
+            "url": "https://www.ekloverse.com/auteur",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "auteur"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

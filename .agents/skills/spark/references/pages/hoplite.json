@@ -164,6 +164,38 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Hoplite home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -189,6 +221,47 @@
             }
           },
           "anchor": "pg-title"
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Plans",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 480,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Free",
+              "Team",
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start free",
+              "type": "link"
+            },
+            {
+              "label": "Start team",
+              "type": "link"
+            },
+            {
+              "label": "Book a call",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -226,7 +299,40 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Team",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 836,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Start team",
+              "type": "link"
+            },
+            {
+              "label": "Start free",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -253,8 +359,38 @@
           "elements": {
             "present": [
               "tables"
+            ],
+            "media": [
+              "table"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Enterprise",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1196,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a call",
+              "type": "link"
+            },
+            {
+              "label": "Start team",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -283,7 +419,13 @@
             "links": [
               "Billing details →"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Billing details →",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -300,9 +442,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3657,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 4996,
@@ -342,6 +482,38 @@
             {
               "type": "disclosure",
               "label": "What does Enterprise add?"
+            },
+            {
+              "label": "What counts as usage?",
+              "type": "summary"
+            },
+            {
+              "label": "What happens when I reach a limit?",
+              "type": "summary"
+            },
+            {
+              "label": "Can I use my own Claude or ChatGPT subscription?",
+              "type": "summary"
+            },
+            {
+              "label": "How many agents run at once?",
+              "type": "summary"
+            },
+            {
+              "label": "Does the Platform API cost extra?",
+              "type": "summary"
+            },
+            {
+              "label": "Can I switch plans or cancel?",
+              "type": "summary"
+            },
+            {
+              "label": "How much does yearly billing save?",
+              "type": "summary"
+            },
+            {
+              "label": "What does Enterprise add?",
+              "type": "summary"
             }
           ]
         },
@@ -373,7 +545,17 @@
               "Get started",
               "Book a call"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Book a call",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -390,9 +572,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4935,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 6422,
@@ -412,9 +592,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer",
+              "type": "link"
+            },
+            {
+              "label": "Slack agent",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "PR Auto-fix",
+              "type": "link"
+            },
+            {
+              "label": "Cloud sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Mac app",
+              "type": "link"
+            },
+            {
+              "label": "iPhone app",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Repositories",
+              "type": "link"
+            },
+            {
+              "label": "Import your setup",
+              "type": "link"
+            },
+            {
+              "label": "Verify and merge",
+              "type": "link"
+            },
+            {
+              "label": "Platform API",
+              "type": "link"
+            },
+            {
+              "label": "Work from Linear",
+              "type": "link"
+            },
+            {
+              "label": "Complex migrations",
+              "type": "link"
+            },
+            {
+              "label": "Previews of every change",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "CLI",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "product",
@@ -803,6 +1064,38 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Hoplite home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -845,12 +1138,20 @@
               "label": "Search docs Ctrl K"
             },
             {
-              "type": "button",
-              "label": "Copy page"
+              "label": "Copy page",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More page actions"
+              "label": "More page actions",
+              "type": "button"
+            },
+            {
+              "label": "thread",
+              "type": "link"
+            },
+            {
+              "label": "update check",
+              "type": "link"
             }
           ]
         },
@@ -890,12 +1191,28 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy terminal code"
+              "label": "Copy terminal code",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Copy PowerShell code"
+              "label": "Copy PowerShell code",
+              "type": "button"
+            },
+            {
+              "label": "Install#",
+              "type": "link"
+            },
+            {
+              "label": "download page",
+              "type": "link"
+            },
+            {
+              "label": "Windows#",
+              "type": "link"
+            },
+            {
+              "label": "Verify a download#",
+              "type": "link"
             }
           ]
         },
@@ -935,8 +1252,28 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy terminal code"
+              "label": "Copy terminal code",
+              "type": "button"
+            },
+            {
+              "label": "Upgrade#",
+              "type": "link"
+            },
+            {
+              "label": "Network",
+              "type": "link"
+            },
+            {
+              "label": "Upgrading from 2.x#",
+              "type": "link"
+            },
+            {
+              "label": "interactive session",
+              "type": "link"
+            },
+            {
+              "label": "Windows",
+              "type": "link"
             }
           ]
         },
@@ -972,8 +1309,24 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy terminal code"
+              "label": "Copy terminal code",
+              "type": "button"
+            },
+            {
+              "label": "Start a session#",
+              "type": "link"
+            },
+            {
+              "label": "Configuration",
+              "type": "link"
+            },
+            {
+              "label": "Interactive sessions",
+              "type": "link"
+            },
+            {
+              "label": "hoplite ask",
+              "type": "link"
             }
           ]
         },
@@ -1010,8 +1363,24 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy terminal code"
+              "label": "Copy terminal code",
+              "type": "button"
+            },
+            {
+              "label": "Sign in#",
+              "type": "link"
+            },
+            {
+              "label": "Interactive sessions",
+              "type": "link"
+            },
+            {
+              "label": "hoplite ask",
+              "type": "link"
+            },
+            {
+              "label": "Use an existing API key#",
+              "type": "link"
             }
           ]
         },
@@ -1047,7 +1416,73 @@
               "Open a shell in a thread's sandbox",
               "Send your uncommitted local changes to a thread's sandbox"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Commands#",
+              "type": "link"
+            },
+            {
+              "label": "interactive session",
+              "type": "link"
+            },
+            {
+              "label": "Resume a thread",
+              "type": "link"
+            },
+            {
+              "label": "Run one request",
+              "type": "link"
+            },
+            {
+              "label": "local ACP agent",
+              "type": "link"
+            },
+            {
+              "label": "Run a command in a thread's sandbox",
+              "type": "link"
+            },
+            {
+              "label": "Open a shell in a thread's sandbox",
+              "type": "link"
+            },
+            {
+              "label": "Send your uncommitted local changes to a thread's sandbox",
+              "type": "link"
+            },
+            {
+              "label": "Sign in and out",
+              "type": "link"
+            },
+            {
+              "label": "import it",
+              "type": "link"
+            },
+            {
+              "label": "Remove the threads created by the last import",
+              "type": "link"
+            },
+            {
+              "label": "Continue your current local agent session",
+              "type": "link"
+            },
+            {
+              "label": "project skill",
+              "type": "link"
+            },
+            {
+              "label": "Hoplite's MCP server",
+              "type": "link"
+            },
+            {
+              "label": "Connect local MCP tools to a cloud thread",
+              "type": "link"
+            },
+            {
+              "label": "slash commands",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1076,7 +1511,25 @@
               "Agent Client Protocol",
               "Local ACP clients"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Use Hoplite in Zed or Paseo#",
+              "type": "link"
+            },
+            {
+              "label": "slash commands",
+              "type": "link"
+            },
+            {
+              "label": "Agent Client Protocol",
+              "type": "link"
+            },
+            {
+              "label": "Local ACP clients",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1110,7 +1563,49 @@
               "Hoplite MCP server",
               "Hoplite ACP endpoint"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "What's in this section#",
+              "type": "link"
+            },
+            {
+              "label": "Local ACP clients",
+              "type": "link"
+            },
+            {
+              "label": "Interactive sessions",
+              "type": "link"
+            },
+            {
+              "label": "Slash commands",
+              "type": "link"
+            },
+            {
+              "label": "hoplite ask",
+              "type": "link"
+            },
+            {
+              "label": "Configuration",
+              "type": "link"
+            },
+            {
+              "label": "Hand off a session",
+              "type": "link"
+            },
+            {
+              "label": "Hoplite MCP server",
+              "type": "link"
+            },
+            {
+              "label": "Hoplite ACP endpoint",
+              "type": "link"
+            },
+            {
+              "label": "Troubleshooting",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1138,7 +1633,21 @@
             "links": [
               "fx"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Acknowledgements#",
+              "type": "link"
+            },
+            {
+              "label": "Troubleshooting",
+              "type": "link"
+            },
+            {
+              "label": "fx",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1173,7 +1682,29 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Interactive sessions Prompt, queue, steer, and resume Hoplite threads from the terminal.",
+              "type": "link"
+            },
+            {
+              "label": "CLI slash commands Every slash command in the Hoplite CLI, from models and retries to pull reque",
+              "type": "link"
+            },
+            {
+              "label": "hoplite ask Run one Hoplite request from a script or another tool, with plain text or JSON outpu",
+              "type": "link"
+            },
+            {
+              "label": "Hoplite ACP endpoint Build ACP clients on persistent Hoplite threads with streamed responses and",
+              "type": "link"
+            },
+            {
+              "label": "Import from another tool Bring your Claude Code, Codex, OpenCode, or Cursor history, skills, and",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1190,9 +1721,7 @@
           "layout": {
             "desktop": {
               "anchorY": 10912,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 13705,
@@ -1212,9 +1741,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer",
+              "type": "link"
+            },
+            {
+              "label": "Slack agent",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "PR Auto-fix",
+              "type": "link"
+            },
+            {
+              "label": "Cloud sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Mac app",
+              "type": "link"
+            },
+            {
+              "label": "iPhone app",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Repositories",
+              "type": "link"
+            },
+            {
+              "label": "Import your setup",
+              "type": "link"
+            },
+            {
+              "label": "Verify and merge",
+              "type": "link"
+            },
+            {
+              "label": "Platform API",
+              "type": "link"
+            },
+            {
+              "label": "Work from Linear",
+              "type": "link"
+            },
+            {
+              "label": "Complex migrations",
+              "type": "link"
+            },
+            {
+              "label": "Previews of every change",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "CLI",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "resources",
@@ -1274,6 +1884,38 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Hoplite home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1292,9 +1934,7 @@
           "layout": {
             "desktop": {
               "anchorY": 267,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 199,
@@ -1321,7 +1961,94 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "PINNED Hoplite raises $5.5M for a new era of software development →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "All posts",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 515,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 556,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Hoplite raises $5.5M for a new era of software development",
+          "observation": "Groups 4 supporting headings or labels. Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 651,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 672,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Hoplite raises $5.5M for a new era of software development",
+              "Fix production errors while you sleep",
+              "Announcing Automations",
+              "Introducing Hoplite"
+            ]
+          },
+          "controls": [
+            {
+              "label": "RSS",
+              "type": "link"
+            },
+            {
+              "label": "PINNED ANNOUNCEMENTS NOV 23, 2026 Hoplite raises $5.5M for a new era of software development Tho",
+              "type": "link"
+            },
+            {
+              "label": "New error 02:14 Failing test then a fix PR ready by morning TUTORIALS AUG 8, 2026 Fix production",
+              "type": "link"
+            },
+            {
+              "label": "Weekdays 09:00 Fresh sandbox every run Pull request for review ANNOUNCEMENTS JUL 20, 2026 Announ",
+              "type": "link"
+            },
+            {
+              "label": "Hoplite Sandbox 1 running Sandbox 2 tests pass Sandbox 3 PR ready ANNOUNCEMENTS JUL 1, 2026 Intr",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1350,7 +2077,17 @@
               "Download for macOS",
               "Book a demo"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1367,9 +2104,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1962,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 3189,
@@ -1389,9 +2124,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer",
+              "type": "link"
+            },
+            {
+              "label": "Slack agent",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "PR Auto-fix",
+              "type": "link"
+            },
+            {
+              "label": "Cloud sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Mac app",
+              "type": "link"
+            },
+            {
+              "label": "iPhone app",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Repositories",
+              "type": "link"
+            },
+            {
+              "label": "Import your setup",
+              "type": "link"
+            },
+            {
+              "label": "Verify and merge",
+              "type": "link"
+            },
+            {
+              "label": "Platform API",
+              "type": "link"
+            },
+            {
+              "label": "Work from Linear",
+              "type": "link"
+            },
+            {
+              "label": "Complex migrations",
+              "type": "link"
+            },
+            {
+              "label": "Previews of every change",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "CLI",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "contact",
@@ -1451,6 +2267,38 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Hoplite home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1506,7 +2354,17 @@
               "support@hoplite.sh",
               "sales@hoplite.sh"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "support@hoplite.sh",
+              "type": "link"
+            },
+            {
+              "label": "sales@hoplite.sh",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1536,7 +2394,17 @@
             "links": [
               "support@hoplite.sh"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "support@hoplite.sh",
+              "type": "link"
+            },
+            {
+              "label": "sales@hoplite.sh",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1578,9 +2446,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1464,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 1647,
@@ -1600,9 +2466,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer",
+              "type": "link"
+            },
+            {
+              "label": "Slack agent",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "PR Auto-fix",
+              "type": "link"
+            },
+            {
+              "label": "Cloud sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Mac app",
+              "type": "link"
+            },
+            {
+              "label": "iPhone app",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Repositories",
+              "type": "link"
+            },
+            {
+              "label": "Import your setup",
+              "type": "link"
+            },
+            {
+              "label": "Verify and merge",
+              "type": "link"
+            },
+            {
+              "label": "Platform API",
+              "type": "link"
+            },
+            {
+              "label": "Work from Linear",
+              "type": "link"
+            },
+            {
+              "label": "Complex migrations",
+              "type": "link"
+            },
+            {
+              "label": "Previews of every change",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "CLI",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "about",
@@ -1662,6 +2609,38 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Hoplite home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1753,9 +2732,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1312,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 1527,
@@ -1775,9 +2752,526 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer",
+              "type": "link"
+            },
+            {
+              "label": "Slack agent",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "PR Auto-fix",
+              "type": "link"
+            },
+            {
+              "label": "Cloud sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Mac app",
+              "type": "link"
+            },
+            {
+              "label": "iPhone app",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Repositories",
+              "type": "link"
+            },
+            {
+              "label": "Import your setup",
+              "type": "link"
+            },
+            {
+              "label": "Verify and merge",
+              "type": "link"
+            },
+            {
+              "label": "Platform API",
+              "type": "link"
+            },
+            {
+              "label": "Work from Linear",
+              "type": "link"
+            },
+            {
+              "label": "Complex migrations",
+              "type": "link"
+            },
+            {
+              "label": "Previews of every change",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "CLI",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "product-slack",
+      "type": "product",
+      "url": "https://hoplite.sh/product/slack",
+      "title": "Slack agent",
+      "summary": "Public product page with hero, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://hoplite.sh/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 40,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 40,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Hoplite home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Your coding agent, right in Slack",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 612,
+              "wrapperWidthPx": 1408
+            },
+            "mobile": {
+              "anchorY": 476,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The conversation comes with it",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1020,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 932,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "How threads work →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Ask, route, and steer from the thread",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1324,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1278,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ask it how the code works",
+              "Route channels to projects",
+              "Reply in Slack, steer the run"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How threads work →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The Slack agent, answered",
+          "observation": "Exposes 7 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2056,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3150,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is a Slack coding agent?",
+              "type": "summary"
+            },
+            {
+              "label": "How do we install the Slack agent?",
+              "type": "summary"
+            },
+            {
+              "label": "Who can use it?",
+              "type": "summary"
+            },
+            {
+              "label": "How do I talk to it?",
+              "type": "summary"
+            },
+            {
+              "label": "Will it post progress updates while it works?",
+              "type": "summary"
+            },
+            {
+              "label": "Can it read screenshots and files?",
+              "type": "summary"
+            },
+            {
+              "label": "Can I approve tool calls from Slack?",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Bring your coding agent into Slack",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2965,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4238,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3293,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4674,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer",
+              "type": "link"
+            },
+            {
+              "label": "Slack agent",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "PR Auto-fix",
+              "type": "link"
+            },
+            {
+              "label": "Cloud sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Mac app",
+              "type": "link"
+            },
+            {
+              "label": "iPhone app",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Repositories",
+              "type": "link"
+            },
+            {
+              "label": "Import your setup",
+              "type": "link"
+            },
+            {
+              "label": "Verify and merge",
+              "type": "link"
+            },
+            {
+              "label": "Platform API",
+              "type": "link"
+            },
+            {
+              "label": "Work from Linear",
+              "type": "link"
+            },
+            {
+              "label": "Complex migrations",
+              "type": "link"
+            },
+            {
+              "label": "Previews of every change",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "CLI",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://hoplite.sh/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://hoplite.sh/login",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://hoplite.sh/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://hoplite.sh/product/automations",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://hoplite.sh/docs/cli",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://hoplite.sh/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          },
+          {
+            "url": "https://hoplite.sh/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://hoplite.sh/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 41,
+        "attempts": [
+          {
+            "url": "https://hoplite.sh/login",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://hoplite.sh/product/multiplayer",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://hoplite.sh/product/slack",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-slack"
+          }
+        ]
+      }
+    }
+  }
 }

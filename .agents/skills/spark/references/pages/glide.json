@@ -540,6 +540,58 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Glide — switch site",
+              "type": "button"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Start for free",
+              "type": "link"
+            },
+            {
+              "label": "Glide — home",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -568,10 +620,15 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Discover how"
+              "label": "Discover how",
+              "type": "button"
             }
-          ]
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -598,34 +655,39 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Start"
+              "label": "Start",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "SheetSense"
+              "label": "SheetSense",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Build"
+              "label": "Build",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Inspect"
+              "label": "Inspect",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Share"
+              "label": "Share",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Stay synced"
+              "label": "Stay synced",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Ask"
+              "label": "Ask",
+              "type": "button"
             }
-          ]
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -658,16 +720,19 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous cards"
+              "label": "Previous cards",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next cards"
+              "label": "Next cards",
+              "type": "button"
             }
           ]
         },
@@ -696,16 +761,16 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Show Field Operations"
+              "label": "Show Field Operations",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Show Inventory"
+              "label": "Show Inventory",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Show Internal Operations"
+              "label": "Show Internal Operations",
+              "type": "button"
             }
           ]
         },
@@ -739,8 +804,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Map routes from Google Sheets in Google Maps",
+              "type": "link"
+            },
+            {
+              "label": "Build it",
+              "type": "link"
+            },
+            {
+              "label": "Explore integrations",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -758,12 +840,14 @@
             "desktop": {
               "anchorY": 5702,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "innerColumns": 5,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 4131,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 390,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
             }
           },
           "elements": {
@@ -773,8 +857,17 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Explore Glide Enterprise",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -801,8 +894,17 @@
           "elements": {
             "links": [
               "Explore the App Store"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Explore the App Store",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -834,28 +936,31 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous testimonial"
+              "label": "Previous testimonial",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next testimonial"
+              "label": "Next testimonial",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Show the testimonial from Alan King"
+              "label": "Show the testimonial from Alan King",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Show the testimonial from Marc Walford"
+              "label": "Show the testimonial from Marc Walford",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Show the testimonial from Ron Heims"
+              "label": "Show the testimonial from Ron Heims",
+              "type": "button"
             }
           ]
         },
@@ -877,7 +982,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 7097,
+              "anchorY": 7133,
               "wrapperWidthPx": 390
             }
           },
@@ -902,15 +1007,11 @@
           "layout": {
             "desktop": {
               "anchorY": 9129,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 5,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 7445,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 7481,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -926,9 +1027,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Bring your own agent",
+              "type": "link"
+            },
+            {
+              "label": "Inventory",
+              "type": "link"
+            },
+            {
+              "label": "Logistics",
+              "type": "link"
+            },
+            {
+              "label": "Procurement",
+              "type": "link"
+            },
+            {
+              "label": "Vendor Management",
+              "type": "link"
+            },
+            {
+              "label": "Warehouse Management",
+              "type": "link"
+            },
+            {
+              "label": "Project Management",
+              "type": "link"
+            },
+            {
+              "label": "Portals",
+              "type": "link"
+            },
+            {
+              "label": "Dashboards",
+              "type": "link"
+            },
+            {
+              "label": "CRM",
+              "type": "link"
+            },
+            {
+              "label": "Work Orders",
+              "type": "link"
+            },
+            {
+              "label": "Field Sales",
+              "type": "link"
+            },
+            {
+              "label": "All Apps",
+              "type": "link"
+            },
+            {
+              "label": "Business",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Supply Chain",
+              "type": "link"
+            },
+            {
+              "label": "Manufacturing",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9740,
+          "mobileHeightPx": 8639
+        }
+      }
     },
     {
       "id": "product",
@@ -1534,6 +1716,54 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Glide — home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Start for free",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1562,6 +1792,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -1582,14 +1815,12 @@
             "desktop": {
               "anchorY": 991,
               "wrapperWidthPx": 1440,
-              "innerColumns": 3,
+              "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 723,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 694,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1611,48 +1842,83 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Reset"
+              "label": "Reset",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "All Industries"
+              "label": "All Industries",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Agency"
+              "label": "Agency",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Technology"
+              "label": "Technology",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Events"
+              "label": "Events",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Ecommerce"
+              "label": "Ecommerce",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Logistics"
+              "label": "Logistics",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Construction"
+              "label": "Construction",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Hospitality and Food"
+              "label": "Hospitality and Food",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Non-profit"
+              "label": "Non-profit",
+              "type": "button"
+            },
+            {
+              "label": "Home Improvement Services",
+              "type": "button"
+            },
+            {
+              "label": "Retail",
+              "type": "button"
+            },
+            {
+              "label": "Industrials",
+              "type": "button"
+            },
+            {
+              "label": "Financial Services",
+              "type": "button"
+            },
+            {
+              "label": "Architecture",
+              "type": "button"
+            },
+            {
+              "label": "Marketing",
+              "type": "button"
+            },
+            {
+              "label": "Real Estate",
+              "type": "button"
+            },
+            {
+              "label": "Media and Entertainment",
+              "type": "button"
             }
           ]
         },
@@ -1677,7 +1943,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 5249,
+              "anchorY": 5189,
               "wrapperWidthPx": 390
             }
           },
@@ -1694,6 +1960,10 @@
               "Read case study",
               "See what they're saying",
               "Keep operations moving forward with Glide. Start Building"
+            ],
+            "media": [
+              "img",
+              "video"
             ]
           },
           "controls": [
@@ -1712,6 +1982,34 @@
             {
               "type": "button",
               "label": "Jesse Engle I don't even know where I'd be without Glide.…"
+            },
+            {
+              "label": "William Schonbrun I jumped over to Glide, and I was like, okay, beautiful, here's my interface, ",
+              "type": "button"
+            },
+            {
+              "label": "Oliver Pugh The field sales team added close to 2 million pounds worth of revenue last year from",
+              "type": "button"
+            },
+            {
+              "label": "Jack Foley We've been scaling like crazy, and a big part of our success is focusing on sales and",
+              "type": "button"
+            },
+            {
+              "label": "Jesse Engle I don't even know where I'd be without Glide. Somebody turned me onto Glide at exact",
+              "type": "button"
+            },
+            {
+              "label": "Read case study",
+              "type": "link"
+            },
+            {
+              "label": "See what they're saying",
+              "type": "link"
+            },
+            {
+              "label": "Keep operations moving forward with Glide. Start Building",
+              "type": "link"
             }
           ]
         },
@@ -1730,15 +2028,11 @@
           "layout": {
             "desktop": {
               "anchorY": 6113,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 5,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 8754,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 8658,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1754,9 +2048,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Bring your own agent",
+              "type": "link"
+            },
+            {
+              "label": "Inventory",
+              "type": "link"
+            },
+            {
+              "label": "Logistics",
+              "type": "link"
+            },
+            {
+              "label": "Procurement",
+              "type": "link"
+            },
+            {
+              "label": "Vendor Management",
+              "type": "link"
+            },
+            {
+              "label": "Warehouse Management",
+              "type": "link"
+            },
+            {
+              "label": "Project Management",
+              "type": "link"
+            },
+            {
+              "label": "Portals",
+              "type": "link"
+            },
+            {
+              "label": "Dashboards",
+              "type": "link"
+            },
+            {
+              "label": "CRM",
+              "type": "link"
+            },
+            {
+              "label": "Work Orders",
+              "type": "link"
+            },
+            {
+              "label": "Field Sales",
+              "type": "link"
+            },
+            {
+              "label": "All Apps",
+              "type": "link"
+            },
+            {
+              "label": "Business",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Supply Chain",
+              "type": "link"
+            },
+            {
+              "label": "Manufacturing",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6724,
+          "mobileHeightPx": 9815
+        }
+      }
     },
     {
       "id": "resources",
@@ -1815,6 +2190,54 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Glide — home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Start for free",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1845,19 +2268,26 @@
           "elements": {
             "present": [
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "email",
               "label": "Email address",
+              "type": "email",
               "required": false
             }
           ],
           "controls": [
             {
-              "type": "button",
-              "label": "Subscribe"
+              "label": "Subscribe",
+              "type": "button"
+            },
+            {
+              "label": "What’s new in Glide: November 2026",
+              "type": "link"
             }
           ]
         },
@@ -1876,9 +2306,7 @@
           "layout": {
             "desktop": {
               "anchorY": 508,
-              "wrapperWidthPx": 1344,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1344
             },
             "mobile": {
               "anchorY": 717,
@@ -1897,44 +2325,83 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Recent"
+              "label": "Recent",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Inspiration"
+              "label": "Inspiration",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Tech"
+              "label": "Tech",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Experts"
+              "label": "Experts",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "AI"
+              "label": "AI",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "News"
+              "label": "News",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Learn"
+              "label": "Learn",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Operations"
+              "label": "Operations",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Tools"
+              "label": "Tools",
+              "type": "button"
+            },
+            {
+              "label": "What’s new in Glide: November 2026",
+              "type": "link"
+            },
+            {
+              "label": "Jack Vaughan",
+              "type": "link"
+            },
+            {
+              "label": "Read article",
+              "type": "link"
+            },
+            {
+              "label": "Giving Our Agents the Tacit Knowledge of a Teammate",
+              "type": "link"
+            },
+            {
+              "label": "Simon Fletcher",
+              "type": "link"
+            },
+            {
+              "label": "Claude builds it, GlideOS runs it: using the Glide MCP server",
+              "type": "link"
+            },
+            {
+              "label": "Andy Claremont",
+              "type": "link"
+            },
+            {
+              "label": "Turn your ChatGPT chats into apps with the Glide MCP server",
+              "type": "link"
+            },
+            {
+              "label": "What’s new in Glide: October 2026",
+              "type": "link"
             }
           ]
         },
@@ -1974,7 +2441,37 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "The natural evolution of the spreadsheet",
+              "type": "link"
+            },
+            {
+              "label": "Evan Furniss",
+              "type": "link"
+            },
+            {
+              "label": "Your employees have stopped having ideas",
+              "type": "link"
+            },
+            {
+              "label": "Interview: Filmmakers of A Billion to One, The Excel World Championship Documentary",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            },
+            {
+              "label": "Wren",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1991,7 +2488,7 @@
             "desktop": {
               "anchorY": 2422,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
+              "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
@@ -2012,7 +2509,41 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "Intro to the new Agent Mode in Excel",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            },
+            {
+              "label": "How to build internal tools in 2026",
+              "type": "link"
+            },
+            {
+              "label": "5 best AI tools to improve knowledge sharing at work",
+              "type": "link"
+            },
+            {
+              "label": "What is Tailwind CSS, and why is it important for AI coding?",
+              "type": "link"
+            },
+            {
+              "label": "What is No Code? The Definitive Guide to No Code App Development in 2024",
+              "type": "link"
+            },
+            {
+              "label": "Get into the Glide Data Grid with Jason Smith on the TypeScript Showcase",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2049,7 +2580,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "How Glide Experts can take on the role of fractional CTO or CPO for growing SMBs",
+              "type": "link"
+            },
+            {
+              "label": "Gideon Lahav",
+              "type": "link"
+            },
+            {
+              "label": "Glide data sources: How to choose the right data source for building faster, more scalable apps",
+              "type": "link"
+            },
+            {
+              "label": "The S.T.A.R.T. Framework: How to professionally develop Glide apps effectively and sustainably",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2066,7 +2623,7 @@
             "desktop": {
               "anchorY": 4009,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
+              "innerColumns": 3,
               "innerDisplay": "grid"
             },
             "mobile": {
@@ -2087,7 +2644,49 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "Creating Slipstream: How we rebuilt our software engineering process for AI agents",
+              "type": "link"
+            },
+            {
+              "label": "Simon Fletcher",
+              "type": "link"
+            },
+            {
+              "label": "AI engineering is the next wave after no-code: Here is how business leaders can get started",
+              "type": "link"
+            },
+            {
+              "label": "Gideon Lahav",
+              "type": "link"
+            },
+            {
+              "label": "Glide vs. Vibe coding: What happens after the first impressive build?",
+              "type": "link"
+            },
+            {
+              "label": "How to reduce AI hallucinations when building custom business apps",
+              "type": "link"
+            },
+            {
+              "label": "Shivani Shah",
+              "type": "link"
+            },
+            {
+              "label": "What is agentic engineering? How AI engineering has evolved past vibe coding in 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2125,7 +2724,57 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "New GlideOS feature launches: August 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wren",
+              "type": "link"
+            },
+            {
+              "label": "Build software using your personal AI agent: GlideOS now connects to MCP clients",
+              "type": "link"
+            },
+            {
+              "label": "Cait Levin",
+              "type": "link"
+            },
+            {
+              "label": "GlideOS launch recap",
+              "type": "link"
+            },
+            {
+              "label": "Glide",
+              "type": "link"
+            },
+            {
+              "label": "Try GlideOS in Open Beta, and join the live event August 3",
+              "type": "link"
+            },
+            {
+              "label": "Introducing Fling: Claude Code’s missing publish button",
+              "type": "link"
+            },
+            {
+              "label": "Mark Probst",
+              "type": "link"
+            },
+            {
+              "label": "Announcement: Glide Partners with AI design platform Wender",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2142,7 +2791,7 @@
             "desktop": {
               "anchorY": 6093,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
+              "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
@@ -2163,7 +2812,45 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "How to turn an Excel spreadsheet into an app in 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            },
+            {
+              "label": "How to build a custom event attendee app using no-code",
+              "type": "link"
+            },
+            {
+              "label": "How to create a mobile expense tracker app with Glide",
+              "type": "link"
+            },
+            {
+              "label": "19 tips for using components to build better no-code apps with Glide",
+              "type": "link"
+            },
+            {
+              "label": "10 of the top tips for building no-code apps in Glide",
+              "type": "link"
+            },
+            {
+              "label": "How to build an Excel-based web application using no-code",
+              "type": "link"
+            },
+            {
+              "label": "Glide",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2205,8 +2892,53 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Why your e-commerce spreadsheets should be custom apps",
+              "type": "link"
+            },
+            {
+              "label": "The ultimate guide to custom AI apps for your e-commerce operations",
+              "type": "link"
+            },
+            {
+              "label": "How to build custom software for e-commerce operations with AI",
+              "type": "link"
+            },
+            {
+              "label": "What is AI citizen development? A guide for 2026",
+              "type": "link"
+            },
+            {
+              "label": "Read More",
+              "type": "link"
+            },
+            {
+              "label": "Why GlideOS is the best Airtable alternative for businesses in 2026 (and you can port it in one ",
+              "type": "link"
+            },
+            {
+              "label": "7 reasons to move from Smartsheet to Glide for project management",
+              "type": "link"
+            },
+            {
+              "label": "Glide vs. Smartsheet: Compare tools for optimizing work processes and streamlining project manag",
+              "type": "link"
+            },
+            {
+              "label": "The top 5 best ways to automate your Microsoft Excel spreadsheets",
+              "type": "link"
+            },
+            {
+              "label": "Wren Noble",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2234,19 +2966,22 @@
           "elements": {
             "present": [
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "email",
               "label": "Email address",
+              "type": "email",
               "required": false
             }
           ],
           "controls": [
             {
-              "type": "button",
-              "label": "Subscribe"
+              "label": "Subscribe",
+              "type": "button"
             }
           ]
         },
@@ -2265,15 +3000,11 @@
           "layout": {
             "desktop": {
               "anchorY": 8455,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 5,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 16375,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -2289,9 +3020,160 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Bring your own agent",
+              "type": "link"
+            },
+            {
+              "label": "Inventory",
+              "type": "link"
+            },
+            {
+              "label": "Logistics",
+              "type": "link"
+            },
+            {
+              "label": "Procurement",
+              "type": "link"
+            },
+            {
+              "label": "Vendor Management",
+              "type": "link"
+            },
+            {
+              "label": "Warehouse Management",
+              "type": "link"
+            },
+            {
+              "label": "Project Management",
+              "type": "link"
+            },
+            {
+              "label": "Portals",
+              "type": "link"
+            },
+            {
+              "label": "Dashboards",
+              "type": "link"
+            },
+            {
+              "label": "CRM",
+              "type": "link"
+            },
+            {
+              "label": "Work Orders",
+              "type": "link"
+            },
+            {
+              "label": "Field Sales",
+              "type": "link"
+            },
+            {
+              "label": "All Apps",
+              "type": "link"
+            },
+            {
+              "label": "Business",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Supply Chain",
+              "type": "link"
+            },
+            {
+              "label": "Manufacturing",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9066,
+          "mobileHeightPx": 17533
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.glideapps.com/pricing",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://os.glideapps.dev/",
+            "type": "login",
+            "outcome": "no-visible-content",
+            "resolvedUrl": "https://id.glideapps.dev/"
+          },
+          {
+            "url": "https://www.glideapps.com/classic/pricing",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.glideapps.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://www.glideapps.com/solutions/business",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.glideapps.com/docs",
+            "type": "docs",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.glideapps.com/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.glideapps.com/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

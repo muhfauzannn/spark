@@ -737,6 +737,9 @@
             "present": [
               "lists",
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -761,12 +764,125 @@
               "label": "Search groundcover (⌘K)"
             },
             {
-              "type": "button",
-              "label": "Search groundcover"
+              "label": "Search groundcover",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Search groundcover (⌘K)",
+              "type": "button"
+            },
+            {
+              "label": "Book a Demo Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start Free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "groundcover Agent Mode",
+          "observation": "Exposes 11 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Search groundcover (⌘K)",
+              "type": "button"
+            },
+            {
+              "label": "Book a Demo Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start Free",
+              "type": "link"
             }
           ]
         },
@@ -1135,7 +1251,14 @@
             ]
           }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "docs",
@@ -1176,16 +1299,38 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Open table of contents"
+              "label": "Open table of contents",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More"
+              "label": "More",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "|",
+              "type": "link"
+            },
+            {
+              "label": "Playground",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Ask or search",
+              "type": "text",
+              "required": false
             }
           ]
         },
@@ -1226,16 +1371,40 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy"
+              "label": "Copy",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More"
+              "label": "More",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "On this page"
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Welcome",
+              "type": "link"
+            },
+            {
+              "label": "groundcover",
+              "type": "link"
+            },
+            {
+              "label": "pricing",
+              "type": "link"
+            },
+            {
+              "label": "eBPF sensor",
+              "type": "link"
+            },
+            {
+              "label": "BYOC architecture",
+              "type": "link"
+            },
+            {
+              "label": "Disruptive pricing",
+              "type": "link"
             }
           ]
         },
@@ -1265,8 +1434,33 @@
             "links": [
               "Direct link to heading",
               "eBPF"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "eBPF sensor",
+              "type": "link"
+            },
+            {
+              "label": "BYOC architecture",
+              "type": "link"
+            },
+            {
+              "label": "Disruptive pricing",
+              "type": "link"
+            },
+            {
+              "label": "eBPF",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1285,7 +1479,7 @@
               "wrapperWidthPx": 768
             },
             "mobile": {
-              "anchorY": 3716,
+              "anchorY": 2512,
               "wrapperWidthPx": 358
             }
           },
@@ -1297,7 +1491,25 @@
               "this dedicated section",
               "paid plan"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "BYOC",
+              "type": "link"
+            },
+            {
+              "label": "this dedicated section",
+              "type": "link"
+            },
+            {
+              "label": "paid plan",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1316,7 +1528,7 @@
               "wrapperWidthPx": 768
             },
             "mobile": {
-              "anchorY": 4742,
+              "anchorY": 3538,
               "wrapperWidthPx": 358
             }
           },
@@ -1324,8 +1536,32 @@
           "elements": {
             "links": [
               "Direct link to heading"
+            ],
+            "headings": [
+              "Stream processing"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "this dedicated section",
+              "type": "link"
+            },
+            {
+              "label": "BYOC",
+              "type": "link"
+            },
+            {
+              "label": "paid plan",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1344,7 +1580,7 @@
               "wrapperWidthPx": 768
             },
             "mobile": {
-              "anchorY": 7063,
+              "anchorY": 5858,
               "wrapperWidthPx": 358
             }
           },
@@ -1359,8 +1595,21 @@
             "links": [
               "Direct link to heading",
               "Learn more →"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Learn more →",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1377,26 +1626,33 @@
           ],
           "layout": {
             "mobile": {
-              "anchorY": 8510,
+              "anchorY": 7306,
               "wrapperWidthPx": 390
             }
           },
           "controls": [
             {
-              "type": "radio",
-              "label": "Switch to light theme"
+              "label": "Switch to light theme",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Switch to system theme"
+              "label": "Switch to system theme",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Switch to dark theme"
+              "label": "Switch to dark theme",
+              "type": "radio"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6133,
+          "mobileHeightPx": 7404
+        }
+      }
     },
     {
       "id": "integrations",
@@ -1443,6 +1699,9 @@
             "present": [
               "lists",
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1467,12 +1726,56 @@
               "label": "Search groundcover (⌘K)"
             },
             {
-              "type": "button",
-              "label": "Search groundcover"
+              "label": "Search groundcover",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Search groundcover (⌘K)",
+              "type": "button"
+            },
+            {
+              "label": "Book a Demo Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start Free",
+              "type": "link"
             }
           ]
         },
@@ -1502,8 +1805,52 @@
               "Instant On",
               "Centralization",
               "Alerting"
+            ],
+            "media": [
+              "canvas"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Instant On",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 610,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 506,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Instant On",
+              "Centralization",
+              "Alerting"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "groundcover Essentials",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1538,8 +1885,21 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "groundcover Essentials",
+              "type": "link"
+            },
+            {
+              "label": "Cloud Providers",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1576,8 +1936,21 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Cloud Providers",
+              "type": "link"
+            },
+            {
+              "label": "SaaS Services & Data Pipelines",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1610,13 +1983,28 @@
               "Istio",
               "FluentBit",
               "FluentD",
-              "RabbitMQ"
+              "RabbitMQ",
+              "Cloudflare",
+              "GitHub"
             ],
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SaaS Services & Data Pipelines",
+              "type": "link"
+            },
+            {
+              "label": "AI & LLM Observability",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1663,6 +2051,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1685,6 +2076,14 @@
             {
               "type": "disclosure",
               "label": "Company"
+            },
+            {
+              "label": "AI & LLM Observability",
+              "type": "link"
+            },
+            {
+              "label": "Kiro Track development workflows and application performance.",
+              "type": "link"
             }
           ]
         },
@@ -1703,9 +2102,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4661,
-              "wrapperWidthPx": 1346,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1346
             }
           },
           "elements": {
@@ -1721,10 +2118,94 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Slack community",
+              "type": "link"
+            },
+            {
+              "label": "GitHub",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Ask ChatGPT about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Ask Claude about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Ask Gemini about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Ask Perplexity about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Google Preferred Source",
+              "type": "link"
+            },
+            {
+              "label": "Agent Mode",
+              "type": "link"
+            },
+            {
+              "label": "Connectors",
+              "type": "link"
+            },
+            {
+              "label": "Investigations",
+              "type": "link"
+            },
+            {
+              "label": "Infrastructure Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Application Performance Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Log Management",
+              "type": "link"
+            },
+            {
+              "label": "Real User Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Synthetic Performance Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "AI Observability",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5456,
+          "mobileHeightPx": 9172
+        }
+      }
     },
     {
       "id": "contact",
@@ -1774,6 +2255,9 @@
             "present": [
               "lists",
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1798,12 +2282,56 @@
               "label": "Search groundcover (⌘K)"
             },
             {
-              "type": "button",
-              "label": "Search groundcover"
+              "label": "Search groundcover",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Search groundcover (⌘K)",
+              "type": "button"
+            },
+            {
+              "label": "Book a Demo Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start Free",
+              "type": "link"
             }
           ]
         },
@@ -1822,12 +2350,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 164,
-              "wrapperWidthPx": 552
+              "anchorY": 186,
+              "wrapperWidthPx": 544
             },
             "mobile": {
-              "anchorY": 390,
-              "wrapperWidthPx": 359
+              "anchorY": 407,
+              "wrapperWidthPx": 355
             }
           },
           "elements": {
@@ -1840,28 +2368,35 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Noam Shoeg, Director of R&D, Solidus Labs"
+              "label": "Noam Shoeg, Director of R&D, Solidus Labs",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Elihai Blomberg, DevOps Team Lead, Riskified"
+              "label": "Elihai Blomberg, DevOps Team Lead, Riskified",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Max Levitzky, Head of Platform Engineering, Plumery"
+              "label": "Max Levitzky, Head of Platform Engineering, Plumery",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Michael Parker, Software Engineer, Cresta"
+              "label": "Michael Parker, Software Engineer, Cresta",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Joe Garlick, Lead Architect, FlipCX"
+              "label": "Joe Garlick, Lead Architect, FlipCX",
+              "type": "tab"
+            },
+            {
+              "label": "privacy policy",
+              "type": "link"
             }
           ]
         },
@@ -1880,11 +2415,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 306,
+              "anchorY": 308,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 88,
+              "anchorY": 89,
               "wrapperWidthPx": 359
             }
           },
@@ -1898,32 +2433,73 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Noam Shoeg, Director of R&D, Solidus Labs"
+              "label": "Noam Shoeg, Director of R&D, Solidus Labs",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Elihai Blomberg, DevOps Team Lead, Riskified"
+              "label": "Elihai Blomberg, DevOps Team Lead, Riskified",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Max Levitzky, Head of Platform Engineering, Plumery"
+              "label": "Max Levitzky, Head of Platform Engineering, Plumery",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Michael Parker, Software Engineer, Cresta"
+              "label": "Michael Parker, Software Engineer, Cresta",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Joe Garlick, Lead Architect, FlipCX"
+              "label": "Joe Garlick, Lead Architect, FlipCX",
+              "type": "tab"
+            },
+            {
+              "label": "privacy policy",
+              "type": "link"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by teams who refuse to compromise on data, control, or cost",
+          "observation": "Contains img.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 772,
+              "wrapperWidthPx": 591
+            },
+            "mobile": {
+              "anchorY": 977,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 964,
+          "mobileHeightPx": 1117
+        }
+      }
     },
     {
       "id": "customers",
@@ -1970,6 +2546,12 @@
             "present": [
               "lists",
               "images"
+            ],
+            "headings": [
+              "Customer Stories"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1994,12 +2576,56 @@
               "label": "Search groundcover (⌘K)"
             },
             {
-              "type": "button",
-              "label": "Search groundcover"
+              "label": "Search groundcover",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Search groundcover (⌘K)",
+              "type": "button"
+            },
+            {
+              "label": "Book a Demo Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start Free",
+              "type": "link"
             }
           ]
         },
@@ -2028,8 +2654,17 @@
           "elements": {
             "links": [
               "Book a Demo"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Book a Demo",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2046,17 +2681,24 @@
           "layout": {
             "desktop": {
               "anchorY": 360,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             }
           },
           "elements": {
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Book a Demo",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2089,28 +2731,39 @@
             "present": [
               "images",
               "video"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Nymbus"
+              "label": "Nymbus",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Cresta"
+              "label": "Cresta",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Plumery"
+              "label": "Plumery",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "BigBasket"
+              "label": "BigBasket",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "b.well"
+              "label": "b.well",
+              "type": "tab"
+            },
+            {
+              "label": "Read Full Story",
+              "type": "link"
+            },
+            {
+              "label": "Read the Nymbus customer story",
+              "type": "link"
             }
           ]
         },
@@ -2136,7 +2789,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 932,
+              "anchorY": 915,
               "wrapperWidthPx": 390,
               "innerColumns": 2,
               "innerDisplay": "grid"
@@ -2160,6 +2813,9 @@
               "b.well: b.well Debugs AI-Scale Healthcare Workloads Without…",
               "Nymbus: Nymbus Cuts Observability Costs by ~67% While Gaining…",
               "Slickdeals: Slickdeals saves 6 months of dev time by choosing…"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -2202,6 +2858,128 @@
             {
               "type": "disclosure",
               "label": "Platform"
+            },
+            {
+              "label": "Read the Nymbus customer story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Rise Cuts the Cost of Observability at Programmatic Scale with groundcover",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1591,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1502,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Rise Cuts the Cost of Observability at Programmatic Scale with groundcover",
+              "Datarails Brings Full Kubernetes Visibility to 15 Environments with groundcover",
+              "Nymbus Cuts Observability Costs by ~67% While Gaining Deeper Production Visibility with groundco",
+              "Afida consolidates observability for regulated insurance workloads with groundcover",
+              "Nobl9 Cuts Observability Costs by 50% with groundcover",
+              "b.well Debugs AI-Scale Healthcare Workloads Without Sampling or Surprise Bills",
+              "Slickdeals saves 6 months of dev time by choosing groundcover over a DIY, open source stack",
+              "EX.CO Cuts Observability Costs by 50% with groundcover",
+              "FusionAuth Scales Secure Identity with groundcover",
+              "BigBasket Migrates to groundcover for Unified Observability",
+              "Leading Company Gives Engineers Observability for AI/ML Workloads",
+              "How Similarweb increases in-org Kubernetes adoption & improves its K8s observability with ground"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "All",
+              "type": "button"
+            },
+            {
+              "label": "Fintech & Insurance",
+              "type": "button"
+            },
+            {
+              "label": "AI & Data",
+              "type": "button"
+            },
+            {
+              "label": "Dev tools & Infra",
+              "type": "button"
+            },
+            {
+              "label": "E-commerce & Media",
+              "type": "button"
+            },
+            {
+              "label": "Healthcare",
+              "type": "button"
+            },
+            {
+              "label": "Web3",
+              "type": "button"
+            },
+            {
+              "label": "Rise: Rise Cuts the Cost of Observability at Programmatic Scale with groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Datarails: Datarails Brings Full Kubernetes Visibility to 15 Environments with groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Nobl9: Nobl9 Cuts Observability Costs by 50% with groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Afida: Afida consolidates observability for regulated insurance workloads with groundcover",
+              "type": "link"
+            },
+            {
+              "label": "b.well: b.well Debugs AI-Scale Healthcare Workloads Without Sampling or Surprise Bills",
+              "type": "link"
+            },
+            {
+              "label": "Nymbus: Nymbus Cuts Observability Costs by ~67% While Gaining Deeper Production Visibility with ",
+              "type": "link"
+            },
+            {
+              "label": "Slickdeals: Slickdeals saves 6 months of dev time by choosing groundcover over a DIY, open sourc",
+              "type": "link"
+            },
+            {
+              "label": "FusionAuth: FusionAuth Scales Secure Identity with groundcover",
+              "type": "link"
+            },
+            {
+              "label": "EX.CO: EX.CO Cuts Observability Costs by 50% with groundcover",
+              "type": "link"
+            },
+            {
+              "label": "BigBasket: BigBasket Migrates to groundcover for Unified Observability",
+              "type": "link"
+            },
+            {
+              "label": "Fortune 10 Company: Leading Company Gives Engineers Observability for AI/ML Workloads",
+              "type": "link"
             }
           ]
         },
@@ -2220,9 +2998,7 @@
           "layout": {
             "desktop": {
               "anchorY": 7103,
-              "wrapperWidthPx": 1346,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1346
             }
           },
           "elements": {
@@ -2238,10 +3014,498 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Slack community",
+              "type": "link"
+            },
+            {
+              "label": "GitHub",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Ask ChatGPT about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Ask Claude about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Ask Gemini about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Ask Perplexity about groundcover",
+              "type": "link"
+            },
+            {
+              "label": "Google Preferred Source",
+              "type": "link"
+            },
+            {
+              "label": "Agent Mode",
+              "type": "link"
+            },
+            {
+              "label": "Connectors",
+              "type": "link"
+            },
+            {
+              "label": "Investigations",
+              "type": "link"
+            },
+            {
+              "label": "Infrastructure Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Application Performance Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Log Management",
+              "type": "link"
+            },
+            {
+              "label": "Real User Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Synthetic Performance Monitoring",
+              "type": "link"
+            },
+            {
+              "label": "AI Observability",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7898,
+          "mobileHeightPx": 11809
+        }
+      }
+    },
+    {
+      "id": "collect-data-enrich-workloads-with-service-and-team-metadata",
+      "type": "about",
+      "url": "https://docs.groundcover.com/collect-data/enrich-workloads-with-service-and-team-metadata",
+      "title": "Enrich workloads with service and team metadata",
+      "summary": "Public about page with hero, editorial section, team or story sections.",
+      "discoveredFrom": "https://docs.groundcover.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Shows 1 form fields. Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "|",
+              "type": "link"
+            },
+            {
+              "label": "Playground",
+              "type": "link"
+            },
+            {
+              "label": "Open table of contents",
+              "type": "button"
+            },
+            {
+              "label": "More",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Ask or search",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Enrich workloads with service and team metadata",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 128,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 128,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy",
+              "type": "button"
+            },
+            {
+              "label": "More",
+              "type": "button"
+            },
+            {
+              "label": "Collect Data",
+              "type": "link"
+            },
+            {
+              "label": "On this page",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Supported labels",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 689,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 911,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Customize team and service label mappings",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1226,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 1754,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Copy",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Add service and team labels to a Deployment",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2191,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 2981,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Copy",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3661,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Switch to light theme",
+              "type": "radio"
+            },
+            {
+              "label": "Switch to system theme",
+              "type": "radio"
+            },
+            {
+              "label": "Switch to dark theme",
+              "type": "radio"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2826,
+          "mobileHeightPx": 3759
+        }
+      }
+    },
+    {
+      "id": "collect-data-ci-cd-integrations",
+      "type": "integrations",
+      "url": "https://docs.groundcover.com/collect-data/ci-cd-integrations",
+      "title": "CI/CD Integrations",
+      "summary": "Public integrations page with integrations sections.",
+      "discoveredFrom": "https://docs.groundcover.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Open table of contents",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "CI/CD Integrations | groundcover docs",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "llms.txt",
+              "type": "link"
+            },
+            {
+              "label": "Open table of contents",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.groundcover.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://www.groundcover.com/pricing",
+            "type": "pricing",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.groundcover.com/product/agent-mode",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://docs.groundcover.com/",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://www.groundcover.com/integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://www.groundcover.com/book-a-demo",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.groundcover.com/customer-stories",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://app.groundcover.com/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.groundcover.com/contact",
+            "type": "contact",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 15,
+        "attempts": [
+          {
+            "url": "https://app.groundcover.com/",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://docs.groundcover.com/collect-data/enrich-workloads-with-service-and-team-metadata",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "collect-data-enrich-workloads-with-service-and-team-metadata"
+          },
+          {
+            "url": "https://docs.groundcover.com/collect-data/ci-cd-integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "collect-data-ci-cd-integrations"
+          }
+        ]
+      }
+    }
+  }
 }

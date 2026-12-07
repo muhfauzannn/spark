@@ -190,9 +190,7 @@
           "layout": {
             "desktop": {
               "anchorY": 0,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 0,
@@ -207,12 +205,31 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            },
+            {
+              "label": "Create Account",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -243,16 +260,27 @@
             "links": [
               "Start for Free",
               "View Pricing"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Evaluate E"
+              "label": "Evaluate E",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Find F"
+              "label": "Find F",
+              "type": "tab"
+            },
+            {
+              "label": "Start for Free",
+              "type": "link"
+            },
+            {
+              "label": "View Pricing",
+              "type": "link"
             }
           ]
         },
@@ -277,8 +305,21 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Evaluate E",
+              "type": "tab"
+            },
+            {
+              "label": "Find F",
+              "type": "tab"
+            }
+          ]
         },
         {
           "region": "main",
@@ -301,6 +342,11 @@
               "anchorY": 988,
               "wrapperWidthPx": 390
             }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -328,6 +374,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -347,15 +396,11 @@
           "layout": {
             "desktop": {
               "anchorY": 3267,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 2627,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -370,20 +415,20 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Station Utilization"
+              "label": "Station Utilization",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Site Scores"
+              "label": "Site Scores",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "EV adoption"
+              "label": "EV adoption",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Rebates"
+              "label": "Rebates",
+              "type": "button"
             }
           ]
         },
@@ -404,9 +449,7 @@
           "layout": {
             "desktop": {
               "anchorY": 5095,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 4829,
@@ -422,12 +465,52 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Close sidebar"
+              "label": "Close sidebar",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Station utilization"
+            },
+            {
+              "label": "Station utilization",
+              "type": "button"
+            },
+            {
+              "label": "Traffic volume",
+              "type": "button"
+            },
+            {
+              "label": "EV penetration",
+              "type": "button"
+            },
+            {
+              "label": "Parcels",
+              "type": "button"
+            },
+            {
+              "label": "Zoning",
+              "type": "button"
+            },
+            {
+              "label": "Multi-family units",
+              "type": "button"
+            },
+            {
+              "label": "Power capacity",
+              "type": "button"
+            },
+            {
+              "label": "Signal strength",
+              "type": "button"
+            },
+            {
+              "label": "Try EVpin for free",
+              "type": "link"
+            },
+            {
+              "label": "View pricing plans",
+              "type": "link"
             }
           ]
         },
@@ -461,6 +544,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -495,36 +581,110 @@
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Location Data"
+              "label": "Location Data",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Design Site"
+              "label": "Design Site",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Cost Estimate"
+              "label": "Cost Estimate",
+              "type": "tab"
             },
             {
-              "type": "button",
-              "label": "About EV Adoption"
+              "label": "About EV Adoption",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Travel Patterns"
+              "label": "About Travel Patterns",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Existing Infrastructure"
+              "label": "About Existing Infrastructure",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Purchasing Power"
+              "label": "About Purchasing Power",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Policies and Incentives"
+              "label": "About Policies and Incentives",
+              "type": "button"
+            },
+            {
+              "label": "Location Data",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Utilization Score 4.6/5 EV Adoption 12.29% Travel Patterns 68,839 vehicles ",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "landing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9386,
+              "wrapperWidthPx": 534
+            }
+          },
+          "controls": [
+            {
+              "label": "About EV Adoption",
+              "type": "button"
+            },
+            {
+              "label": "About Travel Patterns",
+              "type": "button"
+            },
+            {
+              "label": "About Existing Infrastructure",
+              "type": "button"
+            },
+            {
+              "label": "About Purchasing Power",
+              "type": "button"
+            },
+            {
+              "label": "About Policies and Incentives",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EV Registration Breakdown EV adoption rate 12.3 % Total registered vehicles",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "landing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9638,
+              "wrapperWidthPx": 598
+            }
+          },
+          "controls": [
+            {
+              "label": "About Existing Infrastructure",
+              "type": "button"
+            },
+            {
+              "label": "About Purchasing Power",
+              "type": "button"
+            },
+            {
+              "label": "About Policies and Incentives",
+              "type": "button"
             }
           ]
         },
@@ -543,7 +703,7 @@
           "layout": {
             "desktop": {
               "anchorY": 10354,
-              "wrapperWidthPx": 808
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 10206,
@@ -560,8 +720,51 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Leave no stone unturned",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11364,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10595,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Leave no stone unturned"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try EVpin for free",
+              "type": "link"
+            },
+            {
+              "label": "View pricing plans",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -579,15 +782,11 @@
           "layout": {
             "desktop": {
               "anchorY": 365,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 11885,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -603,16 +802,92 @@
             "present": [
               "images",
               "lists"
+            ],
+            "headings": [
+              "You shouldn't need to open 18 tabs to qualify one charging site",
+              "Everything you need and more to evaluate charging sites.",
+              "AHJ data",
+              "Property contact info",
+              "Utility company",
+              "Filter stations",
+              "Driving direction",
+              "Crime rates",
+              "See the full picture, one map layer at a time",
+              "Disadvantaged communities",
+              "Median income",
+              "Power service areas"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Subscribe to updates"
+            },
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Start designing free",
+              "type": "link"
+            },
+            {
+              "label": "Evaluate",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Estimate",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Tracker",
+              "type": "link"
+            },
+            {
+              "label": "Terms of service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 13576,
+          "mobileHeightPx": 12696
+        }
+      }
     },
     {
       "id": "product",
@@ -638,9 +913,7 @@
           "layout": {
             "desktop": {
               "anchorY": 0,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 0,
@@ -655,12 +928,31 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            },
+            {
+              "label": "Create Account",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -679,7 +971,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 212,
+              "anchorY": 214,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
@@ -697,20 +989,28 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "1 Infinite Loop"
+              "label": "1 Infinite Loop",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "350 Fifth Ave"
+              "label": "350 Fifth Ave",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "290 Bremner Blvd"
+              "label": "290 Bremner Blvd",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Send"
+              "label": "Send",
+              "type": "button"
+            },
+            {
+              "label": "Get an API key",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
             }
           ]
         },
@@ -766,16 +1066,16 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "All stations"
+              "label": "All stations",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Tesla"
+              "label": "Tesla",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Non-Tesla"
+              "label": "Non-Tesla",
+              "type": "button"
             }
           ]
         },
@@ -807,20 +1107,20 @@
           },
           "controls": [
             {
-              "type": "radio",
-              "label": "Default"
+              "label": "Default",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Highway corridor"
+              "label": "Highway corridor",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Urban destination"
+              "label": "Urban destination",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Fleet depot"
+              "label": "Fleet depot",
+              "type": "radio"
             },
             {
               "type": "disclosure",
@@ -833,6 +1133,18 @@
             {
               "type": "disclosure",
               "label": "all 8 signals"
+            },
+            {
+              "label": "DC fast chargers",
+              "type": "button"
+            },
+            {
+              "label": "10 miles",
+              "type": "button"
+            },
+            {
+              "label": "all 8 signals",
+              "type": "button"
             }
           ]
         },
@@ -858,9 +1170,7 @@
             },
             "mobile": {
               "anchorY": 4871,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -878,16 +1188,28 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "TypeScript"
+              "label": "TypeScript",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Python"
+              "label": "Python",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "cURL"
+              "label": "cURL",
+              "type": "button"
+            },
+            {
+              "label": "API reference",
+              "type": "link"
+            },
+            {
+              "label": "OpenAPI spec",
+              "type": "link"
+            },
+            {
+              "label": "llms.txt",
+              "type": "link"
             }
           ]
         },
@@ -906,7 +1228,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4776,
-              "wrapperWidthPx": 691
+              "wrapperWidthPx": 1200
             },
             "mobile": {
               "anchorY": 6330,
@@ -918,7 +1240,17 @@
               "Get an API key",
               "Read the docs"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get an API key",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -936,15 +1268,11 @@
           "layout": {
             "desktop": {
               "anchorY": 365,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 6670,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -960,16 +1288,88 @@
             "present": [
               "images",
               "lists"
+            ],
+            "headings": [
+              "See how the stations nearby really perform.",
+              "Choose what matters to you.",
+              "One endpoint. Any stack.",
+              "Address or coordinates",
+              "One bearer token",
+              "OpenAPI 3.1 spec",
+              "Ready for AI agents",
+              "Put site scoring in your pipeline."
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Subscribe to updates"
+            },
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Start designing free",
+              "type": "link"
+            },
+            {
+              "label": "Evaluate",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Estimate",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Tracker",
+              "type": "link"
+            },
+            {
+              "label": "Terms of service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5212,
+          "mobileHeightPx": 7481
+        }
+      }
     },
     {
       "id": "resources",
@@ -995,9 +1395,7 @@
           "layout": {
             "desktop": {
               "anchorY": 0,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 0,
@@ -1012,12 +1410,51 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Tracker",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Spexbook",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            },
+            {
+              "label": "Create Account",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1053,6 +1490,14 @@
             {
               "type": "disclosure",
               "label": "Subscribe to updates"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
+            },
+            {
+              "label": "Tue Aug 18 2026",
+              "type": "link"
             }
           ]
         },
@@ -1070,9 +1515,7 @@
           "layout": {
             "desktop": {
               "anchorY": 444,
-              "wrapperWidthPx": 1032,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 583,
@@ -1086,8 +1529,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Auto-connect equipment: EVpin can draw your conduits for you",
+              "type": "button"
+            },
+            {
+              "label": "Tue Aug 18 2026",
+              "type": "link"
+            },
+            {
+              "label": "Fri Aug 14 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1103,7 +1563,7 @@
           "layout": {
             "desktop": {
               "anchorY": 622,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 837,
@@ -1117,8 +1577,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Introducing Version History",
+              "type": "button"
+            },
+            {
+              "label": "Fri Aug 14 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed Aug 12 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1134,7 +1611,7 @@
           "layout": {
             "desktop": {
               "anchorY": 772,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 1063,
@@ -1148,8 +1625,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Station Open Date",
+              "type": "button"
+            },
+            {
+              "label": "Wed Aug 12 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Aug 06 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1165,7 +1659,7 @@
           "layout": {
             "desktop": {
               "anchorY": 922,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 1289,
@@ -1180,8 +1674,25 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Add parking signs, equipment pads, and fencing",
+              "type": "button"
+            },
+            {
+              "label": "Thu Aug 06 2026",
+              "type": "link"
+            },
+            {
+              "label": "Fri Jul 31 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1197,7 +1708,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1072,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 1543,
@@ -1211,8 +1722,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "We've added support for Google satellite imagery",
+              "type": "button"
+            },
+            {
+              "label": "Fri Jul 31 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed Jul 29 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1228,7 +1756,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1222,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 1797,
@@ -1242,8 +1770,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Introducing Angled Stalls",
+              "type": "button"
+            },
+            {
+              "label": "Wed Jul 29 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Jul 23 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1259,7 +1804,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1372,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 2023,
@@ -1274,8 +1819,25 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Five new Design Mode features",
+              "type": "button"
+            },
+            {
+              "label": "Thu Jul 23 2026",
+              "type": "link"
+            },
+            {
+              "label": "Tue Jul 14 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1291,7 +1853,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1522,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 2249,
@@ -1305,8 +1867,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Three-month trends and full station insights Max",
+              "type": "button"
+            },
+            {
+              "label": "Tue Jul 14 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed Jul 08 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1322,7 +1901,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1672,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 2503,
@@ -1336,8 +1915,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "You can now limit project visibility by user",
+              "type": "button"
+            },
+            {
+              "label": "Wed Jul 08 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Jul 02 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1353,7 +1949,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1822,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 2757,
@@ -1367,8 +1963,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Control how your layout appears on the report",
+              "type": "button"
+            },
+            {
+              "label": "Thu Jul 02 2026",
+              "type": "link"
+            },
+            {
+              "label": "Mon Jun 29 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1384,7 +1997,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1972,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 3011,
@@ -1396,7 +2009,21 @@
               "Mon Jun 29 2026",
               "Mon Jun 15 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Assign projects to your team inside EVpin Pro",
+              "type": "button"
+            },
+            {
+              "label": "Mon Jun 29 2026",
+              "type": "link"
+            },
+            {
+              "label": "Mon Jun 15 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1412,7 +2039,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2102,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 3245,
@@ -1424,7 +2051,21 @@
               "Mon Jun 15 2026",
               "Tue Jun 09 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Add text labels to your entire design in a click",
+              "type": "button"
+            },
+            {
+              "label": "Mon Jun 15 2026",
+              "type": "link"
+            },
+            {
+              "label": "Tue Jun 09 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1440,7 +2081,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2232,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 3479,
@@ -1452,7 +2093,21 @@
               "Tue Jun 09 2026",
               "Thu Jun 04 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Your clients can sign off on your layouts",
+              "type": "button"
+            },
+            {
+              "label": "Tue Jun 09 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Jun 04 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1468,7 +2123,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2362,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 3713,
@@ -1480,7 +2135,21 @@
               "Thu Jun 04 2026",
               "Wed May 20 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Design mode improvements",
+              "type": "button"
+            },
+            {
+              "label": "Thu Jun 04 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed May 20 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1496,7 +2165,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2492,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 3919,
@@ -1508,7 +2177,21 @@
               "Wed May 20 2026",
               "Thu May 14 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Driving Directions",
+              "type": "button"
+            },
+            {
+              "label": "Wed May 20 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu May 14 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1524,7 +2207,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2622,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 4125,
@@ -1536,7 +2219,21 @@
               "Thu May 14 2026",
               "Tue May 05 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Introducing Estimate Templates",
+              "type": "button"
+            },
+            {
+              "label": "Thu May 14 2026",
+              "type": "link"
+            },
+            {
+              "label": "Tue May 05 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1552,7 +2249,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2752,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 4331,
@@ -1564,7 +2261,21 @@
               "Tue May 05 2026",
               "Wed Apr 29 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Average Utilization Breakdowns Max",
+              "type": "button"
+            },
+            {
+              "label": "Tue May 05 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed Apr 29 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1580,7 +2291,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2882,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 4565,
@@ -1592,7 +2303,21 @@
               "Wed Apr 29 2026",
               "Wed Apr 15 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "🗺️ My Projects",
+              "type": "button"
+            },
+            {
+              "label": "Wed Apr 29 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed Apr 15 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1608,7 +2333,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3012,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 4771,
@@ -1620,7 +2345,21 @@
               "Wed Apr 15 2026",
               "Mon Apr 06 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Property Contact Info is Finally Here",
+              "type": "button"
+            },
+            {
+              "label": "Wed Apr 15 2026",
+              "type": "link"
+            },
+            {
+              "label": "Mon Apr 06 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1636,7 +2375,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3142,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 5005,
@@ -1648,7 +2387,21 @@
               "Mon Apr 06 2026",
               "Wed Mar 18 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Right click to copy address/measure",
+              "type": "button"
+            },
+            {
+              "label": "Mon Apr 06 2026",
+              "type": "link"
+            },
+            {
+              "label": "Wed Mar 18 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1664,7 +2417,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3272,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 5239,
@@ -1676,7 +2429,21 @@
               "Wed Mar 18 2026",
               "Thu Mar 12 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Station filters just got better",
+              "type": "button"
+            },
+            {
+              "label": "Wed Mar 18 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Mar 12 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1692,7 +2459,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3402,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 5445,
@@ -1704,7 +2471,21 @@
               "Thu Mar 12 2026",
               "Tue Mar 03 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Conduits runs just got smarter",
+              "type": "button"
+            },
+            {
+              "label": "Thu Mar 12 2026",
+              "type": "link"
+            },
+            {
+              "label": "Tue Mar 03 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1720,7 +2501,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3532,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 5651,
@@ -1732,7 +2513,21 @@
               "Tue Mar 03 2026",
               "Thu Feb 26 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Disadvantaged Communities",
+              "type": "button"
+            },
+            {
+              "label": "Tue Mar 03 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Feb 26 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1748,7 +2543,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3662,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 5857,
@@ -1760,7 +2555,21 @@
               "Thu Feb 26 2026",
               "Thu Feb 12 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiple design layouts",
+              "type": "button"
+            },
+            {
+              "label": "Thu Feb 26 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Feb 12 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1776,7 +2585,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3792,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 6063,
@@ -1788,7 +2597,21 @@
               "Thu Feb 12 2026",
               "Thu Feb 05 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Amenity breakdown by type",
+              "type": "button"
+            },
+            {
+              "label": "Thu Feb 12 2026",
+              "type": "link"
+            },
+            {
+              "label": "Thu Feb 05 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1804,7 +2627,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3922,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 6269,
@@ -1816,7 +2639,21 @@
               "Thu Feb 05 2026",
               "Tue Jan 27 2026"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Right-click to make stalls ADA compliant",
+              "type": "button"
+            },
+            {
+              "label": "Thu Feb 05 2026",
+              "type": "link"
+            },
+            {
+              "label": "Tue Jan 27 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1832,7 +2669,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4052,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 6503,
@@ -1844,7 +2681,21 @@
               "Tue Jan 27 2026",
               "Mon Nov 24 2025"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Parcel boundaries, right where you need them",
+              "type": "button"
+            },
+            {
+              "label": "Tue Jan 27 2026",
+              "type": "link"
+            },
+            {
+              "label": "Mon Nov 24 2025",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1860,7 +2711,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4182,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 6737,
@@ -1872,7 +2723,21 @@
               "Mon Nov 24 2025",
               "Wed Nov 12 2025"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Multiplayer Mode",
+              "type": "button"
+            },
+            {
+              "label": "Mon Nov 24 2025",
+              "type": "link"
+            },
+            {
+              "label": "Wed Nov 12 2025",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1888,7 +2753,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4312,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 6943,
@@ -1900,7 +2765,21 @@
               "Wed Nov 12 2025",
               "Fri Nov 07 2025"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Introducing Auto Layout",
+              "type": "button"
+            },
+            {
+              "label": "Wed Nov 12 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Nov 07 2025",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1916,7 +2795,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4442,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 7149,
@@ -1928,7 +2807,21 @@
               "Fri Nov 07 2025",
               "Tue Oct 21 2025"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Comps multi family properties Pro",
+              "type": "button"
+            },
+            {
+              "label": "Fri Nov 07 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Oct 21 2025",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1945,7 +2838,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4572,
-              "wrapperWidthPx": 1032
+              "wrapperWidthPx": 672
             },
             "mobile": {
               "anchorY": 7383,
@@ -2012,6 +2905,2106 @@
             {
               "type": "disclosure",
               "label": "State EV Registration Data"
+            },
+            {
+              "label": "Right click to add bollards",
+              "type": "button"
+            },
+            {
+              "label": "Tue Oct 21 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Oct 14 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Discover multifamily units that offer parking Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4702,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 7589,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Discover multifamily units that offer parking Pro",
+              "type": "button"
+            },
+            {
+              "label": "Tue Oct 14 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Sep 30 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Add Wheel Stops",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4832,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 7823,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Add Wheel Stops",
+              "type": "button"
+            },
+            {
+              "label": "Tue Sep 30 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Aug 29 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The U.S. multi-family landscape in one map.",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4962,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 8029,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "The U.S. multi-family landscape in one map.",
+              "type": "button"
+            },
+            {
+              "label": "Fri Aug 29 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Aug 22 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Design Mode Update: Ungroup Elements",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5092,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 8263,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Design Mode Update: Ungroup Elements",
+              "type": "button"
+            },
+            {
+              "label": "Fri Aug 22 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Aug 19 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EVpin is now live in Canada 🇨🇦",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5222,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 8497,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EVpin is now live in Canada 🇨🇦",
+              "type": "button"
+            },
+            {
+              "label": "Tue Aug 19 2025",
+              "type": "link"
+            },
+            {
+              "label": "Thu Aug 07 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Find hotels that offer EV charging as an amenity",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5352,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 8703,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Find hotels that offer EV charging as an amenity",
+              "type": "button"
+            },
+            {
+              "label": "Thu Aug 07 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Summarize estimates in one click Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5482,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 8937,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Summarize estimates in one click Pro",
+              "type": "button"
+            },
+            {
+              "label": "Thu Aug 07 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Aug 01 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Add bollards, search by lat/long, and new station filters",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5612,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 9171,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Add bollards, search by lat/long, and new station filters",
+              "type": "button"
+            },
+            {
+              "label": "Fri Aug 01 2025",
+              "type": "link"
+            },
+            {
+              "label": "Mon Jul 28 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Avg Nearby Utilization Of Existing Sites Pro Max",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5742,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 9405,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Avg Nearby Utilization Of Existing Sites Pro Max",
+              "type": "button"
+            },
+            {
+              "label": "Mon Jul 28 2025",
+              "type": "link"
+            },
+            {
+              "label": "Mon Jun 16 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "State EV Registration Data",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5872,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 9667,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "State EV Registration Data",
+              "type": "button"
+            },
+            {
+              "label": "Mon Jun 16 2025",
+              "type": "link"
+            },
+            {
+              "label": "Wed May 28 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Introducing EVpin AI Chat Max",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6002,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 9873,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Introducing EVpin AI Chat Max",
+              "type": "button"
+            },
+            {
+              "label": "Wed May 28 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue May 27 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Batch generate reports using excel Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6132,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 10079,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Batch generate reports using excel Pro",
+              "type": "button"
+            },
+            {
+              "label": "Tue May 27 2025",
+              "type": "link"
+            },
+            {
+              "label": "Wed Apr 23 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Find the AHJ for any address",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6262,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 10313,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Find the AHJ for any address",
+              "type": "button"
+            },
+            {
+              "label": "Wed Apr 23 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Apr 04 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Expanded Power Capacity Coverage",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6392,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 10519,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Expanded Power Capacity Coverage",
+              "type": "button"
+            },
+            {
+              "label": "Fri Apr 04 2025",
+              "type": "link"
+            },
+            {
+              "label": "Wed Apr 02 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EVpin Max Max",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6522,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 10753,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EVpin Max Max",
+              "type": "button"
+            },
+            {
+              "label": "Wed Apr 02 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Apr 01 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Google Street View",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6652,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 10959,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Google Street View",
+              "type": "button"
+            },
+            {
+              "label": "Tue Apr 01 2025",
+              "type": "link"
+            },
+            {
+              "label": "Mon Mar 31 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EVpin Dashboard",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6782,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 11165,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EVpin Dashboard",
+              "type": "button"
+            },
+            {
+              "label": "Mon Mar 31 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Mar 14 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Adjustable access aisle",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6912,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 11371,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Adjustable access aisle",
+              "type": "button"
+            },
+            {
+              "label": "Fri Mar 14 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Power Service Area map overhaul",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7042,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 11577,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Power Service Area map overhaul",
+              "type": "button"
+            },
+            {
+              "label": "Fri Mar 14 2025",
+              "type": "link"
+            },
+            {
+              "label": "Wed Mar 12 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Power cabinet sizing",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7172,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 11811,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Power cabinet sizing",
+              "type": "button"
+            },
+            {
+              "label": "Wed Mar 12 2025",
+              "type": "link"
+            },
+            {
+              "label": "Thu Mar 06 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EV penetration map layer Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7302,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 12017,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EV penetration map layer Pro",
+              "type": "button"
+            },
+            {
+              "label": "Thu Mar 06 2025",
+              "type": "link"
+            },
+            {
+              "label": "Wed Mar 05 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Measure tool",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7432,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 12223,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Measure tool",
+              "type": "button"
+            },
+            {
+              "label": "Wed Mar 05 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Feb 28 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EV Registration 2024 data is out",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7562,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 12429,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EV Registration 2024 data is out",
+              "type": "button"
+            },
+            {
+              "label": "Fri Feb 28 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Feb 21 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Numerical markers",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7692,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 12663,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Numerical markers",
+              "type": "button"
+            },
+            {
+              "label": "Fri Feb 21 2025",
+              "type": "link"
+            },
+            {
+              "label": "Thu Feb 20 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Median income map layer Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7822,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 12869,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Median income map layer Pro",
+              "type": "button"
+            },
+            {
+              "label": "Thu Feb 20 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Feb 11 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "No more limits. Discover charging stations by panning the map.",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7952,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 13075,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "No more limits. Discover charging stations by panning the map.",
+              "type": "button"
+            },
+            {
+              "label": "Tue Feb 11 2025",
+              "type": "link"
+            },
+            {
+              "label": "Fri Jan 10 2025",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Leave no stone unturned with our new nationwide EV registration data",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8110,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 13337,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Leave no stone unturned with our new nationwide EV registration data",
+              "type": "button"
+            },
+            {
+              "label": "Fri Jan 10 2025",
+              "type": "link"
+            },
+            {
+              "label": "Tue Dec 31 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Adjust Stalls Width",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8268,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 13599,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Adjust Stalls Width",
+              "type": "button"
+            },
+            {
+              "label": "Tue Dec 31 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed Dec 11 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EV Ordinance Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8398,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 13805,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EV Ordinance Pro",
+              "type": "button"
+            },
+            {
+              "label": "Wed Dec 11 2024",
+              "type": "link"
+            },
+            {
+              "label": "Fri Dec 06 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Add notes, select between primary and secondary conduit types",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8528,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 14011,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Add notes, select between primary and secondary conduit types",
+              "type": "button"
+            },
+            {
+              "label": "Fri Dec 06 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Nov 19 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "High resolution satellite imagery",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8686,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 14273,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "High resolution satellite imagery",
+              "type": "button"
+            },
+            {
+              "label": "Tue Nov 19 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Oct 31 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Cellular Signal Strength Map",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8816,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 14479,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Cellular Signal Strength Map",
+              "type": "button"
+            },
+            {
+              "label": "Thu Oct 31 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Oct 24 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A bunch of feature improvements in one update.",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8946,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 14685,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "A bunch of feature improvements in one update.",
+              "type": "button"
+            },
+            {
+              "label": "Thu Oct 24 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Oct 10 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Generate true-to-scale layouts in minutes",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9076,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 14919,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Generate true-to-scale layouts in minutes",
+              "type": "button"
+            },
+            {
+              "label": "Thu Oct 10 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed Oct 09 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Download to PDF",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9206,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 15153,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Download to PDF",
+              "type": "button"
+            },
+            {
+              "label": "Wed Oct 09 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Oct 08 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Rebates Tracker",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9336,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 15359,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Rebates Tracker",
+              "type": "button"
+            },
+            {
+              "label": "Tue Oct 08 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Sep 26 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EV Charging Infrastructure Tracker",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9466,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 15565,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EV Charging Infrastructure Tracker",
+              "type": "button"
+            },
+            {
+              "label": "Thu Sep 26 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Sep 24 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Site Reviews & Upcoming Locations",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9596,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 15799,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Site Reviews & Upcoming Locations",
+              "type": "button"
+            },
+            {
+              "label": "Tue Sep 24 2024",
+              "type": "link"
+            },
+            {
+              "label": "Mon Sep 23 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "We're now EVpin.com!",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9726,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 16033,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "We're now EVpin.com!",
+              "type": "button"
+            },
+            {
+              "label": "Mon Sep 23 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Aug 22 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Identify Multi-family Units in Seconds Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9856,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 16239,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Identify Multi-family Units in Seconds Pro",
+              "type": "button"
+            },
+            {
+              "label": "Thu Aug 22 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Aug 20 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Site Estimates Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9986,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 16473,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Site Estimates Pro",
+              "type": "button"
+            },
+            {
+              "label": "Tue Aug 20 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Jul 09 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Zoning Data Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10116,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 16679,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Zoning Data Pro",
+              "type": "button"
+            },
+            {
+              "label": "Tue Jul 09 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Jul 02 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Power Capacity Map Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10246,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 16885,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Power Capacity Map Pro",
+              "type": "button"
+            },
+            {
+              "label": "Tue Jul 02 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed Jun 19 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tesla Planned Sites Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10376,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 17091,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Tesla Planned Sites Pro",
+              "type": "button"
+            },
+            {
+              "label": "Wed Jun 19 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Jun 06 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "New Report Design",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10506,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 17297,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "New Report Design",
+              "type": "button"
+            },
+            {
+              "label": "Thu Jun 06 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed May 22 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Batch Search Max",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10636,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 17503,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Batch Search Max",
+              "type": "button"
+            },
+            {
+              "label": "Wed May 22 2024",
+              "type": "link"
+            },
+            {
+              "label": "Mon May 06 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Socioeconomic Maps",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10766,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 17709,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Socioeconomic Maps",
+              "type": "button"
+            },
+            {
+              "label": "Mon May 06 2024",
+              "type": "link"
+            },
+            {
+              "label": "Mon Apr 22 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Report Customization",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10896,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 17915,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Report Customization",
+              "type": "button"
+            },
+            {
+              "label": "Mon Apr 22 2024",
+              "type": "link"
+            },
+            {
+              "label": "Thu Apr 11 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Utilization Updates Pro",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11026,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 18121,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Utilization Updates Pro",
+              "type": "button"
+            },
+            {
+              "label": "Thu Apr 11 2024",
+              "type": "link"
+            },
+            {
+              "label": "Mon Mar 04 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Traffic Data w/ Filters",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11156,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 18327,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Traffic Data w/ Filters",
+              "type": "button"
+            },
+            {
+              "label": "Mon Mar 04 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Feb 13 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Population Density & 30C Credit",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11286,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 18533,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Population Density & 30C Credit",
+              "type": "button"
+            },
+            {
+              "label": "Tue Feb 13 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed Jan 24 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Weather Impact on Range",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11416,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 18767,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Weather Impact on Range",
+              "type": "button"
+            },
+            {
+              "label": "Wed Jan 24 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed Jan 17 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Unlimited Renders. Unbeatable Fee. Max",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11546,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 18973,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Unlimited Renders. Unbeatable Fee. Max",
+              "type": "button"
+            },
+            {
+              "label": "Wed Jan 17 2024",
+              "type": "link"
+            },
+            {
+              "label": "Tue Jan 09 2024",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Interactive Reports",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11676,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 19207,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Interactive Reports",
+              "type": "button"
+            },
+            {
+              "label": "Tue Jan 09 2024",
+              "type": "link"
+            },
+            {
+              "label": "Wed Dec 06 2023",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Rebates & Incentives",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11806,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 19413,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Rebates & Incentives",
+              "type": "button"
+            },
+            {
+              "label": "Wed Dec 06 2023",
+              "type": "link"
+            },
+            {
+              "label": "Wed Nov 29 2023",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Designer Mode",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11936,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 19619,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Designer Mode",
+              "type": "button"
+            },
+            {
+              "label": "Wed Nov 29 2023",
+              "type": "link"
+            },
+            {
+              "label": "Tue Sep 19 2023",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Violent & Property Crime Data",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12066,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 19825,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Violent & Property Crime Data",
+              "type": "button"
+            },
+            {
+              "label": "Tue Sep 19 2023",
+              "type": "link"
+            },
+            {
+              "label": "Wed Sep 06 2023",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Power Service Areas & Nearby Chargers",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12196,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 20031,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Power Service Areas & Nearby Chargers",
+              "type": "button"
+            },
+            {
+              "label": "Wed Sep 06 2023",
+              "type": "link"
+            },
+            {
+              "label": "Thu Aug 31 2023",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EV Registrations on a Zipcode & County Level",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12326,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 20265,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "EV Registrations on a Zipcode & County Level",
+              "type": "button"
+            },
+            {
+              "label": "Thu Aug 31 2023",
+              "type": "link"
+            },
+            {
+              "label": "Fri Aug 25 2023",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Calculate a 1 mile distance from a highway exit",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12456,
+              "wrapperWidthPx": 672
+            },
+            "mobile": {
+              "anchorY": 20499,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Calculate a 1 mile distance from a highway exit",
+              "type": "button"
+            },
+            {
+              "label": "Fri Aug 25 2023",
+              "type": "link"
             }
           ]
         },
@@ -2031,15 +5024,11 @@
           "layout": {
             "desktop": {
               "anchorY": 365,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 20785,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -2047,7 +5036,15 @@
               "Auto-connect equipment: EVpin can draw your conduits for you",
               "Introducing Version History",
               "Station Open Date",
-              "Add parking signs, equipment pads, and fencing"
+              "Add parking signs, equipment pads, and fencing",
+              "We've added support for Google satellite imagery",
+              "Introducing Angled Stalls",
+              "Five new Design Mode features",
+              "Three-month trends and full station insights Max",
+              "You can now limit project visibility by user",
+              "Control how your layout appears on the report",
+              "Assign projects to your team inside EVpin Pro",
+              "Add text labels to your entire design in a click"
             ],
             "links": [
               "EVpin home",
@@ -2061,16 +5058,1608 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Subscribe to updates"
+            },
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Start designing free",
+              "type": "link"
+            },
+            {
+              "label": "Evaluate",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Estimate",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Tracker",
+              "type": "link"
+            },
+            {
+              "label": "Terms of service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 13249,
+          "mobileHeightPx": 21596
+        }
+      }
+    },
+    {
+      "id": "product-estimate",
+      "type": "product",
+      "url": "https://www.evpin.com/product/estimate",
+      "title": "Estimate",
+      "summary": "Public product page with hero, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            },
+            {
+              "label": "Create Account",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Your construction estimate, the second you finish the design.",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 172,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 140,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start an estimate",
+              "type": "link"
+            },
+            {
+              "label": "See a sample",
+              "type": "button"
+            },
+            {
+              "label": "Close sidebar",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A takeoff usually lives in a clunky spreadsheet — counting pads, measuring ",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1631,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1367,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Five tools to price one site",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2269,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1936,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get your week back"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start estimating free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Every quantity, pulled from what you drew.",
+          "observation": "Groups 6 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3525,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3104,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Concrete",
+              "Trenching & boring",
+              "Wire",
+              "Asphalt",
+              "Equipment",
+              "Engineering & labor"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The single-line that gets the utility talking.",
+          "observation": "Contains table. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4321,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4628,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your DC fast charger starts at $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6081,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6983,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "West Coast",
+              "type": "tab"
+            },
+            {
+              "label": "East Coast",
+              "type": "tab"
+            },
+            {
+              "label": "Canada",
+              "type": "tab"
+            },
+            {
+              "label": "Close sidebar",
+              "type": "button"
+            },
+            {
+              "label": "Try EVpin for free",
+              "type": "link"
+            },
+            {
+              "label": "View pricing plans",
+              "type": "link"
+            },
+            {
+              "label": "West Coast",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Set it up once. The whole team pulls from it.",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7314,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7834,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Hardware defaults",
+              "Your line items",
+              "Level 2 and DC fast"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Stop counting by hand. Start drawing.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7910,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 8818,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start an estimate",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 12 supporting headings or labels. Exposes 13 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 365,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9158,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Five tools to price one site",
+              "Get your week back",
+              "Every quantity, pulled from what you drew.",
+              "Concrete",
+              "Trenching & boring",
+              "Wire",
+              "Asphalt",
+              "Equipment",
+              "Engineering & labor",
+              "The single-line that gets the utility talking.",
+              "Your DC fast charger starts at $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1",
+              "Set it up once. The whole team pulls from it."
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Start designing free",
+              "type": "link"
+            },
+            {
+              "label": "Evaluate",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Estimate",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Tracker",
+              "type": "link"
+            },
+            {
+              "label": "Terms of service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8322,
+          "mobileHeightPx": 9969
+        }
+      }
+    },
+    {
+      "id": "tutorials",
+      "type": "content",
+      "url": "https://www.evpin.com/tutorials",
+      "title": "Tutorials",
+      "summary": "Public content page with form, content grid, work gallery, pricing sections.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "EVpin Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Toggle dark mode",
+              "type": "button"
+            },
+            {
+              "label": "Open EVpin",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Learn EVpin, one task at a time",
+          "observation": "Shows 1 form fields. Exposes 6 recorded controls.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 120,
+              "wrapperWidthPx": 673
+            },
+            "mobile": {
+              "anchorY": 120,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Getting started5",
+              "type": "link"
+            },
+            {
+              "label": "Evaluating sites41",
+              "type": "link"
+            },
+            {
+              "label": "Designing layouts62",
+              "type": "link"
+            },
+            {
+              "label": "Estimates and reports26",
+              "type": "link"
+            },
+            {
+              "label": "Managing projects21",
+              "type": "link"
+            },
+            {
+              "label": "Workspace and billing16",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search tutorials",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Getting started",
+          "observation": "Groups 5 supporting headings or labels. Exposes 11 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 449,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 674,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to sign in to EVpin",
+              "How to find your way around the dashboard",
+              "How to evaluate your first site",
+              "How to go from evaluating a site to designing it",
+              "How to open a project from the dashboard"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to sign in to EVpin Sign in with your email address and password and land on your dashboard.",
+              "type": "link"
+            },
+            {
+              "label": "How to find your way around the dashboard Learn what the dashboard's cards, project list and sid",
+              "type": "link"
+            },
+            {
+              "label": "How to evaluate your first site Look up an address on the Evaluate map, read its stats and get a",
+              "type": "link"
+            },
+            {
+              "label": "How to go from evaluating a site to designing it Switch a site from the Evaluate map to the Desi",
+              "type": "link"
+            },
+            {
+              "label": "How to open a project from the dashboard Reopen a saved project on the Evaluate map or straight ",
+              "type": "link"
+            },
+            {
+              "label": "Getting started5",
+              "type": "link"
+            },
+            {
+              "label": "Evaluating sites41",
+              "type": "link"
+            },
+            {
+              "label": "Designing layouts62",
+              "type": "link"
+            },
+            {
+              "label": "Estimates and reports26",
+              "type": "link"
+            },
+            {
+              "label": "Managing projects21",
+              "type": "link"
+            },
+            {
+              "label": "Workspace and billing16",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Evaluating sites",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1147,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2120,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "SCORING A SITE",
+              "How to look up an address on the Evaluate map",
+              "How to ask EVpin Intelligence a question",
+              "How to get a utilization score for an address",
+              "How to leave factors out of a score",
+              "How to forecast a station's utilization",
+              "How to find the rebates a site qualifies for",
+              "How to check EV registrations near a site",
+              "How to find a parcel's owner contacts",
+              "FINDING SITES",
+              "How to find areas that meet your site requirements",
+              "How to combine requirements in Advanced search"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to look up an address on the Evaluate map Search for a site on the Evaluate map and open its",
+              "type": "link"
+            },
+            {
+              "label": "How to ask EVpin Intelligence a question Ask EVpin's chat about charging stations, EV adoption o",
+              "type": "link"
+            },
+            {
+              "label": "How to get a utilization score for an address Get the utilization score EVpin gives a site for a",
+              "type": "link"
+            },
+            {
+              "label": "How to leave factors out of a score Turn off the score factors that don't matter for a site and ",
+              "type": "link"
+            },
+            {
+              "label": "How to forecast a station's utilization Describe a planned charging station and run a five-year ",
+              "type": "link"
+            },
+            {
+              "label": "How to find the rebates a site qualifies for List the incentive programs that could pay for char",
+              "type": "link"
+            },
+            {
+              "label": "How to check EV registrations near a site See how many electric vehicles are registered around a",
+              "type": "link"
+            },
+            {
+              "label": "How to find a parcel's owner contacts Look up the phone, email and business address of a parcel'",
+              "type": "link"
+            },
+            {
+              "label": "How to find areas that meet your site requirements Pick a place, say what a charging site needs,",
+              "type": "link"
+            },
+            {
+              "label": "How to combine requirements in Advanced search Add more requirements to an advanced search and c",
+              "type": "link"
+            },
+            {
+              "label": "How to change the map style on the Evaluate map Switch the Evaluate map between the street map, ",
+              "type": "link"
+            },
+            {
+              "label": "How to open Street View on the Evaluate map Turn on Street View on the Evaluate map and click a ",
+              "type": "link"
+            },
+            {
+              "label": "How to measure a distance on the Evaluate map Right-click the Evaluate map to measure the length",
+              "type": "link"
+            },
+            {
+              "label": "How to draw a radius circle on the Evaluate map Right-click the Evaluate map to draw a circle ar",
+              "type": "link"
+            },
+            {
+              "label": "How to copy a location from the Evaluate map Right-click a spot on the Evaluate map to copy its ",
+              "type": "link"
+            },
+            {
+              "label": "How to find the driving distance from a site to nearby places Measure the drive from a site to t",
+              "type": "link"
+            },
+            {
+              "label": "How to switch the Evaluate map between the US and Canada Change the Evaluate map's region to Can",
+              "type": "link"
+            },
+            {
+              "label": "How to see existing charging stations on the map Show the charging stations around a site, narro",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Designing layouts",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5094,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13121,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "STALLS",
+              "How to add charging stalls to a design",
+              "How to change the width of stalls",
+              "How to show the width of stalls on a design",
+              "How to angle charging stalls",
+              "How to adjust the island width of stalls",
+              "How to rotate equipment on a design",
+              "How to add bollards to stalls",
+              "How to add wheel stops to stalls",
+              "How to add parking signs to stalls",
+              "How to change a stall's stencil",
+              "How to assign connector types to stalls"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to add charging stalls to a design Generate a row of chargers on the Design page, move it in",
+              "type": "link"
+            },
+            {
+              "label": "How to change the width of stalls Make a charging stall wider or narrower from the size bar abov",
+              "type": "link"
+            },
+            {
+              "label": "How to show the width of stalls on a design Label each stall with its width under the row, from ",
+              "type": "link"
+            },
+            {
+              "label": "How to angle charging stalls Generate a row of 60° or 45° charging stalls on the Design page for",
+              "type": "link"
+            },
+            {
+              "label": "How to adjust the island width of stalls Widen or narrow the hatched island between island-layou",
+              "type": "link"
+            },
+            {
+              "label": "How to rotate equipment on a design Turn a row of charging stalls to match the angle of the pain",
+              "type": "link"
+            },
+            {
+              "label": "How to add bollards to stalls Put protective bollards in front of the chargers on a design's cha",
+              "type": "link"
+            },
+            {
+              "label": "How to add wheel stops to stalls Add wheel stops to the charging stalls on a design from the rig",
+              "type": "link"
+            },
+            {
+              "label": "How to add parking signs to stalls Add an EV parking sign to each charging stall on a design fro",
+              "type": "link"
+            },
+            {
+              "label": "How to change a stall's stencil Change the text painted on a charging stall, such as EV Charging",
+              "type": "link"
+            },
+            {
+              "label": "How to assign connector types to stalls Mark which connector, such as CCS or NACS, each charging",
+              "type": "link"
+            },
+            {
+              "label": "How to pick a charger model for stalls Give the chargers on your stalls a model from the catalog",
+              "type": "link"
+            },
+            {
+              "label": "How to make stalls ADA compliant Turn a pair of charging stalls into an accessible stall with an",
+              "type": "link"
+            },
+            {
+              "label": "How to show the accessibility icon on a stall Paint the accessibility symbol on the left or righ",
+              "type": "link"
+            },
+            {
+              "label": "How to mark stalls as EV ready Turn charging stalls into non-EV stalls marked EV Ready or EV Cap",
+              "type": "link"
+            },
+            {
+              "label": "How to add a path of travel Draw the accessible route from the charging stalls to the building e",
+              "type": "link"
+            },
+            {
+              "label": "How to tidy up stalls and paths of travel Snap stalls and paths of travel that almost touch into",
+              "type": "link"
+            },
+            {
+              "label": "How to add a point of connection Mark where the utility service enters the site and connect it t",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Estimates and reports",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10615,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 29088,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "PRICING TEMPLATES",
+              "How to create a pricing template for a region",
+              "How to add an item to a pricing template",
+              "How to change a price in a pricing template",
+              "ESTIMATES",
+              "How to create an estimate",
+              "How to see what a design costs",
+              "How to turn a cost preview into an editable estimate",
+              "How to use a pricing template in an estimate",
+              "How to add a line item to an estimate",
+              "How to add overhead and sales tax to an estimate",
+              "How to apply a rebate to an estimate"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to create a pricing template for a region Create a pricing template for the states you work ",
+              "type": "link"
+            },
+            {
+              "label": "How to add an item to a pricing template Add a charger or other piece of equipment with its own ",
+              "type": "link"
+            },
+            {
+              "label": "How to change a price in a pricing template Edit the unit cost of an item in a pricing template ",
+              "type": "link"
+            },
+            {
+              "label": "How to create an estimate Turn a design into an estimate and type your own unit price on each li",
+              "type": "link"
+            },
+            {
+              "label": "How to see what a design costs Open the estimate preview for a design and read its total and sec",
+              "type": "link"
+            },
+            {
+              "label": "How to turn a cost preview into an editable estimate Create a full estimate from a design's cost",
+              "type": "link"
+            },
+            {
+              "label": "How to use a pricing template in an estimate Switch an estimate to another pricing template and ",
+              "type": "link"
+            },
+            {
+              "label": "How to add a line item to an estimate Add your own line to an estimate, such as site lighting or",
+              "type": "link"
+            },
+            {
+              "label": "How to add overhead and sales tax to an estimate Add an overhead and profit percentage and a sal",
+              "type": "link"
+            },
+            {
+              "label": "How to apply a rebate to an estimate Take a fixed rebate, such as a utility or state incentive, ",
+              "type": "link"
+            },
+            {
+              "label": "How to write the scope of work for an estimate Describe what an estimate covers and leaves out, ",
+              "type": "link"
+            },
+            {
+              "label": "How to save a scope of work as a template Save an estimate's scope of work as a template your te",
+              "type": "link"
+            },
+            {
+              "label": "How to show a client a summary of an estimate Show the client section totals instead of every li",
+              "type": "link"
+            },
+            {
+              "label": "How to add a single-line diagram to a project Generate a single-line diagram for a project from ",
+              "type": "link"
+            },
+            {
+              "label": "How to view a design's single line diagram Open the single line diagram EVpin draws from a desig",
+              "type": "link"
+            },
+            {
+              "label": "How to check a design's load calculation See the chargers' combined load and whether the transfo",
+              "type": "link"
+            },
+            {
+              "label": "How to check voltage drop on a design See the length, conductor and voltage drop of every condui",
+              "type": "link"
+            },
+            {
+              "label": "How to see a design's panel schedule See each circuit's breaker and feeder in a design, and the ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Managing projects",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13065,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 36028,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "FINDING PROJECTS",
+              "How to find a project",
+              "How to sort the project list",
+              "How to find projects that have an estimate",
+              "How to see all projects on the dashboard",
+              "How to see a teammate's projects",
+              "How to filter projects by tag",
+              "How to see your projects on a map",
+              "ORGANIZING AND SHARING",
+              "How to tag a project",
+              "How to rename a project",
+              "How to delete a project"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to find a project Search the Projects page by site name or address and open the project you ",
+              "type": "link"
+            },
+            {
+              "label": "How to sort the project list Order the Projects page by name or by when each project was last ch",
+              "type": "link"
+            },
+            {
+              "label": "How to find projects that have an estimate Filter the Projects page by what each project contain",
+              "type": "link"
+            },
+            {
+              "label": "How to see all projects on the dashboard Switch the dashboard's recent projects from your own to",
+              "type": "link"
+            },
+            {
+              "label": "How to see a teammate's projects Filter the Projects page by the person who created each project",
+              "type": "link"
+            },
+            {
+              "label": "How to filter projects by tag Show only the projects with a given tag, such as In Progress or Ba",
+              "type": "link"
+            },
+            {
+              "label": "How to see your projects on a map Switch the Projects page to the map to see where every project",
+              "type": "link"
+            },
+            {
+              "label": "How to tag a project Give a project a tag such as To do, In Progress or Done from the Projects p",
+              "type": "link"
+            },
+            {
+              "label": "How to rename a project Give a project a clearer name than its street address from the Projects ",
+              "type": "link"
+            },
+            {
+              "label": "How to delete a project Remove a project you created, along with its designs and reports, from t",
+              "type": "link"
+            },
+            {
+              "label": "How to delete several projects at once Tick projects in the Projects table and delete them all, ",
+              "type": "link"
+            },
+            {
+              "label": "How to manage your organization's tags Add, rename, recolour and delete the tags your team uses ",
+              "type": "link"
+            },
+            {
+              "label": "How to move a project across the board Switch the Projects page to the board and drag a project ",
+              "type": "link"
+            },
+            {
+              "label": "How to hide a column on the project board Turn off a tag's column on the Projects board, such as",
+              "type": "link"
+            },
+            {
+              "label": "How to assign a project to a teammate Hand a project over to a teammate from the Projects page a",
+              "type": "link"
+            },
+            {
+              "label": "How to connect monday.com to EVpin Connect your monday.com account, pick the board your projects",
+              "type": "link"
+            },
+            {
+              "label": "How to link a project to a monday.com item Link a project to its monday.com item so the item lin",
+              "type": "link"
+            },
+            {
+              "label": "How to connect Airtable to EVpin Connect your Airtable account, pick the table your projects bel",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Workspace and billing",
+          "observation": "Groups 12 supporting headings or labels. Exposes 16 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15270,
+              "wrapperWidthPx": 1216,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 41669,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "TEAM",
+              "How to invite a teammate",
+              "How to change a teammate's role",
+              "How to limit a teammate to their own projects",
+              "BILLING",
+              "How to check your plan and credit usage",
+              "How to buy forecast credits",
+              "How to add API credit",
+              "How to choose who can use forecast credits",
+              "How to hold batch uploads over the limit for approval",
+              "How to pause your subscription",
+              "How to cancel your subscription"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to invite a teammate Send an invitation from the Users page, then find it under Pending invi",
+              "type": "link"
+            },
+            {
+              "label": "How to change a teammate's role Make a teammate an admin, or turn an admin back into a member, f",
+              "type": "link"
+            },
+            {
+              "label": "How to limit a teammate to their own projects Set a teammate's project visibility to Restricted ",
+              "type": "link"
+            },
+            {
+              "label": "How to check your plan and credit usage See your organization's plan, how many lookups and credi",
+              "type": "link"
+            },
+            {
+              "label": "How to buy forecast credits Top up your organization's forecast credits from Billing & Usage, wi",
+              "type": "link"
+            },
+            {
+              "label": "How to add API credit Top up your API balance from the API page, with or without a paid plan, so",
+              "type": "link"
+            },
+            {
+              "label": "How to choose who can use forecast credits Let everyone, only admins or the teammates you pick s",
+              "type": "link"
+            },
+            {
+              "label": "How to hold batch uploads over the limit for approval Make batch uploads that go past your plan'",
+              "type": "link"
+            },
+            {
+              "label": "How to pause your subscription Pause billing for 30, 60 or 90 days from Billing & Usage, and res",
+              "type": "link"
+            },
+            {
+              "label": "How to cancel your subscription Cancel your organization's plan from the billing portal, opened ",
+              "type": "link"
+            },
+            {
+              "label": "How to update your profile Change the first and last name shown on your EVpin account and on the",
+              "type": "link"
+            },
+            {
+              "label": "How to create an API key Create a key on the API page so your own tools can score sites with you",
+              "type": "link"
+            },
+            {
+              "label": "How to add a charger model Add a charger that is not in the catalog, with its power, amps, ports",
+              "type": "link"
+            },
+            {
+              "label": "How to add your company logo Upload your organization's logo so it shows in the header of every ",
+              "type": "link"
+            },
+            {
+              "label": "How to switch between light and dark mode Pick Light, Dark or System under Appearance in your ac",
+              "type": "link"
+            },
+            {
+              "label": "How to contact support Report a bug, request a feature or leave a review for the EVpin team from",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 16902,
+          "mobileHeightPx": 45993
+        }
+      }
+    },
+    {
+      "id": "tracker-charging-infrastructure",
+      "type": "content",
+      "url": "https://www.evpin.com/tracker/charging-infrastructure",
+      "title": "Tracker",
+      "summary": "Public content page with editorial section, call to action sections.",
+      "discoveredFrom": "https://www.evpin.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            },
+            {
+              "label": "Create Account",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Charging infrastructure across the United States.",
+          "observation": "The visible landmark starts around y=676 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 676,
+              "wrapperWidthPx": 1232
+            },
+            "mobile": {
+              "anchorY": 315,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Inside the network",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1124,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 988,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Locations",
+              "type": "tab"
+            },
+            {
+              "label": "L2 Ports",
+              "type": "tab"
+            },
+            {
+              "label": "DCFC Ports",
+              "type": "tab"
+            },
+            {
+              "label": "L1 Ports",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Get started today.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2773,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3838,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 3 supporting headings or labels. Exposes 13 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 365,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4134,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Charging infrastructure across the United States.",
+              "Inside the network",
+              "Get started today."
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "EVpin home",
+              "type": "link"
+            },
+            {
+              "label": "Start designing free",
+              "type": "link"
+            },
+            {
+              "label": "Evaluate",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Estimate",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Tracker",
+              "type": "link"
+            },
+            {
+              "label": "Terms of service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to updates",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3141,
+          "mobileHeightPx": 4945
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.evpin.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://www.evpin.com/sign-in",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.evpin.com/sign-up",
+            "type": "signup",
+            "outcome": "other-page"
+          },
+          {
+            "url": "https://www.evpin.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://www.evpin.com/product/api",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://www.evpin.com/changelog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://www.evpin.com/product/evaluate",
+            "type": "product",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.evpin.com/product/design",
+            "type": "product",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.evpin.com/product/estimate",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-estimate"
+          },
+          {
+            "url": "https://www.evpin.com/tutorials",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "tutorials"
+          },
+          {
+            "url": "https://www.evpin.com/tracker/charging-infrastructure",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "tracker-charging-infrastructure"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

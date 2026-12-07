@@ -9,5 +9,271 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://v6.usestate.org/about/",
+      "title": "(About)",
+      "summary": "Public about page with hero, editorial section, media section sections.",
+      "discoveredFrom": "https://v6.usestate.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "O.Tomoya",
+              "type": "link"
+            },
+            {
+              "label": "(Home)",
+              "type": "link"
+            },
+            {
+              "label": "(About)",
+              "type": "link"
+            },
+            {
+              "label": "(Archive)",
+              "type": "link"
+            },
+            {
+              "label": "(Contact)",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "( About )",
+          "observation": "The visible landmark starts around y=169 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 169,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 169,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "(Detail)",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 404,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 404,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to page X",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "(Value)",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 780,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 834,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Go to page X",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "(Award)",
+          "observation": "The visible landmark starts around y=2096 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2096,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2348,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "(Site information)",
+          "observation": "Groups 3 supporting headings or labels. Contains img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5024,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8916,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "( technology )",
+              "( deploy )",
+              "( Fonts )"
+            ],
+            "media": [
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6345,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 10237,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "( Next )",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6506,
+          "mobileHeightPx": 10398
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://v6.usestate.org/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://v6.usestate.org/about/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://v6.usestate.org/archive/",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

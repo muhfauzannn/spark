@@ -9,5 +9,1764 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://dumemearts.webflow.io/about",
+      "title": "staggering button",
+      "summary": "Public about page with hero, editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "A B O U T",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1032,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 478,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SCROLL",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TECH STACK?",
+          "observation": "The visible landmark starts around y=5413 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5413,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1502,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "WEBFLOW CERTIFIED",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6153,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "WHAT'S MY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7122,
+              "wrapperWidthPx": 525
+            },
+            "mobile": {
+              "anchorY": 2279,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "TECH STACK?",
+              "PROCESS LIKE?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PROCESS LIKE?",
+          "observation": "The visible landmark starts around y=7237 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2356,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "WHAT OTHERS SAY ABOUT ME Clean, modern, and user-focused. His designs make ",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7848,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2992,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "QUESTIONS?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8753,
+              "wrapperWidthPx": 427
+            },
+            "mobile": {
+              "anchorY": 3877,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "TIMELINE"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 2 supporting headings or labels. Exposes 10 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9182,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4236,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUDGET",
+              "PROCESS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "dumemearts@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "AWWWARDS",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DUMEMEARTS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10797,
+          "mobileHeightPx": 5468
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://dumemearts.webflow.io/contact",
+      "title": "staggering button",
+      "summary": "Public contact page with form, content group, editorial section sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "C O N T A C T",
+          "observation": "Shows 8 form fields. Contains form, img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 131,
+              "wrapperWidthPx": 344
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "fields": [
+            {
+              "label": "FIRST NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "LAST NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "EMAIL ADDRESS",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "BUDGET",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "WEB DESIGN",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "WEBFLOW",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "PRODUCT DESIGN",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "MESSAGE",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "FIRST NAME LAST NAME EMAIL ADDRESS BUDGET SERVICE REQUIRED WEB DESIGN WEBFL",
+          "observation": "Shows 8 form fields. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 529,
+              "wrapperWidthPx": 344
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "fields": [
+            {
+              "label": "FIRST NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "LAST NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "EMAIL ADDRESS",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "BUDGET",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "WEB DESIGN",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "WEBFLOW",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "PRODUCT DESIGN",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "MESSAGE",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "QUESTIONS?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1432,
+              "wrapperWidthPx": 427
+            },
+            "mobile": {
+              "anchorY": 1935,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "TIMELINE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TIMELINE",
+          "observation": "The visible landmark starts around y=1809 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1809,
+              "wrapperWidthPx": 120
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BUDGET",
+          "observation": "The visible landmark starts around y=2044 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2044,
+              "wrapperWidthPx": 101
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PROCESS",
+          "observation": "The visible landmark starts around y=2278 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2278,
+              "wrapperWidthPx": 120
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 2 supporting headings or labels. Exposes 10 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1861,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2287,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUDGET",
+              "PROCESS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "dumemearts@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "AWWWARDS",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DUMEMEARTS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3476,
+          "mobileHeightPx": 3517
+        }
+      }
+    },
+    {
+      "id": "projects-logitech-g",
+      "type": "case-study",
+      "url": "https://dumemearts.webflow.io/projects/logitech-g",
+      "title": "VIEW",
+      "summary": "Public case-study page with hero, editorial section sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "L O G I T E C H G",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1064,
+              "wrapperWidthPx": 877
+            },
+            "mobile": {
+              "anchorY": 409,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OVERVIEW",
+          "observation": "The visible landmark starts around y=1679 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1679,
+              "wrapperWidthPx": 1438
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2096,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "projects-bamboo",
+      "type": "case-study",
+      "url": "https://dumemearts.webflow.io/projects/bamboo",
+      "title": "VIEW",
+      "summary": "Public case-study page with hero sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Bamboo | Dumemearts | Digital Designer & Webflow Developer",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "projects-vogue",
+      "type": "case-study",
+      "url": "https://dumemearts.webflow.io/projects/vogue",
+      "title": "VIEW",
+      "summary": "Public case-study page with hero, content grid sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "V O G U E",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1064,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 409,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OVERVIEW",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1655,
+              "wrapperWidthPx": 1438,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2332,
+          "mobileHeightPx": 1215
+        }
+      }
+    },
+    {
+      "id": "projects-squad",
+      "type": "case-study",
+      "url": "https://dumemearts.webflow.io/projects/squad",
+      "title": "VIEW",
+      "summary": "Public case-study page with hero, content grid, editorial section, call to action sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "S Q U A D",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1064,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 409,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OVERVIEW",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1679,
+              "wrapperWidthPx": 1438,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "HIGHLIGHTS",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3447,
+              "wrapperWidthPx": 1438
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "NEXT PROJECT",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8995,
+              "wrapperWidthPx": 557
+            },
+            "mobile": {
+              "anchorY": 10268,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "staggering button",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "QUESTIONS?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9492,
+              "wrapperWidthPx": 427
+            },
+            "mobile": {
+              "anchorY": 11046,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "TIMELINE"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 2 supporting headings or labels. Exposes 10 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9921,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11398,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUDGET",
+              "PROCESS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "dumemearts@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "AWWWARDS",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DUMEMEARTS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11536,
+          "mobileHeightPx": 12628
+        }
+      }
+    },
+    {
+      "id": "projects-crane",
+      "type": "case-study",
+      "url": "https://dumemearts.webflow.io/projects/crane",
+      "title": "staggering button",
+      "summary": "Public case-study page with hero, content grid, editorial section, call to action sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/projects/squad",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "C R A N E",
+          "observation": "Exposes 1 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1064,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 409,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "VIEW",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OVERVIEW",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1748,
+              "wrapperWidthPx": 1438,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "HIGHLIGHTS",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3517,
+              "wrapperWidthPx": 1438
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "NEXT PROJECT",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9065,
+              "wrapperWidthPx": 557
+            },
+            "mobile": {
+              "anchorY": 10214,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "staggering button",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "QUESTIONS?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9561,
+              "wrapperWidthPx": 427
+            },
+            "mobile": {
+              "anchorY": 10968,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "TIMELINE"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 2 supporting headings or labels. Exposes 10 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9991,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11320,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUDGET",
+              "PROCESS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "dumemearts@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "AWWWARDS",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DUMEMEARTS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11605,
+          "mobileHeightPx": 12551
+        }
+      }
+    },
+    {
+      "id": "projects-ejraid",
+      "type": "case-study",
+      "url": "https://dumemearts.webflow.io/projects/ejraid",
+      "title": "staggering button",
+      "summary": "Public case-study page with hero, content grid, editorial section, call to action sections.",
+      "discoveredFrom": "https://dumemearts.webflow.io/projects/squad",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "-- HEXFLOW STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "PROJECTS",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "E J R A I D",
+          "observation": "Exposes 1 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1064,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 409,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "VIEW",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OVERVIEW",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1772,
+              "wrapperWidthPx": 1438,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "HIGHLIGHTS",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3541,
+              "wrapperWidthPx": 1438
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "NEXT PROJECT",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9089,
+              "wrapperWidthPx": 557
+            },
+            "mobile": {
+              "anchorY": 10268,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "staggering button",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "QUESTIONS?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9585,
+              "wrapperWidthPx": 427
+            },
+            "mobile": {
+              "anchorY": 10983,
+              "wrapperWidthPx": 308
+            }
+          },
+          "elements": {
+            "headings": [
+              "TIMELINE"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10015,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11336,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUDGET",
+              "PROCESS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11437,
+          "mobileHeightPx": 12486
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://dumemearts.webflow.io/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://dumemearts.webflow.io/projects",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/projects/logitech-g",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "projects-logitech-g"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/projects/bamboo",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "projects-bamboo"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/projects/vogue",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "projects-vogue"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/projects/squad",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "projects-squad"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://dumemearts.webflow.io/projects/meridian-club",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/projects/crane",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "projects-crane"
+          },
+          {
+            "url": "https://dumemearts.webflow.io/projects/ejraid",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "projects-ejraid"
+          }
+        ]
+      }
+    }
+  }
 }

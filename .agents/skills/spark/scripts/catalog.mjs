@@ -11,7 +11,7 @@ export function readCatalog() {
     requireValue(site.pageInventory === 'pages/' + site.id + '.json', site.id + ' needs a page inventory path');
     const inventory = JSON.parse(readFileSync(new URL(site.pageInventory, catalogUrl), 'utf8'));
     requireValue(inventory.siteId === site.id, 'Page inventory belongs to a different site: ' + site.id);
-    return { ...site, pages: inventory.pages, access: inventory.access };
+    return { ...site, pages: inventory.pages, access: inventory.access, publicReview: inventory.publicReview };
   });
   return catalog;
 }
@@ -30,15 +30,38 @@ function sitePages(site) {
   return [
     {
       id: 'primary', type: site.pageType.toLowerCase(), url: site.pageUrl,
-      summary: site.summary, sections: site.sections, galleryMotion: site.galleryMotion,
+      summary: site.summary, sections: site.sections, galleryMotion: site.galleryMotion, sectionReview: site.sectionReview,
     },
     ...(site.pages ?? []),
   ];
 }
 
-const pageTypes = new Set(['landing', 'login', 'signup', 'pricing', 'product', 'integrations', 'docs', 'about', 'customers', 'contact', 'resources', 'security', 'careers', 'showcase']);
+const pageTypes = new Set([
+  'landing', 'login', 'signup', 'pricing', 'product', 'integrations', 'docs', 'about', 'customers', 'contact',
+  'resources', 'security', 'careers', 'showcase', 'services', 'work', 'case-study', 'blog', 'article', 'support',
+  'community', 'changelog', 'collection', 'content',
+]);
 const accessStates = new Set(['observed', 'not-linked', 'not-reviewed', 'unavailable', 'blocked', 'shared-destination', 'other-page']);
 const collections = new Set(['saaspo', 'osmo', 'gsap']);
+const reviewPhases = new Set(['primary', 'existing', 'linked', 'deeper']);
+const reviewOutcomes = new Set(['verified', 'blocked', 'unavailable', 'no-visible-content', 'already-indexed', 'other-page', 'redirected']);
+
+function validatePublicReview(site, pageIds) {
+  if (!site.publicReview) return;
+  const { reviewedOn, phases } = site.publicReview;
+  requireValue(/^\d{4}-\d{2}-\d{2}$/.test(reviewedOn), site.id + ' has an invalid public review date');
+  for (const [phase, { discovered, attempts }] of Object.entries(phases)) {
+    requireValue(reviewPhases.has(phase) && Number.isInteger(discovered) && discovered >= attempts.length, site.id + ' has invalid ' + phase + ' coverage');
+    const seen = new Set();
+    for (const attempt of attempts) {
+      const url = httpsUrl(attempt.url, site.id + '.publicReview').href;
+      requireValue(!seen.has(url) && reviewOutcomes.has(attempt.outcome), site.id + ' has an invalid audit attempt');
+      seen.add(url);
+      if (attempt.resolvedUrl) httpsUrl(attempt.resolvedUrl, site.id + '.publicReview.resolvedUrl');
+      if (attempt.pageId) requireValue(pageIds.has(attempt.pageId), site.id + ' has an audit entry without a page');
+    }
+  }
+}
 
 function validateSections(page, name) {
   requireValue(Array.isArray(page.sections) && page.sections.some(section => section.region === 'main'), name + ' needs a page outline');
@@ -141,8 +164,30 @@ export function validateCatalog(catalog) {
       loginPages += Number(page.type === 'login');
       signupPages += Number(page.type === 'signup');
     }
+    validatePublicReview(site, pageIds);
   }
   return { sites: domains.size, pages: pageCount, sections: sectionCount, loginPages, signupPages };
+}
+
+export function summarizeCoverage(catalog) {
+  const totals = validateCatalog(catalog);
+  const phases = Object.fromEntries([...reviewPhases].map(phase => [phase, { sites: 0, discovered: 0, attempted: 0, outcomes: {} }]));
+  const pageTypes = {};
+  let sitesWithSecondaryPages = 0;
+  for (const site of catalog.sites) {
+    if (site.pages?.length) sitesWithSecondaryPages++;
+    for (const page of sitePages(site)) pageTypes[page.type] = (pageTypes[page.type] ?? 0) + 1;
+    for (const [phase, review] of Object.entries(site.publicReview?.phases ?? {})) {
+      const summary = phases[phase];
+      summary.sites++;
+      summary.discovered += review.discovered;
+      summary.attempted += review.attempts.length;
+      for (const attempt of review.attempts) {
+        summary.outcomes[attempt.outcome] = (summary.outcomes[attempt.outcome] ?? 0) + 1;
+      }
+    }
+  }
+  return { ...totals, sitesWithSecondaryPages, pageTypes, phases };
 }
 
 const synonyms = {
@@ -273,6 +318,14 @@ export function describeSite(catalog, name, { page: pageFilter, pages: listPages
     for (const page of pages) {
       lines.push('- `' + page.id + '` — ' + page.type + ', ' + page.sections.length + ' sections — ' + page.url);
     }
+    if (site.publicReview) {
+      lines.push('', '## Public page review', '');
+      const labels = { primary: 'Primary page', existing: 'Established page inventory', linked: 'Links from the primary page', deeper: 'Links from secondary pages' };
+      for (const [phase, record] of Object.entries(site.publicReview.phases)) {
+        const usable = record.attempts.filter(attempt => ['verified', 'already-indexed'].includes(attempt.outcome));
+        lines.push('- ' + labels[phase] + ' — ' + usable.length + ' indexed or confirmed, ' + record.attempts.length + ' attempted, ' + record.discovered + ' discovered');
+      }
+    }
     if (site.access) {
       lines.push('', '## Public account entry coverage', '');
       for (const [kind, record] of Object.entries(site.access)) {
@@ -285,6 +338,12 @@ export function describeSite(catalog, name, { page: pageFilter, pages: listPages
   if (!page) throw new Error('Unknown page for ' + site.name + ': ' + pageFilter + '. Use --pages to see coverage.');
   const heading = page.id === 'primary' || page.title === site.name ? site.name : site.name + ' — ' + page.title;
   const lines = ['# ' + heading, '', page.url, '', page.summary];
+  if (page.sectionReview) {
+    const { reviewedOn, depth } = page.sectionReview;
+    const positions = ['desktopHeightPx', 'mobileHeightPx'].filter(viewport => depth[viewport])
+      .map(viewport => viewport.replace('HeightPx', '') + ' page height ' + depth[viewport] + ' px');
+    lines.push('', '**Live outline review** ' + reviewedOn + ' — ' + positions.join(', '));
+  }
   const discoveredFrom = page.discoveredFrom ?? site.discoveredFrom;
   if (discoveredFrom) lines.push('', '**Discovery source** ' + discoveredFrom);
   if (page.galleryMotion?.length) lines.push('', '**GSAP Showcase labels for this page** ' + page.galleryMotion.join(', '));
@@ -321,6 +380,8 @@ if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realp
     const catalog = readCatalog();
     if (command === 'validate') {
       console.log(JSON.stringify(validateCatalog(catalog)));
+    } else if (command === 'coverage') {
+      console.log(JSON.stringify(summarizeCoverage(catalog), null, 2));
     } else if (command === 'site') {
       const { values, positionals } = parseArgs({ args, allowPositionals: true, options: { page: { type: 'string' }, pages: { type: 'boolean' } } });
       console.log(describeSite(catalog, positionals.join(' '), values));
@@ -333,7 +394,7 @@ if (existsSync(process.argv[1] ?? '') && import.meta.url === pathToFileURL(realp
       const limit = values.limit === undefined ? undefined : Number(values.limit);
       console.log(JSON.stringify(searchCatalog(catalog, positionals.join(' '), limit, values), null, 2));
     } else {
-      throw new Error('Usage: node catalog.mjs validate | site <website> [--pages | --page type] | search <brief> [--explore] [--limit N] [--page type] [--site name] [--collection saaspo|osmo|gsap]');
+      throw new Error('Usage: node catalog.mjs validate | coverage | site <website> [--pages | --page type] | search <brief> [--explore] [--limit N] [--page type] [--site name] [--collection saaspo|osmo|gsap]');
     }
   } catch (error) {
     console.error(error.message);

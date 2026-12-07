@@ -9,5 +9,292 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "work",
+      "type": "work",
+      "url": "https://www.minalstudio.com/work",
+      "title": "Work",
+      "summary": "Public work page with editorial section sections.",
+      "discoveredFrom": "https://www.minalstudio.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Work",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Transition",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual stage",
+          "observation": "The visible landmark starts around y=3067 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3067,
+              "wrapperWidthPx": 1363
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2508,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2915,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3408,
+          "mobileHeightPx": 3410
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.minalstudio.com/about",
+      "title": "About",
+      "summary": "Public about page with hero, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.minalstudio.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Work",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Making minimal feel monumental.",
+          "observation": "The visible landmark starts around y=199 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 199,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 146,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Services",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1644,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1451,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Process",
+          "observation": "The visible landmark starts around y=2215 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2215,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2168,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2889,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2781,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3789,
+          "mobileHeightPx": 3278
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.minalstudio.com/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.minalstudio.com/work",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "work"
+          },
+          {
+            "url": "https://www.minalstudio.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

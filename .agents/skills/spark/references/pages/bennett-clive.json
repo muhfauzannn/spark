@@ -9,5 +9,290 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://bennettandclive.com/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero, content group, content grid, editorial section sections.",
+      "discoveredFrom": "https://bennettandclive.com/",
+      "resolvedUrl": "https://bennettandclive.com/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7,
+              "wrapperWidthPx": 337
+            }
+          },
+          "controls": [
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORK",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "CONTACT New York : Los Angeles : Miami : Work with us: info@bennettandclive",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORK",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "Open navigation",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "WHY US",
+          "observation": "Groups 2 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 495,
+              "wrapperWidthPx": 534
+            },
+            "mobile": {
+              "anchorY": 464,
+              "wrapperWidthPx": 214
+            }
+          },
+          "elements": {
+            "headings": [
+              "Bennett & Clive Raising Your Idea.",
+              "ABOUT BENNETT & CLIVE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "About",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1912,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1855,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "ABOUT BENNETT & CLIVE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Sustain&shy;ability",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4294,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4543,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Hu(e)mans",
+          "observation": "The visible landmark starts around y=5463 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5463,
+              "wrapperWidthPx": 248
+            },
+            "mobile": {
+              "anchorY": 5690,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5958,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6175,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@bennettandclive.com",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Use",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6244,
+          "mobileHeightPx": 6522
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://bennettandclive.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://bennettandclive.com/work",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "ERR_CONNECTION_CLOSED"
+          },
+          {
+            "url": "https://bennettandclive.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://bennettandclive.com/about/",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

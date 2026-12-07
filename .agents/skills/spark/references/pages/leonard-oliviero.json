@@ -9,5 +9,207 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://leonardoliviero.com/about",
+      "title": "Info",
+      "summary": "Public about page with hero, editorial section, content grid sections.",
+      "discoveredFrom": "https://leonardoliviero.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "LÉONARD OLIVIÉRO IS A PARIS-BASED PHOTOGRAPHER, PRIMARILY FOCUSING ON THE SUBJECT OF STILL LIFE.",
+          "observation": "The visible landmark starts around y=112 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 112,
+              "wrapperWidthPx": 720
+            },
+            "mobile": {
+              "anchorY": 55,
+              "wrapperWidthPx": 366
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CONTACT",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 357,
+              "wrapperWidthPx": 366
+            }
+          },
+          "controls": [
+            {
+              "label": "+33630038330",
+              "type": "link"
+            },
+            {
+              "label": "LEONARD.OLIVIERO@GMAIL.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "SOCIAL",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 465,
+              "wrapperWidthPx": 366
+            }
+          },
+          "controls": [
+            {
+              "label": "+33630038330",
+              "type": "link"
+            },
+            {
+              "label": "LEONARD.OLIVIERO@GMAIL.COM",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "HUGO MAURY",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO9P",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "BIO",
+          "observation": "Groups 2 supporting headings or labels. Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 608,
+              "wrapperWidthPx": 1280,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOCIAL",
+              "CONTACT"
+            ]
+          },
+          "controls": [
+            {
+              "label": "+33630038330",
+              "type": "link"
+            },
+            {
+              "label": "LEONARD.OLIVIERO@GMAIL.COM",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "HUGO MAURY",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO9P",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://leonardoliviero.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://leonardoliviero.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://leonardoliviero.com/indexation",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

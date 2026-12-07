@@ -9,5 +9,194 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://cheeseandpixels.com/about",
+      "title": "Find out about us",
+      "summary": "Public about page with hero, team or story, editorial section sections.",
+      "discoveredFrom": "https://cheeseandpixels.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cheese and Pixels, back to home",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "ABOUT Cheese & Pixels",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "MEET The Team",
+          "observation": "Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1167,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1351,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Ben Graves",
+              "type": "link"
+            },
+            {
+              "label": "Jamie Currie",
+              "type": "link"
+            },
+            {
+              "label": "Matthew Martin",
+              "type": "link"
+            },
+            {
+              "label": "Andy Fiddy",
+              "type": "link"
+            },
+            {
+              "label": "Marcell Rideg",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "GET IN TOUCH",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2312,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2868,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "+44 1603 555498",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3491,
+          "mobileHeightPx": 3801
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://cheeseandpixels.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://cheeseandpixels.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

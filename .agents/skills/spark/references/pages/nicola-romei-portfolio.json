@@ -9,5 +9,164 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "lab",
+      "type": "content",
+      "url": "https://www.nicolaromei.com/lab",
+      "title": "LAB",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.nicolaromei.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 366
+            }
+          },
+          "controls": [
+            {
+              "label": "AI EXPLORATION",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "CV",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORKS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PROJECT NAME : LAB.",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 91,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 246,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "AI EXPLORATION",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "CV",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORKS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.nicolaromei.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://www.nicolaromei.com/work",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.nicolaromei.com/ai-exploration",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.nicolaromei.com/lab",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "lab"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

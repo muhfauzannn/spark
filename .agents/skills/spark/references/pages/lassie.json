@@ -3,11 +3,331 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://app.lassie.ai/"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "company",
+      "type": "about",
+      "url": "https://www.lassie.ai/company",
+      "title": "Company",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://www.lassie.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16,
+              "wrapperWidthPx": 256
+            },
+            "mobile": {
+              "anchorY": 16,
+              "wrapperWidthPx": 150
+            }
+          },
+          "controls": [
+            {
+              "label": "Lassie home",
+              "type": "link"
+            },
+            {
+              "label": "Stories",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Reimagining the doctor’s office.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 329,
+              "wrapperWidthPx": 597
+            },
+            "mobile": {
+              "anchorY": 349,
+              "wrapperWidthPx": 345
+            }
+          },
+          "elements": {
+            "headings": [
+              "And beyond."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Lassie helps doctors run their offices by handling the busywork. But that’s",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "small businesses",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1343,
+          "mobileHeightPx": 1122
+        }
+      }
+    },
+    {
+      "id": "stories",
+      "type": "content",
+      "url": "https://www.lassie.ai/stories",
+      "title": "Stories",
+      "summary": "Public content page with media section sections.",
+      "discoveredFrom": "https://www.lassie.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16,
+              "wrapperWidthPx": 256
+            },
+            "mobile": {
+              "anchorY": 16,
+              "wrapperWidthPx": 150
+            }
+          },
+          "controls": [
+            {
+              "label": "Lassie home",
+              "type": "link"
+            },
+            {
+              "label": "Stories",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Video section",
+          "observation": "Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "book-a-demo",
+      "type": "content",
+      "url": "https://www.lassie.ai/book-a-demo",
+      "title": "Demo",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.lassie.ai/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16,
+              "wrapperWidthPx": 256
+            },
+            "mobile": {
+              "anchorY": 16,
+              "wrapperWidthPx": 150
+            }
+          },
+          "controls": [
+            {
+              "label": "Lassie home",
+              "type": "link"
+            },
+            {
+              "label": "Stories",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Lassie saves dental offices 15+ hours a week",
+          "observation": "The visible landmark starts around y=225 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 225,
+              "wrapperWidthPx": 605
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 350
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1061
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.lassie.ai/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 4,
+        "attempts": [
+          {
+            "url": "https://app.lassie.ai/",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.lassie.ai/company",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "company"
+          },
+          {
+            "url": "https://www.lassie.ai/stories",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "stories"
+          },
+          {
+            "url": "https://www.lassie.ai/book-a-demo",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "book-a-demo"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

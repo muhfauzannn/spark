@@ -3,7 +3,8 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://app.askdialog.com/login"
     },
     "signup": {
       "status": "not-reviewed"
@@ -40,38 +41,43 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Dialog"
+              "label": "Dialog",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Product Tour"
+              "label": "Product Tour",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Platform"
+              "label": "Platform",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Customers"
+              "label": "Customers",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Blog"
+              "label": "Blog",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Log in"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Menu"
+              "label": "Menu",
+              "type": "button"
             }
-          ]
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "type": "Hero",
@@ -95,8 +101,8 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             }
           ]
         },
@@ -112,11 +118,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 851,
+              "anchorY": 711,
               "wrapperWidthPx": 1280
             },
             "mobile": {
-              "anchorY": 630,
+              "anchorY": 500,
               "wrapperWidthPx": 358
             }
           }
@@ -135,13 +141,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1442,
+              "anchorY": 1302,
               "wrapperWidthPx": 1280,
               "innerColumns": 4,
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 1595,
+              "anchorY": 1465,
               "wrapperWidthPx": 358
             }
           },
@@ -169,11 +175,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2044,
+              "anchorY": 1924,
               "wrapperWidthPx": 1280
             },
             "mobile": {
-              "anchorY": 2454,
+              "anchorY": 2324,
               "wrapperWidthPx": 358
             }
           }
@@ -190,13 +196,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2536,
+              "anchorY": 2415,
               "wrapperWidthPx": 1280,
               "innerColumns": 3,
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 3092,
+              "anchorY": 2962,
               "wrapperWidthPx": 358
             }
           },
@@ -220,18 +226,18 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2929,
+              "anchorY": 2809,
               "wrapperWidthPx": 1280
             },
             "mobile": {
-              "anchorY": 3786,
+              "anchorY": 3656,
               "wrapperWidthPx": 358
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "View open roles"
+              "label": "View open roles",
+              "type": "link"
             }
           ]
         },
@@ -248,11 +254,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3594,
+              "anchorY": 3473,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4254,
+              "anchorY": 4124,
               "wrapperWidthPx": 390
             }
           },
@@ -267,12 +273,19 @@
               "label": "Your store domain"
             },
             {
-              "type": "button",
-              "label": "Try the simulator"
+              "label": "Try the simulator",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Or book a demo ›"
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
             }
           ]
         },
@@ -288,66 +301,5784 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4153,
+              "anchorY": 4033,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4611,
+              "anchorY": 4481,
               "wrapperWidthPx": 390
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Answer"
+              "label": "Answer",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Guide"
+              "label": "Guide",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Re-engage"
+              "label": "Re-engage",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Improve"
+              "label": "Improve",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "About"
+              "label": "About",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Log in"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Platform"
+              "label": "Platform",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Customers"
+              "label": "Customers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Resources"
+              "label": "Resources",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Careers"
+              "label": "Careers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "LinkedIn"
+              "label": "LinkedIn",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Shopify"
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4978,
+          "mobileHeightPx": 5269
+        }
+      }
+    },
+    {
+      "id": "solutions-smart-reengagement",
+      "type": "product",
+      "url": "https://www.askdialog.com/solutions/smart-reengagement",
+      "title": "Re-engage",
+      "summary": "Public product page with hero, editorial section, content grid, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Bring back shoppers who leave to think it over",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 272,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Capture the contact at the right moment",
+          "observation": "The visible landmark starts around y=1372 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1372,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 1780,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A message written from the conversation",
+          "observation": "The visible landmark starts around y=1908 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1908,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2387,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your CRM learns what they said",
+          "observation": "The visible landmark starts around y=2444 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2444,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2995,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The four ways Dialog sells",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3027,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3412,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Guide Learn more ›",
+              "type": "link"
+            },
+            {
+              "label": "Answer Learn more ›",
+              "type": "link"
+            },
+            {
+              "label": "Improve Learn more ›",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3864,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4615,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4424,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4972,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5369,
+          "mobileHeightPx": 5760
+        }
+      }
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.askdialog.com/customers",
+      "title": "Customers",
+      "summary": "Public customers page with content grid, editorial section, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built with and for ambitious brands",
+          "observation": "Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 540
+            },
+            "mobile": {
+              "anchorY": 152,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Read case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "3.15x Conversion Rate +25% Average Order Value 95% Satisfaction client",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1414,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous customer story",
+              "type": "button"
+            },
+            {
+              "label": "Next customer story",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Delsey Paris increased add-to-cart rates with Dialog",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1425,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1951,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous customer story",
+              "type": "button"
+            },
+            {
+              "label": "Next customer story",
+              "type": "button"
+            },
+            {
+              "label": "Read customer story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2286,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2892,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2846,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3249,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3791,
+          "mobileHeightPx": 4037
+        }
+      }
+    },
+    {
+      "id": "resources",
+      "type": "resources",
+      "url": "https://www.askdialog.com/resources",
+      "title": "BlogAI and ecommerce guides, tools compared, playbooks.",
+      "summary": "Public resources page with content group, editorial section, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The 8 best GEO tools for ecommerce in 2026",
+          "observation": "Groups 12 supporting headings or labels. Exposes 15 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 712,
+              "wrapperWidthPx": 620
+            },
+            "mobile": {
+              "anchorY": 481,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "The best AI shopping assistant for Shopify in 2026: 5 options compared",
+              "Your search bar isn’t discovery",
+              "Who speaks for your brand when the human stops clicking?",
+              "6 Shopify product recommendation apps, by approach",
+              "Ecommerce product discovery: the best tools to boost your revenue in 2026",
+              "7 ecommerce AI solutions, matched to the bottleneck they actually fix",
+              "The best conversational commerce platforms compared (2026)",
+              "The best Shopify quiz builder tools, tested and compared (2026)",
+              "The best product recommendation engine: 8 tools compared (2026)",
+              "The 8 best AI shopping assistants for ecommerce in 2026",
+              "Everyone's talking about agentic commerce. Nobody agrees on what it means.",
+              "Dialog AI: The virtual assistant that boosts OhMyCream’s conversions"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "COMPARISON The best AI shopping assistant for Shopify in 2026: 5 options compared Five Shopify A",
+              "type": "link"
+            },
+            {
+              "label": "ESSAY Your search bar isn’t discovery A shopper arrives from ChatGPT with questions, and your si",
+              "type": "link"
+            },
+            {
+              "label": "ESSAY Who speaks for your brand when the human stops clicking? Checkout was never the hard part,",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON 6 Shopify product recommendation apps, by approach Wiser AI, Dialog, Klaviyo and more",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON Ecommerce product discovery: the best tools to boost your revenue in 2026 Diagnose yo",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON 7 ecommerce AI solutions, matched to the bottleneck they actually fix Ecommerce AI so",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON The best conversational commerce platforms compared (2026) Explore what conversationa",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON The best Shopify quiz builder tools, tested and compared (2026) From Recomma to Const",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON The best product recommendation engine: 8 tools compared (2026) Traditional vs genAI ",
+              "type": "link"
+            },
+            {
+              "label": "COMPARISON The 8 best AI shopping assistants for ecommerce in 2026 Dialog, Bloomreach, REP AI, a",
+              "type": "link"
+            },
+            {
+              "label": "ESSAY Everyone's talking about agentic commerce. Nobody agrees on what it means. Everyone's talk",
+              "type": "link"
+            },
+            {
+              "label": "CASE STUDY Dialog AI: The virtual assistant that boosts OhMyCream’s conversions Discover how Dia",
+              "type": "link"
+            },
+            {
+              "label": "GUIDE Addressing Cart Abandonment: 5 Strategies for E-Commerce Success Overcome cart abandonment",
+              "type": "link"
+            },
+            {
+              "label": "GUIDE Guide to Product Recommendation Quizzes & Diagnostics Product quizzes enhance e-commerce b",
+              "type": "link"
+            },
+            {
+              "label": "GUIDE Product Bundles in E-commerce: Definition, Trends, and AI-Driven Perspectives Product bund",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The best AI shopping assistant for Shopify in 2026: 5 options compared",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1243,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your search bar isn’t discovery"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Who speaks for your brand when the human stops clicking?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1701,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "6 Shopify product recommendation apps, by approach"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Ecommerce product discovery: the best tools to boost your revenue in 2026",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2183,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "7 ecommerce AI solutions, matched to the bottleneck they actually fix"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The best conversational commerce platforms compared (2026)",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2691,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "The best Shopify quiz builder tools, tested and compared (2026)"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The best product recommendation engine: 8 tools compared (2026)",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3149,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "The 8 best AI shopping assistants for ecommerce in 2026"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Everyone's talking about agentic commerce. Nobody agrees on what it means.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3631,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "Dialog AI: The virtual assistant that boosts OhMyCream’s conversions"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Addressing Cart Abandonment: 5 Strategies for E-Commerce Success",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4138,
+              "wrapperWidthPx": 384
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guide to Product Recommendation Quizzes & Diagnostics"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Product Bundles in E-commerce: Definition, Trends, and AI-Driven Perspectives",
+          "observation": "The visible landmark starts around y=4620 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4620,
+              "wrapperWidthPx": 384
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Agentic Commerce Club. by Real cases, verified numbers, and something you c",
+          "observation": "Shows 1 form fields. Exposes 3 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4887,
+              "wrapperWidthPx": 808
+            },
+            "mobile": {
+              "anchorY": 7843,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Agentic Commerce Club. by",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe now",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Your email Subscribe now No spam. Unsubscribe in one click. Already a membe",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8137,
+              "wrapperWidthPx": 294
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subscribe now",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5478,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8451,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6424,
+          "mobileHeightPx": 9239
+        }
+      }
+    },
+    {
+      "id": "solutions-ai-personal-shopper",
+      "type": "product",
+      "url": "https://www.askdialog.com/solutions/ai-personal-shopper",
+      "title": "Guide",
+      "summary": "Public product page with hero, editorial section, content grid, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Guide each shopper to the product that fits",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 238,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "From quizzes to real conversations",
+          "observation": "The visible landmark starts around y=1372 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1372,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 1860,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A guide for every need",
+          "observation": "The visible landmark starts around y=1927 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1927,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2468,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A photo is enough",
+          "observation": "The visible landmark starts around y=2463 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2463,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 3050,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The four ways Dialog sells",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3027,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3412,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Answer Learn more ›",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage Learn more ›",
+              "type": "link"
+            },
+            {
+              "label": "Improve Learn more ›",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3864,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4616,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4424,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4972,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5369,
+          "mobileHeightPx": 5760
+        }
+      }
+    },
+    {
+      "id": "customers-delsey",
+      "type": "case-study",
+      "url": "https://www.askdialog.com/customers/delsey",
+      "title": "+155K conversations in one year Read the story →",
+      "summary": "Public case-study page with hero, editorial section, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How did Delsey Paris achieve x3 conversion with an AI shopping agent?",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 356,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Watch the testimonial",
+              "type": "button"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Delsey Paris Integrated an AI Shopping Agent to Transform the Buying Journey",
+          "observation": "The visible landmark starts around y=952 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 952,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 1719,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Delsey Uses Conversation Data and Insights from the AI Agent",
+          "observation": "The visible landmark starts around y=1532 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1532,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 2555,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How the AI Shopping Agent Improves the Buying Experience at Delsey",
+          "observation": "Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2280,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 3577,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3695,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4938,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4254,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5295,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5200,
+          "mobileHeightPx": 6083
+        }
+      }
+    },
+    {
+      "id": "customers-caps-me",
+      "type": "case-study",
+      "url": "https://www.askdialog.com/customers/caps-me",
+      "title": "1 new product line created from customer insights Read the story →",
+      "summary": "Public case-study page with hero, editorial section, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How did Caps Me achieve +15% conversion and align its marketing and product decisions thanks to ",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 356,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Watch the testimonial",
+              "type": "button"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Challenge: Explaining an Innovative Product and Removing Doubts Before Purchase",
+          "observation": "The visible landmark starts around y=968 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 968,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 1767,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Solution: Dialog Clears Doubts, Customers Buy",
+          "observation": "The visible landmark starts around y=1488 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1488,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 2476,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Questions and Answers That Drive Real Value",
+          "observation": "Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2026,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 3213,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3497,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4699,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4056,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5056,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5002,
+          "mobileHeightPx": 5844
+        }
+      }
+    },
+    {
+      "id": "customers-karacare",
+      "type": "case-study",
+      "url": "https://www.askdialog.com/customers/karacare",
+      "title": "+16.6% revenue per visitor on mobile Read the story →",
+      "summary": "Public case-study page with hero, editorial section, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How did Karacare increase its conversion rate by 16.1% by replacing its Typeform quiz with an AI",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 356,
+              "wrapperWidthPx": 1312,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Challenge: a Quiz That Stops Where the Questions Start",
+          "observation": "The visible landmark starts around y=994 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 994,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 1905,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Test: Typeform vs AI Personal Shopper",
+          "observation": "The visible landmark starts around y=1333 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1333,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 2395,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Results",
+          "observation": "The visible landmark starts around y=1607 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1607,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 2849,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why the AI Personal Shopper Won",
+          "observation": "The visible landmark starts around y=1795 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1795,
+              "wrapperWidthPx": 656
+            },
+            "mobile": {
+              "anchorY": 3066,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2449,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3731,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3008,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4087,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3954,
+          "mobileHeightPx": 4875
+        }
+      }
+    },
+    {
+      "id": "resources-club",
+      "type": "resources",
+      "url": "https://www.askdialog.com/resources/club",
+      "title": "Agentic Commerce ClubThe newsletter that sorts the proven from the announced.",
+      "summary": "Public resources page with form, content group, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Agentic Commerce Club. by",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 232,
+              "wrapperWidthPx": 752
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subscribe now",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "ISSUE OF THE WEEK",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 782,
+              "wrapperWidthPx": 543
+            },
+            "mobile": {
+              "anchorY": 680,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "PREVIOUS ISSUES",
+              "I tested Sephora's AI agent"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ISSUE 05 I tested Sephora's AI agent Comparisons, review summaries, cross-selling, own brand: I ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "PREVIOUS ISSUES",
+          "observation": "Groups 6 supporting headings or labels. Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 782,
+              "wrapperWidthPx": 1072,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1294,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "ISSUE OF THE WEEK",
+              "How does Oh My Cream's Head of E-commerce use AI in her daily work?",
+              "We tested Muse on an e-commerce purchase",
+              "I tested Sephora's AI agent",
+              "WebMCP: the map your site hands to AI agents. A walkthrough at Manucurist",
+              "I tested Sparky, Walmart's one-year-old AI agent, on the site and inside ChatGPT"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ISSUE 05 I tested Sephora's AI agent Comparisons, review summaries, cross-selling, own brand: I ",
+              "type": "link"
+            },
+            {
+              "label": "ISSUE 04 How does Oh My Cream's Head of E-commerce use AI in her daily work? OCT 20, 2026 · 4 MI",
+              "type": "link"
+            },
+            {
+              "label": "ISSUE 03 We tested Muse on an e-commerce purchase OCT 8, 2026 · 2 MIN READ",
+              "type": "link"
+            },
+            {
+              "label": "ISSUE 02 WebMCP: the map your site hands to AI agents. A walkthrough at Manucurist OCT 1, 2026 ·",
+              "type": "link"
+            },
+            {
+              "label": "ISSUE 01 I tested Sparky, Walmart's one-year-old AI agent, on the site and inside ChatGPT SEP 2,",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Interested in agentic commerce?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1876,
+              "wrapperWidthPx": 1072
+            },
+            "mobile": {
+              "anchorY": 2384,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Talk to a specialist",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Agentic Commerce Club. One issue, real cases, verified numbers. Free, and y",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2245,
+              "wrapperWidthPx": 1072
+            },
+            "mobile": {
+              "anchorY": 2740,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subscribe now",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Your email Subscribe now No spam. Unsubscribe in one click. Already a membe",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2940,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subscribe now",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2906,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3465,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3851,
+          "mobileHeightPx": 4253
+        }
+      }
+    },
+    {
+      "id": "mentions-legales",
+      "type": "content",
+      "url": "https://www.askdialog.com/mentions-legales",
+      "title": "Legal Notice",
+      "summary": "Public content page with editorial section, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Product Tour",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Legal Notice",
+          "observation": "The visible landmark starts around y=196 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Site publisher",
+          "observation": "The visible landmark starts around y=377 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 377,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 416,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Publication director",
+          "observation": "The visible landmark starts around y=575 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 575,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 716,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Contact",
+          "observation": "The visible landmark starts around y=679 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 679,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 845,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Hosting",
+          "observation": "The visible landmark starts around y=808 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 808,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 1051,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Intellectual property",
+          "observation": "The visible landmark starts around y=937 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 937,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 1206,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Personal data",
+          "observation": "The visible landmark starts around y=1092 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1092,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 1489,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Liability",
+          "observation": "The visible landmark starts around y=1247 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1247,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 1721,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Governing law",
+          "observation": "The visible landmark starts around y=1402 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1402,
+              "wrapperWidthPx": 780
+            },
+            "mobile": {
+              "anchorY": 1978,
+              "wrapperWidthPx": 326
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Try Dialog on your store",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1829,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2316,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try the simulator",
+              "type": "button"
+            },
+            {
+              "label": "Or book a demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your store domain",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2389,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2672,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Answer",
+              "type": "link"
+            },
+            {
+              "label": "Guide",
+              "type": "link"
+            },
+            {
+              "label": "Re-engage",
+              "type": "link"
+            },
+            {
+              "label": "Improve",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Cookie Policy",
+              "type": "link"
+            },
+            {
+              "label": "Legal Notice",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3335,
+          "mobileHeightPx": 3460
+        }
+      }
+    },
+    {
+      "id": "fr",
+      "type": "content",
+      "url": "https://www.askdialog.com/fr",
+      "title": "Français",
+      "summary": "Public content page with form, media section, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Visite du produit",
+              "type": "button"
+            },
+            {
+              "label": "Plateforme",
+              "type": "link"
+            },
+            {
+              "label": "Clients",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Se connecter",
+              "type": "link"
+            },
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Personne ne fait « que regarder ». Vendez à chaque visiteur ce qu’il cherche",
+          "observation": "Shows 1 form fields. Exposes 3 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 231,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Tester le simulateur",
+              "type": "button"
+            },
+            {
+              "label": "G2",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Le domaine de votre boutique",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Ce que voit le client Ce que voit la marque Réserver une démo Essayer sur v",
+          "observation": "Exposes 6 recorded controls. Contains video. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 800,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ce que voit le client",
+              "type": "tab"
+            },
+            {
+              "label": "Ce que voit la marque",
+              "type": "tab"
+            },
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            },
+            {
+              "label": "Essayer sur votre boutique →",
+              "type": "button"
+            },
+            {
+              "label": "G2",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Ce que voit le client Ce que voit la marque Essayer sur votre boutique → Ré",
+          "observation": "Exposes 4 recorded controls. Contains video. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "tabs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1001,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ce que voit le client",
+              "type": "tab"
+            },
+            {
+              "label": "Ce que voit la marque",
+              "type": "tab"
+            },
+            {
+              "label": "Essayer sur votre boutique →",
+              "type": "button"
+            },
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Les marques vendent plus avec Dialog",
+          "observation": "Exposes 5 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1712,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1533,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Précédent",
+              "type": "button"
+            },
+            {
+              "label": "Suivant",
+              "type": "button"
+            },
+            {
+              "label": "+155K conversations en un an Lire l’histoire →",
+              "type": "link"
+            },
+            {
+              "label": "1 nouvelle ligne de produit créée grâce aux insights clients Lire l’histoire →",
+              "type": "link"
+            },
+            {
+              "label": "+16,6 % de revenu par visiteur sur mobile Lire l’histoire →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Taille, matières, avis The shopping intelligence layer Mettez l’expertise d",
+          "observation": "The visible landmark starts around y=2230 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2230,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Taille, matières, avis Veut tout comparer The shopping intelligence layer M",
+          "observation": "The visible landmark starts around y=2557 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2557,
+              "wrapperWidthPx": 1440
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Quatre façons de vendre plus",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3364,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 3018,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Une réponse à chaque question"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Une réponse à chaque question",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3535,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Une réponse à chaque question"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "En savoir plus",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Le bon produit, du premier coup",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4075,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4004,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Le bon produit, du premier coup"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "En savoir plus",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fait revenir ceux qui sont partis",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4615,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4884,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Fait revenir ceux qui sont partis"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "En savoir plus",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Corrige ce qui bloque la vente",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5155,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5779,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Corrige ce qui bloque la vente"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "En savoir plus",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Chaque conversation améliore tout le parcours d’achat",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5925,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6740,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Qui achète chez vous",
+              "Plus visible dans ChatGPT",
+              "Les réponses qui font acheter",
+              "Ce qu’on vous demande et que vous n’avez pas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Là où sont vos clients, Dialog y est aussi",
+          "observation": "Groups 4 supporting headings or labels. Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6905,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8408,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Sur votre site",
+              "Après la visite",
+              "Dans les assistants IA",
+              "En magasin"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Précédent",
+              "type": "button"
+            },
+            {
+              "label": "Suivant",
+              "type": "button"
+            },
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Ce qu’en disent leurs équipes",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7913,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9464,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Questions fréquemment posées",
+          "observation": "Groups 6 supporting headings or labels. Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8794,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10565,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Qu’est-ce qui distingue Dialog d’une fenêtre de chat ?",
+              "Avec quelles boutiques Dialog fonctionne-t-il ?",
+              "Que deviennent nos données de conversation ?",
+              "Comment Dialog peut-il aider ?",
+              "Proposez-vous un essai gratuit ?",
+              "Puis-je voir une démo live de Dialog ?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Qu’est-ce qui distingue Dialog d’une fenêtre de chat ?",
+              "type": "button"
+            },
+            {
+              "label": "Avec quelles boutiques Dialog fonctionne-t-il ?",
+              "type": "button"
+            },
+            {
+              "label": "Que deviennent nos données de conversation ?",
+              "type": "button"
+            },
+            {
+              "label": "Comment Dialog peut-il aider ?",
+              "type": "button"
+            },
+            {
+              "label": "Proposez-vous un essai gratuit ?",
+              "type": "button"
+            },
+            {
+              "label": "Puis-je voir une démo live de Dialog ?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Essayez Dialog sur votre boutique",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9785,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11602,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Tester le simulateur",
+              "type": "button"
+            },
+            {
+              "label": "Ou réservez une démo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Le domaine de votre boutique",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10344,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11979,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Répondre",
+              "type": "link"
+            },
+            {
+              "label": "Guider",
+              "type": "link"
+            },
+            {
+              "label": "Relancer",
+              "type": "link"
+            },
+            {
+              "label": "Améliorer",
+              "type": "link"
+            },
+            {
+              "label": "À propos",
+              "type": "link"
+            },
+            {
+              "label": "Se connecter",
+              "type": "link"
+            },
+            {
+              "label": "Plateforme",
+              "type": "link"
+            },
+            {
+              "label": "Clients",
+              "type": "link"
+            },
+            {
+              "label": "Ressources",
+              "type": "link"
+            },
+            {
+              "label": "Carrières",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Conditions d’utilisation",
+              "type": "link"
+            },
+            {
+              "label": "Politique de confidentialité",
+              "type": "link"
+            },
+            {
+              "label": "Politique de cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mentions légales",
+              "type": "link"
+            },
+            {
+              "label": "Langue",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11290,
+          "mobileHeightPx": 12767
+        }
+      }
+    },
+    {
+      "id": "es",
+      "type": "content",
+      "url": "https://www.askdialog.com/es",
+      "title": "Español",
+      "summary": "Public content page with form, media section, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.askdialog.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Recorrido del producto",
+              "type": "button"
+            },
+            {
+              "label": "Plataforma",
+              "type": "link"
+            },
+            {
+              "label": "Clientes",
+              "type": "link"
+            },
+            {
+              "label": "Recursos",
+              "type": "button"
+            },
+            {
+              "label": "Iniciar sesión",
+              "type": "link"
+            },
+            {
+              "label": "Reserva una demostración",
+              "type": "link"
+            },
+            {
+              "label": "Reserva una demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Nadie está «solo mirando». Vende a cada visitante lo que busca",
+          "observation": "Shows 1 form fields. Exposes 3 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 231,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Prueba el simulador",
+              "type": "button"
+            },
+            {
+              "label": "G2",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "El dominio de tu tienda",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Lo que ve el cliente Lo que ve la marca Reserva una demo Pruébalo en tu tie",
+          "observation": "Exposes 6 recorded controls. Contains video. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 800,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Lo que ve el cliente",
+              "type": "tab"
+            },
+            {
+              "label": "Lo que ve la marca",
+              "type": "tab"
+            },
+            {
+              "label": "Reserva una demo",
+              "type": "link"
+            },
+            {
+              "label": "Pruébalo en tu tienda →",
+              "type": "button"
+            },
+            {
+              "label": "G2",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Lo que ve el cliente Lo que ve la marca Pruébalo en tu tienda → Reserva una",
+          "observation": "Exposes 4 recorded controls. Contains video. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video",
+            "tabs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 977,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Lo que ve el cliente",
+              "type": "tab"
+            },
+            {
+              "label": "Lo que ve la marca",
+              "type": "tab"
+            },
+            {
+              "label": "Pruébalo en tu tienda →",
+              "type": "button"
+            },
+            {
+              "label": "Reserva una demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Marcas que venden más con Dialog",
+          "observation": "Exposes 5 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1712,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1509,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Anterior",
+              "type": "button"
+            },
+            {
+              "label": "Siguiente",
+              "type": "button"
+            },
+            {
+              "label": "+155K conversaciones en un año Leer la historia →",
+              "type": "link"
+            },
+            {
+              "label": "1 nueva línea de producto creada gracias a los insights de clientes Leer la historia →",
+              "type": "link"
+            },
+            {
+              "label": "+16,6 % de ingresos por visitante en móvil Leer la historia →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Talla, materiales, opiniones The shopping intelligence layer Lleva la exper",
+          "observation": "The visible landmark starts around y=2206 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2206,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Talla, materiales, opiniones Lo compara todo The shopping intelligence laye",
+          "observation": "The visible landmark starts around y=2557 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2557,
+              "wrapperWidthPx": 1440
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cuatro formas de vender más",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3364,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 2964,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Una respuesta a cada pregunta"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Una respuesta a cada pregunta",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3535,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Una respuesta a cada pregunta"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Saber más",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "El producto adecuado, a la primera",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4075,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3930,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "El producto adecuado, a la primera"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Saber más",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Recupera a quienes se fueron",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4615,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4805,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Recupera a quienes se fueron"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Saber más",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Corrige lo que frena la venta",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5155,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5674,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Corrige lo que frena la venta"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Saber más",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Cada conversación mejora todo el recorrido de compra",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5925,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6661,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Quién te compra",
+              "Más visible en ChatGPT",
+              "Las respuestas que hacen comprar",
+              "Lo que te piden y no tienes"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Reserva una demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Donde estén tus clientes, Dialog también está",
+          "observation": "Groups 4 supporting headings or labels. Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6905,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8304,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "En tu web",
+              "Después de la visita",
+              "En los asistentes de IA",
+              "En tienda"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Anterior",
+              "type": "button"
+            },
+            {
+              "label": "Siguiente",
+              "type": "button"
+            },
+            {
+              "label": "Reserva una demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Lo que dicen sus equipos",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7882,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9360,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8568,
+          "mobileHeightPx": 10372
+        }
+      }
+    },
+    {
+      "id": "fr-solutions-reengagement-intelligent",
+      "type": "product",
+      "url": "https://www.askdialog.com/fr/solutions/reengagement-intelligent",
+      "title": "Français",
+      "summary": "Public product page with hero, editorial section, content grid, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/solutions/smart-reengagement",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Visite du produit",
+              "type": "button"
+            },
+            {
+              "label": "Plateforme",
+              "type": "link"
+            },
+            {
+              "label": "Clients",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "button"
+            },
+            {
+              "label": "Se connecter",
+              "type": "link"
+            },
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Faites revenir ceux qui partent réfléchir",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 334,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Réserver une démo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Capter le contact au bon moment",
+          "observation": "The visible landmark starts around y=1391 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1391,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 1650,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Un message écrit à partir de la conversation",
+          "observation": "The visible landmark starts around y=1927 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1927,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2227,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Votre CRM apprend ce qu'ils ont dit",
+          "observation": "The visible landmark starts around y=2450 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2450,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2803,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Les quatre façons dont Dialog vend",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3027,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3190,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Guider En savoir plus ›",
+              "type": "link"
+            },
+            {
+              "label": "Répondre En savoir plus ›",
+              "type": "link"
+            },
+            {
+              "label": "Améliorer En savoir plus ›",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Essayez Dialog sur votre boutique",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3864,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4382,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Tester le simulateur",
+              "type": "button"
+            },
+            {
+              "label": "Ou réservez une démo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Le domaine de votre boutique",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4424,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4759,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Répondre",
+              "type": "link"
+            },
+            {
+              "label": "Guider",
+              "type": "link"
+            },
+            {
+              "label": "Relancer",
+              "type": "link"
+            },
+            {
+              "label": "Améliorer",
+              "type": "link"
+            },
+            {
+              "label": "À propos",
+              "type": "link"
+            },
+            {
+              "label": "Se connecter",
+              "type": "link"
+            },
+            {
+              "label": "Plateforme",
+              "type": "link"
+            },
+            {
+              "label": "Clients",
+              "type": "link"
+            },
+            {
+              "label": "Ressources",
+              "type": "link"
+            },
+            {
+              "label": "Carrières",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Conditions d’utilisation",
+              "type": "link"
+            },
+            {
+              "label": "Politique de confidentialité",
+              "type": "link"
+            },
+            {
+              "label": "Politique de cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mentions légales",
+              "type": "link"
+            },
+            {
+              "label": "Langue",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5369,
+          "mobileHeightPx": 5547
+        }
+      }
+    },
+    {
+      "id": "es-solutions-reenganche-inteligente",
+      "type": "product",
+      "url": "https://www.askdialog.com/es/solutions/reenganche-inteligente",
+      "title": "Español",
+      "summary": "Public product page with hero, editorial section, content grid, form sections.",
+      "discoveredFrom": "https://www.askdialog.com/solutions/smart-reengagement",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dialog",
+              "type": "link"
+            },
+            {
+              "label": "Recorrido del producto",
+              "type": "button"
+            },
+            {
+              "label": "Plataforma",
+              "type": "link"
+            },
+            {
+              "label": "Clientes",
+              "type": "link"
+            },
+            {
+              "label": "Recursos",
+              "type": "button"
+            },
+            {
+              "label": "Iniciar sesión",
+              "type": "link"
+            },
+            {
+              "label": "Reserva una demostración",
+              "type": "link"
+            },
+            {
+              "label": "Reserva una demo",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Recupera a quienes se van a pensarlo",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 334,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Reserva una demostración",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Captar el contacto en el momento justo",
+          "observation": "The visible landmark starts around y=1391 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1391,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 1650,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Un mensaje escrito a partir de la conversación",
+          "observation": "The visible landmark starts around y=1927 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1927,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2227,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tu CRM aprende lo que dijeron",
+          "observation": "The visible landmark starts around y=2463 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2463,
+              "wrapperWidthPx": 1136
+            },
+            "mobile": {
+              "anchorY": 2803,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Las cuatro formas en que Dialog vende",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3027,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3190,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Guiar Más información ›",
+              "type": "link"
+            },
+            {
+              "label": "Responder Más información ›",
+              "type": "link"
+            },
+            {
+              "label": "Mejorar Más información ›",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Prueba Dialog en tu tienda",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3864,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4382,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Prueba el simulador",
+              "type": "button"
+            },
+            {
+              "label": "O reserva una demo ›",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "El dominio de tu tienda",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4424,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4739,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Responder",
+              "type": "link"
+            },
+            {
+              "label": "Guiar",
+              "type": "link"
+            },
+            {
+              "label": "Reactivar",
+              "type": "link"
+            },
+            {
+              "label": "Mejorar",
+              "type": "link"
+            },
+            {
+              "label": "Sobre nosotros",
+              "type": "link"
+            },
+            {
+              "label": "Iniciar sesión",
+              "type": "link"
+            },
+            {
+              "label": "Plataforma",
+              "type": "link"
+            },
+            {
+              "label": "Clientes",
+              "type": "link"
+            },
+            {
+              "label": "Recursos",
+              "type": "link"
+            },
+            {
+              "label": "Empleo",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Shopify",
+              "type": "link"
+            },
+            {
+              "label": "Términos del servicio",
+              "type": "link"
+            },
+            {
+              "label": "Política de privacidad",
+              "type": "link"
+            },
+            {
+              "label": "Política de cookies",
+              "type": "link"
+            },
+            {
+              "label": "Aviso legal",
+              "type": "link"
+            },
+            {
+              "label": "Idioma",
+              "type": "button"
+            },
+            {
+              "label": "English",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5369,
+          "mobileHeightPx": 5527
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.askdialog.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.askdialog.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 15,
+        "attempts": [
+          {
+            "url": "https://app.askdialog.com/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.askdialog.com/agentic-commerce",
+            "type": "product",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.askdialog.com/solutions/ai-pdp-assistant",
+            "type": "product",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.askdialog.com/solutions/smart-reengagement",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "solutions-smart-reengagement"
+          },
+          {
+            "url": "https://www.askdialog.com/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.askdialog.com/resources",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          },
+          {
+            "url": "https://www.askdialog.com/solutions/conversation-insights",
+            "type": "product",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.askdialog.com/solutions/ai-personal-shopper",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "solutions-ai-personal-shopper"
+          },
+          {
+            "url": "https://www.askdialog.com/customers/delsey",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "customers-delsey"
+          },
+          {
+            "url": "https://www.askdialog.com/customers/caps-me",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "customers-caps-me"
+          },
+          {
+            "url": "https://www.askdialog.com/customers/karacare",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "customers-karacare"
+          },
+          {
+            "url": "https://www.askdialog.com/resources/club",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources-club"
+          },
+          {
+            "url": "https://www.askdialog.com/mentions-legales",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "mentions-legales"
+          },
+          {
+            "url": "https://www.askdialog.com/fr",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "fr"
+          },
+          {
+            "url": "https://www.askdialog.com/es",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "es"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 25,
+        "attempts": [
+          {
+            "url": "https://www.askdialog.com/solutions/conversation-insights",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.askdialog.com/fr/solutions/reengagement-intelligent",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "fr-solutions-reengagement-intelligent"
+          },
+          {
+            "url": "https://www.askdialog.com/es/solutions/reenganche-inteligente",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "es-solutions-reenganche-inteligente"
+          }
+        ]
+      }
+    }
+  }
 }

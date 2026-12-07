@@ -9,5 +9,144 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "en-year",
+      "type": "content",
+      "url": "https://ten.375.studio/en/year",
+      "title": "Years",
+      "summary": "Public content page with content grid sections.",
+      "discoveredFrom": "https://ten.375.studio/en",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "YEARS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "All Years | Ten Years Away",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 850,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "controls": [
+            {
+              "label": "375.studio",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://ten.375.studio/en",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://ten.375.studio/en/about",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://ten.375.studio/en/year",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "en-year"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -9,5 +9,153 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://bassbcn.com/about/",
+      "title": "About",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://bassbcn.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Barcelona Arts Summer School",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 21,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 21,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "by ESCAC / ESMUC / Institut del Teatre"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Barcelona Arts Summer School",
+              "type": "link"
+            },
+            {
+              "label": "by ESCAC / ESMUC / Institut del Teatre",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "by ESCAC / ESMUC / Institut del Teatre",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 80,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 117,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Barcelona Arts Summer School",
+              "type": "link"
+            },
+            {
+              "label": "by ESCAC / ESMUC / Institut del Teatre",
+              "type": "link"
+            },
+            {
+              "label": "Manifesto",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Mentors",
+              "type": "link"
+            },
+            {
+              "label": "Guests",
+              "type": "link"
+            },
+            {
+              "label": "Producers",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "BASS 2025",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 874
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://bassbcn.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://bassbcn.com/about/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

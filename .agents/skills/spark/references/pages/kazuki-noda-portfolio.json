@@ -9,5 +9,134 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "profile",
+      "type": "work",
+      "url": "https://kazukinoda.com/profile",
+      "title": "Profile This is the portfolio website of Kazuki Noda, visual designer and art director. For the ",
+      "summary": "Public work page with hero sections.",
+      "discoveredFrom": "https://kazukinoda.com/",
+      "resolvedUrl": "https://kazukinoda.com/profile/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Profile | Kazuki Noda Portfolio",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4338,
+          "mobileHeightPx": 3940
+        }
+      }
+    },
+    {
+      "id": "works",
+      "type": "case-study",
+      "url": "https://kazukinoda.com/works",
+      "title": "Works",
+      "summary": "Public case-study page with hero sections.",
+      "discoveredFrom": "https://kazukinoda.com/profile/",
+      "resolvedUrl": "https://kazukinoda.com/works/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Works | Kazuki Noda Portfolio",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8144,
+          "mobileHeightPx": 11064
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://kazukinoda.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://kazukinoda.com/profile",
+            "type": "work",
+            "outcome": "verified",
+            "resolvedUrl": "https://kazukinoda.com/profile/",
+            "pageId": "profile"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://kazukinoda.com/works",
+            "type": "case-study",
+            "outcome": "verified",
+            "resolvedUrl": "https://kazukinoda.com/works/",
+            "pageId": "works"
+          }
+        ]
+      }
+    }
+  }
 }

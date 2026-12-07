@@ -9,5 +9,842 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://sasha.works/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://sasha.works/",
+      "resolvedUrl": "https://sasha.works/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Work and approach"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "sasha denisova — home",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORKS [05]",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "[ M M E E N N U U ]",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Work and approach",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 96,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Experience",
+          "observation": "Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1327,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1010,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Brand Identity",
+          "observation": "Groups 1 supporting headings or labels. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1683,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Brand Identity"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Services",
+          "observation": "Groups 1 supporting headings or labels. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1771,
+              "wrapperWidthPx": 1400
+            },
+            "mobile": {
+              "anchorY": 1488,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Brand Identity"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Web Design",
+          "observation": "Groups 1 supporting headings or labels. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2640,
+              "wrapperWidthPx": 1400,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2574,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Web Design"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Digital Product Design",
+          "observation": "Groups 1 supporting headings or labels. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3528,
+              "wrapperWidthPx": 1400,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3430,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Digital Product Design"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Design Partner",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4454,
+              "wrapperWidthPx": 1400,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4329,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Design Partner"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4879,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4840,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "FOLIO 2024",
+              "type": "link"
+            },
+            {
+              "label": "[EMAIL PROTECTED]",
+              "type": "link"
+            },
+            {
+              "label": "sasha denisova — home",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5418,
+          "mobileHeightPx": 5148
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://sasha.works/contact",
+      "title": "CONTACT",
+      "summary": "Public contact page with content grid sections.",
+      "discoveredFrom": "https://sasha.works/",
+      "resolvedUrl": "https://sasha.works/contact/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "sasha denisova — home",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORKS [05]",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "[ M M E E N N U U ]",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "say hi",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 186,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 166,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "[EMAIL PROTECTED]",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Selected images",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 466,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 421,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "[EMAIL PROTECTED]",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1066,
+          "mobileHeightPx": 1021
+        }
+      }
+    },
+    {
+      "id": "works",
+      "type": "content",
+      "url": "https://sasha.works/works",
+      "title": "WORKS [05]",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://sasha.works/",
+      "resolvedUrl": "https://sasha.works/works/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "sasha denisova — home",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORKS [05]",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "[ M M E E N N U U ]",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FREYA — ASTROLOGY APP",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 200,
+              "wrapperWidthPx": 1420
+            },
+            "mobile": {
+              "anchorY": 200,
+              "wrapperWidthPx": 370
+            }
+          },
+          "controls": [
+            {
+              "label": "View project: Freya — Astrology App",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PAYBILT",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 440,
+              "wrapperWidthPx": 1420
+            },
+            "mobile": {
+              "anchorY": 560,
+              "wrapperWidthPx": 370
+            }
+          },
+          "controls": [
+            {
+              "label": "View project: Paybilt",
+              "type": "link"
+            },
+            {
+              "label": "View project: Freya — Astrology App",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "AMI DIGITAL",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 680,
+              "wrapperWidthPx": 1420
+            },
+            "mobile": {
+              "anchorY": 940,
+              "wrapperWidthPx": 370
+            }
+          },
+          "controls": [
+            {
+              "label": "View project: AMI Digital",
+              "type": "link"
+            },
+            {
+              "label": "View project: Paybilt",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "VILGAIN",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 940,
+              "wrapperWidthPx": 1420
+            },
+            "mobile": {
+              "anchorY": 1300,
+              "wrapperWidthPx": 370
+            }
+          },
+          "controls": [
+            {
+              "label": "View project: Vilgain",
+              "type": "link"
+            },
+            {
+              "label": "View project: AMI Digital",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "ORBIS TERRA",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1180,
+              "wrapperWidthPx": 1420
+            },
+            "mobile": {
+              "anchorY": 1660,
+              "wrapperWidthPx": 370
+            }
+          },
+          "controls": [
+            {
+              "label": "View project: Orbis Terra",
+              "type": "link"
+            },
+            {
+              "label": "View project: Vilgain",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Selected images",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1572,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2076,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2268,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2676,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "FOLIO 2024",
+              "type": "link"
+            },
+            {
+              "label": "WORK@SASHA.WORKS",
+              "type": "link"
+            },
+            {
+              "label": "sasha denisova — home",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2806,
+          "mobileHeightPx": 2983
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://sasha.works/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 9,
+        "attempts": [
+          {
+            "url": "https://sasha.works/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://sasha.works/about/",
+            "pageId": "about"
+          },
+          {
+            "url": "https://sasha.works/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "resolvedUrl": "https://sasha.works/contact/",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://sasha.works/works/freya",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://sasha.works/works",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://sasha.works/works/",
+            "pageId": "works"
+          },
+          {
+            "url": "https://sasha.works/cdn-cgi/l/email-protection",
+            "type": "content",
+            "outcome": "unavailable",
+            "httpStatus": 404
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

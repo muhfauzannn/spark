@@ -7,6 +7,7 @@
   "workspaces": [".agents/skills/spark"],
   "scripts": {
     "catalog:check": "node .agents/skills/spark/scripts/catalog.mjs validate",
+    "catalog:coverage": "node .agents/skills/spark/scripts/catalog.mjs coverage",
     "catalog:site": "node .agents/skills/spark/scripts/catalog.mjs site",
     "catalog:search": "node .agents/skills/spark/scripts/catalog.mjs search",
     "test": "node --test",

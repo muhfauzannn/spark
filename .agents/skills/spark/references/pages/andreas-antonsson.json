@@ -9,5 +9,484 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.andreasantonsson.dev/about",
+      "title": "About",
+      "summary": "Public about page with hero, editorial section, content grid sections.",
+      "discoveredFrom": "https://www.andreasantonsson.dev/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 43,
+              "wrapperWidthPx": 82
+            },
+            "mobile": {
+              "anchorY": 26,
+              "wrapperWidthPx": 80
+            }
+          },
+          "controls": [
+            {
+              "label": "Index",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Designer & Developer",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 227,
+              "wrapperWidthPx": 1267
+            },
+            "mobile": {
+              "anchorY": 154,
+              "wrapperWidthPx": 339
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "unna.studio",
+              "type": "link"
+            },
+            {
+              "label": "Awwwards",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What I do Working collaboratively with brands and agencies worldwide. Desig",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2983,
+              "wrapperWidthPx": 726
+            },
+            "mobile": {
+              "anchorY": 469,
+              "wrapperWidthPx": 339
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "unna.studio",
+              "type": "link"
+            },
+            {
+              "label": "Awwwards",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Contact & Social Mail LinkedIn Dribbble",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3633,
+              "wrapperWidthPx": 1267,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1290,
+              "wrapperWidthPx": 339
+            }
+          },
+          "controls": [
+            {
+              "label": "Mail",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Dribbble",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3997,
+          "mobileHeightPx": 1597
+        }
+      }
+    },
+    {
+      "id": "project-secret-level",
+      "type": "case-study",
+      "url": "https://www.andreasantonsson.dev/project/secret-level",
+      "title": "Secret Level",
+      "summary": "Public case-study page with hero, editorial section, media section sections.",
+      "discoveredFrom": "https://www.andreasantonsson.dev/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 43,
+              "wrapperWidthPx": 82
+            },
+            "mobile": {
+              "anchorY": 26,
+              "wrapperWidthPx": 80
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI-Native Entertainment Studio"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Index",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Secret Level",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 259,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 154,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "secretlevel.co ↗",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2426,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1312,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "secretlevel.co ↗",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Video section",
+          "observation": "Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3561,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1880,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ],
+            "headings": [
+              "Synthetic Theatre"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Next project Synthetic Theatre ↓ ↓",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4406,
+          "mobileHeightPx": 2463
+        }
+      }
+    },
+    {
+      "id": "project-synthetic-theatre",
+      "type": "case-study",
+      "url": "https://www.andreasantonsson.dev/project/synthetic-theatre",
+      "title": "Next project Synthetic Theatre ↓ ↓",
+      "summary": "Public case-study page with hero, editorial section sections.",
+      "discoveredFrom": "https://www.andreasantonsson.dev/project/secret-level",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 43,
+              "wrapperWidthPx": 82
+            },
+            "mobile": {
+              "anchorY": 26,
+              "wrapperWidthPx": 80
+            }
+          },
+          "elements": {
+            "headings": [
+              "Generative AI Experiment"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Index",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Synthetic Theatre",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 259,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 154,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "synthetictheatre.com ↗",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4129,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1497,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ],
+            "headings": [
+              "Design is Funny"
+            ]
+          },
+          "controls": [
+            {
+              "label": "synthetictheatre.com ↗",
+              "type": "link"
+            },
+            {
+              "label": "Next project Design is Funny ↓ ↓",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5506,
+          "mobileHeightPx": 2328
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.andreasantonsson.dev/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.andreasantonsson.dev/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.andreasantonsson.dev/project/secret-level",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "project-secret-level"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.andreasantonsson.dev/project/synthetic-theatre",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "project-synthetic-theatre"
+          }
+        ]
+      }
+    }
+  }
 }

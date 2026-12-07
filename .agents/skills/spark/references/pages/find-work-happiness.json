@@ -9,5 +9,90 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "formats",
+      "type": "resources",
+      "url": "https://www.findworkhappiness.com/formats/",
+      "title": "DOWNLOAD",
+      "summary": "Public resources page with content group sections.",
+      "discoveredFrom": "https://www.findworkhappiness.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "PRINT BOOK",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 21,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 21,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "AUDIOBOOK"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download PDF",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.findworkhappiness.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.findworkhappiness.com/formats/",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "formats"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

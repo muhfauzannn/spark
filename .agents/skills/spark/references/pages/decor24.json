@@ -9,5 +9,211 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://decor24.in/contact/",
+      "title": "Contact Contact",
+      "summary": "Public contact page with content grid, editorial section, form sections.",
+      "discoveredFrom": "https://decor24.in/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Let’s create something great — GET IN TOUCH & book your free walkthrough.",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 125,
+              "wrapperWidthPx": 720,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 472,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "controls": [
+            {
+              "label": "contact.decor24@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Youtube",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Contact Form",
+          "observation": "The visible landmark starts around y=965 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 965,
+              "wrapperWidthPx": 720
+            },
+            "mobile": {
+              "anchorY": 1012,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "New Form",
+          "observation": "Shows 10 form fields. Exposes 1 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1093,
+              "wrapperWidthPx": 720,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1120,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SEND MESSAGE",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Last Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Number",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "4 BHK",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "3 BHK",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "2 BHK",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "1 BHK",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Service",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "Message",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1800,
+          "mobileHeightPx": 1896
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://decor24.in/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://decor24.in/projects/",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://decor24.in/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

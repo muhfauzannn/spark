@@ -3,11 +3,2904 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://ttm.supply/login/",
+      "pageId": "login"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://ttm.supply/register/",
+      "pageId": "register"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://ttm.supply/login/",
+      "title": "Login",
+      "summary": "Public login page with sign-in form sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "LOGIN",
+          "observation": "Shows 2 form fields. Exposes 4 recorded controls. Contains form.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15096,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5601,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Show password",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            },
+            {
+              "label": "Forgot password?",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Account form",
+          "observation": "Shows 2 form fields. Exposes 4 recorded controls. Contains form.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15189,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5694,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Show password",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            },
+            {
+              "label": "Forgot password?",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15210,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5754,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started Free",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "Licensing",
+              "type": "link"
+            },
+            {
+              "label": "T&Cs",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mees ↗",
+              "type": "link"
+            },
+            {
+              "label": "Ronald ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 19011,
+          "mobileHeightPx": 8019
+        }
+      }
+    },
+    {
+      "id": "register",
+      "type": "signup",
+      "url": "https://ttm.supply/register/",
+      "title": "Get Started",
+      "summary": "Public signup page with account creation form, editorial section sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "NameEmailPasswordShow passwordWebsite I’ve read and agree to the Terms & Co",
+          "observation": "Shows 5 form fields. Exposes 5 recorded controls. Contains form.",
+          "bestFor": "Collecting account details in a focused entry screen",
+          "tags": [
+            "signup",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5153,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Show password",
+              "type": "button"
+            },
+            {
+              "label": "Terms & Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Licensing Agreement",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Create free account",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            },
+            {
+              "label": "I’ve read and agree to the Terms & Conditions, the Licensing Agreement and the Privacy Policy.",
+              "type": "checkbox",
+              "required": true
+            },
+            {
+              "label": "Keep me posted about new templates and updates from TTM.",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "SIGNUP",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "signup"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14788,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4831,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Free",
+              "type": "radio"
+            },
+            {
+              "label": "Monthly",
+              "type": "radio"
+            },
+            {
+              "label": "Yearly Save 36%",
+              "type": "radio"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Account form",
+          "observation": "Shows 5 form fields. Exposes 5 recorded controls. Contains form.",
+          "bestFor": "Collecting account details in a focused entry screen",
+          "tags": [
+            "signup",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15110,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Show password",
+              "type": "button"
+            },
+            {
+              "label": "Terms & Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Licensing Agreement",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Create free account",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            },
+            {
+              "label": "I’ve read and agree to the Terms & Conditions, the Licensing Agreement and the Privacy Policy.",
+              "type": "checkbox",
+              "required": true
+            },
+            {
+              "label": "Keep me posted about new templates and updates from TTM.",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15254,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5394,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started Free",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "Licensing",
+              "type": "link"
+            },
+            {
+              "label": "T&Cs",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mees ↗",
+              "type": "link"
+            },
+            {
+              "label": "Ronald ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 19090,
+          "mobileHeightPx": 7694
+        }
+      }
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://ttm.supply/pricing/",
+      "title": "Pricing",
+      "summary": "Public pricing page with editorial section, media section sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Less hassle more creative",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15096,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5601,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start for free",
+              "type": "button"
+            },
+            {
+              "label": "Open the studio",
+              "type": "link"
+            },
+            {
+              "label": "Monthly",
+              "type": "radio"
+            },
+            {
+              "label": "Yearly Save 36%",
+              "type": "radio"
+            },
+            {
+              "label": "Get Pro",
+              "type": "button"
+            },
+            {
+              "label": "View your subscription",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Okay, that sounds great right? This is how our TTM Studio works. Your creat",
+          "observation": "Exposes 1 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "pricing",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15849,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6451,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How it works",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Good to know.",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16113,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6733,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Reach us",
+              "type": "link"
+            },
+            {
+              "label": "01Is the Free plan really free?",
+              "type": "button"
+            },
+            {
+              "label": "02Do I need to install anything?",
+              "type": "button"
+            },
+            {
+              "label": "03Are my files uploaded anywhere?",
+              "type": "button"
+            },
+            {
+              "label": "04Which files can I import?",
+              "type": "button"
+            },
+            {
+              "label": "05What can I export?",
+              "type": "button"
+            },
+            {
+              "label": "06Are new templates included?",
+              "type": "button"
+            },
+            {
+              "label": "07Can I cancel any time?",
+              "type": "button"
+            },
+            {
+              "label": "08What happens to my videos if I go back to Free?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 18227,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8067,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started Free",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "Licensing",
+              "type": "link"
+            },
+            {
+              "label": "T&Cs",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mees ↗",
+              "type": "link"
+            },
+            {
+              "label": "Ronald ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 22063,
+          "mobileHeightPx": 10367
+        }
+      }
+    },
+    {
+      "id": "studio",
+      "type": "about",
+      "url": "https://ttm.supply/studio/",
+      "title": "My Studio",
+      "summary": "Public about page with form sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 102,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "TTM Studio",
+              "type": "link"
+            },
+            {
+              "label": "Templates",
+              "type": "button"
+            },
+            {
+              "label": "Composition 0",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Visual stage",
+          "observation": "Shows 1 form fields. Exposes 1 recorded controls. Contains canvas. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about",
+            "canvas"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 601,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pause",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Timeline",
+              "type": "range",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Studio - TTM - Templates That Move",
+          "observation": "Shows 16 form fields. Exposes 18 recorded controls. Contains canvas.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about",
+            "canvas",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1090,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pause",
+              "type": "button"
+            },
+            {
+              "label": "Templates",
+              "type": "button"
+            },
+            {
+              "label": "Saved templates",
+              "type": "button"
+            },
+            {
+              "label": "Add to composition",
+              "type": "button"
+            },
+            {
+              "label": "Template",
+              "type": "tab"
+            },
+            {
+              "label": "Effects",
+              "type": "tab"
+            },
+            {
+              "label": "Brand",
+              "type": "tab"
+            },
+            {
+              "label": "Reset template",
+              "type": "button"
+            },
+            {
+              "label": "Add color",
+              "type": "button"
+            },
+            {
+              "label": "Add item",
+              "type": "button"
+            },
+            {
+              "label": "Pull",
+              "type": "button"
+            },
+            {
+              "label": "Push",
+              "type": "button"
+            },
+            {
+              "label": "Vertical",
+              "type": "button"
+            },
+            {
+              "label": "Horizontal",
+              "type": "button"
+            },
+            {
+              "label": "Pick the device color",
+              "type": "button"
+            },
+            {
+              "label": "9:16",
+              "type": "button"
+            },
+            {
+              "label": "3:4",
+              "type": "button"
+            },
+            {
+              "label": "4:5",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Timeline",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Show numbers in the preview",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Search templates",
+              "type": "search",
+              "required": false
+            },
+            {
+              "label": "Duration",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Pause per slide",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Transition speed",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Loop",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Stagger",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Reverse",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Number of cards",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Bounce",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Floor opens at the end",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Columns",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Rows",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Angle",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Rotation per card",
+              "type": "range",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5460,
+          "mobileHeightPx": 3942
+        }
+      }
+    },
+    {
+      "id": "support",
+      "type": "support",
+      "url": "https://ttm.supply/support/",
+      "title": "Support",
+      "summary": "Public support page with editorial section, pricing sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Got questions?",
+          "observation": "The visible landmark starts around y=15106 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15106,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5149,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "General",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15258,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5301,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "01What is TTM.supply?",
+              "type": "button"
+            },
+            {
+              "label": "02Do I need to install anything?",
+              "type": "button"
+            },
+            {
+              "label": "03Do I need motion design experience?",
+              "type": "button"
+            },
+            {
+              "label": "04Who is TTM made for?",
+              "type": "button"
+            },
+            {
+              "label": "05Can I try TTM before subscribing?",
+              "type": "button"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "06Who is behind TTM?",
+              "type": "button"
+            },
+            {
+              "label": "Mees Verberne",
+              "type": "link"
+            },
+            {
+              "label": "Ronald de Groot",
+              "type": "link"
+            },
+            {
+              "label": "07Can I use TTM on my mobile device?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Templates",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15913,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6280,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "01How many templates are there?",
+              "type": "button"
+            },
+            {
+              "label": "02How often are new templates added?",
+              "type": "button"
+            },
+            {
+              "label": "03Which formats are supported?",
+              "type": "button"
+            },
+            {
+              "label": "04Can I combine templates?",
+              "type": "button"
+            },
+            {
+              "label": "05Can I request a template?",
+              "type": "button"
+            },
+            {
+              "label": "Mees Verberne",
+              "type": "link"
+            },
+            {
+              "label": "Ronald de Groot",
+              "type": "link"
+            },
+            {
+              "label": "07Can I use TTM on my mobile device?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your media",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16371,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6936,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "01Are my files uploaded anywhere?",
+              "type": "button"
+            },
+            {
+              "label": "02Which files can I import?",
+              "type": "button"
+            },
+            {
+              "label": "03Can I trim my videos?",
+              "type": "button"
+            },
+            {
+              "label": "04Can I add music or sound?",
+              "type": "button"
+            },
+            {
+              "label": "05Can I use my own brand fonts and logos?",
+              "type": "button"
+            },
+            {
+              "label": "06Where are my projects saved?",
+              "type": "button"
+            },
+            {
+              "label": "05Can I request a template?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Export",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16937,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7808,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "01What can I export?",
+              "type": "button"
+            },
+            {
+              "label": "02Which sizes can I export?",
+              "type": "button"
+            },
+            {
+              "label": "03Is there a watermark?",
+              "type": "button"
+            },
+            {
+              "label": "04Does my music end up in the export?",
+              "type": "button"
+            },
+            {
+              "label": "05Can I use exports in client work?",
+              "type": "button"
+            },
+            {
+              "label": "Licensing Agreement",
+              "type": "link"
+            },
+            {
+              "label": "06Why does exporting take a while?",
+              "type": "button"
+            },
+            {
+              "label": "06Where are my projects saved?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Account & billing",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17467,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8554,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "01How much does TTM cost?",
+              "type": "button"
+            },
+            {
+              "label": "the plans",
+              "type": "link"
+            },
+            {
+              "label": "02Can I cancel any time?",
+              "type": "button"
+            },
+            {
+              "label": "03Do you have a team or studio plan?",
+              "type": "button"
+            },
+            {
+              "label": "04Is there a student discount?",
+              "type": "button"
+            },
+            {
+              "label": "05How do I download my invoices?",
+              "type": "button"
+            },
+            {
+              "label": "Licensing Agreement",
+              "type": "link"
+            },
+            {
+              "label": "06Why does exporting take a while?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Random",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17926,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9139,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "01What does TTM stand for?",
+              "type": "button"
+            },
+            {
+              "label": "02Can I pay in stroopwafels?",
+              "type": "button"
+            },
+            {
+              "label": "03Is this FAQ animated too?",
+              "type": "button"
+            },
+            {
+              "label": "04Did anyone ever read this far?",
+              "type": "button"
+            },
+            {
+              "label": "05How do I download my invoices?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Still got questions?",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 18600,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10284,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Joinour creative community",
+              "type": "link"
+            },
+            {
+              "label": "Reach us",
+              "type": "link"
+            },
+            {
+              "label": "hello@ttm.supply",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20146,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10798,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started Free",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "Licensing",
+              "type": "link"
+            },
+            {
+              "label": "T&Cs",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mees ↗",
+              "type": "link"
+            },
+            {
+              "label": "Ronald ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 23946,
+          "mobileHeightPx": 13062
+        }
+      }
+    },
+    {
+      "id": "how-it-works",
+      "type": "content",
+      "url": "https://ttm.supply/how-it-works/",
+      "title": "How it works",
+      "summary": "Public content page with feature overview, content group, editorial section sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "How it works",
+          "observation": "The visible landmark starts around y=14673 px in the inspected viewport.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14673,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4716,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Choose your canvas & drop your media",
+          "observation": "Groups 5 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14803,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4846,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Choose your canvas & drop your media",
+              "Pick a template",
+              "Make it yours",
+              "Build a composition",
+              "Export and post"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Small tools. Big difference.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 31654,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 21949,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "One design, every format"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Motion that feels right",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 31833,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 22146,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Motion that feels right"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "One timeline for the whole piece",
+          "observation": "Groups 4 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 33355,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 22636,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "One timeline for the whole piece",
+              "In and out, the way you want",
+              "Trim your videos",
+              "Music that fits"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Your content stays with you",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 33935,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 23306,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your content stays with you"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Start from an example",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 35546,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 23903,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Start from an example"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Colors from your media",
+          "observation": "Groups 2 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 35763,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 24156,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Colors from your media",
+              "Export your way"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Save your own versions",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 37416,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 24795,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Save your own versions"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Effects over everything",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 38992,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 25339,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Effects over everything"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Your brand in one click",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 53617,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 29482,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your brand in one click"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "And much more",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 58481,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 30969,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "And much more"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Joinour creative community",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 58702,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 31317,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Joinour creative community",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Good to know.",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 59044,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 32093,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Reach us",
+              "type": "link"
+            },
+            {
+              "label": "01Do I need to install anything?",
+              "type": "button"
+            },
+            {
+              "label": "02Are my files uploaded anywhere?",
+              "type": "button"
+            },
+            {
+              "label": "03Which files can I import?",
+              "type": "button"
+            },
+            {
+              "label": "04What can I export?",
+              "type": "button"
+            },
+            {
+              "label": "05Are new templates included?",
+              "type": "button"
+            },
+            {
+              "label": "06Can I cancel any time?",
+              "type": "button"
+            },
+            {
+              "label": "Joinour creative community",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 60998,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 33195,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started Free",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "Licensing",
+              "type": "link"
+            },
+            {
+              "label": "T&Cs",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "link"
+            },
+            {
+              "label": "Mees ↗",
+              "type": "link"
+            },
+            {
+              "label": "Ronald ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 64799,
+          "mobileHeightPx": 35460
+        }
+      }
+    },
+    {
+      "id": "examples",
+      "type": "content",
+      "url": "https://ttm.supply/examples/",
+      "title": "Examples",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Examples by TTM",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15530,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 171,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "All 106",
+              "type": "button"
+            },
+            {
+              "label": "Carousels 8",
+              "type": "button"
+            },
+            {
+              "label": "Stacks 16",
+              "type": "button"
+            },
+            {
+              "label": "3D objects 10",
+              "type": "button"
+            },
+            {
+              "label": "Fly-through 8",
+              "type": "button"
+            },
+            {
+              "label": "Grids 7",
+              "type": "button"
+            },
+            {
+              "label": "Transitions 11",
+              "type": "button"
+            },
+            {
+              "label": "Typography 8",
+              "type": "button"
+            },
+            {
+              "label": "Type & image 6",
+              "type": "button"
+            },
+            {
+              "label": "Colors 8",
+              "type": "button"
+            },
+            {
+              "label": "Basics 14",
+              "type": "button"
+            },
+            {
+              "label": "Mockups 6",
+              "type": "button"
+            },
+            {
+              "label": "Fun 4",
+              "type": "button"
+            },
+            {
+              "label": "3:4 Prism – 01 3D objects Import in studio",
+              "type": "link"
+            },
+            {
+              "label": "9:16 Iris – 01 Transitions Import in studio",
+              "type": "link"
+            },
+            {
+              "label": "9:16 Möbius – 01 3D objects Import in studio",
+              "type": "link"
+            },
+            {
+              "label": "9:16 Spiral tower – 01 3D objects Import in studio",
+              "type": "link"
+            },
+            {
+              "label": "9:16 Panorama – 01 Fly-through Import in studio",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "From example to your studio. In one click.",
+          "observation": "The visible landmark starts around y=185109 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 185109,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 21180,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 185347,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 21869,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started FREE",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "LICENSING",
+              "type": "link"
+            },
+            {
+              "label": "T&CS",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "link"
+            },
+            {
+              "label": "MEES ↗",
+              "type": "link"
+            },
+            {
+              "label": "RONALD ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 189148,
+          "mobileHeightPx": 23007
+        }
+      }
+    },
+    {
+      "id": "licensing",
+      "type": "content",
+      "url": "https://ttm.supply/licensing/",
+      "title": "Licensing",
+      "summary": "Public content page with editorial section, content group sections.",
+      "discoveredFrom": "https://ttm.supply/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Licensing agreement",
+          "observation": "The visible landmark starts around y=13950 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 336
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The short version",
+          "observation": "The visible landmark starts around y=14185 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 605,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 596,
+              "wrapperWidthPx": 336
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Definitions",
+          "observation": "The visible landmark starts around y=14334 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 822,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 950,
+              "wrapperWidthPx": 336
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Your license",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1123,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 1485,
+              "wrapperWidthPx": 336
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you can do"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What you can do",
+          "observation": "The visible landmark starts around y=1731 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1744,
+              "wrapperWidthPx": 336
+            },
+            "desktop": {
+              "anchorY": 1273,
+              "wrapperWidthPx": 675
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What you can’t do",
+          "observation": "The visible landmark starts around y=14842 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1604,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 2318,
+              "wrapperWidthPx": 336
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Your content stays yours",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1885,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 2838,
+              "wrapperWidthPx": 336
+            }
+          },
+          "elements": {
+            "headings": [
+              "One account, one person"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "One account, one person",
+          "observation": "The visible landmark starts around y=3098 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3112,
+              "wrapperWidthPx": 336
+            },
+            "desktop": {
+              "anchorY": 2050,
+              "wrapperWidthPx": 675
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Working for clients",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2193,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 3337,
+              "wrapperWidthPx": 336
+            }
+          },
+          "elements": {
+            "headings": [
+              "When Pro ends or you leave"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "When Pro ends or you leave",
+          "observation": "The visible landmark starts around y=3558 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3571,
+              "wrapperWidthPx": 336
+            },
+            "desktop": {
+              "anchorY": 2321,
+              "wrapperWidthPx": 675
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "If you break this Agreement",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2507,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 3869,
+              "wrapperWidthPx": 336
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ownership"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Ownership",
+          "observation": "The visible landmark starts around y=4091 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4104,
+              "wrapperWidthPx": 336
+            },
+            "desktop": {
+              "anchorY": 2636,
+              "wrapperWidthPx": 675
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Warranty and liability",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2764,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 4314,
+              "wrapperWidthPx": 336
+            }
+          },
+          "elements": {
+            "headings": [
+              "Changes to this Agreement"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Changes to this Agreement",
+          "observation": "The visible landmark starts around y=4511 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4525,
+              "wrapperWidthPx": 336
+            },
+            "desktop": {
+              "anchorY": 2892,
+              "wrapperWidthPx": 675
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Questions",
+          "observation": "The visible landmark starts around y=15785 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3020,
+              "wrapperWidthPx": 675
+            },
+            "mobile": {
+              "anchorY": 4735,
+              "wrapperWidthPx": 336
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 15 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3165,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4869,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Get started FREE",
+              "type": "link"
+            },
+            {
+              "label": "My Studio",
+              "type": "link"
+            },
+            {
+              "label": "LICENSING",
+              "type": "link"
+            },
+            {
+              "label": "T&CS",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "link"
+            },
+            {
+              "label": "MEES ↗",
+              "type": "link"
+            },
+            {
+              "label": "RONALD ↗",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "yourname@email.com",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "I agree to the Privacy Policy",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3960,
+          "mobileHeightPx": 5974
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://ttm.supply/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 9,
+        "attempts": [
+          {
+            "url": "https://ttm.supply/login/",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "login"
+          },
+          {
+            "url": "https://ttm.supply/register/",
+            "type": "signup",
+            "outcome": "verified",
+            "pageId": "register"
+          },
+          {
+            "url": "https://ttm.supply/pricing/",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://ttm.supply/studio/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "studio"
+          },
+          {
+            "url": "https://ttm.supply/support/",
+            "type": "support",
+            "outcome": "verified",
+            "pageId": "support"
+          },
+          {
+            "url": "https://ttm.supply/account/",
+            "type": "content",
+            "outcome": "already-indexed",
+            "resolvedUrl": "https://ttm.supply/login/",
+            "pageId": "login"
+          },
+          {
+            "url": "https://ttm.supply/how-it-works/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "how-it-works"
+          },
+          {
+            "url": "https://ttm.supply/examples/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "examples"
+          },
+          {
+            "url": "https://ttm.supply/licensing/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "licensing"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://ttm.supply/how-it-works/",
+            "type": "content",
+            "outcome": "already-indexed",
+            "pageId": "how-it-works"
+          },
+          {
+            "url": "https://ttm.supply/examples/",
+            "type": "content",
+            "outcome": "already-indexed",
+            "pageId": "examples"
+          },
+          {
+            "url": "https://ttm.supply/licensing/",
+            "type": "content",
+            "outcome": "already-indexed",
+            "pageId": "licensing"
+          }
+        ]
+      }
+    }
+  }
 }

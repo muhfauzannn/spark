@@ -9,5 +9,375 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://khanhnguyen.design/about",
+      "title": "02. About",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://khanhnguyen.design/",
+      "resolvedUrl": "https://khanhnguyen.design/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to home",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About — Portrait",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About — Introduction",
+          "observation": "The visible landmark starts around y=1136 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1136,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About — Design philosophy",
+          "observation": "The visible landmark starts around y=1616 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1616,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CAREER JOURNEY",
+          "observation": "The visible landmark starts around y=2061 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2061,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About — Lifestyle",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2785,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "kennguyen02587@gmail.com",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 3656
+        }
+      }
+    },
+    {
+      "id": "works",
+      "type": "content",
+      "url": "https://khanhnguyen.design/works",
+      "title": "03. Works",
+      "summary": "Public content page with content grid, editorial section, integrations sections.",
+      "discoveredFrom": "https://khanhnguyen.design/",
+      "resolvedUrl": "https://khanhnguyen.design/works/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "ALL WORK"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back to home",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "ALL WORK",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 48,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 281
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "02. LIFESTYLE — 2025 Plant Tag",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 564,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "03. E-COMMERCE — 2025 Swiss Haus",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1057,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "04. REAL ESTATE — 2024 Betahaus",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1423,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "05. FINANCIAL SERVICES — 2024 Profit Partners",
+          "observation": "Contains img.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1916,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 2299
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://khanhnguyen.design/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://khanhnguyen.design/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://khanhnguyen.design/about/",
+            "pageId": "about"
+          },
+          {
+            "url": "https://khanhnguyen.design/works",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://khanhnguyen.design/works/",
+            "pageId": "works"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

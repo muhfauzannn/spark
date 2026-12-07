@@ -9,5 +9,133 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "library",
+      "type": "resources",
+      "url": "https://crl-2026.webflow.io/library",
+      "title": "Enter Library",
+      "summary": "Public resources page with content grid, editorial section sections.",
+      "discoveredFrom": "https://crl-2026.webflow.io/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "1 (1hr 10m) Virgil Abloh \"Insert Complicated Title Here\" Insert Complicated",
+          "observation": "Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 8,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Watch",
+              "type": "link"
+            },
+            {
+              "label": "CLOSE",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "1 Virgil Abloh \"Insert Complicated Title Here\" Insert Complicated Title Her",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Watch",
+              "type": "link"
+            },
+            {
+              "label": "CLOSE",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://crl-2026.webflow.io/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://crl-2026.webflow.io/about",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://crl-2026.webflow.io/library",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "library"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

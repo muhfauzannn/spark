@@ -9,5 +9,186 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.composites.archi/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://www.composites.archi/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "ABOUT",
+          "observation": "The visible landmark starts around y=142 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 142,
+              "wrapperWidthPx": 416
+            },
+            "mobile": {
+              "anchorY": 113,
+              "wrapperWidthPx": 353
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WHY COMPOSITES.ARCHI",
+          "observation": "The visible landmark starts around y=292 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 960
+            },
+            "mobile": {
+              "anchorY": 236,
+              "wrapperWidthPx": 353
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "ABOUT JEC",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 836,
+              "wrapperWidthPx": 960
+            },
+            "mobile": {
+              "anchorY": 1306,
+              "wrapperWidthPx": 353
+            }
+          },
+          "controls": [
+            {
+              "label": "JEC Group",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1268,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2028,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "INTRODUCTION",
+              "type": "link"
+            },
+            {
+              "label": "CASES",
+              "type": "link"
+            },
+            {
+              "label": "STANDARDS",
+              "type": "link"
+            },
+            {
+              "label": "HISTORY",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "©JEC",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "LEGALS",
+              "type": "link"
+            },
+            {
+              "label": "CREDITS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1429,
+          "mobileHeightPx": 2290
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.composites.archi/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.composites.archi/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

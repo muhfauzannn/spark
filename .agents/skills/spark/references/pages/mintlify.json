@@ -1278,6 +1278,38 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1312,8 +1344,37 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "All stories",
+              "type": "link"
+            },
+            {
+              "label": "Talk to our team",
+              "type": "link"
+            },
+            {
+              "label": "Visit their docs",
+              "type": "link"
+            },
+            {
+              "label": "Share on LinkedIn",
+              "type": "button"
+            },
+            {
+              "label": "Share on X",
+              "type": "button"
+            },
+            {
+              "label": "Copy link",
+              "type": "button"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1337,7 +1398,18 @@
               "wrapperWidthPx": 300
             }
           },
-          "anchor": "a-toolchain-held-together-with-duct-tape"
+          "anchor": "a-toolchain-held-together-with-duct-tape",
+          "controls": [
+            {
+              "label": "A toolchain held together with duct tape",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -1361,7 +1433,13 @@
               "wrapperWidthPx": 300
             }
           },
-          "anchor": "escaping-the-rebuild-trap"
+          "anchor": "escaping-the-rebuild-trap",
+          "controls": [
+            {
+              "label": "Escaping the rebuild trap",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1385,7 +1463,18 @@
               "wrapperWidthPx": 300
             }
           },
-          "anchor": "from-cost-center-to-growth-engine"
+          "anchor": "from-cost-center-to-growth-engine",
+          "controls": [
+            {
+              "label": "From cost center to growth engine",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -1409,7 +1498,13 @@
               "wrapperWidthPx": 300
             }
           },
-          "anchor": "knowledge-for-50-million-developers"
+          "anchor": "knowledge-for-50-million-developers",
+          "controls": [
+            {
+              "label": "Knowledge for 50 million developers",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1427,15 +1522,11 @@
           "layout": {
             "desktop": {
               "anchorY": 4767,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 8759,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1450,12 +1541,62 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous customer story"
+              "label": "Previous customer story",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next customer story"
+              "label": "Next customer story",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Enterprise customer stories",
+          "observation": "Groups 2 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4903,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8985,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "See how Anthropic accelerates AI adoption with Mintlify",
+              "How Coinbase became agent-ready with Mintlify"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous customer story",
+              "type": "button"
+            },
+            {
+              "label": "Next customer story",
+              "type": "button"
+            },
+            {
+              "label": "See how Anthropic accelerates AI adoption with Mintlify 10M+ Monthly documentation visits 4+ Pro",
+              "type": "link"
+            },
+            {
+              "label": "How Coinbase became agent-ready with Mintlify +50x Faster deployment time 12+ Products serviced ",
+              "type": "link"
             }
           ]
         },
@@ -1474,9 +1615,7 @@
           "layout": {
             "desktop": {
               "anchorY": 5440,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 9832,
@@ -1488,7 +1627,17 @@
               "Start for free",
               "Talk to our team"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start for free",
+              "type": "link"
+            },
+            {
+              "label": "Talk to our team",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1506,15 +1655,11 @@
           "layout": {
             "desktop": {
               "anchorY": 5568,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 10098,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1543,10 +1688,77 @@
             {
               "type": "radio",
               "label": "System"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "All systems normal",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Build vs Buy",
+              "type": "link"
+            },
+            {
+              "label": "Switch",
+              "type": "link"
+            },
+            {
+              "label": "OSS program",
+              "type": "link"
+            },
+            {
+              "label": "Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Feature requests",
+              "type": "link"
+            },
+            {
+              "label": "Library",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6245,
+          "mobileHeightPx": 11449
+        }
+      }
     },
     {
       "id": "resources",
@@ -1606,6 +1818,38 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1645,8 +1889,53 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Autopilot: Always-on agent for self-updating docs",
+              "type": "link"
+            },
+            {
+              "label": "All articles",
+              "type": "link"
+            },
+            {
+              "label": "AI trends",
+              "type": "link"
+            },
+            {
+              "label": "Announcements",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "Engineering",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Best practices",
+              "type": "link"
+            },
+            {
+              "label": "Events",
+              "type": "link"
+            },
+            {
+              "label": "RSS feed",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1680,8 +1969,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "How do agents use documentation, and how can we help them?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The assistant now files support tickets for you",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1152,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The assistant now files support tickets for you",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1707,7 +2034,8 @@
           "elements": {
             "headings": [
               "Who reads developer docs now",
-              "Mintlify Enterprise now supports linked billing with Claude…"
+              "Mintlify Enterprise now supports linked billing with Claude…",
+              "Mintlify Enterprise now supports linked billing with Claude Platform"
             ],
             "links": [
               "Mintlify Enterprise now supports linked billing with Claude…",
@@ -1715,8 +2043,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Improved governance for your docs: reviews and expanded roles",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why we started Context",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1509,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Why we started Context",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1750,8 +2116,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "We gave agents better instructions",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1785,8 +2160,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "The Harness and Memory Architecture Behind Self-Updating Docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Mintlify Enterprise now supports linked billing with Claude Platform",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2199,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mintlify Enterprise now supports linked billing with Claude Platform",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1820,8 +2233,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Your wiki is becoming a codebase",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Who reads developer docs now",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2555,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Who reads developer docs now",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1847,7 +2298,8 @@
           "elements": {
             "headings": [
               "Improved Admin MCP",
-              "Mintlify saves your team time and money, and now we can show you…"
+              "Mintlify saves your team time and money, and now we can show you…",
+              "Mintlify saves your team time and money, and now we can show you how."
             ],
             "links": [
               "Improved Admin MCP",
@@ -1855,8 +2307,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Bring your own skills to the Mintlify agent",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1890,8 +2351,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Less is more: Improving editor performance",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "We built one page to help AI agents set up Mintlify",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3221,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "We built one page to help AI agents set up Mintlify",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1926,8 +2425,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Explore your analytics with the Mintlify agent",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Migrate to Mintlify with your agent",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3578,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Migrate to Mintlify with your agent",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1943,9 +2480,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3789,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 9058,
@@ -1957,7 +2492,326 @@
               "Talk to sales",
               "Get started"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "2",
+              "type": "link"
+            },
+            {
+              "label": "3",
+              "type": "link"
+            },
+            {
+              "label": "4",
+              "type": "link"
+            },
+            {
+              "label": "5",
+              "type": "link"
+            },
+            {
+              "label": "8",
+              "type": "link"
+            },
+            {
+              "label": "Next",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Modern docs playbook",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4267,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Modern docs playbook",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Introducing Mintlify Base",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4600,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Introducing Mintlify Base",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your agent can now publish your docs",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5265,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Your agent can now publish your docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Self-updating external docs is an infinite market",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5598,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Self-updating external docs is an infinite market",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Improved Admin MCP",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6312,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Improved Admin MCP",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Mintlify saves your team time and money, and now we can show you how.",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6644,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mintlify saves your team time and money, and now we can show you how.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Inside Mentha, Mintlify's new design system",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7382,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Inside Mentha, Mintlify's new design system",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Mintlify Pro for Startups and Open Source Projects",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7739,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mintlify Pro for Startups and Open Source Projects",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Relaunching the Mintlify Free Plan",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8452,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Relaunching the Mintlify Free Plan",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Meet Mintlify Desktop",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8785,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Meet Mintlify Desktop",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1975,15 +2829,11 @@
           "layout": {
             "desktop": {
               "anchorY": 3878,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 9292,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -2012,10 +2862,77 @@
             {
               "type": "radio",
               "label": "System"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "All systems normal",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Build vs Buy",
+              "type": "link"
+            },
+            {
+              "label": "Switch",
+              "type": "link"
+            },
+            {
+              "label": "OSS program",
+              "type": "link"
+            },
+            {
+              "label": "Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Feature requests",
+              "type": "link"
+            },
+            {
+              "label": "Library",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4555,
+          "mobileHeightPx": 10643
+        }
+      }
     },
     {
       "id": "contact",
@@ -2057,6 +2974,9 @@
             ],
             "present": [
               "lists"
+            ],
+            "headings": [
+              "Get your docs ready for agents"
             ]
           },
           "controls": [
@@ -2075,6 +2995,38 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -2102,46 +3054,104 @@
             },
             "mobile": {
               "anchorY": 96,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 300
             }
           },
           "elements": {
             "present": [
               "lists",
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "text",
               "label": "First name",
+              "type": "text",
               "required": true
             },
             {
-              "type": "text",
               "label": "Last name",
-              "required": true
-            },
-            {
-              "type": "email",
-              "label": "Work email",
-              "required": true
-            },
-            {
               "type": "text",
-              "label": "Company",
               "required": true
             },
             {
-              "type": "textarea",
+              "label": "Work email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Company",
+              "type": "text",
+              "required": true
+            },
+            {
               "label": "Anything we should know?",
+              "type": "textarea",
               "required": false
             }
           ],
           "controls": [
             {
-              "type": "button",
-              "label": "Book a call"
+              "label": "Book a call",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "First name Last name Work email Company Anything we should know? Book a cal",
+          "observation": "Shows 5 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 424,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a call",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Last name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Work email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Company",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Anything we should know?",
+              "type": "textarea",
+              "required": false
             }
           ]
         },
@@ -2161,8 +3171,8 @@
             "desktop": {
               "anchorY": 608,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "innerColumns": 4,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 1015,
@@ -2175,7 +3185,13 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Book a call",
+              "type": "button"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -2193,15 +3209,11 @@
           "layout": {
             "desktop": {
               "anchorY": 937,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 1596,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -2230,10 +3242,77 @@
             {
               "type": "radio",
               "label": "System"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "All systems normal",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Build vs Buy",
+              "type": "link"
+            },
+            {
+              "label": "Switch",
+              "type": "link"
+            },
+            {
+              "label": "OSS program",
+              "type": "link"
+            },
+            {
+              "label": "Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Feature requests",
+              "type": "link"
+            },
+            {
+              "label": "Library",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1614,
+          "mobileHeightPx": 2931
+        }
+      }
     },
     {
       "id": "security",
@@ -2275,6 +3354,9 @@
             ],
             "present": [
               "lists"
+            ],
+            "headings": [
+              "Responsible Disclosure"
             ]
           },
           "controls": [
@@ -2293,6 +3375,38 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -2324,7 +3438,21 @@
               "Terms of Service",
               "Third-Party Provider Terms"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Third-Party Provider Terms",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2353,7 +3481,17 @@
             "links": [
               "security@mintlify.com"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "How to report an issue",
+              "type": "link"
+            },
+            {
+              "label": "security@mintlify.com",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2384,7 +3522,25 @@
               "https://app.mintlify.com",
               "https://leaves.mintlify.com"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "In scope",
+              "type": "link"
+            },
+            {
+              "label": "https://mintlify.com/docs",
+              "type": "link"
+            },
+            {
+              "label": "https://app.mintlify.com",
+              "type": "link"
+            },
+            {
+              "label": "https://leaves.mintlify.com",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2421,7 +3577,29 @@
               "security@mintlify.com",
               "Risk Assessment and Bounties"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Out-of-scope",
+              "type": "link"
+            },
+            {
+              "label": "We kindly ask you",
+              "type": "link"
+            },
+            {
+              "label": "Report Format",
+              "type": "link"
+            },
+            {
+              "label": "security@mintlify.com",
+              "type": "link"
+            },
+            {
+              "label": "Risk Assessment and Bounties",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2438,9 +3616,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3079,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 4641,
@@ -2452,7 +3628,17 @@
               "Talk to sales",
               "Get started"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -2470,15 +3656,11 @@
           "layout": {
             "desktop": {
               "anchorY": 3168,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 4875,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -2507,10 +3689,164 @@
             {
               "type": "radio",
               "label": "System"
+            },
+            {
+              "label": "Go to homepage",
+              "type": "link"
+            },
+            {
+              "label": "All systems normal",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Build vs Buy",
+              "type": "link"
+            },
+            {
+              "label": "Switch",
+              "type": "link"
+            },
+            {
+              "label": "OSS program",
+              "type": "link"
+            },
+            {
+              "label": "Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Learn",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Feature requests",
+              "type": "link"
+            },
+            {
+              "label": "Library",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3845,
+          "mobileHeightPx": 6226
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.mintlify.com/pricing",
+            "type": "pricing",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://app.mintlify.com/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.mintlify.com/",
+            "type": "landing",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.mintlify.com/docs",
+            "type": "docs",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.mintlify.com/customers/anaconda",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.mintlify.com/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          },
+          {
+            "url": "https://www.mintlify.com/contact/sales",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.mintlify.com/security/responsible-disclosure",
+            "type": "security",
+            "outcome": "verified",
+            "pageId": "security"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 57,
+        "attempts": [
+          {
+            "url": "https://app.mintlify.com/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://app.mintlify.com/signup",
+            "type": "signup",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.mintlify.com/customers",
+            "type": "customers",
+            "outcome": "no-visible-content"
+          }
+        ]
+      }
+    }
+  }
 }

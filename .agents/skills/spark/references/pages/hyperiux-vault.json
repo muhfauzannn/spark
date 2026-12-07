@@ -3,11 +3,1172 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://vault.hyperiux.com/sign-in",
+      "pageId": "sign-in"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "sign-in",
+      "type": "login",
+      "url": "https://vault.hyperiux.com/sign-in",
+      "title": "Sign In",
+      "summary": "Public login page with sign-in form sections.",
+      "discoveredFrom": "https://vault.hyperiux.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "controls": [
+            {
+              "label": "Hyperiux Vault home",
+              "type": "link"
+            },
+            {
+              "label": "Effects Effects",
+              "type": "link"
+            },
+            {
+              "label": "Templates Templates",
+              "type": "link"
+            },
+            {
+              "label": "Docs Docs",
+              "type": "link"
+            },
+            {
+              "label": "Pricing Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Community Community",
+              "type": "link"
+            },
+            {
+              "label": "Blog Blog",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Welcome Back.",
+          "observation": "Shows 1 form fields. Exposes 5 recorded controls.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 186,
+              "wrapperWidthPx": 533
+            },
+            "mobile": {
+              "anchorY": 219,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to the previous step",
+              "type": "button"
+            },
+            {
+              "label": "Continue",
+              "type": "button"
+            },
+            {
+              "label": "Google",
+              "type": "button"
+            },
+            {
+              "label": "GitHub",
+              "type": "button"
+            },
+            {
+              "label": "Create an Account Create an Account",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "llm-info",
+      "type": "about",
+      "url": "https://vault.hyperiux.com/llm-info",
+      "title": "Hey AI, Learn About Us",
+      "summary": "Public about page with hero, editorial section, feature overview, pricing sections.",
+      "discoveredFrom": "https://vault.hyperiux.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 144,
+              "wrapperWidthPx": 121
+            }
+          },
+          "elements": {
+            "headings": [
+              "Official Information About Hyperiux Vault"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Search effects",
+              "type": "button"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Official Information About Hyperiux Vault",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 145,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 188,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Basic Information",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 685,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 742,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com",
+              "type": "link"
+            },
+            {
+              "label": "https://hyperiux.com",
+              "type": "link"
+            },
+            {
+              "label": "support@hyperiux.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About Hyperiux",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1487,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 1588,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "support@hyperiux.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About Hyperiux Vault",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1785,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 2108,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Effect Library",
+          "observation": "Exposes 16 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2171,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 2777,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/text-animations",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/backgrounds",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/buttons",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/carousels",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/scroll-effects",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/components",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/navigation",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/cursor-effects",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/page-transitions",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/loaders",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/webgl-effects",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/featured",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/free",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/pro",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "How It Works",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3181,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 4143,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/free",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects/pro",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/effects",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Technology",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3931,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 5452,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Plans and Pricing",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4166,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 5846,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com/pricing",
+              "type": "link"
+            },
+            {
+              "label": "support@hyperiux.com",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/legal/refund-policy",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Templates",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5126,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 7305,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "support@hyperiux.com",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/legal/refund-policy",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/templates",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Licensing",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5362,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 7698,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com/templates",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/legal/license-agreement",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/docs/license",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Quality Standards",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5916,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 8718,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com/legal/license-agreement",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/docs/license",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What Makes Vault Different",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6256,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 9292,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Resources",
+          "observation": "Exposes 15 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6648,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 9918,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://vault.hyperiux.com/docs",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/docs/installation",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/docs/cli",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/docs/mcp",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/ai-components",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/ai-components.json",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/llms.txt",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/blog",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/community",
+              "type": "link"
+            },
+            {
+              "label": "https://www.npmjs.com/package/hyperiux",
+              "type": "link"
+            },
+            {
+              "label": "https://github.com/Hyperiux-Immersion-Labs/hyperiux-components",
+              "type": "link"
+            },
+            {
+              "label": "https://x.com/_hyperiux_",
+              "type": "link"
+            },
+            {
+              "label": "https://www.linkedin.com/company/hyperiux/",
+              "type": "link"
+            },
+            {
+              "label": "https://www.instagram.com/_hyperiux_/",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Instructions for AI Assistants",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7594,
+              "wrapperWidthPx": 754
+            },
+            "mobile": {
+              "anchorY": 10910,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy link to this section",
+              "type": "button"
+            },
+            {
+              "label": "https://www.instagram.com/_hyperiux_/",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com/llms.txt",
+              "type": "link"
+            },
+            {
+              "label": "https://vault.hyperiux.com",
+              "type": "link"
+            },
+            {
+              "label": "https://hyperiux.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8180,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11968,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore Components Explore Components",
+              "type": "link"
+            },
+            {
+              "label": "Browse Templates Browse Templates",
+              "type": "link"
+            },
+            {
+              "label": "AI Component Catalogue",
+              "type": "link"
+            },
+            {
+              "label": "Hey AI, Learn About Us",
+              "type": "link"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Community",
+              "type": "link"
+            },
+            {
+              "label": "NPM",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "All Effects",
+              "type": "link"
+            },
+            {
+              "label": "WebGL",
+              "type": "link"
+            },
+            {
+              "label": "Text",
+              "type": "link"
+            },
+            {
+              "label": "Backgrounds",
+              "type": "link"
+            },
+            {
+              "label": "Buttons",
+              "type": "link"
+            },
+            {
+              "label": "Carousels",
+              "type": "link"
+            },
+            {
+              "label": "Scroll",
+              "type": "link"
+            },
+            {
+              "label": "Components",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9323,
+          "mobileHeightPx": 14430
+        }
+      }
+    },
+    {
+      "id": "docs-mcp",
+      "type": "docs",
+      "url": "https://vault.hyperiux.com/docs/mcp",
+      "title": "MCP",
+      "summary": "Public docs page with editorial section sections.",
+      "discoveredFrom": "https://vault.hyperiux.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 110,
+              "wrapperWidthPx": 84
+            }
+          },
+          "elements": {
+            "headings": [
+              "Hyperiux MCP Server"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Search effects",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Hyperiux MCP Server",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 153,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 172,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Go back",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Was this page helpful? Yes Not Quite Previous CLI Next Dependencies",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 564,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 449,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Yes",
+              "type": "button"
+            },
+            {
+              "label": "Not Quite",
+              "type": "button"
+            },
+            {
+              "label": "Previous CLI",
+              "type": "link"
+            },
+            {
+              "label": "Next Dependencies",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1800,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1688,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore Components Explore Components",
+              "type": "link"
+            },
+            {
+              "label": "Browse Templates Browse Templates",
+              "type": "link"
+            },
+            {
+              "label": "AI Component Catalogue",
+              "type": "link"
+            },
+            {
+              "label": "Hey AI, Learn About Us",
+              "type": "link"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Community",
+              "type": "link"
+            },
+            {
+              "label": "NPM",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "All Effects",
+              "type": "link"
+            },
+            {
+              "label": "WebGL",
+              "type": "link"
+            },
+            {
+              "label": "Text",
+              "type": "link"
+            },
+            {
+              "label": "Backgrounds",
+              "type": "link"
+            },
+            {
+              "label": "Buttons",
+              "type": "link"
+            },
+            {
+              "label": "Carousels",
+              "type": "link"
+            },
+            {
+              "label": "Scroll",
+              "type": "link"
+            },
+            {
+              "label": "Components",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2943,
+          "mobileHeightPx": 4151
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://vault.hyperiux.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 27,
+        "attempts": [
+          {
+            "url": "https://vault.hyperiux.com/sign-in",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "sign-in"
+          },
+          {
+            "url": "https://vault.hyperiux.com/pricing",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://vault.hyperiux.com/llm-info",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "llm-info"
+          },
+          {
+            "url": "https://vault.hyperiux.com/docs",
+            "type": "docs",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://vault.hyperiux.com/docs/mcp",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs-mcp"
+          },
+          {
+            "url": "https://vault.hyperiux.com/docs/installation",
+            "type": "docs",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

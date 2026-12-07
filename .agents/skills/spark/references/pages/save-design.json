@@ -3,11 +3,6273 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://save.design/login"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://save.design/pricing",
+      "title": "Membership",
+      "summary": "Public pricing page with editorial section, content grid, feature overview, testimonials sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "One workspace for everything you find.",
+          "observation": "The visible landmark starts around y=152 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 132,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Membership.",
+          "observation": "Groups 3 supporting headings or labels. Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 329,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 351,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Basic",
+              "Individual",
+              "Team"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pay monthly",
+              "type": "button"
+            },
+            {
+              "label": "Pay yearly Save up to 20%",
+              "type": "button"
+            },
+            {
+              "label": "Get Basic",
+              "type": "link"
+            },
+            {
+              "label": "Get Individual",
+              "type": "link"
+            },
+            {
+              "label": "Get team membership",
+              "type": "link"
+            },
+            {
+              "label": "Preview",
+              "type": "button"
+            },
+            {
+              "label": "See everything in Basic",
+              "type": "link"
+            },
+            {
+              "label": "Watch full capabilities",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Need more storage?",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1199,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2473,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Pay monthly",
+              "type": "button"
+            },
+            {
+              "label": "Pay yearly Save up to 20%",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Compare all features",
+          "observation": "Exposes 5 recorded controls. Contains table.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1494,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pay monthly",
+              "type": "button"
+            },
+            {
+              "label": "Pay yearly Save up to 20%",
+              "type": "button"
+            },
+            {
+              "label": "Get Basic",
+              "type": "link"
+            },
+            {
+              "label": "Get Individual",
+              "type": "link"
+            },
+            {
+              "label": "Get team membership",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Testimonials",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3512,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3187,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Which plan should I pick? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Answers",
+          "observation": "Exposes 14 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4065,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3554,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "hi@save.design",
+              "type": "link"
+            },
+            {
+              "label": "Which plan should I pick? +",
+              "type": "summary"
+            },
+            {
+              "label": "Is there a free plan or trial? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I export my data? +",
+              "type": "summary"
+            },
+            {
+              "label": "Is my plan tied to my account or my workspace? +",
+              "type": "summary"
+            },
+            {
+              "label": "What payment methods do you accept? +",
+              "type": "summary"
+            },
+            {
+              "label": "Where can I find my invoices? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do refunds work? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I switch from Individual to Team later? +",
+              "type": "summary"
+            },
+            {
+              "label": "How are paid seats counted? +",
+              "type": "summary"
+            },
+            {
+              "label": "What happens to the seat if I remove a team member? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do storage add-ons work? +",
+              "type": "summary"
+            },
+            {
+              "label": "What happens if I exceed my storage limit? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do you offer student or non-profit discounts? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4972,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4584,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "hi@save.design",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5299,
+          "mobileHeightPx": 5313
+        }
+      }
+    },
+    {
+      "id": "mcp",
+      "type": "services",
+      "url": "https://save.design/mcp",
+      "title": "Watch full capabilities",
+      "summary": "Public services page with hero, editorial section, content grid sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "A design MCP server that puts your saves in your AI tools.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 313,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 154,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Connect free",
+              "type": "link"
+            },
+            {
+              "label": "See plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Ask for what you saved, in your AI tools.",
+          "observation": "The visible landmark starts around y=1222 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1222,
+              "wrapperWidthPx": 448
+            },
+            "mobile": {
+              "anchorY": 1159,
+              "wrapperWidthPx": 299
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Ask for it the way you'd say it.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4706,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3465,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Connect free",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "It sees the reference, not the filename.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5302,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4144,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your folders are the context.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5932,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4852,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your docs and notes, straight into the build.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6515,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5505,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Ask for a moodboard. Get one.",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7087,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6189,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See Canvas",
+              "type": "link"
+            },
+            {
+              "label": "Watch the full episode",
+              "type": "button"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            },
+            {
+              "label": "Watch episode",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Reads your library. Builds your boards.",
+          "observation": "Groups 2 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7626,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6891,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Read",
+              "Build"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Elements",
+              "type": "link"
+            },
+            {
+              "label": "curated sites",
+              "type": "link"
+            },
+            {
+              "label": "Connect free",
+              "type": "link"
+            },
+            {
+              "label": "How to connect",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "One URL. Any MCP client.",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9205,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10213,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Copy the server URL",
+              "Add it in your AI tool",
+              "Sign in with save.design"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Copy server URL",
+              "type": "button"
+            },
+            {
+              "label": "Connect free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "MCP is one part of save.design.",
+          "observation": "Groups 4 supporting headings or labels. Exposes 18 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10143,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 11886,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Everything you save, in one place.",
+              "Save from any page.",
+              "See how any site is built.",
+              "Mood boards from what you saved."
+            ]
+          },
+          "controls": [
+            {
+              "label": "The platform Everything you save, in one place. Websites with their tech stack, captured UI, fil",
+              "type": "link"
+            },
+            {
+              "label": "Extension Save from any page. Save a site with its tech stack, capture a section, or record an i",
+              "type": "link"
+            },
+            {
+              "label": "Analyzer See how any site is built. Paste a URL and see its framework, animation libraries, plat",
+              "type": "link"
+            },
+            {
+              "label": "Canvas Mood boards from what you saved. Drag your saves onto an infinite board. Group, annotate ",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "Lovable",
+              "type": "link"
+            },
+            {
+              "label": "Bolt",
+              "type": "link"
+            },
+            {
+              "label": "v0",
+              "type": "link"
+            },
+            {
+              "label": "Figma Make",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Windsurf",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "VS Code",
+              "type": "link"
+            },
+            {
+              "label": "Replit",
+              "type": "link"
+            },
+            {
+              "label": "Base44",
+              "type": "link"
+            },
+            {
+              "label": "Compare design MCP servers",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Setup guides",
+          "observation": "Exposes 14 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10806,
+              "wrapperWidthPx": 72
+            },
+            "mobile": {
+              "anchorY": 13064,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "Lovable",
+              "type": "link"
+            },
+            {
+              "label": "Bolt",
+              "type": "link"
+            },
+            {
+              "label": "v0",
+              "type": "link"
+            },
+            {
+              "label": "Figma Make",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Windsurf",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "VS Code",
+              "type": "link"
+            },
+            {
+              "label": "Replit",
+              "type": "link"
+            },
+            {
+              "label": "Base44",
+              "type": "link"
+            },
+            {
+              "label": "Compare design MCP servers",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Answers",
+          "observation": "Exposes 15 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "services",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10968,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 13293,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is MCP, exactly? +",
+              "type": "summary"
+            },
+            {
+              "label": "How is this different from other design MCP servers? +",
+              "type": "summary"
+            },
+            {
+              "label": "What can my AI actually see? +",
+              "type": "summary"
+            },
+            {
+              "label": "What if I never named or tagged the file? +",
+              "type": "summary"
+            },
+            {
+              "label": "What about saved videos and screen recordings? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can it change or delete my saves? +",
+              "type": "summary"
+            },
+            {
+              "label": "Does it search the whole save.design curated websites and elements library? +",
+              "type": "summary"
+            },
+            {
+              "label": "Which plan includes it? +",
+              "type": "summary"
+            },
+            {
+              "label": "How does signing in work? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I disconnect a tool later? +",
+              "type": "summary"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "VS Code",
+              "type": "link"
+            },
+            {
+              "label": "Replit",
+              "type": "link"
+            },
+            {
+              "label": "Base44",
+              "type": "link"
+            },
+            {
+              "label": "Compare design MCP servers",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your library, inside the tools you build in.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11807,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14262,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Connect free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12106,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14542,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 12433,
+          "mobileHeightPx": 15271
+        }
+      }
+    },
+    {
+      "id": "learn",
+      "type": "docs",
+      "url": "https://save.design/learn",
+      "title": "Guides",
+      "summary": "Public docs page with editorial section, content grid sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Learn",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 181,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 149,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Browse the library",
+              "type": "link"
+            },
+            {
+              "label": "Trends 2026",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Reports",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 536,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 511,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Web design trends 2026 The frameworks, motion libraries, fonts and styles on hand-picked sites, ",
+              "type": "link"
+            },
+            {
+              "label": "Browse the library",
+              "type": "link"
+            },
+            {
+              "label": "Trends 2026",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Mood boards",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 775,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 826,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "How to make a mood board Six steps and a template for a board someone else can build from.",
+              "type": "link"
+            },
+            {
+              "label": "Inspiration board What goes on one, how it becomes a mood board, and real examples.",
+              "type": "link"
+            },
+            {
+              "label": "Mood board examples 20 boards built from real websites, one style each: brutalist, editorial, da",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Tools",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1123,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1339,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Tech stack checker A site's framework, animation and 3D libraries, UI kit and platform.",
+              "type": "link"
+            },
+            {
+              "label": "Website font finder The fonts a website loads, with placeholder and icon fonts left out.",
+              "type": "link"
+            },
+            {
+              "label": "CMS checker Which CMS or site builder a website runs on: Webflow, Framer, WordPress and more.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Collections",
+          "observation": "Exposes 14 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1471,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1892,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Website design examples The highest-rated sections in the library, one from each site.",
+              "type": "link"
+            },
+            {
+              "label": "Website animation Recordings of motion on live sites, and what each one is doing.",
+              "type": "link"
+            },
+            {
+              "label": "Interactive websites Sites that respond when you drag, click or move the pointer.",
+              "type": "link"
+            },
+            {
+              "label": "3D websites Real-time 3D with WebGL and Three.js, from product viewers to whole worlds.",
+              "type": "link"
+            },
+            {
+              "label": "Creative websites Sites that break one convention on purpose.",
+              "type": "link"
+            },
+            {
+              "label": "Cool websites Playful sites worth opening, from small games to things you can push around.",
+              "type": "link"
+            },
+            {
+              "label": "Modern website design Added to the library in the last six months.",
+              "type": "link"
+            },
+            {
+              "label": "Brutalist websites Hard borders, raw grids and visible structure.",
+              "type": "link"
+            },
+            {
+              "label": "Minimalist websites Few colors, few type sizes and a lot of space.",
+              "type": "link"
+            },
+            {
+              "label": "Dark mode websites Hierarchy built from contrast on dark grounds.",
+              "type": "link"
+            },
+            {
+              "label": "Bento grids Several ideas on one screen, in tiles of different sizes.",
+              "type": "link"
+            },
+            {
+              "label": "Best portfolio websites Portfolio inspiration from designers, developers and studios.",
+              "type": "link"
+            },
+            {
+              "label": "Three.js websites Working Three.js examples on live sites.",
+              "type": "link"
+            },
+            {
+              "label": "GSAP websites Scroll scenes, page transitions and type animated with GSAP.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fonts",
+          "observation": "Exposes 7 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2304,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3504,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Best fonts for websites The fonts real websites use, ranked, plus free fonts worth knowing.",
+              "type": "link"
+            },
+            {
+              "label": "Brand fonts What 80 famous brands use, measured from their live sites, with colors and free alte",
+              "type": "link"
+            },
+            {
+              "label": "Fonts like Canela Free alternatives to Canela, set live, plus paid fonts to compare.",
+              "type": "link"
+            },
+            {
+              "label": "Fonts like Tiempos Free alternatives to Tiempos, set live, plus paid fonts to compare.",
+              "type": "link"
+            },
+            {
+              "label": "Fonts like Helvetica Free alternatives to Helvetica, set live, plus paid fonts to compare.",
+              "type": "link"
+            },
+            {
+              "label": "Fonts like Futura Free alternatives to Futura, set live, plus paid fonts to compare.",
+              "type": "link"
+            },
+            {
+              "label": "Fonts like Proxima Nova Free alternatives to Proxima Nova, set live, plus paid fonts to compare.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "AI tools and MCP",
+          "observation": "Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2870,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4473,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "MCP for your design library What the save.design MCP server does and how it keeps your library s",
+              "type": "link"
+            },
+            {
+              "label": "DESIGN.md and design skills What a DESIGN.md file and the frontend-design skill do, what they le",
+              "type": "link"
+            },
+            {
+              "label": "Claude MCP setup Connect Claude to your saved references by pasting one URL.",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code MCP setup Connect Claude Code to your saved references with one command.",
+              "type": "link"
+            },
+            {
+              "label": "Cursor MCP setup Connect Cursor to your saved references in one click.",
+              "type": "link"
+            },
+            {
+              "label": "Lovable MCP setup Connect Lovable to your saved references by pasting one URL.",
+              "type": "link"
+            },
+            {
+              "label": "v0 MCP setup Connect v0 to your saved references by pasting one URL.",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT MCP setup Connect ChatGPT to your saved references by pasting one URL.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Comparisons",
+          "observation": "Exposes 11 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3436,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5551,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "The best bookmark managers save.design, Raindrop.io, mymind and others, and who each one suits.",
+              "type": "link"
+            },
+            {
+              "label": "Visual bookmark managers Apps that save a picture of every link, so a collection reads like a bo",
+              "type": "link"
+            },
+            {
+              "label": "AI bookmark managers Bookmark apps that search by meaning and organize what you save for you.",
+              "type": "link"
+            },
+            {
+              "label": "Pinterest for designers Where designers find and keep inspiration without the ads and unsourced ",
+              "type": "link"
+            },
+            {
+              "label": "Web design galleries that show fonts and tech stack Which galleries actually name each site's fo",
+              "type": "link"
+            },
+            {
+              "label": "The best MCP servers for design references The MCP servers that give Claude Code and Cursor real",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives How save.design and others compare as alternatives to Pinterest, Mobbin, Milanote, ",
+              "type": "link"
+            },
+            {
+              "label": "mymind vs save.design A side-by-side comparison with mymind, feature by feature.",
+              "type": "link"
+            },
+            {
+              "label": "Milanote vs save.design A side-by-side comparison with Milanote, feature by feature.",
+              "type": "link"
+            },
+            {
+              "label": "Eagle vs save.design A side-by-side comparison with Eagle, feature by feature.",
+              "type": "link"
+            },
+            {
+              "label": "Raindrop vs save.design A side-by-side comparison with Raindrop, feature by feature.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Browse the library",
+          "observation": "Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4220,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7024,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Websites by tech stack Sites grouped by framework, animation library, UI kit and platform.",
+              "type": "link"
+            },
+            {
+              "label": "Websites by category Portfolios, SaaS, agencies, e-commerce and more.",
+              "type": "link"
+            },
+            {
+              "label": "Websites by industry From creative agencies to food and beverage.",
+              "type": "link"
+            },
+            {
+              "label": "UI elements Heroes, footers, pricing tables and more, each credited to its source.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Keep your references in one place.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4668,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7701,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Create your account",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4954,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8000,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5281,
+          "mobileHeightPx": 8729
+        }
+      }
+    },
+    {
+      "id": "extension",
+      "type": "integrations",
+      "url": "https://save.design/extension",
+      "title": "Extension",
+      "summary": "Public integrations page with editorial section, integrations, testimonials, content grid sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The save button for designers and creative devs.",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 340,
+              "wrapperWidthPx": 896
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Add to Chrome",
+              "type": "link"
+            },
+            {
+              "label": "See what it does",
+              "type": "link"
+            },
+            {
+              "label": "5.0 on the Chrome Web Store",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Save website inspiration with its tech stack.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1124,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 549,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Right-click to save any link, image or video.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1725,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1189,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Record any interaction, and find it later by describing it.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2314,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1828,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Capture one section, and AI titles and tags it for you.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2927,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2490,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Save all your open tabs in one click.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3528,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3129,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "The extension is one part of save.design.",
+          "observation": "Groups 4 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4026,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3768,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Everything you save, in one place.",
+              "See how any site is built.",
+              "Mood boards from what you saved.",
+              "Your library, inside your tools."
+            ]
+          },
+          "controls": [
+            {
+              "label": "The platform Everything you save, in one place. Websites with their tech stack, captured UI, fil",
+              "type": "link"
+            },
+            {
+              "label": "Analyzer See how any site is built. Paste a URL and see its framework, animation libraries, plat",
+              "type": "link"
+            },
+            {
+              "label": "Canvas Mood boards from what you saved. Drag your saves onto an infinite board. Group, annotate ",
+              "type": "link"
+            },
+            {
+              "label": "MCP Your library, inside your tools. Connect Claude, Cursor, or any MCP client once. Everything ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Testimonials",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4779,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5043,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Which browsers does it work in? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Answers",
+          "observation": "Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "integrations",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5332,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5411,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Which browsers does it work in? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need a save.design account? +",
+              "type": "summary"
+            },
+            {
+              "label": "What does the tech stack analysis pick up? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do captured sections and recordings become searchable? +",
+              "type": "summary"
+            },
+            {
+              "label": "Does it work on my own app, behind a login? +",
+              "type": "summary"
+            },
+            {
+              "label": "How long can a recording be? +",
+              "type": "summary"
+            },
+            {
+              "label": "Are there keyboard shortcuts? +",
+              "type": "summary"
+            },
+            {
+              "label": "Is it free? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Keep what you find, the moment you find it.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6025,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6228,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Add to Chrome",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6324,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6498,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "hi@save.design",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6651,
+          "mobileHeightPx": 7227
+        }
+      }
+    },
+    {
+      "id": "login",
+      "type": "about",
+      "url": "https://save.design/upgrade",
+      "title": "Get team membership",
+      "summary": "Public about page with hero sections.",
+      "discoveredFrom": "https://save.design/",
+      "resolvedUrl": "https://save.design/login",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Save.design | Organize your design inspiration",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "explore",
+      "type": "resources",
+      "url": "https://save.design/explore",
+      "title": "Explore Gallery",
+      "summary": "Public resources page with editorial section, content grid sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The website inspo library",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 48,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 24,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Websites",
+              "type": "link"
+            },
+            {
+              "label": "Elements",
+              "type": "link"
+            },
+            {
+              "label": "Shuffle",
+              "type": "button"
+            },
+            {
+              "label": "Category",
+              "type": "combobox"
+            },
+            {
+              "label": "Industry",
+              "type": "combobox"
+            },
+            {
+              "label": "Platform",
+              "type": "combobox"
+            },
+            {
+              "label": "Animation",
+              "type": "combobox"
+            },
+            {
+              "label": "Framework",
+              "type": "combobox"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "demandespeciale.ca cargodoitbetter.com arboresens.fr studiocale.it mariaram",
+          "observation": "Exposes 18 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 198,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 194,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "controls": [
+            {
+              "label": "Websites",
+              "type": "link"
+            },
+            {
+              "label": "Elements",
+              "type": "link"
+            },
+            {
+              "label": "Shuffle",
+              "type": "button"
+            },
+            {
+              "label": "Category",
+              "type": "combobox"
+            },
+            {
+              "label": "Industry",
+              "type": "combobox"
+            },
+            {
+              "label": "Platform",
+              "type": "combobox"
+            },
+            {
+              "label": "Animation",
+              "type": "combobox"
+            },
+            {
+              "label": "Framework",
+              "type": "combobox"
+            },
+            {
+              "label": "demandespeciale.ca",
+              "type": "link"
+            },
+            {
+              "label": "Open website in new tab",
+              "type": "button"
+            },
+            {
+              "label": "cargodoitbetter.com",
+              "type": "link"
+            },
+            {
+              "label": "arboresens.fr",
+              "type": "link"
+            },
+            {
+              "label": "studiocale.it",
+              "type": "link"
+            },
+            {
+              "label": "mariaramirez.net",
+              "type": "link"
+            },
+            {
+              "label": "theneue.academy",
+              "type": "link"
+            },
+            {
+              "label": "valentin-mor.com",
+              "type": "link"
+            },
+            {
+              "label": "superlocaldesign.com",
+              "type": "link"
+            },
+            {
+              "label": "hubble-studios.xyz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1223,
+          "mobileHeightPx": 1219
+        }
+      }
+    },
+    {
+      "id": "canvas",
+      "type": "content",
+      "url": "https://save.design/canvas",
+      "title": "Canvas",
+      "summary": "Public content page with media section, editorial section, content grid, testimonials sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Make a mood board your coding agent can build from.",
+          "observation": "Exposes 2 recorded controls. Contains img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 324,
+              "wrapperWidthPx": 448
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Create a canvas",
+              "type": "link"
+            },
+            {
+              "label": "See it work",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Start placing elements",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. Contains img, video. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Start placing elements",
+              "Arrange it into a brief",
+              "Read like a designer",
+              "Iterate with full context"
+            ],
+            "media": [
+              "img",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Connect your agent",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Let your AI tools read and build your mood boards.",
+          "observation": "Exposes 1 recorded controls. Contains img, video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4621,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3803,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See what MCP can do",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Ask for a moodboard",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. Contains img, video. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5285,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5146,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ask for a moodboard",
+              "Pull from our library",
+              "Keep going together"
+            ],
+            "media": [
+              "img",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Create a canvas",
+              "type": "link"
+            },
+            {
+              "label": "See what MCP can do",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Share the whole board as one link.",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9612,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8442,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Create a canvas",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Canvas is one part of save.design.",
+          "observation": "Groups 4 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10147,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9228,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Everything you save, in one place.",
+              "Save from any page.",
+              "See how any site is built.",
+              "Your library, inside your tools."
+            ]
+          },
+          "controls": [
+            {
+              "label": "The platform Everything you save, in one place. Websites with their tech stack, captured UI, fil",
+              "type": "link"
+            },
+            {
+              "label": "Extension Save from any page. Save a site with its tech stack, capture a section, or record an i",
+              "type": "link"
+            },
+            {
+              "label": "Analyzer See how any site is built. Paste a URL and see its framework, animation libraries, plat",
+              "type": "link"
+            },
+            {
+              "label": "MCP Your library, inside your tools. Connect Claude, Cursor, or any MCP client once. Everything ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Testimonials",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10877,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 10503,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Membership.",
+          "observation": "Groups 3 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11405,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10909,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Basic",
+              "Individual",
+              "Team"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pay monthly",
+              "type": "button"
+            },
+            {
+              "label": "Pay yearly Save up to 20%",
+              "type": "button"
+            },
+            {
+              "label": "Get Basic",
+              "type": "link"
+            },
+            {
+              "label": "Get Individual",
+              "type": "link"
+            },
+            {
+              "label": "Get team membership",
+              "type": "link"
+            },
+            {
+              "label": "Preview",
+              "type": "button"
+            },
+            {
+              "label": "Watch full capabilities",
+              "type": "link"
+            },
+            {
+              "label": "Compare all plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Need a starting point?",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 13027,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Mood board examples",
+              "type": "link"
+            },
+            {
+              "label": "How to make a mood board",
+              "type": "link"
+            },
+            {
+              "label": "Compare all plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Answers",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 13142,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is a mood board? +",
+              "type": "summary"
+            },
+            {
+              "label": "Is save.design only a mood board tool? +",
+              "type": "summary"
+            },
+            {
+              "label": "What can I put on a board? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do I make a mood board? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I search through my boards? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I share one? +",
+              "type": "summary"
+            },
+            {
+              "label": "Which plan includes it? +",
+              "type": "summary"
+            },
+            {
+              "label": "Mood board examples",
+              "type": "link"
+            },
+            {
+              "label": "How to make a mood board",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Stop describing the design. Hand your agent the board.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 13861,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Create a canvas",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 14140,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11825,
+          "mobileHeightPx": 14869
+        }
+      }
+    },
+    {
+      "id": "analyze",
+      "type": "content",
+      "url": "https://save.design/analyze",
+      "title": "Analyze",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            },
+            {
+              "label": "Log In",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See what any website is built with.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 357,
+              "wrapperWidthPx": 418
+            },
+            "mobile": {
+              "anchorY": 321,
+              "wrapperWidthPx": 279
+            }
+          },
+          "controls": [
+            {
+              "label": "Analyze a website",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4557,
+          "mobileHeightPx": 4261
+        }
+      }
+    },
+    {
+      "id": "vs-mymind",
+      "type": "content",
+      "url": "https://save.design/vs/mymind",
+      "title": "vs mymind",
+      "summary": "Public content page with content grid, editorial section, call to action, testimonials sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "mymind vs save.design",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 145,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 129,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Websites",
+              "Captures, images & videos",
+              "Ready to use"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start saving",
+              "type": "link"
+            },
+            {
+              "label": "Compare features",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Websites",
+          "observation": "The visible landmark starts around y=467 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 467,
+              "wrapperWidthPx": 349
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Captures, images & videos",
+          "observation": "The visible landmark starts around y=594 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 594,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Ready to use",
+          "observation": "The visible landmark starts around y=766 px in the inspected viewport.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 766,
+              "wrapperWidthPx": 349
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Inspiration that comes to you.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 876,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1045,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore the feed",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See how each site you save was built.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1470,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1770,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See all capabilities",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Turn saves into boards you can send.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2082,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2504,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See Canvas",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Built to be shared.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2737,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3238,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "mymind vs save.design at a glance",
+          "observation": "Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3194,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3821,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "mymind pricing",
+              "type": "link"
+            },
+            {
+              "label": "mymind.com",
+              "type": "link"
+            },
+            {
+              "label": "shared spaces",
+              "type": "link"
+            },
+            {
+              "label": "share links",
+              "type": "link"
+            },
+            {
+              "label": "export",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Membership.",
+          "observation": "Groups 3 supporting headings or labels. Exposes 12 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5157,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7317,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Basic",
+              "Individual",
+              "Team"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pay monthly",
+              "type": "button"
+            },
+            {
+              "label": "Pay yearly Save up to 20%",
+              "type": "button"
+            },
+            {
+              "label": "Get Basic",
+              "type": "link"
+            },
+            {
+              "label": "Get Individual",
+              "type": "link"
+            },
+            {
+              "label": "Get team membership",
+              "type": "link"
+            },
+            {
+              "label": "Preview",
+              "type": "button"
+            },
+            {
+              "label": "Watch full capabilities",
+              "type": "link"
+            },
+            {
+              "label": "Compare all plans",
+              "type": "link"
+            },
+            {
+              "label": "mymind.com",
+              "type": "link"
+            },
+            {
+              "label": "shared spaces",
+              "type": "link"
+            },
+            {
+              "label": "share links",
+              "type": "link"
+            },
+            {
+              "label": "export",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Testimonials",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6338,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9478,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is the best mymind alternative for designers and creative developers? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Answers",
+          "observation": "Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6892,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9845,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is the best mymind alternative for designers and creative developers? +",
+              "type": "summary"
+            },
+            {
+              "label": "Should I choose mymind or save.design? +",
+              "type": "summary"
+            },
+            {
+              "label": "Is there an app like mymind for design inspiration? +",
+              "type": "summary"
+            },
+            {
+              "label": "mymind vs save.design: which is better for saving websites? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do I move from mymind to save.design? +",
+              "type": "summary"
+            },
+            {
+              "label": "Which is cheaper, mymind or save.design? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I share what I save with a team or a client? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I export my library from save.design and from mymind? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Switching from mymind?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8449,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11992,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start saving",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8735,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12276,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "hi@save.design",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9062,
+          "mobileHeightPx": 13005
+        }
+      }
+    },
+    {
+      "id": "vs-milanote",
+      "type": "content",
+      "url": "https://save.design/vs/milanote",
+      "title": "vs Milanote",
+      "summary": "Public content page with content grid, editorial section, testimonials sections.",
+      "discoveredFrom": "https://save.design/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Milanote vs save.design",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 148,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 129,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Drop it, keep it",
+              "Sorted and searchable",
+              "Boards your coding agent reads"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start saving",
+              "type": "link"
+            },
+            {
+              "label": "Compare features",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Drop it, keep it",
+          "observation": "The visible landmark starts around y=467 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 467,
+              "wrapperWidthPx": 349
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sorted and searchable",
+          "observation": "The visible landmark starts around y=662 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 662,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Boards your coding agent reads",
+          "observation": "The visible landmark starts around y=834 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 834,
+              "wrapperWidthPx": 349
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Nothing on a board gets lost.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 887,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See Canvas",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "From mood board to code.",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1454,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1883,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Elements library",
+              "type": "link"
+            },
+            {
+              "label": "See MCP",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Start from inspiration, not an empty board.",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2082,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2722,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore the feed",
+              "type": "link"
+            },
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The filing is done for you.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2749,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3479,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Turn sound on",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Milanote vs save.design at a glance",
+          "observation": "Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3217,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4107,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "Milanote plans",
+              "type": "link"
+            },
+            {
+              "label": "milanote.com",
+              "type": "link"
+            },
+            {
+              "label": "web clipper",
+              "type": "link"
+            },
+            {
+              "label": "search",
+              "type": "link"
+            },
+            {
+              "label": "sharing",
+              "type": "link"
+            },
+            {
+              "label": "export",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Membership.",
+          "observation": "Groups 3 supporting headings or labels. Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5181,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7603,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Basic",
+              "Individual",
+              "Team"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pay monthly",
+              "type": "button"
+            },
+            {
+              "label": "Pay yearly Save up to 20%",
+              "type": "button"
+            },
+            {
+              "label": "Get Basic",
+              "type": "link"
+            },
+            {
+              "label": "Get Individual",
+              "type": "link"
+            },
+            {
+              "label": "Get team membership",
+              "type": "link"
+            },
+            {
+              "label": "Preview",
+              "type": "button"
+            },
+            {
+              "label": "Watch full capabilities",
+              "type": "link"
+            },
+            {
+              "label": "Compare all plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Testimonials",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6362,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 9765,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is the best Milanote alternative for designers and creative developers? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Answers",
+          "observation": "Exposes 9 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6915,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 10132,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "What is the best Milanote alternative for designers and creative developers? +",
+              "type": "summary"
+            },
+            {
+              "label": "Should I choose Milanote or save.design? +",
+              "type": "summary"
+            },
+            {
+              "label": "Does save.design have boards like Milanote? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I give my mood board to Cursor or Claude Code? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can an AI agent build a mood board for me from a brief? +",
+              "type": "summary"
+            },
+            {
+              "label": "Is there a Milanote alternative that organizes inspiration automatically? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do I move from Milanote to save.design? +",
+              "type": "summary"
+            },
+            {
+              "label": "Which is cheaper, Milanote or save.design? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I export my library from save.design and from Milanote? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Switching from Milanote?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8615,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12536,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start saving",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8902,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12820,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "hi@save.design",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9229,
+          "mobileHeightPx": 13549
+        }
+      }
+    },
+    {
+      "id": "tech-stack-checker",
+      "type": "product",
+      "url": "https://save.design/tech-stack-checker",
+      "title": "Tech stack checker A site's framework, animation and 3D libraries, UI kit and platform.",
+      "summary": "Public product page with hero, content grid, editorial section sections.",
+      "discoveredFrom": "https://save.design/learn",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Tech stack checker",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 181,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 149,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Browse sites by stack",
+              "type": "link"
+            },
+            {
+              "label": "Analyze any site",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "A real result",
+          "observation": "Exposes 9 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 564,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 511,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "soundclash.sg",
+              "type": "link"
+            },
+            {
+              "label": "React",
+              "type": "link"
+            },
+            {
+              "label": "Framer Motion",
+              "type": "link"
+            },
+            {
+              "label": "Lottie",
+              "type": "link"
+            },
+            {
+              "label": "Readymag",
+              "type": "link"
+            },
+            {
+              "label": "Inter",
+              "type": "link"
+            },
+            {
+              "label": "Custom",
+              "type": "link"
+            },
+            {
+              "label": "Browse sites by stack",
+              "type": "link"
+            },
+            {
+              "label": "Analyze any site",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Analyze any site",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1007,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1173,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Paste the address",
+              "The page runs in a real browser",
+              "Find similar sites"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Inter",
+              "type": "link"
+            },
+            {
+              "label": "Custom",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Frameworks",
+          "observation": "Exposes 7 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2010,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2065,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "React 510 sites",
+              "type": "link"
+            },
+            {
+              "label": "Next.js 350 sites",
+              "type": "link"
+            },
+            {
+              "label": "Vue.js 161 sites",
+              "type": "link"
+            },
+            {
+              "label": "Nuxt 138 sites",
+              "type": "link"
+            },
+            {
+              "label": "Astro 70 sites",
+              "type": "link"
+            },
+            {
+              "label": "SvelteKit 27 sites",
+              "type": "link"
+            },
+            {
+              "label": "Gatsby 9 sites",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Animation and 3D",
+          "observation": "Exposes 13 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2275,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2566,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "GSAP 684 sites",
+              "type": "link"
+            },
+            {
+              "label": "Lenis 580 sites",
+              "type": "link"
+            },
+            {
+              "label": "Three.js 334 sites",
+              "type": "link"
+            },
+            {
+              "label": "Framer Motion 280 sites",
+              "type": "link"
+            },
+            {
+              "label": "Lottie 199 sites",
+              "type": "link"
+            },
+            {
+              "label": "Barba.js 77 sites",
+              "type": "link"
+            },
+            {
+              "label": "Rive 54 sites",
+              "type": "link"
+            },
+            {
+              "label": "Swup 30 sites",
+              "type": "link"
+            },
+            {
+              "label": "Spline 12 sites",
+              "type": "link"
+            },
+            {
+              "label": "Anime.js 9 sites",
+              "type": "link"
+            },
+            {
+              "label": "ScrollMagic 3 sites",
+              "type": "link"
+            },
+            {
+              "label": "Paper Shaders 2 sites",
+              "type": "link"
+            },
+            {
+              "label": "Gatsby 9 sites",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "UI libraries",
+          "observation": "Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2585,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3292,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Tailwind CSS 456 sites",
+              "type": "link"
+            },
+            {
+              "label": "Radix UI 124 sites",
+              "type": "link"
+            },
+            {
+              "label": "Shadcn 59 sites",
+              "type": "link"
+            },
+            {
+              "label": "How do I find out what framework a website uses? +",
+              "type": "summary"
+            },
+            {
+              "label": "Paper Shaders 2 sites",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Answers",
+          "observation": "Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2824,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3589,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "How do I find out what framework a website uses? +",
+              "type": "summary"
+            },
+            {
+              "label": "How is this different from Wappalyzer or BuiltWith? +",
+              "type": "summary"
+            },
+            {
+              "label": "What do the best-designed sites use? +",
+              "type": "summary"
+            },
+            {
+              "label": "Shadcn 59 sites",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Keep the breakdown with the reference.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3455,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4503,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Analyze a site",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3751,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4802,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start here",
+              "type": "link"
+            },
+            {
+              "label": "Get Extension",
+              "type": "link"
+            },
+            {
+              "label": "hi@save.design",
+              "type": "link"
+            },
+            {
+              "label": "Canvas",
+              "type": "link"
+            },
+            {
+              "label": "MCP",
+              "type": "link"
+            },
+            {
+              "label": "Analyze",
+              "type": "link"
+            },
+            {
+              "label": "Extension",
+              "type": "link"
+            },
+            {
+              "label": "Membership",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Affiliate program",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "vs mymind",
+              "type": "link"
+            },
+            {
+              "label": "vs Milanote",
+              "type": "link"
+            },
+            {
+              "label": "vs Eagle",
+              "type": "link"
+            },
+            {
+              "label": "vs Raindrop",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4078,
+          "mobileHeightPx": 5531
+        }
+      }
+    },
+    {
+      "id": "elements-webgl-3d",
+      "type": "product",
+      "url": "https://save.design/elements/webgl-3d",
+      "title": "3D websites Real-time 3D with WebGL and Three.js, from product viewers to whole worlds.",
+      "summary": "Public product page with hero, call to action, editorial section, content grid sections.",
+      "discoveredFrom": "https://save.design/learn",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "3D website examples"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            },
+            {
+              "label": "Elements",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "3D website examples",
+          "observation": "Groups 12 supporting headings or labels. Shows 1 form fields. Exposes 18 recorded controls. Contains form, img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "form",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 81,
+              "wrapperWidthPx": 1376
+            },
+            "mobile": {
+              "anchorY": 57,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Drag to the next project: the flower spins off in a petal gust and a new one blooms",
+              "Stone that shatters into shards to open a project",
+              "Dotted wordmark types itself in, then bursts into a 3D cloud of photo discs",
+              "Paper sticker that peels, curls and re-sticks on a drawn circuit board",
+              "3D mascot chases the cursor across a pixel grid, lighting cells in its wake",
+              "Sketch that glows while the model thinks, then floods into a painting",
+              "Press-and-hold that shrinks a fullscreen video into a WebGL project carousel",
+              "Preloader that hands off to a halftone portrait and orbiting 3D cards",
+              "3D can spins into the next flavour as a colour panel wipes across",
+              "Ink trail cursor that bites through a WebGL wordmark",
+              "Enter screen where the vinyl slides out of its sleeve toward the cursor, then flies apart on cli",
+              "3D project stack where hovered cards slide out like records from a crate"
+            ],
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "product that follows the pointer",
+              "type": "button"
+            },
+            {
+              "label": "shader background",
+              "type": "button"
+            },
+            {
+              "label": "3D scene that builds on scroll",
+              "type": "button"
+            },
+            {
+              "label": "Website animation",
+              "type": "link"
+            },
+            {
+              "label": "Loading animations",
+              "type": "link"
+            },
+            {
+              "label": "Page transition",
+              "type": "link"
+            },
+            {
+              "label": "Scroll animation",
+              "type": "link"
+            },
+            {
+              "label": "Sticky scroll",
+              "type": "link"
+            },
+            {
+              "label": "Scrollytelling",
+              "type": "link"
+            },
+            {
+              "label": "Parallax website",
+              "type": "link"
+            },
+            {
+              "label": "Kinetic typography",
+              "type": "link"
+            },
+            {
+              "label": "Text animation",
+              "type": "link"
+            },
+            {
+              "label": "Website hover effect",
+              "type": "link"
+            },
+            {
+              "label": "Button animation",
+              "type": "link"
+            },
+            {
+              "label": "0:06 Drag to the next project: the flower spins off in a petal gust and a new one blooms Each pr",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            },
+            {
+              "label": "0:05 Stone that shatters into shards to open a project The homepage hero is a single translucent",
+              "type": "link"
+            },
+            {
+              "label": "0:05 Dotted wordmark types itself in, then bursts into a 3D cloud of photo discs On load a small",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search 3D and WebGL sections by look or behavior",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Drag to the next project: the flower spins off in a petal gust and a new one blooms",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 745,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:05 Stone that shatters into shards to open a project The homepage hero is a single translucent",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Stone that shatters into shards to open a project",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1104,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:05 Dotted wordmark types itself in, then bursts into a 3D cloud of photo discs On load a small",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Dotted wordmark types itself in, then bursts into a 3D cloud of photo discs",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1443,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:09 Paper sticker that peels, curls and re-sticks on a drawn circuit board On the hidden back o",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Paper sticker that peels, curls and re-sticks on a drawn circuit board",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1802,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:08 3D mascot chases the cursor across a pixel grid, lighting cells in its wake A thin band of ",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "3D mascot chases the cursor across a pixel grid, lighting cells in its wake",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2160,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:10 Sketch that glows while the model thinks, then floods into a painting A blue line drawing o",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "85 more 3D and WebGL sections",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2400,
+              "wrapperWidthPx": 912
+            },
+            "mobile": {
+              "anchorY": 6117,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Search all 101 3D and WebGL sections",
+              "type": "link"
+            },
+            {
+              "label": "0:10 Point cloud built by falling light beams on load, then tucked into the page layout The page",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sketch that glows while the model thinks, then floods into a painting",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2500,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:08 Press-and-hold that shrinks a fullscreen video into a WebGL project carousel The home page ",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Point cloud built by falling light beams on load, then tucked into the page layout",
+          "observation": "The visible landmark starts around y=2594 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2594,
+              "wrapperWidthPx": 448
+            },
+            "mobile": {
+              "anchorY": 5969,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Types of 3D websites",
+          "observation": "Groups 5 supporting headings or labels. Exposes 8 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2818,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6681,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "3D product",
+              "Scroll-built scene",
+              "Pointer-reactive 3D",
+              "Shader backgrounds",
+              "Browser games and worlds"
+            ]
+          },
+          "controls": [
+            {
+              "label": "interactive websites",
+              "type": "link"
+            },
+            {
+              "label": "custom cursor effect",
+              "type": "link"
+            },
+            {
+              "label": "scrollytelling",
+              "type": "link"
+            },
+            {
+              "label": "Pinned scroll section where a 3D pincho builds itself layer by layer",
+              "type": "link"
+            },
+            {
+              "label": "bar-topas.ch",
+              "type": "link"
+            },
+            {
+              "label": "3D mascot chases the cursor across a pixel grid, lighting cells in its wake",
+              "type": "link"
+            },
+            {
+              "label": "github.com",
+              "type": "link"
+            },
+            {
+              "label": "Illustrated crowd topples a giant in a three.js game",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Press-and-hold that shrinks a fullscreen video into a WebGL project carousel",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2858,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:06 Preloader that hands off to a halftone portrait and orbiting 3D cards A small steering-whee",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Preloader that hands off to a halftone portrait and orbiting 3D cards",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3198,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:08 3D can spins into the next flavour as a colour panel wipes across A product slider for a ca",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What the best 3D websites do",
+          "observation": "Groups 6 supporting headings or labels. Exposes 16 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3419,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7655,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Show the product in 3D",
+              "Build the scene with the scroll",
+              "React to the pointer",
+              "Use 3D to explain",
+              "Make the navigation spatial",
+              "Let people play"
+            ]
+          },
+          "controls": [
+            {
+              "label": "larevoltosa.es",
+              "type": "link"
+            },
+            {
+              "label": "areyou.okok.services",
+              "type": "link"
+            },
+            {
+              "label": "limestud.io",
+              "type": "link"
+            },
+            {
+              "label": "bar-topas.ch",
+              "type": "link"
+            },
+            {
+              "label": "everyneuron.com",
+              "type": "link"
+            },
+            {
+              "label": "santalarch.com",
+              "type": "link"
+            },
+            {
+              "label": "github.com",
+              "type": "link"
+            },
+            {
+              "label": "ascension.pegassi.be",
+              "type": "link"
+            },
+            {
+              "label": "meliketurgut.com",
+              "type": "link"
+            },
+            {
+              "label": "drone.riotters.com",
+              "type": "link"
+            },
+            {
+              "label": "palaraiffeisen.ch",
+              "type": "link"
+            },
+            {
+              "label": "endurosat.com",
+              "type": "link"
+            },
+            {
+              "label": "unveil.fr",
+              "type": "link"
+            },
+            {
+              "label": "paxter.info",
+              "type": "link"
+            },
+            {
+              "label": "mathiasadolfsson.dev",
+              "type": "link"
+            },
+            {
+              "label": "hervestudio.github.io",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "3D can spins into the next flavour as a colour panel wipes across",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3556,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:09 Ink trail cursor that bites through a WebGL wordmark The hero is a huge white PROPAGANDE wo",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Ink trail cursor that bites through a WebGL wordmark",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3915,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:07 Enter screen where the vinyl slides out of its sleeve toward the cursor, then flies apart o",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Enter screen where the vinyl slides out of its sleeve toward the cursor, then flies apart on cli",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4254,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:07 3D project stack where hovered cards slide out like records from a crate The projects stand",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Questions",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4612,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9661,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What are 3D websites built with?",
+              "Do 3D websites hurt performance?",
+              "What are good examples of 3D and WebGL sections?",
+              "Where can I find more 3D and WebGL sections?",
+              "Are these from real websites?",
+              "More elements",
+              "Collections",
+              "Motion",
+              "Marketing pages and sections",
+              "More sections and pages",
+              "Components",
+              "Fonts on real sites"
+            ]
+          },
+          "controls": [
+            {
+              "label": "website analyzer",
+              "type": "link"
+            },
+            {
+              "label": "hervestudio.github.io",
+              "type": "link"
+            },
+            {
+              "label": "Website design 508",
+              "type": "link"
+            },
+            {
+              "label": "Modern website design 6,010",
+              "type": "link"
+            },
+            {
+              "label": "Interactive websites 490",
+              "type": "link"
+            },
+            {
+              "label": "Creative websites 508",
+              "type": "link"
+            },
+            {
+              "label": "Cool websites 138",
+              "type": "link"
+            },
+            {
+              "label": "Brutalist websites 1,364",
+              "type": "link"
+            },
+            {
+              "label": "Y2K websites 65",
+              "type": "link"
+            },
+            {
+              "label": "Minimalist websites 1,001",
+              "type": "link"
+            },
+            {
+              "label": "Dark mode websites 317",
+              "type": "link"
+            },
+            {
+              "label": "Bento grids 240",
+              "type": "link"
+            },
+            {
+              "label": "Website layouts 318",
+              "type": "link"
+            },
+            {
+              "label": "Glassmorphism 102",
+              "type": "link"
+            },
+            {
+              "label": "Gradient websites 144",
+              "type": "link"
+            },
+            {
+              "label": "Retro websites 72",
+              "type": "link"
+            },
+            {
+              "label": "Pixel art websites 49",
+              "type": "link"
+            },
+            {
+              "label": "Website animation 467",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "3D project stack where hovered cards slide out like records from a crate",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4613,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:07 Arena floods a new colour mid-fight in a three.js drift racer A browser kart game seen from",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Arena floods a new colour mid-fight in a three.js drift racer",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4952,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:06 Illustrated crowd topples a giant in a three.js game A browser game drawn like a pen sketch",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Illustrated crowd topples a giant in a three.js game",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5291,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:08 Pinned scroll section where a 3D pincho builds itself layer by layer The section pins for f",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Pinned scroll section where a 3D pincho builds itself layer by layer",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5610,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "0:10 Point cloud built by falling light beams on load, then tucked into the page layout The page",
+              "type": "link"
+            },
+            {
+              "label": "Save",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "More elements",
+          "observation": "Groups 6 supporting headings or labels. Exposes 18 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 10754,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Collections",
+              "Motion",
+              "Marketing pages and sections",
+              "More sections and pages",
+              "Components",
+              "Fonts on real sites"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Website design 508",
+              "type": "link"
+            },
+            {
+              "label": "Modern website design 6,010",
+              "type": "link"
+            },
+            {
+              "label": "Interactive websites 490",
+              "type": "link"
+            },
+            {
+              "label": "Creative websites 508",
+              "type": "link"
+            },
+            {
+              "label": "Cool websites 138",
+              "type": "link"
+            },
+            {
+              "label": "Brutalist websites 1,364",
+              "type": "link"
+            },
+            {
+              "label": "Y2K websites 65",
+              "type": "link"
+            },
+            {
+              "label": "Minimalist websites 1,001",
+              "type": "link"
+            },
+            {
+              "label": "Dark mode websites 317",
+              "type": "link"
+            },
+            {
+              "label": "Bento grids 240",
+              "type": "link"
+            },
+            {
+              "label": "Website layouts 318",
+              "type": "link"
+            },
+            {
+              "label": "Glassmorphism 102",
+              "type": "link"
+            },
+            {
+              "label": "Gradient websites 144",
+              "type": "link"
+            },
+            {
+              "label": "Retro websites 72",
+              "type": "link"
+            },
+            {
+              "label": "Pixel art websites 49",
+              "type": "link"
+            },
+            {
+              "label": "Website animation 467",
+              "type": "link"
+            },
+            {
+              "label": "Loading animations 120",
+              "type": "link"
+            },
+            {
+              "label": "Page transition 85",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5932,
+          "mobileHeightPx": 13206
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://save.design/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 17,
+        "attempts": [
+          {
+            "url": "https://save.design/login",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://save.design/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://save.design/mcp",
+            "type": "services",
+            "outcome": "verified",
+            "pageId": "mcp"
+          },
+          {
+            "url": "https://save.design/learn",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "learn"
+          },
+          {
+            "url": "https://save.design/extension",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "extension"
+          },
+          {
+            "url": "https://save.design/upgrade",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://save.design/login",
+            "pageId": "login"
+          },
+          {
+            "url": "https://save.design/changelog",
+            "type": "changelog",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://save.design/explore",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "explore"
+          },
+          {
+            "url": "https://save.design/cdn-cgi/l/email-protection",
+            "type": "content",
+            "outcome": "unavailable",
+            "httpStatus": 404
+          },
+          {
+            "url": "https://save.design/canvas",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "canvas"
+          },
+          {
+            "url": "https://save.design/analyze",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "analyze"
+          },
+          {
+            "url": "https://save.design/affiliates",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://save.design/vs/mymind",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "vs-mymind"
+          },
+          {
+            "url": "https://save.design/vs/milanote",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "vs-milanote"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 33,
+        "attempts": [
+          {
+            "url": "https://save.design/explore",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://save.design/tech-stack-checker",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "tech-stack-checker"
+          },
+          {
+            "url": "https://save.design/elements/webgl-3d",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "elements-webgl-3d"
+          }
+        ]
+      }
+    }
+  }
 }

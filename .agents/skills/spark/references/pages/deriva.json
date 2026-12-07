@@ -9,5 +9,219 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://derivamusic.com/about",
+      "title": "About",
+      "summary": "Public about page with hero sections.",
+      "discoveredFrom": "https://derivamusic.com/welcome",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Shows 1 form fields. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1040
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Deriva, back to home",
+              "type": "button"
+            },
+            {
+              "label": "Home",
+              "type": "button"
+            },
+            {
+              "label": "Discoveries",
+              "type": "button"
+            },
+            {
+              "label": "Start from a song",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Start from a song",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About Deriva · An independent music discovery engine",
+          "observation": "Shows 1 form fields. Exposes 10 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1040,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Deriva, back to home",
+              "type": "button"
+            },
+            {
+              "label": "Home",
+              "type": "button"
+            },
+            {
+              "label": "Discoveries",
+              "type": "button"
+            },
+            {
+              "label": "YouTube Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "API terms",
+              "type": "link"
+            },
+            {
+              "label": "Read the privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Send an email",
+              "type": "button"
+            },
+            {
+              "label": "Copy address",
+              "type": "button"
+            },
+            {
+              "label": "erregi",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Start from a song",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3906,
+              "wrapperWidthPx": 976
+            },
+            "mobile": {
+              "anchorY": 5533,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Deezer",
+              "type": "link"
+            },
+            {
+              "label": "Audius",
+              "type": "link"
+            },
+            {
+              "label": "About Deriva",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "erregi",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4115,
+          "mobileHeightPx": 5850
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://derivamusic.com/welcome",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://derivamusic.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

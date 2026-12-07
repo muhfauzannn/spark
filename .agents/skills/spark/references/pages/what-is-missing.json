@@ -9,5 +9,351 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "solutions",
+      "type": "product",
+      "url": "https://www.whatismissing.org/solutions",
+      "title": "Solutions",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://www.whatismissing.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "What is Missing",
+              "type": "link"
+            },
+            {
+              "label": "Close Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Greenprint",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 193,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 193,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Index",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1457,
+          "mobileHeightPx": 1601
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.whatismissing.org/about",
+      "title": "About",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://www.whatismissing.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            }
+          },
+          "elements": {
+            "headings": [
+              "About the Project"
+            ]
+          },
+          "controls": [
+            {
+              "label": "What is Missing",
+              "type": "link"
+            },
+            {
+              "label": "Close Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About the Project",
+          "observation": "The visible landmark starts around y=82 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1424
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MILESTONES",
+          "observation": "The visible landmark starts around y=14342 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14342,
+              "wrapperWidthPx": 1424
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About the Artist",
+          "observation": "The visible landmark starts around y=14582 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14582,
+              "wrapperWidthPx": 1424
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 16821
+        }
+      }
+    },
+    {
+      "id": "site-index",
+      "type": "content",
+      "url": "https://www.whatismissing.org/site-index",
+      "title": "Index",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.whatismissing.org/solutions",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Index"
+            ]
+          },
+          "controls": [
+            {
+              "label": "What is Missing",
+              "type": "link"
+            },
+            {
+              "label": "Close Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Index",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 82,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "What is Missing",
+              "type": "link"
+            },
+            {
+              "label": "Close Menu",
+              "type": "button"
+            },
+            {
+              "label": "Map of Memory",
+              "type": "button"
+            },
+            {
+              "label": "Greenprint",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1381,
+          "mobileHeightPx": 1489
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.whatismissing.org/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://www.whatismissing.org/solutions",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "solutions"
+          },
+          {
+            "url": "https://www.whatismissing.org/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.whatismissing.org/what-if",
+            "type": "content",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.whatismissing.org/memories",
+            "type": "content",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.whatismissing.org/share-a-memory",
+            "type": "content",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.whatismissing.org/site-index",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.whatismissing.org/credits",
+            "type": "content",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.whatismissing.org/site-index",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "site-index"
+          },
+          {
+            "url": "https://www.whatismissing.org/credits",
+            "type": "content",
+            "outcome": "no-visible-content"
+          }
+        ]
+      }
+    }
+  }
 }

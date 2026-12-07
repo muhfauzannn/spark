@@ -9,5 +9,420 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.cravburgers.shop/contact",
+      "title": "CONTACT",
+      "summary": "Public contact page with call to action, form, content grid sections.",
+      "discoveredFrom": "https://www.cravburgers.shop/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CRAV",
+              "type": "link"
+            },
+            {
+              "label": "BURGERS BURGERS",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            },
+            {
+              "label": "HOME",
+              "type": "menuitem"
+            },
+            {
+              "label": "ABOUT",
+              "type": "menuitem"
+            },
+            {
+              "label": "OUR SPICES",
+              "type": "menuitem"
+            },
+            {
+              "label": "LOCATIONS",
+              "type": "menuitem"
+            },
+            {
+              "label": "CONTACT",
+              "type": "menuitem"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "GOT A CRAVING? LET'S TALK",
+          "observation": "Shows 2 form fields. Exposes 1 recorded controls. Contains img, form.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 205,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 130,
+              "wrapperWidthPx": 359
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SEND CRAVING SEND CRAVING",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "YOUR BEST EMAIL",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "TELL US YOUR CRAVING...",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "SEND CRAVING",
+          "observation": "Shows 2 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 275,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SEND CRAVING SEND CRAVING",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "YOUR BEST EMAIL",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "TELL US YOUR CRAVING...",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "FEEL THE CHANGE",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1367,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 782,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ORDER NOW",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2174,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1504,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Burgers",
+              "type": "link"
+            },
+            {
+              "label": "Spices",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2973,
+          "mobileHeightPx": 1917
+        }
+      }
+    },
+    {
+      "id": "spices",
+      "type": "content",
+      "url": "https://www.cravburgers.shop/spices",
+      "title": "OUR SPICES",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.cravburgers.shop/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CRAV",
+              "type": "link"
+            },
+            {
+              "label": "BURGERS BURGERS",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            },
+            {
+              "label": "HOME",
+              "type": "menuitem"
+            },
+            {
+              "label": "ABOUT",
+              "type": "menuitem"
+            },
+            {
+              "label": "OUR SPICES",
+              "type": "menuitem"
+            },
+            {
+              "label": "LOCATIONS",
+              "type": "menuitem"
+            },
+            {
+              "label": "CONTACT",
+              "type": "menuitem"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Our Spices & Ingredients | CRAV Burgers",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CRAV",
+              "type": "link"
+            },
+            {
+              "label": "BURGERS BURGERS",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            },
+            {
+              "label": "HOME",
+              "type": "menuitem"
+            },
+            {
+              "label": "ABOUT",
+              "type": "menuitem"
+            },
+            {
+              "label": "OUR SPICES",
+              "type": "menuitem"
+            },
+            {
+              "label": "LOCATIONS",
+              "type": "menuitem"
+            },
+            {
+              "label": "CONTACT",
+              "type": "menuitem"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.cravburgers.shop/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://www.cravburgers.shop/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.cravburgers.shop/menu",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.cravburgers.shop/spices",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "spices"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

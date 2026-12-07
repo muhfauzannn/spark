@@ -9,5 +9,242 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "es",
+      "type": "content",
+      "url": "https://makedesign.tech/es",
+      "title": "ES",
+      "summary": "Public content page with content grid, editorial section, media section sections.",
+      "discoveredFrom": "https://makedesign.tech/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "EN",
+              "type": "link"
+            },
+            {
+              "label": "ES",
+              "type": "link"
+            },
+            {
+              "label": "RESERVA UNA DEMO",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "DISEÑE EVALUE COMPRE",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DISEÑE EVALUE COMPRE DESIGN ESTIMATE SHOP",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "SOLUCIÓN 3 EN 1 PARA PROYECTOS INMOBILIARIOS. Maximice el potencial de sus ",
+          "observation": "Exposes 3 recorded controls. Contains video. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DISEÑE",
+              "type": "link"
+            },
+            {
+              "label": "EVALUE",
+              "type": "link"
+            },
+            {
+              "label": "COMPRE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "MUNDO REAL, DATOS REALES",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. Contains img, video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1880,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1773,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "VISUALIZACIÓN FOTORREALISTA",
+              "INTEGRACIÓN CON GOOGLE MAPS"
+            ],
+            "media": [
+              "img",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DISEÑE",
+              "type": "link"
+            },
+            {
+              "label": "EVALUE",
+              "type": "link"
+            },
+            {
+              "label": "COMPRE",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9450,
+          "mobileHeightPx": 5918
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://makedesign.tech/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://makedesign.tech/es",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "es"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

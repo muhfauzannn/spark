@@ -9,5 +9,212 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.naelmessaoudene.com/about",
+      "title": "ABOUT ABOUT",
+      "summary": "Public about page with editorial section, content group sections.",
+      "discoveredFrom": "https://www.naelmessaoudene.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "NAEL MESSAOUDENE",
+              "type": "link"
+            },
+            {
+              "label": "INDEX INDEX",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT ABOUT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Hey, I’m Naël, a French freelance Fullstack developer graduated from Gobeli",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1084,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 669,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Gobelins.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "(ACTUALLY OPEN TO)",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2574,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1581,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "STACK"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "RECOGNITIONS",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3243,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2089,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LANOUVELLE",
+              "type": "link"
+            },
+            {
+              "label": "PORTFOLIO",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3769,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2472,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Linkedin Linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Github Github",
+              "type": "link"
+            },
+            {
+              "label": "Mail Mail",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4206,
+          "mobileHeightPx": 2669
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.naelmessaoudene.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.naelmessaoudene.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -9,5 +9,346 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://shapeshiftfestival.com/about",
+      "title": "ABOUT",
+      "summary": "Public about page with editorial section, content grid, call to action sections.",
+      "discoveredFrom": "https://shapeshiftfestival.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 14 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "PREVIOUS EDITIONS",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "2023 > THE UNKNOWN AS A CREATIVE FORCE",
+              "type": "link"
+            },
+            {
+              "label": "2024 > IS IT TOO MUCH TO DREAM OF UTOPIA?",
+              "type": "link"
+            },
+            {
+              "label": "2025 > RADICAL IMAGINATIONS",
+              "type": "link"
+            },
+            {
+              "label": "2026 > THE HUMAN ALGORITHM",
+              "type": "link"
+            },
+            {
+              "label": "EARLY BIRD €55",
+              "type": "link"
+            },
+            {
+              "label": "CHRISTMAS BUNDLE €60",
+              "type": "link"
+            },
+            {
+              "label": "Shapeshift 2023",
+              "type": "link"
+            },
+            {
+              "label": "Shapeshift 2024",
+              "type": "link"
+            },
+            {
+              "label": "Shapeshift 2025",
+              "type": "link"
+            },
+            {
+              "label": "Shapeshift 2026",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "<ABOUT>",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 810,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 723,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Next DC",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "/2026 THE HUMAN ALGORITHM LINK /2025 RADICAL IMAGINATIONS LINK /2024 IS IT ",
+          "observation": "Exposes 1 recorded controls. Contains iframe. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "iframe"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1376,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LINK",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "2023 > THE UNKNOWN AS A CREATIVE FORCE 2024 > IS IT TOO MUCH TO DREAM OF UT",
+          "observation": "Exposes 5 recorded controls. Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1575,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "2023 > THE UNKNOWN AS A CREATIVE FORCE",
+              "type": "link"
+            },
+            {
+              "label": "2024 > IS IT TOO MUCH TO DREAM OF UTOPIA?",
+              "type": "link"
+            },
+            {
+              "label": "2025 > RADICAL IMAGINATIONS",
+              "type": "link"
+            },
+            {
+              "label": "2026 > THE HUMAN ALGORITHM",
+              "type": "link"
+            },
+            {
+              "label": "LINK",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "We are looking for bold, curious and action-driven people ready to dive int",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2493,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2045,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "About Shapeshift",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 8 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3585,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2956,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SPONSORS@SHAPESHIFTFESTIVAL.COM",
+              "type": "link"
+            },
+            {
+              "label": "MEDIA@SHAPESHIFTFESTIVAL.COM",
+              "type": "link"
+            },
+            {
+              "label": "HELLO@SHAPESHIFTFESTIVAL.COM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "FACEBOOK",
+              "type": "link"
+            },
+            {
+              "label": "SEND",
+              "type": "button"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your Email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4485,
+          "mobileHeightPx": 3956
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://shapeshiftfestival.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://shapeshiftfestival.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -3,7 +3,8 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://app.semaloop.com/"
     },
     "signup": {
       "status": "not-reviewed"
@@ -30,48 +31,53 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8,
-              "wrapperWidthPx": 1424
+              "anchorY": 14,
+              "wrapperWidthPx": 1200
             },
             "mobile": {
-              "anchorY": 8,
-              "wrapperWidthPx": 374
+              "anchorY": 14,
+              "wrapperWidthPx": 342
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Semaloop home"
+              "label": "Semaloop home",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Product"
+              "label": "Product",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Resources"
+              "label": "Resources",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Careers"
+              "label": "Careers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Log in"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Open menu"
+              "label": "Open menu",
+              "type": "button"
             }
-          ]
+          ],
+          "elements": {
+            "headings": [
+              "Cheaper than a bad release."
+            ]
+          }
         },
         {
           "type": "Hero",
@@ -86,12 +92,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 122,
-              "wrapperWidthPx": 1424
+              "anchorY": 82,
+              "wrapperWidthPx": 1200
             },
             "mobile": {
-              "anchorY": 122,
-              "wrapperWidthPx": 374
+              "anchorY": 82,
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
@@ -101,36 +107,36 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Semaloop home"
+              "label": "Semaloop home",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Product"
+              "label": "Product",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Resources"
+              "label": "Resources",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Careers"
+              "label": "Careers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Log in"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Open menu"
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -147,17 +153,20 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 842,
-              "wrapperWidthPx": 1424
+              "anchorY": 553,
+              "wrapperWidthPx": 307
             },
             "mobile": {
-              "anchorY": 902,
-              "wrapperWidthPx": 374
+              "anchorY": 475,
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
             "media": [
               "form"
+            ],
+            "headings": [
+              "Confidence in every release."
             ]
           },
           "controls": [
@@ -166,8 +175,15 @@
               "label": "Work email"
             },
             {
-              "type": "button",
-              "label": "Get started"
+              "label": "Get started",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Work email",
+              "type": "email",
+              "required": false
             }
           ]
         },
@@ -183,45 +199,59 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1153,
-              "wrapperWidthPx": 1424
+              "anchorY": 560,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 1213,
-              "wrapperWidthPx": 374
+              "anchorY": 965,
+              "wrapperWidthPx": 342,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
             }
           },
           "elements": {
             "headings": [
               "Everything in starter, plus:"
+            ],
+            "media": [
+              "form"
             ]
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Work email",
+              "type": "email",
+              "required": false
             }
           ]
         },
         {
-          "type": "Editorial section",
           "region": "main",
-          "locate": "Compare plans",
-          "observation": "Contains table. Includes 14 controls recorded across the inspected viewports.",
-          "bestFor": "Introducing a topic in a standalone section of the page",
+          "type": "Pricing",
+          "locate": "Compare plans Starter and enterprise compared Starter $260 a month Enterpri",
+          "observation": "Shows 1 form fields. Exposes 14 recorded controls. Contains table.",
+          "bestFor": "Presenting plans, tiers or billing choices",
           "tags": [
-            "editorial",
-            "layout",
+            "pricing",
+            "comparison",
             "table"
           ],
           "layout": {
             "desktop": {
-              "anchorY": 9894,
-              "wrapperWidthPx": 1424
-            },
-            "mobile": {
-              "anchorY": 3654,
-              "wrapperWidthPx": 374
+              "anchorY": 1142,
+              "wrapperWidthPx": 1200
             }
           },
           "elements": {
@@ -231,52 +261,67 @@
           },
           "controls": [
             {
-              "type": "radio",
-              "label": "Starter"
+              "label": "About Test executions",
+              "type": "button"
             },
             {
-              "type": "radio",
-              "label": "Enterprise"
+              "label": "About Parallel runs",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Test executions"
+              "label": "About Run history",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Parallel runs"
+              "label": "About SMS codes and phone calls",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Run history"
+              "label": "About Voice input",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About SMS codes and phone calls"
+              "label": "About Root cause analysis",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Voice input"
+              "label": "About Issues and signals",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Root cause analysis"
+              "label": "About GitHub and CI integration",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Issues and signals"
+              "label": "About MCP server",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About GitHub and CI integration"
+              "label": "About Security review support",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About MCP server"
+              "label": "About Priority support",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "About Security review support"
+              "label": "About Hands-on onboarding",
+              "type": "button"
+            },
+            {
+              "label": "Get started",
+              "type": "button"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Work email",
+              "type": "email",
+              "required": false
             }
           ]
         },
@@ -294,12 +339,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 15094,
-              "wrapperWidthPx": 1424
+              "anchorY": 3049,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 7675,
-              "wrapperWidthPx": 374
+              "anchorY": 3645,
+              "wrapperWidthPx": 342
             }
           },
           "controls": [
@@ -326,6 +373,196 @@
             {
               "type": "summary",
               "label": "Do I need separate plans for iOS and Android?+"
+            },
+            {
+              "label": "What counts as an execution? +",
+              "type": "summary"
+            },
+            {
+              "label": "What happens when starter reaches 200 executions? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I add more to starter? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do I move from starter to enterprise? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do you charge per seat? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need separate plans for iOS and Android? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "AGENT “Semaloop gives us far more confidence in every mobile release. It re",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3477,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4227,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Do I need separate plans for iOS and Android? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "type": "Editorial section",
+          "region": "main",
+          "locate": "Start testing your app the way it’s actually used.",
+          "observation": "Contains form. Includes 2 controls recorded across the inspected viewports.",
+          "bestFor": "Introducing a topic in a standalone section of the page",
+          "tags": [
+            "editorial",
+            "layout",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3995,
+              "wrapperWidthPx": 600
+            },
+            "mobile": {
+              "anchorY": 4726,
+              "wrapperWidthPx": 310
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "type": "email",
+              "label": "Work email"
+            },
+            {
+              "type": "button",
+              "label": "Book a demo"
+            }
+          ]
+        },
+        {
+          "type": "Editorial section",
+          "region": "main",
+          "locate": "Compare plans",
+          "observation": "Contains table. Includes 14 controls recorded across the inspected viewports.",
+          "bestFor": "Introducing a topic in a standalone section of the page",
+          "tags": [
+            "editorial",
+            "layout",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9894,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1635,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "STARTER",
+              "type": "radio"
+            },
+            {
+              "label": "ENTERPRISE",
+              "type": "radio"
+            },
+            {
+              "label": "About Test executions",
+              "type": "button"
+            },
+            {
+              "label": "About Parallel runs",
+              "type": "button"
+            },
+            {
+              "label": "About Run history",
+              "type": "button"
+            },
+            {
+              "label": "About SMS codes and phone calls",
+              "type": "button"
+            },
+            {
+              "label": "About Voice input",
+              "type": "button"
+            },
+            {
+              "label": "About Root cause analysis",
+              "type": "button"
+            },
+            {
+              "label": "About Issues and signals",
+              "type": "button"
+            },
+            {
+              "label": "About GitHub and CI integration",
+              "type": "button"
+            },
+            {
+              "label": "About MCP server",
+              "type": "button"
+            },
+            {
+              "label": "About Security review support",
+              "type": "button"
+            },
+            {
+              "label": "About Priority support",
+              "type": "button"
+            },
+            {
+              "label": "About Hands-on onboarding",
+              "type": "button"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
             }
           ]
         },
@@ -357,43 +594,6 @@
           }
         },
         {
-          "type": "Editorial section",
-          "region": "main",
-          "locate": "Start testing your app the way it’s actually used.",
-          "observation": "Contains form. Includes 2 controls recorded across the inspected viewports.",
-          "bestFor": "Introducing a topic in a standalone section of the page",
-          "tags": [
-            "editorial",
-            "layout",
-            "form"
-          ],
-          "layout": {
-            "desktop": {
-              "anchorY": 15982,
-              "wrapperWidthPx": 1424
-            },
-            "mobile": {
-              "anchorY": 8833,
-              "wrapperWidthPx": 374
-            }
-          },
-          "elements": {
-            "media": [
-              "form"
-            ]
-          },
-          "controls": [
-            {
-              "type": "email",
-              "label": "Work email"
-            },
-            {
-              "type": "button",
-              "label": "Book a demo"
-            }
-          ]
-        },
-        {
           "type": "Footer",
           "region": "footer",
           "locate": "Site footer",
@@ -405,66 +605,5508 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 16693,
+              "anchorY": 171,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 220,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DOCS",
+              "type": "link"
+            },
+            {
+              "label": "INTEGRATIONS",
+              "type": "link"
+            },
+            {
+              "label": "PRICING",
+              "type": "link"
+            },
+            {
+              "label": "USE CASES",
+              "type": "link"
+            },
+            {
+              "label": "COMPARE",
+              "type": "link"
+            },
+            {
+              "label": "DEMO",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CAREERS",
+              "type": "link"
+            },
+            {
+              "label": "STATUS",
+              "type": "link"
+            },
+            {
+              "label": "TRUST",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "button"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Stop testing your app by hand.",
+              "Confidence in every release.",
+              "Everything in starter, plus:",
+              "How pricing works",
+              "Start testing your app the way it’s actually used.",
+              "Compare plans"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5193,
+          "mobileHeightPx": 5874
+        }
+      }
+    },
+    {
+      "id": "use-cases",
+      "type": "product",
+      "url": "https://semaloop.com/use-cases",
+      "title": "USE CASES",
+      "summary": "Public product page with hero, editorial section, integrations sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
               "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 9608,
+              "anchorY": 8,
               "wrapperWidthPx": 374
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "LinkedIn"
+              "label": "Semaloop home",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "X"
+              "label": "Product",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Docs"
+              "label": "Resources",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Integrations"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Careers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Use cases"
+              "label": "Book a demo",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Compare"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Demo"
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Mobile app testing use cases.",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 122,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 122,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Blog"
+              "label": "Product",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Careers"
+              "label": "Resources",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Status"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Trust"
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Natural language mobile app testing",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 256,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 310,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Natural language mobile app testing Natural language mobile app testing means writing a test as ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Real-device iOS testing with video, logs and network traces",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 376,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 484,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Real-device iOS testing with video, logs and network traces Semaloop runs your iOS tests on real",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Continuous mobile testing on every build",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 495,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 667,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Continuous mobile testing on every build Semaloop is a continuous mobile testing tool: every new",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Self-healing, low-maintenance mobile tests",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 615,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 869,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Continuous mobile testing on every build Semaloop is a continuous mobile testing tool: every new",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing, low-maintenance mobile tests Semaloop's self-healing works because a test is a des",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Debugging mobile test failures",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 753,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1089,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Debugging mobile test failures When a test fails, Semaloop gives you a high-FPS video replay, a ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Mobile test integrations: GitHub, Slack, webhooks, MCP and CLI",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 873,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1263,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Mobile test integrations: GitHub, Slack, webhooks, MCP and CLI Semaloop integrates with GitHub (",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See it against your own app",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 993,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1465,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Compare tools",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1059,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1531,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Demo",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "button"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2156,
+          "mobileHeightPx": 2205
+        }
+      }
+    },
+    {
+      "id": "integrations",
+      "type": "integrations",
+      "url": "https://semaloop.com/integrations",
+      "title": "INTEGRATIONS",
+      "summary": "Public integrations page with editorial section, content group sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Plugs into how you already ship.",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 122,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 122,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Webhooks",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 856,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 902,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "MCP server"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop support webhooks?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I get a webhook only when a test fails?+",
+              "type": "summary"
+            },
+            {
+              "label": "How do I verify that a webhook came from Semaloop?+",
+              "type": "summary"
+            },
+            {
+              "label": "Will a retried run send more than one webhook?+",
+              "type": "summary"
+            },
+            {
+              "label": "Issue trackers (Jira, Linear and others) Route failures into Jira, Linear or anything else.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "MCP server",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1328,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1536,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "GitHub"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop have an MCP server?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can a coding agent write and update Semaloop tests?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I use the MCP server from CI, without signing in?+",
+              "type": "summary"
+            },
+            {
+              "label": "What can a read-only user do over MCP?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop support webhooks?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I get a webhook only when a test fails?+",
+              "type": "summary"
+            },
+            {
+              "label": "How do I verify that a webhook came from Semaloop?+",
+              "type": "summary"
+            },
+            {
+              "label": "Will a retried run send more than one webhook?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "GitHub",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2180,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2532,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Slack"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop have a GitHub Action?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop report test results as checks on a pull request?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop work with GitLab, Bitbucket, Bitrise, CircleCI or Xcode Cloud?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop have an MCP server?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can a coding agent write and update Semaloop tests?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I use the MCP server from CI, without signing in?+",
+              "type": "summary"
+            },
+            {
+              "label": "What can a read-only user do over MCP?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Slack",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2529,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3043,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "TestFlight"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GitHub Push builds from Actions and get results as PR checks.",
+              "type": "link"
+            },
+            {
+              "label": "Slack Suite summaries in a channel, single tests by DM.",
+              "type": "link"
+            },
+            {
+              "label": "TestFlight Test every iOS build as soon as you ship it.",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop integrate with Slack?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop integrate with Microsoft Teams?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop have a GitHub Action?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop report test results as checks on a pull request?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop work with GitLab, Bitbucket, Bitrise, CircleCI or Xcode Cloud?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "TestFlight",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2787,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3391,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "CLI, API keys and the upload API"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop integrate with TestFlight?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I use Semaloop without TestFlight?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop integrate with Google Play?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop integrate with Slack?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop integrate with Microsoft Teams?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CLI, API keys and the upload API",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3063,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3757,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Issue trackers (Jira, Linear and others)"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Can I trigger Semaloop from my CI pipeline?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop have a REST API?+",
+              "type": "summary"
+            },
+            {
+              "label": "Is there a Semaloop CLI?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop integrate with TestFlight?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I use Semaloop without TestFlight?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop integrate with Google Play?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Issue trackers (Jira, Linear and others)",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3411,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4249,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Webhooks"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the docs",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop integrate with Jira or Linear?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop page our on-call engineer when a test fails?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can I trigger Semaloop from my CI pipeline?+",
+              "type": "summary"
+            },
+            {
+              "label": "Does Semaloop have a REST API?+",
+              "type": "summary"
+            },
+            {
+              "label": "Is there a Semaloop CLI?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Use cases",
+          "observation": "Groups 6 supporting headings or labels. Exposes 9 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3787,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4815,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Natural language mobile app testing",
+              "Real-device iOS testing",
+              "Continuous mobile testing",
+              "Self-healing mobile tests",
+              "Debugging mobile test failures",
+              "Mobile test integrations"
+            ]
+          },
+          "controls": [
+            {
+              "label": "all use cases",
+              "type": "link"
+            },
+            {
+              "label": "Natural language mobile app testing Natural language mobile app testing means writing a test as ",
+              "type": "link"
+            },
+            {
+              "label": "Real-device iOS testing Semaloop runs your iOS tests on real iPhones, from the iPhone 14 upwards",
+              "type": "link"
+            },
+            {
+              "label": "Continuous mobile testing Semaloop is a continuous mobile testing tool: every new TestFlight bui",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests Semaloop's self-healing works because a test is a description of inten",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures When a test fails, Semaloop gives you a high-FPS video replay, a ",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations Semaloop integrates with GitHub (pull request checks and a build-push A",
+              "type": "link"
+            },
+            {
+              "label": "Does Semaloop integrate with Jira or Linear?+",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop page our on-call engineer when a test fails?+",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See it against your own app",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4356,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 5708,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop docs",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations Semaloop integrates with GitHub (pull request checks and a build-push A",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4456,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 5844,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Demo",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5553,
+          "mobileHeightPx": 6518
+        }
+      }
+    },
+    {
+      "id": "blog",
+      "type": "blog",
+      "url": "https://semaloop.com/blog",
+      "title": "BLOG",
+      "summary": "Public blog page with editorial section, content grid sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Notes on testing mobile apps."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Notes on testing mobile apps.",
+          "observation": "Exposes 9 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 82,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Latest Your agent can run the change. Can it answer the phone? Once agents check their own work,",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Your agent can run the change. Can it answer the phone?",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 282,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 268,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Latest Your agent can run the change. Can it answer the phone? Once agents check their own work,",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why we started Semaloop",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 683,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 829,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Why we started Semaloop The gap between \"we shipped it\" and \"we know it works\" is where companie",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Docs that listen",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1108,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1306,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Docs that listen How we built an agent that reads every customer conversation, finds the questio",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Flaky tests should embarrass us",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1533,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1811,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Flaky tests should embarrass us A test that fails at random is a broken test, not a fact of life",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "QA isn't dying, it's changing shape",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1958,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2317,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "QA isn't dying, it's changing shape Agents take over the tax on QA, not the job. What's left is ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Semaloop now summarises every build",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2383,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2794,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop now summarises every build When your tests finish, you get a short account of what's ch",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "You can now ask Semaloop about your app",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2808,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3299,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "You can now ask Semaloop about your app Type a question in your own words, and Semaloop reads ev",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Never twice... but maybe never",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3233,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3777,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Never twice... but maybe never Using a model checker to prove our Slack build summary is never p",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Loops need verifiers",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3658,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 4254,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Loops need verifiers An agent is no good in a loop if it doesn't have an accurate verifier, and ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Our shiny videos are React components",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4083,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 4704,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Our shiny videos are React components Making launch videos with Remotion, a brand kit and Claude",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Now on Android: why we got iOS right first",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4508,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 5182,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Now on Android: why we got iOS right first Semaloop now tests Android apps. Here's why we starte",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Is there a glass ceiling in agentic mobile development?",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4933,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 5659,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Is there a glass ceiling in agentic mobile development? Last week in London, we sat down with Ha",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why we don't trust the accessibility tree",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5358,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 6137,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Why we don't trust the accessibility tree Most agents read the accessibility tree. We work from ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Docs that screenshot themselves",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5783,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 6615,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Docs that screenshot themselves Making screenshots a build artefact, not a file someone forgot t",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Semaloop works with your existing tests",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6208,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 7065,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How Semaloop works with your existing tests Whether we replace your Maestro suite is the wrong q",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why Claude isn't enough to test your app",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6633,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 7570,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Why Claude isn't enough to test your app A coding agent verifies the change it just made. A suit",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Best AI mobile testing platforms in 2026",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7058,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 8047,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Best AI mobile testing platforms in 2026 An honest guide to choosing the right tool for your tea",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How to catch mobile bugs before they reach production",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7483,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 8497,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to catch mobile bugs before they reach production What slips through the gap between simulat",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Deciding what to do is the easy part",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7908,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 8920,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Deciding what to do is the easy part How agents turn intent into reliable real-world interaction",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The review moved to the device",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8333,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 9342,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The review moved to the device Why reading diffs stops catching what matters once agents write t",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How to write a great test",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8758,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 9792,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to write a great test A good test only fails for a useful reason. Three principles for writi",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sizing up your test suite",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9183,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 10242,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sizing up your test suite Alternatively: what would win in a fight – one big test, or 100 tiny t",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Is moving fast more important than shipping quality code?",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9608,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 10664,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Is moving fast more important than shipping quality code? We put two experienced engineering lea",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "One month at Semaloop",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10033,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 11142,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "One month at Semaloop Here's to adding more brilliant humans, more laughter and more building. D",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sema-who? Semaloop",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10458,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 11592,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sema-who? Semaloop How we think about things, how we work, and what it actually feels like to be",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Week one at Semaloop",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10883,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 12014,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Week one at Semaloop A run through of a (first) week in the life of Sam, one of our Founding Eng",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Finding the Nano Banana",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11308,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 12437,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Finding the Nano Banana How we used image generation models to smuggle coordinates and achieve 9",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "When tests start drawing the map",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11733,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 12887,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "When tests start drawing the map Why traditional test suites break down as apps evolve, and what",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Start testing your app the way it’s actually used.",
+          "observation": "The visible landmark starts around y=12218 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12218,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 13424,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 12 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 171,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 220,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your agent can run the change. Can it answer the phone?",
+              "Why we started Semaloop",
+              "Docs that listen",
+              "Flaky tests should embarrass us",
+              "QA isn't dying, it's changing shape",
+              "Semaloop now summarises every build",
+              "You can now ask Semaloop about your app",
+              "Never twice... but maybe never",
+              "Loops need verifiers",
+              "Our shiny videos are React components",
+              "Now on Android: why we got iOS right first",
+              "Is there a glass ceiling in agentic mobile development?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DOCS",
+              "type": "link"
+            },
+            {
+              "label": "INTEGRATIONS",
+              "type": "link"
+            },
+            {
+              "label": "PRICING",
+              "type": "link"
+            },
+            {
+              "label": "USE CASES",
+              "type": "link"
+            },
+            {
+              "label": "COMPARE",
+              "type": "link"
+            },
+            {
+              "label": "DEMO",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CAREERS",
+              "type": "link"
+            },
+            {
+              "label": "STATUS",
+              "type": "link"
+            },
+            {
+              "label": "TRUST",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 13415,
+          "mobileHeightPx": 14572
+        }
+      }
+    },
+    {
+      "id": "careers",
+      "type": "careers",
+      "url": "https://semaloop.com/careers",
+      "title": "Careers",
+      "summary": "Public careers page with editorial section sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Come build the future of mobile.",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "careers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 122,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 122,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Open roles",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 800,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 860,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "our job board",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Built by people who have worked on mobile systems, developer tools, and testing at scale. Our te",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "careers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 904,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 982,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Candidate hub →",
+              "type": "link"
+            },
+            {
+              "label": "our job board",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2282,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2444,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Demo",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3379,
+          "mobileHeightPx": 3118
+        }
+      }
+    },
+    {
+      "id": "demo",
+      "type": "content",
+      "url": "https://semaloop.com/demo",
+      "title": "Book a demo",
+      "summary": "Public content page with form, editorial section, content group sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "See our agents test your app."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "See our agents test your app.",
+          "observation": "Shows 2 form fields. Exposes 2 recorded controls. Contains form, img.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 58,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 58,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Book a demoBook a demo",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your work email",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Your company name",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Agent “Semaloop gives us far more confidence in every mobile release. It re",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 795,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 858,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Built for the complexity of mobile apps.",
+          "observation": "Groups 3 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1031,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1166,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Works across text, visuals, and audio",
+              "Tests that keep up with your app",
+              "Complete visibility into every run"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2739,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2956,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Demo",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3836,
+          "mobileHeightPx": 3631
+        }
+      }
+    },
+    {
+      "id": "compare",
+      "type": "content",
+      "url": "https://semaloop.com/compare",
+      "title": "COMPARE",
+      "summary": "Public content page with editorial section, content group sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Semaloop, next to the alternatives.",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 122,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 122,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            },
+            {
+              "label": "01 Scripted test frameworks Code or declarative flows define the tests. In Semaloop you write wh",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Scripted test frameworks",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 823,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 985,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "01 Scripted test frameworks Code or declarative flows define the tests. In Semaloop you write wh",
+              "type": "link"
+            },
+            {
+              "label": "02 Device clouds and visual layers Device clouds and visual layers support test execution and ch",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Appium Appium is an open-source framework for driving iOS and Android apps from test",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Maestro Maestro is an open-source UI automation framework for mobile and web, built ",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Semaloop vs Appium",
+              "Semaloop vs Maestro"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Device clouds and visual layers",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1132,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1366,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "02 Device clouds and visual layers Device clouds and visual layers support test execution and ch",
+              "type": "link"
+            },
+            {
+              "label": "03 Managed QA services Managed offerings add people responsible for coverage and verified result",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs BrowserStack BrowserStack is a real-device cloud whose App Automate product runs the",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Applitools Applitools is a testing platform whose Eyes product adds Visual AI checks",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Sauce Labs Sauce Labs is a cloud for running mobile app tests on real devices, emula",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Kobiton Kobiton is a real-device cloud for manual and automated mobile testing, in t",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs AWS Device Farm AWS Device Farm is an Amazon Web Services service for testing Androi",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Firebase Test Lab Firebase Test Lab is a Google service for running Android and iOS ",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs TestMu AI TestMu AI is the testing cloud formerly known as LambdaTest, with a device",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Maestro Maestro is an open-source UI automation framework for mobile and web, built ",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Semaloop vs BrowserStack",
+              "Semaloop vs Applitools",
+              "Semaloop vs Sauce Labs",
+              "Semaloop vs Kobiton",
+              "Semaloop vs AWS Device Farm",
+              "Semaloop vs Firebase Test Lab",
+              "Semaloop vs TestMu AI"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Managed QA services",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1998,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2430,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "03 Managed QA services Managed offerings add people responsible for coverage and verified result",
+              "type": "link"
+            },
+            {
+              "label": "04 AI testing agents The closest neighbours. The differences are in what tests run on, how build",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs QA Wolf QA Wolf is an AI-assisted end-to-end testing platform with a managed service",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Mobot Mobot is a fleet of mechanical robots that physically tap real phones, supervi",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs TestMu AI TestMu AI is the testing cloud formerly known as LambdaTest, with a device",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Semaloop vs QA Wolf",
+              "Semaloop vs Mobot"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "AI testing agents",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2306,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2828,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "04 AI testing agents The closest neighbours. The differences are in what tests run on, how build",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs TesterArmy TesterArmy is a retiring hosted AI testing service for web and mobile. Re",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Revyl Revyl is a mobile platform pairing natural language tests with run reports and",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Drizz Drizz is a vision-based agent that authors reusable mobile tests and runs them",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Panto Panto is an agent-assisted mobile QA product from a vendor that also sells cod",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs QualGent QualGent is a closed-loop QA platform for mobile, with AI agents that run n",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Minitap Minitap is an AI QA agent that writes, runs and maintains regression tests f",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs testRigor testRigor is a generative-AI test automation tool for web, mobile, API and",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Klarent Klarent is an autonomous AI testing platform for web, iOS and Android apps. ",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Mobot Mobot is a fleet of mechanical robots that physically tap real phones, supervi",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Semaloop vs TesterArmy",
+              "Semaloop vs Revyl",
+              "Semaloop vs Drizz",
+              "Semaloop vs Panto",
+              "Semaloop vs QualGent",
+              "Semaloop vs Minitap",
+              "Semaloop vs testRigor",
+              "Semaloop vs Klarent"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Use cases",
+          "observation": "Groups 6 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3284,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3986,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Natural language mobile app testing",
+              "Real-device iOS testing",
+              "Continuous mobile testing",
+              "Self-healing mobile tests",
+              "Debugging mobile test failures",
+              "Mobile test integrations"
+            ]
+          },
+          "controls": [
+            {
+              "label": "all use cases",
+              "type": "link"
+            },
+            {
+              "label": "Natural language mobile app testing Natural language mobile app testing means writing a test as ",
+              "type": "link"
+            },
+            {
+              "label": "Real-device iOS testing Semaloop runs your iOS tests on real iPhones, from the iPhone 14 upwards",
+              "type": "link"
+            },
+            {
+              "label": "Continuous mobile testing Semaloop is a continuous mobile testing tool: every new TestFlight bui",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests Semaloop's self-healing works because a test is a description of inten",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures When a test fails, Semaloop gives you a high-FPS video replay, a ",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations Semaloop integrates with GitHub (pull request checks and a build-push A",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Klarent Klarent is an autonomous AI testing platform for web, iOS and Android apps. ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Still deciding?",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3852,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4878,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations Semaloop integrates with GitHub (pull request checks and a build-push A",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3952,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4996,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Demo",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5049,
+          "mobileHeightPx": 5670
+        }
+      }
+    },
+    {
+      "id": "dpa",
+      "type": "content",
+      "url": "https://semaloop.com/dpa",
+      "title": "DPA",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://semaloop.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Platform Data Processing Agreement",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 58,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 58,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "View previous versions▾",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PARTIES AND EXECUTION Entity details: Semaloop Ltd Company number: 16675807",
+          "observation": "Exposes 2 recorded controls. Contains table, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "table",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 263,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 300,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "table",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "semaloop.com/terms",
+              "type": "link"
+            },
+            {
+              "label": "View previous versions▾",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5295,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 10858,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Demo",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6392,
+          "mobileHeightPx": 11532
+        }
+      }
+    },
+    {
+      "id": "use-cases-natural-language-mobile-app-testing",
+      "type": "product",
+      "url": "https://semaloop.com/use-cases/natural-language-mobile-app-testing",
+      "title": "Natural language mobile app testing Natural language mobile app testing means writing a test as ",
+      "summary": "Public product page with hero, content grid, editorial section, faq sections.",
+      "discoveredFrom": "https://semaloop.com/use-cases",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Natural language mobile app testing"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Natural language mobile app testing",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 82,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you get",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 332,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 422,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Write the outcome, not the taps",
+          "observation": "The visible landmark starts around y=718 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 718,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1052,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What the agent does with a description",
+          "observation": "The visible landmark starts around y=1095 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1095,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1541,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Three habits that make a good description",
+          "observation": "The visible landmark starts around y=1396 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1396,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1982,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Where tests come from",
+          "observation": "The visible landmark starts around y=1760 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1760,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2487,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "For UK teams",
+          "observation": "The visible landmark starts around y=2021 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2021,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2861,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2214,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3068,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "What is natural language mobile app testing? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need to write code to create a Semaloop test? +",
+              "type": "summary"
+            },
+            {
+              "label": "How is this different from record and replay? +",
+              "type": "summary"
+            },
+            {
+              "label": "How specific should a description be? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can a coding agent write the tests for me? +",
+              "type": "summary"
+            },
+            {
+              "label": "Does natural language testing work on both iOS and Android? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Related reading",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2762,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3785,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Test authoring basics (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Best practices (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Agent capabilities (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Appium",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Maestro",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs testRigor",
+              "type": "link"
+            },
+            {
+              "label": "Real-device iOS testing",
+              "type": "link"
+            },
+            {
+              "label": "Continuous mobile testing",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See it against your own app",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2985,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 4149,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            },
+            {
+              "label": "Real-device iOS testing",
+              "type": "link"
+            },
+            {
+              "label": "Continuous mobile testing",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 9 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 171,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 220,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you get",
+              "Write the outcome, not the taps",
+              "What the agent does with a description",
+              "Three habits that make a good description",
+              "Where tests come from",
+              "For UK teams",
+              "Frequently asked questions",
+              "Related reading",
+              "See it against your own app"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DOCS",
+              "type": "link"
+            },
+            {
+              "label": "INTEGRATIONS",
+              "type": "link"
+            },
+            {
+              "label": "PRICING",
+              "type": "link"
+            },
+            {
+              "label": "USE CASES",
+              "type": "link"
+            },
+            {
+              "label": "COMPARE",
+              "type": "link"
+            },
+            {
+              "label": "DEMO",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CAREERS",
+              "type": "link"
+            },
+            {
+              "label": "STATUS",
+              "type": "link"
+            },
+            {
+              "label": "TRUST",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3865,
+          "mobileHeightPx": 4900
+        }
+      }
+    },
+    {
+      "id": "use-cases-real-device-ios-testing",
+      "type": "product",
+      "url": "https://semaloop.com/use-cases/real-device-ios-testing",
+      "title": "Real-device iOS testing with video, logs and network traces Semaloop runs your iOS tests on real",
+      "summary": "Public product page with hero, content grid, editorial section, faq sections.",
+      "discoveredFrom": "https://semaloop.com/use-cases",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Real-device iOS testing with video, logs and network traces"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Real-device iOS testing with video, logs and network traces",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 82,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you get",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 305,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 469,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What real iPhones catch that simulators do not",
+          "observation": "Contains table.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 690,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1119,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Real iPhones compared with iOS simulators in Semaloop",
+          "observation": "Contains table.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "table"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1303,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Push notifications, camera, purchases and permissions",
+          "observation": "The visible landmark starts around y=1411 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1411,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1940,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What you get back from every run",
+          "observation": "The visible landmark starts around y=1748 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1748,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2476,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Getting a build onto a real iPhone",
+          "observation": "The visible landmark starts around y=2187 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2187,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3074,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Limits worth knowing",
+          "observation": "The visible landmark starts around y=2429 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2429,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3437,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "For UK teams",
+          "observation": "The visible landmark starts around y=2616 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2616,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3679,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2809,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3925,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Does Semaloop test on real iPhones? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop test push notifications on iOS? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop test in-app purchases and subscriptions? +",
+              "type": "summary"
+            },
+            {
+              "label": "What does a failed iOS run give me to debug with? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop test Face ID on a real iPhone? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need to own or manage any devices? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Related reading",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3357,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 4614,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Supported platforms (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Connecting your app (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Reading test results (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs BrowserStack",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Sauce Labs",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs AWS Device Farm",
+              "type": "link"
+            },
+            {
+              "label": "Natural language mobile app testing",
+              "type": "link"
+            },
+            {
+              "label": "Continuous mobile testing",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See it against your own app",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3580,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 5061,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs AWS Device Farm",
+              "type": "link"
+            },
+            {
+              "label": "Natural language mobile app testing",
+              "type": "link"
+            },
+            {
+              "label": "Continuous mobile testing",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 10 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 171,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 220,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you get",
+              "What real iPhones catch that simulators do not",
+              "Push notifications, camera, purchases and permissions",
+              "What you get back from every run",
+              "Getting a build onto a real iPhone",
+              "Limits worth knowing",
+              "For UK teams",
+              "Frequently asked questions",
+              "Related reading",
+              "See it against your own app"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DOCS",
+              "type": "link"
+            },
+            {
+              "label": "INTEGRATIONS",
+              "type": "link"
+            },
+            {
+              "label": "PRICING",
+              "type": "link"
+            },
+            {
+              "label": "USE CASES",
+              "type": "link"
+            },
+            {
+              "label": "COMPARE",
+              "type": "link"
+            },
+            {
+              "label": "DEMO",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CAREERS",
+              "type": "link"
+            },
+            {
+              "label": "STATUS",
+              "type": "link"
+            },
+            {
+              "label": "TRUST",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4460,
+          "mobileHeightPx": 5812
+        }
+      }
+    },
+    {
+      "id": "use-cases-continuous-mobile-testing",
+      "type": "product",
+      "url": "https://semaloop.com/use-cases/continuous-mobile-testing",
+      "title": "Continuous mobile testing on every build Semaloop is a continuous mobile testing tool: every new",
+      "summary": "Public product page with hero, content grid, editorial section, faq sections.",
+      "discoveredFrom": "https://semaloop.com/use-cases",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Continuous mobile testing on every build"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Continuous mobile testing on every build",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 82,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 82,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Semaloop home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you get",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 305,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 422,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How a build reaches Semaloop",
+          "observation": "The visible landmark starts around y=671 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 671,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1052,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What happens when a build lands",
+          "observation": "The visible landmark starts around y=1086 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1086,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1600,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Where the results go",
+          "observation": "The visible landmark starts around y=1349 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1349,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 1963,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Limits worth knowing",
+          "observation": "The visible landmark starts around y=1630 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1630,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2376,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "For UK teams",
+          "observation": "The visible landmark starts around y=1817 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1817,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2637,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2010,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 2864,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Does Semaloop test every TestFlight build? +",
+              "type": "summary"
+            },
+            {
+              "label": "How do I run Semaloop tests from CI for iOS and Android? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I run only some tests on a pull request build? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can Semaloop upload an Android App Bundle (.aab)? +",
+              "type": "summary"
+            },
+            {
+              "label": "Do I get results on the pull request? +",
+              "type": "summary"
+            },
+            {
+              "label": "Can I turn automatic runs off? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Related reading",
+          "observation": "Exposes 14 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2557,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3526,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Automatic runs (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Connecting your app (docs)",
+              "type": "link"
+            },
+            {
+              "label": "GitHub integration (docs)",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Maestro",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs AWS Device Farm",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Firebase Test Lab",
+              "type": "link"
+            },
+            {
+              "label": "Natural language mobile app testing",
+              "type": "link"
+            },
+            {
+              "label": "Real-device iOS testing",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Can I turn automatic runs off? +",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See it against your own app",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2781,
+              "wrapperWidthPx": 1200
+            },
+            "mobile": {
+              "anchorY": 3972,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            },
+            {
+              "label": "Semaloop vs Firebase Test Lab",
+              "type": "link"
+            },
+            {
+              "label": "Natural language mobile app testing",
+              "type": "link"
+            },
+            {
+              "label": "Real-device iOS testing",
+              "type": "link"
+            },
+            {
+              "label": "Self-healing mobile tests",
+              "type": "link"
+            },
+            {
+              "label": "Debugging mobile test failures",
+              "type": "link"
+            },
+            {
+              "label": "Mobile test integrations",
+              "type": "link"
+            },
+            {
+              "label": "What Semaloop is",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 9 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 171,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 220,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you get",
+              "How a build reaches Semaloop",
+              "What happens when a build lands",
+              "Where the results go",
+              "Limits worth knowing",
+              "For UK teams",
+              "Frequently asked questions",
+              "Related reading",
+              "See it against your own app"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "DOCS",
+              "type": "link"
+            },
+            {
+              "label": "INTEGRATIONS",
+              "type": "link"
+            },
+            {
+              "label": "PRICING",
+              "type": "link"
+            },
+            {
+              "label": "USE CASES",
+              "type": "link"
+            },
+            {
+              "label": "COMPARE",
+              "type": "link"
+            },
+            {
+              "label": "DEMO",
+              "type": "link"
+            },
+            {
+              "label": "BLOG",
+              "type": "link"
+            },
+            {
+              "label": "CAREERS",
+              "type": "link"
+            },
+            {
+              "label": "STATUS",
+              "type": "link"
+            },
+            {
+              "label": "TRUST",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "COOKIES",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3661,
+          "mobileHeightPx": 4724
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://semaloop.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://semaloop.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 9,
+        "attempts": [
+          {
+            "url": "https://app.semaloop.com/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://semaloop.com/use-cases",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "use-cases"
+          },
+          {
+            "url": "https://docs.semaloop.com/",
+            "type": "docs",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://semaloop.com/integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://semaloop.com/blog",
+            "type": "blog",
+            "outcome": "verified",
+            "pageId": "blog"
+          },
+          {
+            "url": "https://semaloop.com/careers",
+            "type": "careers",
+            "outcome": "verified",
+            "pageId": "careers"
+          },
+          {
+            "url": "https://semaloop.com/demo",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "demo"
+          },
+          {
+            "url": "https://semaloop.com/compare",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "compare"
+          },
+          {
+            "url": "https://semaloop.com/dpa",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "dpa"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 45,
+        "attempts": [
+          {
+            "url": "https://semaloop.com/use-cases/natural-language-mobile-app-testing",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "use-cases-natural-language-mobile-app-testing"
+          },
+          {
+            "url": "https://semaloop.com/use-cases/real-device-ios-testing",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "use-cases-real-device-ios-testing"
+          },
+          {
+            "url": "https://semaloop.com/use-cases/continuous-mobile-testing",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "use-cases-continuous-mobile-testing"
+          }
+        ]
+      }
+    }
+  }
 }

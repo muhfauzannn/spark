@@ -109,6 +109,32 @@
       "sections": [
         {
           "region": "main",
+          "type": "Content group",
+          "locate": "Account form",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "signup"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 0
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 0
+            }
+          },
+          "elements": {
+            "headings": [
+              "Create an account"
+            ]
+          }
+        },
+        {
+          "region": "main",
           "type": "Account creation form",
           "locate": "Own your inference",
           "observation": "This section exposes fields for Email and controls such as Continue.",
@@ -127,8 +153,8 @@
               "wrapperWidthPx": 400
             },
             "mobile": {
-              "anchorY": 96,
-              "wrapperWidthPx": 358
+              "anchorY": 689,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -156,6 +182,77 @@
             {
               "type": "button",
               "label": "Continue"
+            },
+            {
+              "label": "Talk to our engineers",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Create an account",
+          "observation": "Shows 1 form fields. Exposes 7 recorded controls.",
+          "bestFor": "Collecting account details in a focused entry screen",
+          "tags": [
+            "signup",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 210,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Continue",
+              "type": "button"
+            },
+            {
+              "label": "Continue with Google",
+              "type": "link"
+            },
+            {
+              "label": "Continue with GitHub",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Talk to our engineers",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
             }
           ]
         },
@@ -189,7 +286,14 @@
             ]
           }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1458
+        }
+      }
     },
     {
       "id": "pricing",
@@ -224,7 +328,8 @@
           },
           "elements": {
             "headings": [
-              "Pricing that scales with you. From your first token to your…"
+              "Pricing that scales with you. From your first token to your…",
+              "Pricing that scales with you. From your first token to your trillionth."
             ],
             "links": [
               "Baseten home",
@@ -256,6 +361,54 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Baseten home",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Research",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -296,8 +449,140 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Start building today",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 360,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 250,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Start building today",
+              "Secure capacity for production"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Secure capacity for production",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 738,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Secure capacity for production"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "View pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Token pricing ($ per 1M tokens)",
+          "observation": "Groups 5 supporting headings or labels. Exposes 5 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 962,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 1221,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Token pricing ($ per 1M tokens)",
+              "Compute pricing",
+              "Serverless Loops token pricing ($ per 1M tokens)",
+              "Training Compute",
+              "Runtime Pricing"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Model APIs",
+              "type": "link"
+            },
+            {
+              "label": "Dedicated Inference",
+              "type": "link"
+            },
+            {
+              "label": "Training",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -327,8 +612,21 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -345,15 +643,11 @@
           "layout": {
             "desktop": {
               "anchorY": 5942,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 9604,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -370,10 +664,94 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dedicated Inference",
+              "type": "link"
+            },
+            {
+              "label": "Model APIs",
+              "type": "link"
+            },
+            {
+              "label": "Training",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Grid",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Articles",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Events",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Partner",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Webinars",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms and Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Service Level Agreement",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6836,
+          "mobileHeightPx": 10510
+        }
+      }
     },
     {
       "id": "product",
@@ -440,6 +818,54 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Baseten home",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Research",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -472,7 +898,17 @@
               "Start deploying",
               "Talk to an engineer"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -494,6 +930,46 @@
               "innerDisplay": "grid"
             }
           }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 744,
+              "wrapperWidthPx": 1416,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 947,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "Harvey",
+              "type": "link"
+            },
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -532,7 +1008,25 @@
               "Meet our forward deployed engineers",
               "Read the docs"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "See the status page",
+              "type": "link"
+            },
+            {
+              "label": "How we built MCM",
+              "type": "link"
+            },
+            {
+              "label": "Meet our forward deployed engineers",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -556,9 +1050,7 @@
             },
             "mobile": {
               "anchorY": 2610,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -567,20 +1059,43 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Coding agents"
+              "label": "Coding agents",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Healthcare"
+              "label": "Healthcare",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Voice AI"
+              "label": "Voice AI",
+              "type": "tab"
+            },
+            {
+              "label": "View case study",
+              "type": "link"
+            },
+            {
+              "label": "See the status page",
+              "type": "link"
+            },
+            {
+              "label": "How we built MCM",
+              "type": "link"
+            },
+            {
+              "label": "Meet our forward deployed engineers",
+              "type": "link"
+            },
+            {
+              "label": "Read the docs",
+              "type": "link"
             }
           ]
         },
@@ -605,7 +1120,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 3770,
+              "anchorY": 3701,
               "wrapperWidthPx": 390
             }
           },
@@ -624,36 +1139,48 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "01 Deploy"
+              "label": "01 Deploy",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Pause autoplay"
+              "label": "Pause autoplay",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "02 Scale"
+              "label": "02 Scale",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "03 Optimize"
+              "label": "03 Optimize",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Deploy"
+              "label": "Deploy",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Scale"
+              "label": "Scale",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Optimize"
+              "label": "Optimize",
+              "type": "button"
+            },
+            {
+              "label": "Check out the model library",
+              "type": "link"
+            },
+            {
+              "label": "Voice AI",
+              "type": "tab"
             }
           ]
         },
@@ -677,7 +1204,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 5569,
+              "anchorY": 5500,
               "wrapperWidthPx": 390
             }
           },
@@ -692,6 +1219,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -715,7 +1245,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 7284,
+              "anchorY": 7215,
               "wrapperWidthPx": 374
             }
           },
@@ -731,8 +1261,18 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read about how we built it",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -754,7 +1294,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 8580,
+              "anchorY": 8510,
               "wrapperWidthPx": 390
             }
           },
@@ -763,6 +1303,9 @@
               "LLMs",
               "Embeddings and rerankers",
               "Voice and audio models"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -780,11 +1323,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5593,
+              "anchorY": 5573,
               "wrapperWidthPx": 1416
             },
             "mobile": {
-              "anchorY": 9416,
+              "anchorY": 9347,
               "wrapperWidthPx": 374
             }
           },
@@ -795,8 +1338,22 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -812,16 +1369,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5912,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 5893,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 10049,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 10026,
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -838,10 +1391,94 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dedicated Inference",
+              "type": "link"
+            },
+            {
+              "label": "Model APIs",
+              "type": "link"
+            },
+            {
+              "label": "Training",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Grid",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Articles",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Events",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Partner",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Webinars",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms and Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Service Level Agreement",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6787,
+          "mobileHeightPx": 10932
+        }
+      }
     },
     {
       "id": "docs",
@@ -1747,6 +2384,54 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Baseten home",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Research",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1771,14 +2456,15 @@
             },
             "mobile": {
               "anchorY": 40,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -1797,15 +2483,11 @@
           "layout": {
             "desktop": {
               "anchorY": 884,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 1270,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -1822,10 +2504,94 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dedicated Inference",
+              "type": "link"
+            },
+            {
+              "label": "Model APIs",
+              "type": "link"
+            },
+            {
+              "label": "Training",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Grid",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Articles",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Events",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Partner",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Webinars",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms and Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Service Level Agreement",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1778,
+          "mobileHeightPx": 2176
+        }
+      }
     },
     {
       "id": "customers",
@@ -1889,6 +2655,54 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Baseten home",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Research",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1921,7 +2735,21 @@
               "Start deploying",
               "Talk to an engineer"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            },
+            {
+              "label": "Hear from our customers",
+              "type": "button"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1954,6 +2782,42 @@
               "images"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 728,
+              "wrapperWidthPx": 1416,
+              "innerColumns": 6,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 657,
+              "wrapperWidthPx": 374,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2005,14 +2869,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1610,
+              "anchorY": 1587,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 1919,
-              "wrapperWidthPx": 390
+              "anchorY": 1852,
+              "wrapperWidthPx": 354
             }
           },
           "elements": {
@@ -2022,8 +2886,98 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Brian LaMattina, VP of Engineering “Through the partnership with Baseten, w",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1988,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Simon Last, Co-Founder “Baseten lets us productionize our models in days, n",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2448,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Jon Noronha, Co-founder and CPO, Gamma “We generate millions of images a da",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2908,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2040,13 +2994,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3237,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "anchorY": 3214,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4895,
+              "anchorY": 4827,
               "wrapperWidthPx": 390
             }
           },
@@ -2058,7 +3010,12 @@
               "Rime serves speech synthesis API with stellar uptime using…",
               "Wispr Flow creates fast and accurate voice dictation on Baseten",
               "How Gamma makes building presentations criminally fun with 5x…",
-              "How Superhuman achieves 80% faster embedding model inference…"
+              "How Superhuman achieves 80% faster embedding model inference…",
+              "OpenEvidence delivers instant, accurate medical information with the Baseten Inference Stack",
+              "How Writer helps businesses transform with custom medical and financial LLMs",
+              "Rime serves speech synthesis API with stellar uptime using Baseten",
+              "How Gamma makes building presentations criminally fun with 5x faster image generation",
+              "How Superhuman achieves 80% faster embedding model inference with Baseten"
             ],
             "links": [
               "Read customer story"
@@ -2066,36 +3023,130 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "All"
+              "label": "All",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Coding agents"
+              "label": "Coding agents",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Developer tools"
+              "label": "Developer tools",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Enterprise agents"
+              "label": "Enterprise agents",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Healthcare"
+              "label": "Healthcare",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Model Labs"
+              "label": "Model Labs",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Voice AI"
+              "label": "Voice AI",
+              "type": "button"
+            },
+            {
+              "label": "Read customer story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Greg Roodt, Principal Engineer, AI Platform “Baseten gives Canva the confid",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3368,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Daniel Chao, Engineer “Baseten feels like an extension of our team because ",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3828,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Jake Broekhuizen, Applied Research Lead “Baseten is a key partner as we dev",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4288,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read more",
+              "type": "link"
             }
           ]
         },
@@ -2113,11 +3164,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 7734,
+              "anchorY": 7741,
               "wrapperWidthPx": 1416
             },
             "mobile": {
-              "anchorY": 18970,
+              "anchorY": 18903,
               "wrapperWidthPx": 374
             }
           },
@@ -2128,8 +3179,25 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start deploying",
+              "type": "link"
+            },
+            {
+              "label": "Talk to an engineer",
+              "type": "link"
+            },
+            {
+              "label": "Read customer story",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -2145,16 +3213,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8386,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 8393,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 19713,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 19646,
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -2171,10 +3235,94 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dedicated Inference",
+              "type": "link"
+            },
+            {
+              "label": "Model APIs",
+              "type": "link"
+            },
+            {
+              "label": "Training",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Grid",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Articles",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Events",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Partner",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Webinars",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms and Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Service Level Agreement",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9288,
+          "mobileHeightPx": 20552
+        }
+      }
     },
     {
       "id": "resources",
@@ -2241,6 +3389,54 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Baseten home",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Research",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -2268,9 +3464,7 @@
             },
             "mobile": {
               "anchorY": 75,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 354
             }
           },
           "elements": {
@@ -2281,7 +3475,8 @@
               "Baseten is now available on Microsoft Foundry",
               "Announcing our Series G",
               "Least-privilege access for inference workloads",
-              "Deploy private Hugging Face models without sharing your access…"
+              "Deploy private Hugging Face models without sharing your access…",
+              "Open-weight models beat the closed frontier on legal tasks with Harvey"
             ],
             "links": [
               "How we secure 100+ clusters across 20+ clouds",
@@ -2295,6 +3490,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "fields": [
@@ -2313,6 +3511,256 @@
             {
               "type": "button",
               "label": "Load more"
+            },
+            {
+              "label": "How we secure 100+ clusters across 20+ clouds",
+              "type": "link"
+            },
+            {
+              "label": "Open-weight models beat the closed frontier on legal tasks with Harvey",
+              "type": "link"
+            },
+            {
+              "label": "Meet bison-1 and groundhog-1, frontier American decision models",
+              "type": "link"
+            },
+            {
+              "label": "Baseten is now available on Microsoft Foundry",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Run Kimi K3.1 Pro with inline safety monitoring",
+          "observation": "Groups 9 supporting headings or labels. Shows 2 form fields. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 955,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 883,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Run Kimi K3.1 Pro with inline safety monitoring",
+              "Announcing our Series G",
+              "Least-privilege access for inference workloads",
+              "Deploy private Hugging Face models without sharing your access token",
+              "Open-weight models beat the closed frontier on legal tasks with Harvey",
+              "Post-train your own medical ASR model to outperform the frontier",
+              "Meet bison-1 and groundhog-1, frontier American decision models",
+              "How we secure 100+ clusters across 20+ clouds",
+              "Improved controls for the new era of cyberattacks"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Submit search",
+              "type": "button"
+            },
+            {
+              "label": "All",
+              "type": "button"
+            },
+            {
+              "label": "Research",
+              "type": "button"
+            },
+            {
+              "label": "Inference optimizations",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "AI engineering",
+              "type": "button"
+            },
+            {
+              "label": "Infrastructure",
+              "type": "button"
+            },
+            {
+              "label": "News",
+              "type": "button"
+            },
+            {
+              "label": "Community",
+              "type": "button"
+            },
+            {
+              "label": "AI models",
+              "type": "button"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Foundations",
+              "type": "button"
+            },
+            {
+              "label": "Run Kimi K3.1 Pro with inline safety monitoring",
+              "type": "link"
+            },
+            {
+              "label": "Announcing our Series G",
+              "type": "link"
+            },
+            {
+              "label": "Least-privilege access for inference workloads",
+              "type": "link"
+            },
+            {
+              "label": "Deploy private Hugging Face models without sharing your access token",
+              "type": "link"
+            },
+            {
+              "label": "Open-weight models beat the closed frontier on legal tasks with Harvey",
+              "type": "link"
+            },
+            {
+              "label": "Post-train your own medical ASR model to outperform the frontier",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search",
+              "type": "search",
+              "required": false
+            },
+            {
+              "label": "By category",
+              "type": "select-one",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Announcing our Series G",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1332,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Announcing our Series G"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Announcing our Series G",
+              "type": "link"
+            },
+            {
+              "label": "Run Kimi K3.1 Pro with inline safety monitoring",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Least-privilege access for inference workloads",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1632,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Least-privilege access for inference workloads"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Least-privilege access for inference workloads",
+              "type": "link"
+            },
+            {
+              "label": "Announcing our Series G",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Deploy private Hugging Face models without sharing your access token",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1958,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Deploy private Hugging Face models without sharing your access token"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Deploy private Hugging Face models without sharing your access token",
+              "type": "link"
+            },
+            {
+              "label": "Least-privilege access for inference workloads",
+              "type": "link"
             }
           ]
         },
@@ -2329,11 +3777,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2274,
+              "anchorY": 2222,
               "wrapperWidthPx": 1416
             },
             "mobile": {
-              "anchorY": 4107,
+              "anchorY": 4081,
               "wrapperWidthPx": 374
             }
           },
@@ -2343,8 +3791,208 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Load more",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Open-weight models beat the closed frontier on legal tasks with Harvey",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2310,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Open-weight models beat the closed frontier on legal tasks with Harvey",
+              "Meet bison-1 and groundhog-1, frontier American decision models"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Open-weight models beat the closed frontier on legal tasks with Harvey",
+              "type": "link"
+            },
+            {
+              "label": "Meet bison-1 and groundhog-1, frontier American decision models",
+              "type": "link"
+            },
+            {
+              "label": "Deploy private Hugging Face models without sharing your access token",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Post-train your own medical ASR model to outperform the frontier",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2662,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Post-train your own medical ASR model to outperform the frontier"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Post-train your own medical ASR model to outperform the frontier",
+              "type": "link"
+            },
+            {
+              "label": "Open-weight models beat the closed frontier on legal tasks with Harvey",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Meet bison-1 and groundhog-1, frontier American decision models",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2987,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Meet bison-1 and groundhog-1, frontier American decision models"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Meet bison-1 and groundhog-1, frontier American decision models",
+              "type": "link"
+            },
+            {
+              "label": "Post-train your own medical ASR model to outperform the frontier",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How we secure 100+ clusters across 20+ clouds",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3313,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "How we secure 100+ clusters across 20+ clouds"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How we secure 100+ clusters across 20+ clouds",
+              "type": "link"
+            },
+            {
+              "label": "Meet bison-1 and groundhog-1, frontier American decision models",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Improved controls for the new era of cyberattacks",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3639,
+              "wrapperWidthPx": 354
+            }
+          },
+          "elements": {
+            "headings": [
+              "Improved controls for the new era of cyberattacks"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Improved controls for the new era of cyberattacks",
+              "type": "link"
+            },
+            {
+              "label": "How we secure 100+ clusters across 20+ clouds",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -2360,16 +4008,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2594,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 2542,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4740,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 4714,
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -2386,10 +4030,190 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dedicated Inference",
+              "type": "link"
+            },
+            {
+              "label": "Model APIs",
+              "type": "link"
+            },
+            {
+              "label": "Training",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes",
+              "type": "link"
+            },
+            {
+              "label": "Grid",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Articles",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Events",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Partner",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Webinars",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms and Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Service Level Agreement",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3436,
+          "mobileHeightPx": 5620
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.baseten.co/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 8,
+        "attempts": [
+          {
+            "url": "https://login.baseten.co/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://login.baseten.co/sign-up",
+            "type": "signup",
+            "outcome": "verified",
+            "pageId": "signup"
+          },
+          {
+            "url": "https://www.baseten.co/pricing/",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://www.baseten.co/products/dedicated-inference/",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://docs.baseten.co/",
+            "type": "docs",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.baseten.co/talk-to-us/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.baseten.co/resources/customers/",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.baseten.co/blog/",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 62,
+        "attempts": [
+          {
+            "url": "https://www.baseten.co/products/model-apis/",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.baseten.co/products/training/",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.baseten.co/products/sandboxes/",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

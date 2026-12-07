@@ -39,7 +39,7 @@
           "layout": {
             "desktop": {
               "anchorY": 391,
-              "wrapperWidthPx": 400
+              "wrapperWidthPx": 328
             },
             "mobile": {
               "anchorY": 363,
@@ -49,12 +49,15 @@
           "elements": {
             "present": [
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "email",
               "label": "Email",
+              "type": "email",
               "required": true
             }
           ],
@@ -64,8 +67,55 @@
               "label": "Continue"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Account form",
+          "observation": "Shows 1 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 443,
+              "wrapperWidthPx": 328
+            },
+            "mobile": {
+              "anchorY": 415,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Continue",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "signup",
@@ -243,6 +293,42 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -260,11 +346,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 292,
+              "anchorY": 268,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 232,
+              "anchorY": 208,
               "wrapperWidthPx": 390
             }
           },
@@ -281,8 +367,82 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Summarize this page with ChatGPT (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Summarize this page with Perplexity (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Summarize this page with Grok (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Summarize this page with Claude (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "The training challenge",
+              "type": "link"
+            },
+            {
+              "label": "Practice before live tickets",
+              "type": "link"
+            },
+            {
+              "label": "A separate training workflow",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Exposes 4 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 370,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Summarize this page with ChatGPT (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Summarize this page with Perplexity (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Summarize this page with Grok (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Summarize this page with Claude (opens in a new tab)",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -306,7 +466,13 @@
               "wrapperWidthPx": 350
             }
           },
-          "anchor": "the-training-challenge"
+          "anchor": "the-training-challenge",
+          "controls": [
+            {
+              "label": "The training challenge",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -338,8 +504,21 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "The training challenge",
+              "type": "link"
+            },
+            {
+              "label": "Practice before live tickets",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -363,7 +542,13 @@
               "wrapperWidthPx": 350
             }
           },
-          "anchor": "a-separate-training-workflow"
+          "anchor": "a-separate-training-workflow",
+          "controls": [
+            {
+              "label": "A separate training workflow",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -398,10 +583,131 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Ryanair uses simulations to assess candidates before interviews",
+              "type": "link"
+            },
+            {
+              "label": "Tech Mahindra creates simulations and scorecards for agent practice",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2798,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2712,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3669,
+          "mobileHeightPx": 3677
+        }
+      }
     },
     {
       "id": "resources",
@@ -459,6 +765,42 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -476,11 +818,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 292,
-              "wrapperWidthPx": 1440
+              "anchorY": 288,
+              "wrapperWidthPx": 1392
             },
             "mobile": {
-              "anchorY": 232,
+              "anchorY": 210,
               "wrapperWidthPx": 390
             }
           }
@@ -502,7 +844,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 378,
+              "anchorY": 363,
               "wrapperWidthPx": 390
             }
           },
@@ -515,8 +857,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Measure time to proficiency with explicit milestones Read more",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -538,7 +889,7 @@
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 1058,
+              "anchorY": 1041,
               "wrapperWidthPx": 390,
               "innerColumns": 4,
               "innerDisplay": "flex"
@@ -561,16 +912,39 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous featured resource"
+              "label": "Previous featured resource",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next featured resource"
+              "label": "Next featured resource",
+              "type": "button"
+            },
+            {
+              "label": "Training Oct 29, 2026 Train for the decisions people make with AI tools",
+              "type": "link"
+            },
+            {
+              "label": "Training Sep 12, 2026 How to calibrate AI simulation feedback with your trainers",
+              "type": "link"
+            },
+            {
+              "label": "Training Aug 12, 2026 Build a training sandbox or use system simulations?",
+              "type": "link"
+            },
+            {
+              "label": "Announcements Jul 29, 2026 Solidroad Named OpenAI Select Partner",
+              "type": "link"
+            },
+            {
+              "label": "Training Jun 1, 2026 AI-Powered Training for Customer Support Agents: A Complete Guide",
+              "type": "link"
             }
           ]
         },
@@ -589,13 +963,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1849,
+              "anchorY": 1848,
               "wrapperWidthPx": 1440,
               "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 1617,
+              "anchorY": 1599,
               "wrapperWidthPx": 390
             }
           },
@@ -607,7 +981,9 @@
               "Prepare new hires for nesting without removing their support",
               "Personalize practice without changing the readiness standard",
               "How to keep a simulation library current",
-              "Plan simulation licenses for onboarding cohorts and ongoing…"
+              "Plan simulation licenses for onboarding cohorts and ongoing…",
+              "Plan simulation licenses for onboarding cohorts and ongoing learners",
+              "Compare training simulation vendors on the same workflow"
             ],
             "links": [
               "Training Nov 3, 2026 Measure time to proficiency with explicit…",
@@ -620,32 +996,67 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "All"
+              "label": "All",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Announcements"
+              "label": "Announcements",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Hiring"
+              "label": "Hiring",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Training"
+              "label": "Training",
+              "type": "tab"
             },
             {
-              "type": "button",
-              "label": "Previous featured resource"
+              "label": "Previous featured resource",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next featured resource"
+              "label": "Next featured resource",
+              "type": "button"
+            },
+            {
+              "label": "Training Nov 3, 2026 Measure time to proficiency with explicit milestones",
+              "type": "link"
+            },
+            {
+              "label": "Training Oct 29, 2026 Train for the decisions people make with AI tools",
+              "type": "link"
+            },
+            {
+              "label": "Training Oct 23, 2026 Make practice useful for experienced representatives",
+              "type": "link"
+            },
+            {
+              "label": "Training Oct 18, 2026 Prepare new hires for nesting without removing their support",
+              "type": "link"
+            },
+            {
+              "label": "Training Oct 11, 2026 Personalize practice without changing the readiness standard",
+              "type": "link"
+            },
+            {
+              "label": "Training Oct 5, 2026 How to keep a simulation library current",
+              "type": "link"
+            },
+            {
+              "label": "Training Sep 30, 2026 Plan simulation licenses for onboarding cohorts and ongoing learners",
+              "type": "link"
+            },
+            {
+              "label": "Training Sep 23, 2026 Compare training simulation vendors on the same workflow",
+              "type": "link"
             }
           ]
         },
@@ -693,32 +1104,160 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous page"
+              "label": "Previous page",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Page 1"
+              "label": "Page 1",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Page 2"
+              "label": "Page 2",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Page 3"
+              "label": "Page 3",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Page 4"
+              "label": "Page 4",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next page"
+              "label": "Next page",
+              "type": "button"
+            },
+            {
+              "label": "How to test language and accent realism in training simulations Sep 17, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How to calibrate AI simulation feedback with your trainers Sep 12, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Why passing the product test does not prove readiness Sep 5, 2026",
+              "type": "link"
+            },
+            {
+              "label": "What to ask in a training simulation security review Aug 30, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Will your team actually use AI role-play? Aug 24, 2026",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3893,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7004,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4764,
+          "mobileHeightPx": 7969
+        }
+      }
     },
     {
       "id": "contact",
@@ -776,6 +1315,42 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -797,8 +1372,8 @@
             "desktop": {
               "anchorY": 262,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "innerColumns": 4,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 584,
@@ -811,27 +1386,31 @@
               "images",
               "lists",
               "forms"
+            ],
+            "media": [
+              "form",
+              "img"
             ]
           },
           "fields": [
             {
-              "type": "text",
               "label": "First name",
+              "type": "text",
               "required": true
             },
             {
-              "type": "text",
               "label": "Last name",
-              "required": true
-            },
-            {
               "type": "text",
-              "label": "Company name",
               "required": true
             },
             {
-              "type": "email",
+              "label": "Company name",
+              "type": "text",
+              "required": true
+            },
+            {
               "label": "Work email",
+              "type": "email",
               "required": true
             },
             {
@@ -842,8 +1421,8 @@
           ],
           "controls": [
             {
-              "type": "button",
-              "label": "Get a demo"
+              "label": "Get a demo",
+              "type": "button"
             }
           ]
         },
@@ -862,9 +1441,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1094,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 2032,
@@ -885,10 +1462,94 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1964,
+          "mobileHeightPx": 2998
+        }
+      }
     },
     {
       "id": "customers-2",
@@ -946,6 +1607,42 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -964,13 +1661,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 200,
+              "anchorY": 199,
               "wrapperWidthPx": 1440,
               "innerColumns": 3,
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 189,
+              "anchorY": 181,
               "wrapperWidthPx": 390,
               "innerColumns": 2,
               "innerDisplay": "flex"
@@ -984,16 +1681,31 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous customer story"
+              "label": "Previous customer story",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next customer story"
+              "label": "Next customer story",
+              "type": "button"
+            },
+            {
+              "label": "Crypto.com Crypto.com practices customer scenarios before live tickets",
+              "type": "link"
+            },
+            {
+              "label": "ActiveCampaign ActiveCampaign builds practice into product-launch training",
+              "type": "link"
+            },
+            {
+              "label": "Podium Podium gives new support hires a place to practice troubleshooting",
+              "type": "link"
             }
           ]
         },
@@ -1027,28 +1739,35 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Testimonial 1 of 3: ActiveCampaign"
+              "label": "Testimonial 1 of 3: ActiveCampaign",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Testimonial 2 of 3: Crypto.com"
+              "label": "Testimonial 2 of 3: Crypto.com",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Testimonial 3 of 3: Podium"
+              "label": "Testimonial 3 of 3: Podium",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Previous testimonial"
+              "label": "Previous testimonial",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next testimonial"
+              "label": "Next testimonial",
+              "type": "button"
+            },
+            {
+              "label": "Case study: ActiveCampaign",
+              "type": "link"
             }
           ]
         },
@@ -1094,8 +1813,3178 @@
               "lists"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 9 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1763,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1753,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ryanair",
+              "type": "link"
+            },
+            {
+              "label": "Tech Mahindra",
+              "type": "link"
+            },
+            {
+              "label": "Crypto.com",
+              "type": "link"
+            },
+            {
+              "label": "Finom",
+              "type": "link"
+            },
+            {
+              "label": "Amenitiz",
+              "type": "link"
+            },
+            {
+              "label": "Crescendo",
+              "type": "link"
+            },
+            {
+              "label": "ActiveCampaign",
+              "type": "link"
+            },
+            {
+              "label": "Podium",
+              "type": "link"
+            },
+            {
+              "label": "Case study: ActiveCampaign",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2723,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2403,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3594,
+          "mobileHeightPx": 3369
+        }
+      }
+    },
+    {
+      "id": "product-updates",
+      "type": "product",
+      "url": "https://www.solidroad.com/product-updates",
+      "title": "Product updates",
+      "summary": "Public product page with hero, content group, content grid sections.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "What we've been shipping",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 291,
+              "wrapperWidthPx": 1392
+            },
+            "mobile": {
+              "anchorY": 230,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "All",
+              "type": "button"
+            },
+            {
+              "label": "New",
+              "type": "button"
+            },
+            {
+              "label": "Beta",
+              "type": "button"
+            },
+            {
+              "label": "Admin",
+              "type": "button"
+            },
+            {
+              "label": "Simulations",
+              "type": "button"
+            },
+            {
+              "label": "Scoring",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "November 2026",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 962,
+              "wrapperWidthPx": 1037
+            },
+            "mobile": {
+              "anchorY": 526,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "November 19, 2026 Latest 5 updates Custom roles, simulations from your own material and multi-pr",
+              "November 5, 2026 11 updates Build simulations by describing them, expressive personas and search",
+              "Give every role the right access"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "November 19, 2026 Latest 5 updates Custom roles, simulations from your own material and multi-pr",
+              "type": "button"
+            },
+            {
+              "label": "Give every role the right access",
+              "type": "link"
+            },
+            {
+              "label": "November 5, 2026 11 updates Build simulations by describing them, expressive personas and search",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "October 2026",
+          "observation": "Groups 1 supporting headings or labels. Exposes 5 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1258,
+              "wrapperWidthPx": 1037
+            },
+            "mobile": {
+              "anchorY": 852,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "October 8, 2026 8 updates System Simulations, live transcripts and more languages"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "October 8, 2026 8 updates System Simulations, live transcripts and more languages",
+              "type": "button"
+            },
+            {
+              "label": "Give every role the right access",
+              "type": "link"
+            },
+            {
+              "label": "Set up a custom role",
+              "type": "link"
+            },
+            {
+              "label": "See how to set up custom roles",
+              "type": "link"
+            },
+            {
+              "label": "November 5, 2026 11 updates Build simulations by describing them, expressive personas and search",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "September 2026",
+          "observation": "Groups 2 supporting headings or labels. Exposes 5 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1458,
+              "wrapperWidthPx": 1037
+            },
+            "mobile": {
+              "anchorY": 1065,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "September 2, 2026 8 updates Replay system simulation attempts, persona languages and fewer dead ",
+              "Build from what you already have"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "September 2, 2026 8 updates Replay system simulation attempts, persona languages and fewer dead ",
+              "type": "button"
+            },
+            {
+              "label": "Set up a custom role",
+              "type": "link"
+            },
+            {
+              "label": "See how to set up custom roles",
+              "type": "link"
+            },
+            {
+              "label": "Build from what you already have",
+              "type": "link"
+            },
+            {
+              "label": "October 8, 2026 8 updates System Simulations, live transcripts and more languages",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "August 2026",
+          "observation": "Groups 2 supporting headings or labels. Exposes 4 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1659,
+              "wrapperWidthPx": 1037
+            },
+            "mobile": {
+              "anchorY": 1278,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "August 5, 2026 9 updates Tables that fit your team, chat practice at real pace and report compar",
+              "Build from what you already have"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "August 5, 2026 9 updates Tables that fit your team, chat practice at real pace and report compar",
+              "type": "button"
+            },
+            {
+              "label": "Build from what you already have",
+              "type": "link"
+            },
+            {
+              "label": "See how to build from your own material",
+              "type": "link"
+            },
+            {
+              "label": "September 2, 2026 8 updates Replay system simulation attempts, persona languages and fewer dead ",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Score every process in a conversation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1876,
+              "wrapperWidthPx": 1037,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1684,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Score every process in a conversation"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Score every process in a conversation",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 2 supporting headings or labels. Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1899,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1531,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Score every process in a conversation",
+              "Also new"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2770,
+          "mobileHeightPx": 2496
+        }
+      }
+    },
+    {
+      "id": "partners",
+      "type": "integrations",
+      "url": "https://www.solidroad.com/partners",
+      "title": "Partners",
+      "summary": "Public integrations page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Bring Solidroad to your clients",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 188,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 172,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Apply to become a partner",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Three ways to partner",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 451,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 471,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Resale",
+              "Co-sell",
+              "Referral"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Apply to become a partner",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Apply to become a partner",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 745,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 959,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See Solidroad for BPOs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Want Solidroad for your own agents? See Solidroad for BPOs",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1658,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See Solidroad for BPOs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1354,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1809,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2224,
+          "mobileHeightPx": 2775
+        }
+      }
+    },
+    {
+      "id": "vs-second-nature",
+      "type": "content",
+      "url": "https://www.solidroad.com/vs/second-nature",
+      "title": "vs Second Nature",
+      "summary": "Public content page with editorial section, content grid, team or story, content group sections.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Solidroad vs Second Nature",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 183,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 119,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Or start a trial workspace",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Chat with Dana, AI customer",
+          "observation": "The visible landmark starts around y=611 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 611,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Why we train the conversation and the tools together",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 762,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1391,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Your tool: Orders",
+          "observation": "The visible landmark starts around y=964 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 964,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Solidroad vs Second Nature: feature comparison",
+          "observation": "Exposes 1 recorded controls. Contains table.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "table",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1122,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1948,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "All rows",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "“ We validate that agents meet our quality standards before they handle liv",
+          "observation": "Exposes 2 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1877,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2979,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Case study: Crypto.com",
+              "type": "link"
+            },
+            {
+              "label": "All rows",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Which one fits your team",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2392,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3579,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Choose Solidroad if",
+              "Choose Second Nature if"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Case study: Crypto.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Switching from Second Nature",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2797,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4226,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Try it on one team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Common questions",
+          "observation": "Groups 7 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3158,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4746,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How is Solidroad different from Second Nature?",
+              "Can our agents practice in our own tools?",
+              "How does Solidroad score practice compared with Second Nature?",
+              "Does Second Nature support SCORM?",
+              "Who should choose Second Nature instead of Solidroad?",
+              "Which is cheaper, Solidroad or Second Nature?",
+              "Can I try Solidroad before talking to sales?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How is Solidroad different from Second Nature?",
+              "type": "button"
+            },
+            {
+              "label": "Can our agents practice in our own tools?",
+              "type": "button"
+            },
+            {
+              "label": "How does Solidroad score practice compared with Second Nature?",
+              "type": "button"
+            },
+            {
+              "label": "Does Second Nature support SCORM?",
+              "type": "button"
+            },
+            {
+              "label": "Who should choose Second Nature instead of Solidroad?",
+              "type": "button"
+            },
+            {
+              "label": "Which is cheaper, Solidroad or Second Nature?",
+              "type": "button"
+            },
+            {
+              "label": "Can I try Solidroad before talking to sales?",
+              "type": "button"
+            },
+            {
+              "label": "Try it on one team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sources",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3808,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5433,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Second Nature homepage",
+              "type": "link"
+            },
+            {
+              "label": "Second Nature FAQ",
+              "type": "link"
+            },
+            {
+              "label": "Second Nature for enterprise teams",
+              "type": "link"
+            },
+            {
+              "label": "Can I try Solidroad before talking to sales?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "More comparisons and use cases",
+          "observation": "Exposes 7 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4050,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5670,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad vs Zenarate Zenarate is an all-in-one frontline suite. Solidroad is built only for tra",
+              "type": "link"
+            },
+            {
+              "label": "Solidroad vs SymTrain SymTrain builds simulations from recorded calls for contact centers of 200",
+              "type": "link"
+            },
+            {
+              "label": "New-hire onboarding Give new hires realistic practice and feedback before live customer work. He",
+              "type": "link"
+            },
+            {
+              "label": "System simulations Give people a safe place to practise your tools alongside the customer conver",
+              "type": "link"
+            },
+            {
+              "label": "Second Nature FAQ",
+              "type": "link"
+            },
+            {
+              "label": "Second Nature for enterprise teams",
+              "type": "link"
+            },
+            {
+              "label": "Second Nature homepage",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4541,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6349,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5412,
+          "mobileHeightPx": 7315
+        }
+      }
+    },
+    {
+      "id": "legal-dpa",
+      "type": "content",
+      "url": "https://www.solidroad.com/legal/dpa",
+      "title": "DPA",
+      "summary": "Public content page with editorial section, role detail, content group sections.",
+      "discoveredFrom": "https://www.solidroad.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Data Processing Addendum",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 268,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 208,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "1. Definitions",
+              "type": "link"
+            },
+            {
+              "label": "2. Duration and Scope of DPA",
+              "type": "link"
+            },
+            {
+              "label": "3. Customer Instructions",
+              "type": "link"
+            },
+            {
+              "label": "4. Security",
+              "type": "link"
+            },
+            {
+              "label": "5. Data Subject Rights",
+              "type": "link"
+            },
+            {
+              "label": "6. Customer Responsibilities",
+              "type": "link"
+            },
+            {
+              "label": "7. Subprocessors",
+              "type": "link"
+            },
+            {
+              "label": "8. Audits",
+              "type": "link"
+            },
+            {
+              "label": "https://solidroad.com/legal/terms-of-service",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "1. Definitions",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 638,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 691,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "1. Definitions",
+              "type": "link"
+            },
+            {
+              "label": "https://solidroad.com/legal/terms-of-service",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "2. Duration and Scope of DPA",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2790,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 4410,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "2. Duration and Scope of DPA",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "3. Customer Instructions",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3045,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 4822,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "3. Customer Instructions",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "4. Security",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3602,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 5782,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "4. Security",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "5. Data Subject Rights",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4945,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 8267,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "5. Data Subject Rights",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Role detail",
+          "locate": "6. Customer Responsibilities",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting information a candidate needs to apply",
+          "tags": [
+            "careers",
+            "requirements"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5345,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 8935,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "6. Customer Responsibilities",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "7. Subprocessors",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6363,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 10782,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "7. Subprocessors",
+              "type": "link"
+            },
+            {
+              "label": "https://security.solidroad.com/subprocessors",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "8. Audits",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7168,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 12213,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "8. Audits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "9. Return and Deletion",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8183,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 14124,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "9. Return and Deletion",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "10. Artificial Intelligence and Automated Processing",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9044,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 15612,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "10. Artificial Intelligence and Automated Processing",
+              "type": "link"
+            },
+            {
+              "label": "support@solidroad.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "11. Miscellaneous",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10456,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 18189,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "11. Miscellaneous",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Annex 1: Data Processing Details",
+          "observation": "Groups 2 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11419,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 19846,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Provider / ‘Data Importer’ Details",
+              "Customer / ‘Data Exporter’ Details"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Annex 1: Data Processing Details",
+              "type": "link"
+            },
+            {
+              "label": "Provider / ‘Data Importer’ Details",
+              "type": "link"
+            },
+            {
+              "label": "security@solidroad.com",
+              "type": "link"
+            },
+            {
+              "label": "Customer / ‘Data Exporter’ Details",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Annex 2: European Annex",
+          "observation": "Groups 12 supporting headings or labels. Exposes 14 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13328,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 23053,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "1. Processing of Personal Data",
+              "2. Data Protection Impact Assessment and Prior Consultation",
+              "3. Restricted Transfers",
+              "Attachment 1 to Annex 2 (European Annex): Population of SCCs",
+              "Part 1: Population of the SCCs",
+              "1. Signature of the SCCs",
+              "2. Modules",
+              "3. Population of the Body of the SCCs",
+              "4. Population of Annexes to the Appendix to the SCCs",
+              "Part 2: UK Restricted Transfers",
+              "1. UK Transfer Addendum",
+              "Part 3: Swiss Restricted Transfers"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Annex 2: European Annex",
+              "type": "link"
+            },
+            {
+              "label": "1. Processing of Personal Data",
+              "type": "link"
+            },
+            {
+              "label": "2. Data Protection Impact Assessment and Prior Consultation",
+              "type": "link"
+            },
+            {
+              "label": "3. Restricted Transfers",
+              "type": "link"
+            },
+            {
+              "label": "Attachment 1 to Annex 2 (European Annex): Population of SCCs",
+              "type": "link"
+            },
+            {
+              "label": "Part 1: Population of the SCCs",
+              "type": "link"
+            },
+            {
+              "label": "1. Signature of the SCCs",
+              "type": "link"
+            },
+            {
+              "label": "2. Modules",
+              "type": "link"
+            },
+            {
+              "label": "3. Population of the Body of the SCCs",
+              "type": "link"
+            },
+            {
+              "label": "4. Population of Annexes to the Appendix to the SCCs",
+              "type": "link"
+            },
+            {
+              "label": "Part 2: UK Restricted Transfers",
+              "type": "link"
+            },
+            {
+              "label": "1. UK Transfer Addendum",
+              "type": "link"
+            },
+            {
+              "label": "Part 3: Swiss Restricted Transfers",
+              "type": "link"
+            },
+            {
+              "label": "1. Variations for Swiss Restricted Transfers",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Annex 3: State Privacy Laws Annex",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 19883,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 33302,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Annex 3: State Privacy Laws Annex",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Annex 4: Security Measures",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 21126,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 35531,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Annex 4: Security Measures",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Annex 5: List of Subprocessors",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22667,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 38147,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Annex 5: List of Subprocessors",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22932,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 38485,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 23802,
+          "mobileHeightPx": 39451
+        }
+      }
+    },
+    {
+      "id": "use-cases-new-hire-onboarding",
+      "type": "work",
+      "url": "https://www.solidroad.com/use-cases/new-hire-onboarding",
+      "title": "New-hire onboarding Give new hires realistic practice and feedback before live customer work. He",
+      "summary": "Public work page with hero, content grid, editorial section, content group sections.",
+      "discoveredFrom": "https://www.solidroad.com/vs/second-nature",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Give new hires practice before their first live customer",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 212,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "When this becomes a priority",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1338,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1476,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "A new cohort is joining",
+              "The live inbox cannot supply a learning sequence",
+              "Shadowing does not guarantee hands-on practice"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How Podium prepares new hires to troubleshoot",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1749,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2262,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Clarify the issue",
+              "Choose a diagnostic check",
+              "Explain the next step"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read Podium's story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Marked conversation: Illustrative practice conversation",
+          "observation": "The visible landmark starts around y=2647 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2647,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Assess the work, not just the answer",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2717,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3778,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Communication",
+              "Product knowledge",
+              "Judgement",
+              "How does Solidroad help new hires reach proficiency sooner?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How does Solidroad help new hires reach proficiency sooner?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Marked system: Illustrative feature scorecard",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2916,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Clarify the issue",
+              "Choose a diagnostic check",
+              "Explain the next step"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read Podium's story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Common questions",
+          "observation": "Groups 4 supporting headings or labels. Exposes 4 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3173,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4624,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What does Solidroad add to our LMS and classroom training?",
+              "Can new hires practice our conversations and tools?",
+              "Can we evaluate Solidroad with one onboarding cohort?",
+              "How does Solidroad help new hires reach proficiency sooner?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How does Solidroad help new hires reach proficiency sooner?",
+              "type": "button"
+            },
+            {
+              "label": "What does Solidroad add to our LMS and classroom training?",
+              "type": "button"
+            },
+            {
+              "label": "Can new hires practice our conversations and tools?",
+              "type": "button"
+            },
+            {
+              "label": "Can we evaluate Solidroad with one onboarding cohort?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3521,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5108,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4392,
+          "mobileHeightPx": 6073
+        }
+      }
+    },
+    {
+      "id": "product-updates-2026-11-19",
+      "type": "product",
+      "url": "https://www.solidroad.com/product-updates/2026-11-19",
+      "title": "Give every role the right access",
+      "summary": "Public product page with hero, editorial section, content group sections.",
+      "discoveredFrom": "https://www.solidroad.com/product-updates",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Solidroad home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Try Solidroad",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Custom roles, simulations from your own material and multi-process scoring",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 291,
+              "wrapperWidthPx": 1392
+            },
+            "mobile": {
+              "anchorY": 226,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "Copy link",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Give every role the right access",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 554,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 609,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Set up a custom role",
+              "type": "link"
+            },
+            {
+              "label": "See how to set up custom roles",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Build from what you already have",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1165,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 1083,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See how to build from your own material",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Score every process in a conversation",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1753,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 1534,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See how multi-process scoring works",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Also new",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2319,
+              "wrapperWidthPx": 664
+            },
+            "mobile": {
+              "anchorY": 2028,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Invite people straight into a group",
+              "Older and younger English voices"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See how to invite and add new users",
+              "type": "link"
+            },
+            {
+              "label": "See all languages supported for simulations",
+              "type": "link"
+            },
+            {
+              "label": "All product updates",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2946,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2668,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Product updates",
+              "type": "link"
+            },
+            {
+              "label": "BPO agent training",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Careers (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "vs Zenarate",
+              "type": "link"
+            },
+            {
+              "label": "vs Second Nature",
+              "type": "link"
+            },
+            {
+              "label": "vs SymTrain",
+              "type": "link"
+            },
+            {
+              "label": "Help (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Trust Center (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Your privacy choices",
+              "type": "link"
+            },
+            {
+              "label": "X (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn (opens in a new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3817,
+          "mobileHeightPx": 3634
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.solidroad.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://app.solidroad.com/login",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "login"
+          },
+          {
+            "url": "https://app.solidroad.com/sign-up",
+            "type": "signup",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.solidroad.com/customers/crypto",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.solidroad.com/resources",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          },
+          {
+            "url": "https://www.solidroad.com/demo",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.solidroad.com/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers-2"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 8,
+        "attempts": [
+          {
+            "url": "https://www.solidroad.com/product-updates",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-updates"
+          },
+          {
+            "url": "https://www.solidroad.com/partners",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "partners"
+          },
+          {
+            "url": "https://help.solidroad.com/",
+            "type": "support",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.solidroad.com/bpo",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.solidroad.com/vs/zenarate",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.solidroad.com/vs/second-nature",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "vs-second-nature"
+          },
+          {
+            "url": "https://www.solidroad.com/vs/symtrain",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.solidroad.com/legal/dpa",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "legal-dpa"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 10,
+        "attempts": [
+          {
+            "url": "https://www.solidroad.com/use-cases/software-systems-training",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.solidroad.com/use-cases/new-hire-onboarding",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "use-cases-new-hire-onboarding"
+          },
+          {
+            "url": "https://www.solidroad.com/product-updates/2026-11-19",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-updates-2026-11-19"
+          }
+        ]
+      }
+    }
+  }
 }

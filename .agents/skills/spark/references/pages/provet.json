@@ -40,28 +40,28 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Homepage"
+              "label": "Homepage",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Customers"
+              "label": "Customers",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Enterprise"
+              "label": "Enterprise",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Pricing"
+              "label": "Pricing",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Log in"
+              "label": "Log in",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             }
           ]
         },
@@ -98,8 +98,49 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Core",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 546,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 472,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Core",
+              "Pro",
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Compare all features",
+              "type": "link"
             }
           ]
         },
@@ -134,8 +175,8 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "View customer stories"
+              "label": "View customer stories",
+              "type": "link"
             }
           ]
         },
@@ -153,8 +194,8 @@
           "layout": {
             "desktop": {
               "anchorY": 1905,
-              "wrapperWidthPx": 1100,
-              "innerColumns": 3,
+              "wrapperWidthPx": 1342,
+              "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
@@ -164,27 +205,10 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "More about our AI"
+              "label": "More about our AI",
+              "type": "link"
             }
           ]
-        },
-        {
-          "type": "Editorial section",
-          "region": "main",
-          "locate": "Clinical Workflow Client Communication & Growth Invoicing & Payme",
-          "observation": "Rendered with the section anchor #section_comparison.",
-          "bestFor": "Introducing a topic in a standalone section of the page",
-          "tags": [
-            "editorial",
-            "layout"
-          ],
-          "layout": {
-            "mobile": {
-              "anchorY": 3816,
-              "wrapperWidthPx": 390
-            }
-          }
         },
         {
           "type": "Editorial section",
@@ -199,9 +223,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2138,
-              "wrapperWidthPx": 1100,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1100
             },
             "mobile": {
               "anchorY": 3285,
@@ -210,8 +232,12 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "More about Provet Pay"
+              "label": "More about Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "More about our AI",
+              "type": "link"
             }
           ]
         },
@@ -235,18 +261,40 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Get started"
+              "label": "Get started",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Contact us"
+              "label": "Contact us",
+              "type": "link"
             }
-          ]
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "type": "Editorial section",
+          "region": "main",
+          "locate": "Clinical Workflow Client Communication & Growth Invoicing & Payme",
+          "observation": "Rendered with the section anchor #section_comparison.",
+          "bestFor": "Introducing a topic in a standalone section of the page",
+          "tags": [
+            "editorial",
+            "layout"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3816,
+              "wrapperWidthPx": 390
+            }
+          }
         },
         {
           "type": "Visual content grid",
@@ -262,10 +310,8 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8261,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 8285,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 17777,
@@ -279,8 +325,8 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Learn more"
+              "label": "Learn more",
+              "type": "link"
             }
           ]
         },
@@ -296,7 +342,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8688,
+              "anchorY": 8736,
               "wrapperWidthPx": 1440
             },
             "mobile": {
@@ -317,7 +363,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 10664,
+              "anchorY": 10712,
               "wrapperWidthPx": 1440
             },
             "mobile": {
@@ -327,56 +373,5972 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Book a demo"
+              "label": "Book a demo",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "ChatGPT"
+              "label": "ChatGPT",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Claude"
+              "label": "Claude",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Perplexity"
+              "label": "Perplexity",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Gemini"
+              "label": "Gemini",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Grok"
+              "label": "Grok",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Provet Homepage"
+              "label": "Provet Homepage",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Overview"
+              "label": "Overview",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Clinical AI"
+              "label": "Clinical AI",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Provet Pay"
+              "label": "Provet Pay",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Data & Security"
+              "label": "Data & Security",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Implementation"
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11930,
+          "mobileHeightPx": 23851
+        }
+      }
+    },
+    {
+      "id": "product-provet-ai",
+      "type": "product",
+      "url": "https://www.provet.com/product/provet-ai",
+      "title": "Provet AINative AI tools that speak veterinary",
+      "summary": "Public product page with hero, content grid, media section, editorial section sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "AI Agents that do the work, not just record it.",
+          "observation": "Exposes 2 recorded controls. Contains iframe, img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "iframe",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get Pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Your PIMS shouldn't be a digital filing cabinet.",
+          "observation": "Groups 4 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1461,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 867,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "After-hours charting",
+              "Missed charges",
+              "Reporting friction",
+              "Missing context"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "What Provet's AI Agents actually do.",
+          "observation": "Groups 5 supporting headings or labels. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2423,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2066,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Know exactly what happened last visit.",
+              "Fill the record with your voice.",
+              "Every treatment item already in the invoice.",
+              "Instant answers on your clinic's numbers.",
+              "Discharge instructions ready for checkout."
+            ],
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Two specialized agents, one foundation.",
+          "observation": "Groups 2 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4624,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4170,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Clinical Agent",
+              "Ask Provet"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Provet MCP.",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5615,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5213,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Learn about Provet MCP",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Two ways to spend your day.",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6311,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6127,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "A foundation you can trust.",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7340,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7450,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Quick answers to common questions",
+          "observation": "The visible landmark starts around y=7969 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7969,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8350,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9362,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10511,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10580,
+          "mobileHeightPx": 12758
+        }
+      }
+    },
+    {
+      "id": "product-provet-pay",
+      "type": "product",
+      "url": "https://www.provet.com/product/provet-pay",
+      "title": "Provet PaySecure & easy payments platform",
+      "summary": "Public product page with hero, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Veterinary payments made smooth and easy",
+          "observation": "Exposes 2 recorded controls. Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Flexibility, security, and support — built right in.",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1432,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 792,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Bill pay anytime, anywhere",
+              "Flexible + recurring payments",
+              "Unmatched security",
+              "Easy setup + active support"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built for the way modern veterinary clinics actually operate.",
+          "observation": "Groups 5 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2422,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1863,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI notes and records completed in seconds.",
+              "Built for busy clinics, not generic healthcare.",
+              "Everything connected in one system.",
+              "Less admin, more time with patients.",
+              "Integrates with the tools you already use."
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The complete payments solution for the veterinary practice",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3450,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3270,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fit for every kind of veterinary practice",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3985,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3727,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI Agent",
+              "Data & Security",
+              "Implementation"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4784,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4578,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6003,
+          "mobileHeightPx": 6826
+        }
+      }
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.provet.com/customers",
+      "title": "Customers",
+      "summary": "Public customers page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Serving 55K Veterinarians & 20M animals globally since 2001"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Serving 55K Veterinarians & 20M animals globally since 2001",
+          "observation": "The visible landmark starts around y=160 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 96,
+              "wrapperWidthPx": 348
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Our customers used to rely on server-based PIMS, paper records, cloud-based PIMS from the 1900s,",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 310,
+              "wrapperWidthPx": 800
+            },
+            "mobile": {
+              "anchorY": 266,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "3,000+ practices rely on Provet to run their day",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 958,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 715,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Don’t take our word for it.",
+          "observation": "Groups 7 supporting headings or labels. Exposes 9 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1305,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 999,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How the RSPCA Spends More Time Caring for Animals with Provet",
+              "From the very start, the Provet team provided strong support, ensuring that practice staff are s",
+              "The time saving across our staff of 33 has a massive impact",
+              "I never doubted we wouldn’t meet the deadline for launch",
+              "To have our card payments reconciled with Provet is so easy",
+              "Provet is definitely the most customizable software I've ever used.",
+              "How IVC Evidensia Denmark successfully launched 11 clinics onto Provet"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How the RSPCA Spends More Time Caring for Animals with Provet Read the full story",
+              "type": "link"
+            },
+            {
+              "label": "From the very start, the Provet team provided strong support, ensuring that practice staff are s",
+              "type": "link"
+            },
+            {
+              "label": "The time saving across our staff of 33 has a massive impact Read the full story",
+              "type": "link"
+            },
+            {
+              "label": "I never doubted we wouldn’t meet the deadline for launch Read the full story",
+              "type": "link"
+            },
+            {
+              "label": "To have our card payments reconciled with Provet is so easy Read the full story",
+              "type": "link"
+            },
+            {
+              "label": "Provet is definitely the most customizable software I've ever used. Read the full story",
+              "type": "link"
+            },
+            {
+              "label": "How IVC Evidensia Denmark successfully launched 11 clinics onto Provet Read the full story",
+              "type": "link"
+            },
+            {
+              "label": "Explore more stories",
+              "type": "link"
+            },
+            {
+              "label": "How the RSPCA Spends More Time Caring for Animals with Provet",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fit for every kind of veterinary practice — from starting up to scaling out.",
+          "observation": "Groups 12 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2670,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2712,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "General Practice",
+              "Client Engagement & Smart Scheduling",
+              "AI-assisted Consultations",
+              "Mobile Clinic",
+              "Field-ready Cloud Access",
+              "On-the-spot Payments",
+              "Manage Inventory Levels",
+              "Enterprise",
+              "Centralized Reporting",
+              "Open Integrations",
+              "Hospitals & Universities",
+              "Connect Referring Vets"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Pear Tree Vets went from 0 to 800 Clients with Provet",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6097,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6683,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "See what it’s like to run your practice with Provet",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6579,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7098,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Customer stories",
+          "observation": "Groups 6 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7161,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7547,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Bright Side Vets Ended Nightly Reconciliation with Provet Pay",
+              "How James Street Vets Spends Less Time on Reporting with Ask Provet",
+              "How an Open API Won Broadway Veterinary Group over to Provet",
+              "How Hospital Veterinari Desvern built a connected hospital with Provet",
+              "How The ZenPet Vets Built A Mobile Practice on Provet From Day One",
+              "Off the Server: How Milestone Veterinary Centre Planned its Move to Provet"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Digital Sparks",
+              "type": "link"
+            },
+            {
+              "label": "Next Page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8225,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9699,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9443,
+          "mobileHeightPx": 11947
+        }
+      }
+    },
+    {
+      "id": "product-implementation",
+      "type": "product",
+      "url": "https://www.provet.com/product/implementation",
+      "title": "ImplementationHow we guide you to Provet success",
+      "summary": "Public product page with hero, content grid, team or story sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Implementation without the headaches",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "3,000+ practices rely on Provet to run their day",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 554,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 538,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Kickoff meeting"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Every step planned for a successful launch.",
+          "observation": "Groups 6 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 974,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 862,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your project plan",
+              "Training & adoption",
+              "Data migration made easy",
+              "Go-live support",
+              "Ongoing success",
+              "Kickoff meeting"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Go live faster with a proven implementation process.",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2281,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3275,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See our product",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Everything your team needs to get the most from Provet",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3205,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4443,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fit for every kind of veterinary practice",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3849,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4727,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Provet AI",
+              "Provet Pay",
+              "Data & Security"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4648,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5578,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5867,
+          "mobileHeightPx": 7825
+        }
+      }
+    },
+    {
+      "id": "blog",
+      "type": "blog",
+      "url": "https://www.provet.com/blog",
+      "title": "BlogInsights & expert tips",
+      "summary": "Public blog page with editorial section, form, content group, feature overview sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Provet Blog",
+          "observation": "The visible landmark starts around y=160 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Best Veterinary Practice Management Software (2026): The Complete Guide",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 690,
+              "wrapperWidthPx": 1342
+            },
+            "mobile": {
+              "anchorY": 329,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Best Veterinary Practice Management Software (2026): The Complete Guide",
+              "type": "link"
+            },
+            {
+              "label": "What Can AI Receptionists in Veterinary Practice Do?",
+              "type": "link"
+            },
+            {
+              "label": "Veterinary Medical Records Software: What is Veterinary EMR?",
+              "type": "link"
+            },
+            {
+              "label": "Multi-Location Vet Practice Software: Features, Costs, and How to Choose",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search Topic",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "What Can AI Receptionists in Veterinary Practice Do?",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1283,
+              "wrapperWidthPx": 323
+            },
+            "mobile": {
+              "anchorY": 1142,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Veterinary Medical Records Software: What is Veterinary EMR?",
+              "Multi-Location Vet Practice Software: Features, Costs, and How to Choose"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Veterinary Medical Records Software: What is Veterinary EMR?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Veterinary Medical Records Software: What is Veterinary EMR?",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1477,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Multi-Location Vet Practice Software: Features, Costs, and How to Choose",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The CMA Vet Investigation: Thoughts From UK and US Veterinarians",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1740,
+              "wrapperWidthPx": 323
+            },
+            "mobile": {
+              "anchorY": 2240,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "A Practical Guide to Vet Payment Processing for Busy Clinics",
+              "Veterinary Booking Software: How to Fill Your Calendar and Cut No-Shows"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "A Practical Guide to Vet Payment Processing for Busy Clinics",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Multi-Location Vet Practice Software: Features, Costs, and How to Choose",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1880,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The CMA Vet Investigation: Thoughts From UK and US Veterinarians",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Provet MCP: Bring Your Practice Data into the AI Tools You Already Use",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2197,
+              "wrapperWidthPx": 323
+            },
+            "mobile": {
+              "anchorY": 3363,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "8 Steps To Get Started with AI Scribe for Veterinarians",
+              "Veterinary Practice Efficiency: How To See More Patients Without Burning Out Your Team"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "8 Steps To Get Started with AI Scribe for Veterinarians",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A Practical Guide to Vet Payment Processing for Busy Clinics",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2601,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Veterinary Booking Software: How to Fill Your Calendar and Cut No-Shows",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Veterinary Booking Software: How to Fill Your Calendar and Cut No-Shows",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2961,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Provet MCP: Bring Your Practice Data into the AI Tools You Already Use",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "8 Steps To Get Started with AI Scribe for Veterinarians",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3765,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Veterinary Practice Efficiency: How To See More Patients Without Burning Out Your Team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Veterinary Practice Efficiency: How To See More Patients Without Burning Out Your Team",
+          "observation": "The visible landmark starts around y=4142 px in the inspected viewport.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4142,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2872,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4722,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4090,
+          "mobileHeightPx": 6969
+        }
+      }
+    },
+    {
+      "id": "integrations",
+      "type": "product",
+      "url": "https://www.provet.com/integrations",
+      "title": "IntegrationsAdd-on solutions without the hassle",
+      "summary": "Public product page with hero, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Connect to every tool you use",
+          "observation": "The visible landmark starts around y=160 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 329,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 309,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Discover more.",
+          "observation": "Groups 9 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1011,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 734,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Clinical/Work flow",
+              "Communication",
+              "Inventory",
+              "Wholesaler",
+              "Appointments",
+              "Finance & Reporting",
+              "Laboratory",
+              "Insurance",
+              "Electronic Prescriptions"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Cetra Visit",
+              "type": "link"
+            },
+            {
+              "label": "Cubex Visit",
+              "type": "link"
+            },
+            {
+              "label": "GlobalVetLink Visit",
+              "type": "link"
+            },
+            {
+              "label": "PetLink Visit",
+              "type": "link"
+            },
+            {
+              "label": "TrustVet Visit",
+              "type": "link"
+            },
+            {
+              "label": "VetEnvoy Visit",
+              "type": "link"
+            },
+            {
+              "label": "VetSnap Visit",
+              "type": "link"
+            },
+            {
+              "label": "VidiVet Visit",
+              "type": "link"
+            },
+            {
+              "label": "Accesia Visit",
+              "type": "link"
+            },
+            {
+              "label": "Djurum Visit",
+              "type": "link"
+            },
+            {
+              "label": "Dragon Veterinary Visit",
+              "type": "link"
+            },
+            {
+              "label": "LAIKA Visit",
+              "type": "link"
+            },
+            {
+              "label": "Modeus Visit",
+              "type": "link"
+            },
+            {
+              "label": "Sotender Visit",
+              "type": "link"
+            },
+            {
+              "label": "Talkatoo Visit",
+              "type": "link"
+            },
+            {
+              "label": "VetPlan Visit",
+              "type": "link"
+            },
+            {
+              "label": "Vuorox Visit",
+              "type": "link"
+            },
+            {
+              "label": "Zafena Visit",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7582,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7882,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Become a partner",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8800,
+          "mobileHeightPx": 10129
+        }
+      }
+    },
+    {
+      "id": "release-log",
+      "type": "product",
+      "url": "https://www.provet.com/release-log",
+      "title": "Product UpdatesWhat’s new in Provet",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "What's New",
+          "observation": "The visible landmark starts around y=160 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 516,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 433,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "mcp-skills-library",
+      "type": "resources",
+      "url": "https://www.provet.com/mcp-skills-library",
+      "title": "MCP Skills LibrarySkills for Provet MCP",
+      "summary": "Public resources page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Provet MCP Skills Library",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 148,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Download all 5 skills",
+              "type": "link"
+            },
+            {
+              "label": "Browse skills",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What is Provet MCP?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 740,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 778,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See setup docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Five skills, split by use case.",
+          "observation": "Groups 5 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1147,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1194,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Practice Health Check",
+              "Getting Paid",
+              "Appointments and Diary",
+              "Clients, Patients, and Health Plans",
+              "Clinic Data Analyst"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download skill",
+              "type": "link"
+            },
+            {
+              "label": "See setup docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Copy a prompt. Paste it. Go.",
+          "observation": "Groups 6 supporting headings or labels. Exposes 6 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4694,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7722,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Income and services",
+              "Money owed",
+              "Appointments and diary",
+              "Clients and patients",
+              "Health plans",
+              "Combined with your other tools"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Income and services",
+              "type": "link"
+            },
+            {
+              "label": "Money owed",
+              "type": "link"
+            },
+            {
+              "label": "Appointments and diary",
+              "type": "link"
+            },
+            {
+              "label": "Clients and patients",
+              "type": "link"
+            },
+            {
+              "label": "Health plans",
+              "type": "link"
+            },
+            {
+              "label": "Combined with your other tools",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Quick answers to common questions",
+          "observation": "The visible landmark starts around y=7181 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7181,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11894,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8616,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14124,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9250,
+          "mobileHeightPx": 14763
+        }
+      }
+    },
+    {
+      "id": "next",
+      "type": "content",
+      "url": "https://www.provet.com/next",
+      "title": "The Next Era of Provet is Here",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Introducing the Next Era of Provet",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Watch the recording",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Traditional practice management software is dead. Notes are still written a",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 521,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 434,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Watch the recording",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3069,
+          "mobileHeightPx": 3005
+        }
+      }
+    },
+    {
+      "id": "academy",
+      "type": "content",
+      "url": "https://www.provet.com/academy",
+      "title": "AcademyOur interactive online classroom",
+      "summary": "Public content page with editorial section, feature overview, testimonials, content group sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Provet Academy",
+          "observation": "The visible landmark starts around y=160 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Key Features",
+          "observation": "Groups 5 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 431,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 372,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Key Features",
+              "Training Topics",
+              "Reporting & Accessibility",
+              "Pricing & Support",
+              "Market-Specific Features"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by over 3000 clinics around the world,",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1530,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2261,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Learn the platform, master the workflows.",
+          "observation": "The visible landmark starts around y=2658 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2658,
+              "wrapperWidthPx": 1040
+            },
+            "mobile": {
+              "anchorY": 3339,
+              "wrapperWidthPx": 348
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Getting Started",
+          "observation": "Groups 12 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2841,
+              "wrapperWidthPx": 1342
+            },
+            "mobile": {
+              "anchorY": 3519,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Provet Essentials Course",
+              "Welcome and System Basics",
+              "Appointments",
+              "Calendar and Scheduling",
+              "Consultation Essentials",
+              "Prescriptions",
+              "Treatment Estimates",
+              "Appointment Workflow",
+              "Add-On Features",
+              "Online Booking",
+              "Item Bundles",
+              "Forms"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Groups 12 supporting headings or labels. Exposes 6 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3429,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4093,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Triage",
+              "Patient Reminders",
+              "Diagnostic Imaging",
+              "Invoicing",
+              "Laboratory",
+              "Tags",
+              "Review and Complete",
+              "Tasks",
+              "Patient Referrals",
+              "Discounts and Coupons",
+              "Boarding",
+              "Text Templates"
+            ],
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4184,
+          "mobileHeightPx": 4798
+        }
+      }
+    },
+    {
+      "id": "ebooks-reports",
+      "type": "content",
+      "url": "https://www.provet.com/ebooks-reports",
+      "title": "eBooks & ReportsGuides on key industry trends",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Our eBooks & Reports",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Complete Buyer's Guide to Veterinary Practice Management Software",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 584,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 676,
+              "wrapperWidthPx": 348
+            }
+          },
+          "controls": [
+            {
+              "label": "Get the eBook",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "AI in Veterinary Practice",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 969,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 950,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI in Veterinary Practice",
+              "A Modern Guide to Managing Stress in the Veterinary Practice",
+              "From Chaos to Clarity: The Power of Unified PIMS for Veterinary Leaders",
+              "Why Now Is the Perfect Time to Switch Your Veterinary PIMS"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get the eBook",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2437,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2963,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3655,
+          "mobileHeightPx": 5210
+        }
+      }
+    },
+    {
+      "id": "blog-provet-mcp-practice-data-ai-tools",
+      "type": "article",
+      "url": "https://www.provet.com/blog/provet-mcp-practice-data-ai-tools",
+      "title": "Provet MCP: Bring Your Practice Data into the AI Tools You Already UseRead more",
+      "summary": "Public article page with editorial section, content group, call to action, faq sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Provet MCP: Bring Your Practice Data into the AI Tools You Already Use",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 230,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 150,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What is Provet MCP?",
+          "observation": "The visible landmark starts around y=1035 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1035,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 903,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Who is Provet MCP for?",
+          "observation": "The visible landmark starts around y=1403 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1403,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 1492,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How can Provet MCP help day-to-day?",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "article"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1681,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 1924,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Clinic reporting without logging in",
+              "Example: The weekly chase list",
+              "Example: The Monday-morning check-in"
+            ]
+          },
+          "controls": [
+            {
+              "label": "150+ integrations",
+              "type": "link"
+            },
+            {
+              "label": "documented open API",
+              "type": "link"
+            },
+            {
+              "label": "AI Actions",
+              "type": "link"
+            },
+            {
+              "label": "Provet's growing set of AI Agents for veterinary teams",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Five skills to get started",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2952,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 4264,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Here are five skills that you can load straightaway into your choice of AI tool. Download the zi",
+              "type": "link"
+            },
+            {
+              "label": "Find out how to load a skill into your AI tool in our help article.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How does Provet MCP handle permissions and security?",
+          "observation": "The visible landmark starts around y=3745 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3745,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 5061,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What about your data and privacy?",
+          "observation": "The visible landmark starts around y=4104 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4104,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 5600,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What does Provet MCP cost, and when can you get it?",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "article"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4383,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 6100,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Pro and Enterprise plans",
+              "type": "link"
+            },
+            {
+              "label": "Check out this help center article which walks you through connecting it step by step.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4698,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 6684,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Ask Provet",
+              "type": "link"
+            },
+            {
+              "label": "Check out this help center article which walks you through connecting it step by step.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Related articles",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "article",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5891,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 8339,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What Can AI Receptionists in Veterinary Practice Do?",
+              "Veterinary Medical Records Software: What is Veterinary EMR?",
+              "Multi-Location Vet Practice Software: Features, Costs, and How to Choose"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "What Can AI Receptionists in Veterinary Practice Do?",
+              "type": "link"
+            },
+            {
+              "label": "Multi-Location Vet Practice Software: Features, Costs, and How to Choose",
+              "type": "link"
+            },
+            {
+              "label": "Veterinary Medical Records Software: What is Veterinary EMR?",
+              "type": "link"
+            },
+            {
+              "label": "See more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6602,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9594,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7820,
+          "mobileHeightPx": 11841
+        }
+      }
+    },
+    {
+      "id": "enterprise-veterinary-groups",
+      "type": "content",
+      "url": "https://www.provet.com/enterprise/veterinary-groups",
+      "title": "Enterprise",
+      "summary": "Public content page with editorial section, content grid, testimonials sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "One Veterinary PIMS built for the group you're becoming",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Your group has grown fast.",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 694,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 606,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Operate as one group, with many ways to practice.",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1304,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1468,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Roll out changes group-wide in minutes",
+              "See real time performance across your group",
+              "Let all your clinics run from one platform"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by over 3000 clinics around the world, and the one down the street",
+          "observation": "The visible landmark starts around y=3436 px in the inspected viewport.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3436,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4007,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4191,
+          "mobileHeightPx": 4938
+        }
+      }
+    },
+    {
+      "id": "book-a-demo",
+      "type": "content",
+      "url": "https://www.provet.com/book-a-demo",
+      "title": "Book a demo",
+      "summary": "Public content page with content group, form, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Book your demo today"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Book your demo today",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 161,
+              "wrapperWidthPx": 416
+            },
+            "mobile": {
+              "anchorY": 97,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "See Provet in action"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "See Provet in action",
+          "observation": "Shows 7 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 207,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 184,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Next",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name*",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Last name*",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Company name*",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Phone number (optional)",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "What is your current PIMS? We have migration tools for many (optional)",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "I agree to receive marketing communications from Provet.",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "3,000+ practices rely on Provet to run their day",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1124,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1115,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Next",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1253,
+          "mobileHeightPx": 1244
+        }
+      }
+    },
+    {
+      "id": "product-data-security",
+      "type": "product",
+      "url": "https://www.provet.com/product/data-security",
+      "title": "Data & SecurityYour data, protected",
+      "summary": "Public product page with hero, content group, content grid sections.",
+      "discoveredFrom": "https://www.provet.com/product/provet-ai",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Your data stays safe with us",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 160,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "Get pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "5 layers of protection for your practice data.",
+          "observation": "Groups 6 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 627,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 542,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Certified secure",
+              "Global privacy standards",
+              "Your data, your rules",
+              "Locked to your network",
+              "No more passwords",
+              "Terms of Service"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Terms of Service How we deliver and support Provet.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Additional resources.",
+          "observation": "Groups 5 supporting headings or labels. Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1690,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1718,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Third-party processors",
+              "Data processing terms",
+              "Privacy notice",
+              "Cookie policy",
+              "Terms of Service"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Terms of Service How we deliver and support Provet.",
+              "type": "link"
+            },
+            {
+              "label": "Third-party processors Who helps us securely process your data.",
+              "type": "link"
+            },
+            {
+              "label": "Data processing terms GDPR-level compliance everywhere you work.",
+              "type": "link"
+            },
+            {
+              "label": "Privacy notice How we collect, use, and protect personal data.",
+              "type": "link"
+            },
+            {
+              "label": "Cookie policy How we use cookies to improve your experience and services.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fit for every kind of veterinary practice",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2550,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2636,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Provet AI",
+              "Provet Pay",
+              "Implementation"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3350,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3487,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4568,
+          "mobileHeightPx": 5735
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.provet.com/about",
+      "title": "Who we are",
+      "summary": "Public about page with hero, content group, content grid, team or story sections.",
+      "discoveredFrom": "https://www.provet.com/product/provet-ai",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Built by people who love animals as much as you do",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 176,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 112,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "We’ve been in your shoes"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See our product",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The people (and pets) of Provet",
+          "observation": "Groups 3 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1098,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 505,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Global roots, local impact",
+              "Care comes first",
+              "We’ve been in your shoes"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Backed by 20 years of experience.",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1858,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1933,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Join our team",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2572,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2971,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Join us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2971,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3590,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4189,
+          "mobileHeightPx": 5838
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.provet.com/contact",
+      "title": "Contact us",
+      "summary": "Public contact page with content grid, call to action sections.",
+      "discoveredFrom": "https://www.provet.com/product/provet-ai",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "More ways to reach us",
+          "observation": "Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 161,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 113,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "sales@provet.com",
+              "type": "link"
+            },
+            {
+              "label": "support@provet.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Contact us",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 455,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "support@provet.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visit our Help Center",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 869,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 673,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Take me there",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1240,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1214,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Clinical AI",
+              "type": "link"
+            },
+            {
+              "label": "Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "Data & Security",
+              "type": "link"
+            },
+            {
+              "label": "Implementation",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Product Updates",
+              "type": "link"
+            },
+            {
+              "label": "eBooks & Reports",
+              "type": "link"
+            },
+            {
+              "label": "Academy",
+              "type": "link"
+            },
+            {
+              "label": "UK CMA Reforms",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2458,
+          "mobileHeightPx": 3461
+        }
+      }
+    },
+    {
+      "id": "customers-how-the-rspca-spends-more-time-caring-for-animals-with-provet",
+      "type": "case-study",
+      "url": "https://www.provet.com/customers/how-the-rspca-spends-more-time-caring-for-animals-with-provet",
+      "title": "How the RSPCA Spends More Time Caring for Animals with Provet Read the full story",
+      "summary": "Public case-study page with hero, editorial section, work gallery sections.",
+      "discoveredFrom": "https://www.provet.com/customers",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Homepage",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How the RSPCA Spends More Time Caring for Animals with Provet",
+          "observation": "Contains img, iframe.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 230,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 150,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "iframe"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The system the RSPCA outgrew",
+          "observation": "The visible landmark starts around y=1664 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1664,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 1410,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why the RSPCA chose Provet",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2010,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 1977,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "open API",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What changed day-to-day",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2423,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 2678,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "open API",
+              "type": "link"
+            },
+            {
+              "label": "Provet's implementation",
+              "type": "link"
+            },
+            {
+              "label": "Provet's agentic capabilities",
+              "type": "link"
+            },
+            {
+              "label": "Book a Provet demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FAQs",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3647,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 5063,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Provet's agentic capabilities",
+              "type": "link"
+            },
+            {
+              "label": "Book a Provet demo",
+              "type": "link"
+            },
+            {
+              "label": "Explore more of Provet’s integration partners here.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Key takeaways",
+          "observation": "The visible landmark starts around y=4177 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4177,
+              "wrapperWidthPx": 702
+            },
+            "mobile": {
+              "anchorY": 5881,
+              "wrapperWidthPx": 300
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Related case studies",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4887,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7198,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Bright Side Vets Ended Nightly Reconciliation with Provet Pay",
+              "How James Street Vets Spends Less Time on Reporting with Ask Provet",
+              "How an Open API Won Broadway Veterinary Group over to Provet"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How Bright Side Vets Ended Nightly Reconciliation with Provet Pay",
+              "type": "link"
+            },
+            {
+              "label": "How James Street Vets Spends Less Time on Reporting with Ask Provet",
+              "type": "link"
+            },
+            {
+              "label": "How an Open API Won Broadway Veterinary Group over to Provet",
+              "type": "link"
+            },
+            {
+              "label": "See more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls. Contains video.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5502,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8306,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a demo",
+              "type": "link"
+            },
+            {
+              "label": "ChatGPT",
+              "type": "link"
+            },
+            {
+              "label": "Claude",
+              "type": "link"
+            },
+            {
+              "label": "Perplexity",
+              "type": "link"
+            },
+            {
+              "label": "Gemini",
+              "type": "link"
+            },
+            {
+              "label": "Grok",
+              "type": "link"
+            },
+            {
+              "label": "Provet Homepage",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6283,
+          "mobileHeightPx": 9099
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.provet.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.provet.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 17,
+        "attempts": [
+          {
+            "url": "https://www.provet.com/product/features",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.provet.com/product/provet-ai",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-provet-ai"
+          },
+          {
+            "url": "https://www.provet.com/product/provet-pay",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-provet-pay"
+          },
+          {
+            "url": "https://www.provet.com/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.provet.com/product/implementation",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-implementation"
+          },
+          {
+            "url": "https://www.provet.com/blog",
+            "type": "blog",
+            "outcome": "verified",
+            "pageId": "blog"
+          },
+          {
+            "url": "https://www.provet.com/product/data-security",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.provet.com/integrations",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://www.provet.com/release-log",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "release-log"
+          },
+          {
+            "url": "https://www.provet.com/mcp-skills-library",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "mcp-skills-library"
+          },
+          {
+            "url": "https://www.provet.com/next",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "next"
+          },
+          {
+            "url": "https://www.provet.com/academy",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "academy"
+          },
+          {
+            "url": "https://www.provet.com/ebooks-reports",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "ebooks-reports"
+          },
+          {
+            "url": "https://www.provet.com/blog/provet-mcp-practice-data-ai-tools",
+            "type": "article",
+            "outcome": "verified",
+            "pageId": "blog-provet-mcp-practice-data-ai-tools"
+          },
+          {
+            "url": "https://www.provet.com/release-log/a-new-online-booking-widget-better-invoicing-central-medicine-instruction-templates-and-small-improvements-across-provet",
+            "type": "resources",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.provet.com/enterprise/veterinary-groups",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "enterprise-veterinary-groups"
+          },
+          {
+            "url": "https://www.provet.com/book-a-demo",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "book-a-demo"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 85,
+        "attempts": [
+          {
+            "url": "https://www.provet.com/product/data-security",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-data-security"
+          },
+          {
+            "url": "https://www.provet.com/integrations",
+            "type": "product",
+            "outcome": "already-indexed",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://www.provet.com/release-log",
+            "type": "product",
+            "outcome": "already-indexed",
+            "pageId": "release-log"
+          },
+          {
+            "url": "https://www.provet.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.provet.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.provet.com/customers/how-the-rspca-spends-more-time-caring-for-animals-with-provet",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "customers-how-the-rspca-spends-more-time-caring-for-animals-with-provet"
+          }
+        ]
+      }
+    }
+  }
 }

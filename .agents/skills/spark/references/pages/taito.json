@@ -185,6 +185,42 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -218,8 +254,21 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Case study: Inven keeps up with doubling headcount with Taito.ai",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -236,15 +285,11 @@
           "layout": {
             "desktop": {
               "anchorY": 1373,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 5,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 869,
-              "wrapperWidthPx": 390,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "logos-l",
@@ -270,15 +315,13 @@
           "layout": {
             "desktop": {
               "anchorY": 1862,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
+              "wrapperWidthPx": 1260,
+              "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 1352,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 357
             }
           },
           "anchor": "why-h",
@@ -302,6 +345,54 @@
             {
               "type": "button",
               "label": "Next card"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Why Taito.ai",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2003,
+              "wrapperWidthPx": 1332,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1624,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ready on day one",
+              "HR agents do the routine",
+              "Yours to extend",
+              "Safe with people data"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous card",
+              "type": "button"
+            },
+            {
+              "label": "Next card",
+              "type": "button"
             }
           ]
         },
@@ -341,6 +432,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -363,9 +457,7 @@
             },
             "mobile": {
               "anchorY": 3615,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "int-h",
@@ -377,7 +469,13 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "See all integrations",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -394,15 +492,13 @@
           "layout": {
             "desktop": {
               "anchorY": 4515,
-              "wrapperWidthPx": 1440,
+              "wrapperWidthPx": 1260,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 4313,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 4160,
+              "wrapperWidthPx": 357
             }
           },
           "anchor": "agents-h",
@@ -417,6 +513,105 @@
             ],
             "present": [
               "images"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Hundreds of actions in a single prompt",
+          "observation": "Groups 1 supporting headings or labels. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4656,
+              "wrapperWidthPx": 1260
+            },
+            "mobile": {
+              "anchorY": 4416,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Hundreds of actions in a single prompt"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Agents for HR use cases and custom workflows",
+          "observation": "Groups 1 supporting headings or labels. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5521,
+              "wrapperWidthPx": 1260
+            },
+            "mobile": {
+              "anchorY": 5337,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Agents for HR use cases and custom workflows"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Reports and tools, built from a description",
+          "observation": "Groups 1 supporting headings or labels. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6386,
+              "wrapperWidthPx": 1260
+            },
+            "mobile": {
+              "anchorY": 6258,
+              "wrapperWidthPx": 357,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Reports and tools, built from a description"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -440,7 +635,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 7480,
+              "anchorY": 7327,
               "wrapperWidthPx": 390
             }
           },
@@ -456,7 +651,29 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "More about security",
+              "type": "link"
+            },
+            {
+              "label": "ISO 27001 certified",
+              "type": "link"
+            },
+            {
+              "label": "GDPR compliant",
+              "type": "link"
+            },
+            {
+              "label": "EU hosting, opt-in EU AI processing",
+              "type": "link"
+            },
+            {
+              "label": "Field-level permissions",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -478,7 +695,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 8421,
+              "anchorY": 8268,
               "wrapperWidthPx": 357
             }
           },
@@ -500,13 +717,13 @@
           "layout": {
             "desktop": {
               "anchorY": 8322,
-              "wrapperWidthPx": 1440,
+              "wrapperWidthPx": 1332,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 8693,
-              "wrapperWidthPx": 390
+              "anchorY": 8540,
+              "wrapperWidthPx": 357
             }
           },
           "elements": {
@@ -515,16 +732,23 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous quote"
+              "label": "Previous quote",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next quote"
+              "label": "Next quote",
+              "type": "button"
+            },
+            {
+              "label": "Customer story: Inven",
+              "type": "link"
             }
           ]
         },
@@ -548,10 +772,8 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 9721,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 9547,
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "pr-h",
@@ -565,7 +787,13 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -587,7 +815,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 10988,
+              "anchorY": 10814,
               "wrapperWidthPx": 390,
               "innerColumns": 2,
               "innerDisplay": "grid"
@@ -596,7 +824,8 @@
           "anchor": "mt-h",
           "elements": {
             "headings": [
-              "What is an agentic HRIS, and how is it different from a legacy…"
+              "What is an agentic HRIS, and how is it different from a legacy…",
+              "What is an agentic HRIS, and how is it different from a legacy HRIS?"
             ],
             "present": [
               "lists"
@@ -623,7 +852,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 11588,
+              "anchorY": 11414,
               "wrapperWidthPx": 390
             }
           },
@@ -636,7 +865,10 @@
               "Why not connect Claude to our current HRIS?",
               "Will Taito.ai replace our HR person?",
               "Can we trust AI with salaries and health data?",
-              "How much does Taito.ai cost?"
+              "How much does Taito.ai cost?",
+              "Can we move from spreadsheets or another HRIS?",
+              "Who is behind Taito.ai?",
+              "What is an agentic HRIS, and how is it different from a legacy HRIS?"
             ]
           }
         },
@@ -658,7 +890,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 12823,
+              "anchorY": 12649,
               "wrapperWidthPx": 390
             }
           },
@@ -675,9 +907,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 12403,
+          "mobileHeightPx": 14242
+        }
+      }
     },
     {
       "id": "product",
@@ -735,6 +1048,42 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -752,7 +1101,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 228,
+              "anchorY": 227,
               "wrapperWidthPx": 1440
             },
             "mobile": {
@@ -764,6 +1113,10 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
           }
         },
@@ -781,13 +1134,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1499,
+              "anchorY": 1495,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 998,
+              "anchorY": 970,
               "wrapperWidthPx": 390
             }
           },
@@ -800,6 +1153,10 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
           }
         },
@@ -817,13 +1174,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2253,
+              "anchorY": 2250,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 1983,
+              "anchorY": 1954,
               "wrapperWidthPx": 390
             }
           },
@@ -833,8 +1190,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Customer story",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -850,13 +1216,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3209,
+              "anchorY": 3205,
               "wrapperWidthPx": 1440,
               "innerColumns": 3,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 3135,
+              "anchorY": 3105,
               "wrapperWidthPx": 390
             }
           },
@@ -880,7 +1246,29 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Time off",
+              "type": "link"
+            },
+            {
+              "label": "Attendance",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -896,11 +1284,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4390,
+              "anchorY": 4383,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4935,
+              "anchorY": 4903,
               "wrapperWidthPx": 390
             }
           },
@@ -916,7 +1304,29 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "More about security",
+              "type": "link"
+            },
+            {
+              "label": "ISO 27001 certified",
+              "type": "link"
+            },
+            {
+              "label": "GDPR compliant",
+              "type": "link"
+            },
+            {
+              "label": "EU data residency",
+              "type": "link"
+            },
+            {
+              "label": "Field-level permissions",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -932,14 +1342,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5123,
+              "anchorY": 5114,
               "wrapperWidthPx": 1440,
               "innerColumns": 3,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 5945,
-              "wrapperWidthPx": 390
+              "anchorY": 5887,
+              "wrapperWidthPx": 357
             }
           },
           "anchor": "small-business-reading",
@@ -947,7 +1357,9 @@
             "headings": [
               "What are the top performance management software for small and…",
               "How to automate employee onboarding (without a 6-week IT project)",
-              "How Zero's Chief of Staff built HR ahead of a $10M seed round…"
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round…",
+              "What are the top performance management software for small and mid-sized companies 2026?",
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai"
             ],
             "links": [
               "What are the top performance management software for small and…",
@@ -956,8 +1368,128 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "What are the top performance management software for small and mid-sized companies 2026?",
+              "type": "link"
+            },
+            {
+              "label": "How to automate employee onboarding (without a 6-week IT project)",
+              "type": "link"
+            },
+            {
+              "label": "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "What are the top performance management software for small and mid-sized companies 2026?",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5999,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "What are the top performance management software for small and mid-sized companies 2026?"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "What are the top performance management software for small and mid-sized companies 2026?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How to automate employee onboarding (without a 6-week IT project)",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6401,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to automate employee onboarding (without a 6-week IT project)"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to automate employee onboarding (without a 6-week IT project)",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6804,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -973,11 +1505,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5713,
+              "anchorY": 5702,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 7298,
+              "anchorY": 7238,
               "wrapperWidthPx": 390
             }
           },
@@ -994,9 +1526,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6635,
+          "mobileHeightPx": 8829
+        }
+      }
     },
     {
       "id": "integrations",
@@ -1054,6 +1667,42 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1090,8 +1739,34 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img",
+              "picture"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Collaboration",
+              "type": "link"
+            },
+            {
+              "label": "ATS",
+              "type": "link"
+            },
+            {
+              "label": "Payroll",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "AI and automation",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1133,7 +1808,21 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Slack",
+              "type": "link"
+            },
+            {
+              "label": "Gmail",
+              "type": "link"
+            },
+            {
+              "label": "Google Calendar",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1174,7 +1863,17 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Ashby",
+              "type": "link"
+            },
+            {
+              "label": "Teamtailor",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1219,7 +1918,25 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Netvisor",
+              "type": "link"
+            },
+            {
+              "label": "Fortnox",
+              "type": "link"
+            },
+            {
+              "label": "Xero",
+              "type": "link"
+            },
+            {
+              "label": "PowerOffice",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1259,7 +1976,17 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dropbox Sign",
+              "type": "link"
+            },
+            {
+              "label": "Docusign",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1295,7 +2022,13 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai MCP",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1332,8 +2065,18 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "See more use cases",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1364,8 +2107,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Customer story",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1387,7 +2139,7 @@
             },
             "mobile": {
               "anchorY": 6599,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 357
             }
           },
           "anchor": "integration-reading",
@@ -1404,8 +2156,128 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "ATS integrations: Ashby and Teamtailor",
+              "type": "link"
+            },
+            {
+              "label": "Payroll sync for Xero, Fortnox, and Netvisor",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai MCP is now generally available",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "ATS integrations: Ashby and Teamtailor",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6713,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "ATS integrations: Ashby and Teamtailor"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ATS integrations: Ashby and Teamtailor",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Payroll sync for Xero, Fortnox, and Netvisor",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7088,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Payroll sync for Xero, Fortnox, and Netvisor"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Payroll sync for Xero, Fortnox, and Netvisor",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Taito.ai MCP is now generally available",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7491,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Taito.ai MCP is now generally available"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Taito.ai MCP is now generally available",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1442,9 +2314,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7446,
+          "mobileHeightPx": 9492
+        }
+      }
     },
     {
       "id": "contact",
@@ -1502,6 +2455,42 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1519,7 +2508,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 228,
+              "anchorY": 227,
               "wrapperWidthPx": 1440
             },
             "mobile": {
@@ -1535,7 +2524,17 @@
             "links": [
               "Security"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "contact@taito.ai",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1551,14 +2550,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 625,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 623,
+              "wrapperWidthPx": 468
             },
             "mobile": {
-              "anchorY": 538,
-              "wrapperWidthPx": 390
+              "anchorY": 535,
+              "wrapperWidthPx": 357
             }
           },
           "anchor": "contact-company",
@@ -1575,7 +2572,89 @@
               "Privacy",
               "Start free trial"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Security",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Security",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 775,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Trust center"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Trust center",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Privacy",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 836,
+              "wrapperWidthPx": 576
+            },
+            "mobile": {
+              "anchorY": 1015,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Start free trial"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Trust center",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1591,11 +2670,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1178,
+              "anchorY": 1176,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 1306,
+              "anchorY": 1301,
               "wrapperWidthPx": 390
             }
           },
@@ -1612,9 +2691,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2110,
+          "mobileHeightPx": 2892
+        }
+      }
     },
     {
       "id": "about",
@@ -1672,6 +2832,42 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1701,6 +2897,10 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
           }
         },
@@ -1735,7 +2935,17 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Accel — investor in Taito.ai",
+              "type": "link"
+            },
+            {
+              "label": "Illusian — investor in Taito.ai",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1809,7 +3019,9 @@
               "Reeta Kari",
               "Antti Pitkänen",
               "Miikka Kataja",
-              "Niko Kosonen"
+              "Niko Kosonen",
+              "Riley Tran",
+              "You?"
             ],
             "links": [
               "careers@taito.ai"
@@ -1817,8 +3029,17 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "careers@taito.ai",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1855,9 +3076,90 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5291,
+          "mobileHeightPx": 6590
+        }
+      }
     },
     {
       "id": "resources",
@@ -1915,6 +3217,42 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1952,8 +3290,49 @@
               "Product",
               "Subscribe to the Taito.ai blog RSS feed",
               "Deel alternatives for companies that need HR operations, not…"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "All",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "News",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to the Taito.ai blog RSS feed",
+              "type": "link"
+            },
+            {
+              "label": "Deel alternatives for companies that need HR operations, not global hiring (2026)",
+              "type": "link"
+            },
+            {
+              "label": "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+              "type": "link"
+            },
+            {
+              "label": "How to govern Claude and AI agents in HR",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1979,7 +3358,8 @@
           "elements": {
             "headings": [
               "How Inven's two-person People team keeps up with a doubling…",
-              "How to govern Claude and AI agents in HR"
+              "How to govern Claude and AI agents in HR",
+              "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents"
             ],
             "links": [
               "How Inven's two-person People team keeps up with a doubling…",
@@ -1990,8 +3370,104 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 702,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 1131,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Deel alternatives for companies that need HR operations, not global hiring (2026)",
+              "How to govern Claude and AI agents in HR"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to govern Claude and AI agents in HR",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How to govern Claude and AI agents in HR",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 702,
+              "wrapperWidthPx": 1260,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1533,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Deel alternatives for companies that need HR operations, not global hiring (2026)",
+              "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to turn Claude HR skills into agents",
+              "type": "link"
+            },
+            {
+              "label": "How to build Claude skills for HR workflows",
+              "type": "link"
+            },
+            {
+              "label": "Annual leave tracking software for UK employers: four things to check before you buy",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2017,7 +3493,8 @@
           "elements": {
             "headings": [
               "How to build Claude skills for HR workflows",
-              "Annual leave tracking software for UK employers: four things to…"
+              "Annual leave tracking software for UK employers: four things to…",
+              "Annual leave tracking software for UK employers: four things to check before you buy"
             ],
             "links": [
               "How to build Claude skills for HR workflows",
@@ -2025,6 +3502,79 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to build Claude skills for HR workflows",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How to build Claude skills for HR workflows",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1152,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 2311,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to turn Claude HR skills into agents",
+              "Annual leave tracking software for UK employers: four things to check before you buy"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Annual leave tracking software for UK employers: four things to check before you buy",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Annual leave tracking software for UK employers: four things to check before you buy",
+          "observation": "Groups 2 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1152,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 2713,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to turn Claude HR skills into agents",
+              "How to build Claude skills for HR workflows"
             ]
           }
         },
@@ -2042,15 +3592,11 @@
           "layout": {
             "desktop": {
               "anchorY": 1403,
-              "wrapperWidthPx": 1260,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1260
             },
             "mobile": {
               "anchorY": 2938,
-              "wrapperWidthPx": 357,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 357
             }
           },
           "anchor": "product-announcements-heading",
@@ -2072,8 +3618,45 @@
             ],
             "present": [
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Canvases Describe a report or tool, and Taito.ai builds it as a canvas inside your HRIS, with li",
+              "type": "link"
+            },
+            {
+              "label": "Engagement surveys Anonymous AI-assisted engagement surveys now available in Taito.ai. Surface a",
+              "type": "link"
+            },
+            {
+              "label": "Introducing custom agents Describe the HR workflow you need and Taito.ai builds you an agent tha",
+              "type": "link"
+            },
+            {
+              "label": "Payroll sync for Xero, Fortnox, and Netvisor Payroll data now syncs from Taito.ai to Xero, Fortn",
+              "type": "link"
+            },
+            {
+              "label": "View all product announcements",
+              "type": "link"
+            },
+            {
+              "label": "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "type": "link"
+            },
+            {
+              "label": "How Huuva's solo HR turned a hundred-click job into one prompt using Taito.ai",
+              "type": "link"
+            },
+            {
+              "label": "How many annual leave days and how much holiday pay must Dutch employers give in 2026?",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2099,7 +3682,9 @@
           "elements": {
             "headings": [
               "How Huuva's solo HR turned a hundred-click job into one prompt…",
-              "How many annual leave days and how much holiday pay must Dutch…"
+              "How many annual leave days and how much holiday pay must Dutch…",
+              "How Huuva's solo HR turned a hundred-click job into one prompt using Taito.ai",
+              "How many annual leave days and how much holiday pay must Dutch employers give in 2026?"
             ],
             "links": [
               "How Huuva's solo HR turned a hundred-click job into one prompt…",
@@ -2110,8 +3695,91 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "How Huuva's solo HR turned a hundred-click job into one prompt using Taito.ai",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How Huuva's solo HR turned a hundred-click job into one prompt using Taito.ai",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2060,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 3981,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "How many annual leave days and how much holiday pay must Dutch employers give in 2026?"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How many annual leave days and how much holiday pay must Dutch employers give in 2026?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How many annual leave days and how much holiday pay must Dutch employers give in 2026?",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2060,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 4383,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "How Huuva's solo HR turned a hundred-click job into one prompt using Taito.ai"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Background checks and candidate privacy in Finland: what employers should know",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2137,7 +3805,8 @@
           "elements": {
             "headings": [
               "Dismissal in the Netherlands: the complete employer's guide",
-              "Employment contracts in the Netherlands: when does a fixed-term…"
+              "Employment contracts in the Netherlands: when does a fixed-term…",
+              "Employment contracts in the Netherlands: when does a fixed-term contract become permanent?"
             ],
             "links": [
               "Dismissal in the Netherlands: the complete employer's guide",
@@ -2148,8 +3817,91 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dismissal in the Netherlands: the complete employer's guide",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Dismissal in the Netherlands: the complete employer's guide",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2511,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 5187,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Background checks and candidate privacy in Finland: what employers should know",
+              "Employment contracts in the Netherlands: when does a fixed-term contract become permanent?"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Employment contracts in the Netherlands: when does a fixed-term contract become permanent?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Employment contracts in the Netherlands: when does a fixed-term contract become permanent?",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2511,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 5589,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Background checks and candidate privacy in Finland: what employers should know",
+              "Dismissal in the Netherlands: the complete employer's guide"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rippling alternatives: 9 competitors compared on price and setup (2026)",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2175,7 +3927,9 @@
           "elements": {
             "headings": [
               "Sick pay in the Netherlands: how much employers owe, and for how…",
-              "The Working Hours Act in the Netherlands: shift limits, breaks…"
+              "The Working Hours Act in the Netherlands: shift limits, breaks…",
+              "Sick pay in the Netherlands: how much employers owe, and for how long",
+              "The Working Hours Act in the Netherlands: shift limits, breaks and on-call contracts"
             ],
             "links": [
               "Sick pay in the Netherlands: how much employers owe, and for how…",
@@ -2186,8 +3940,91 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Sick pay in the Netherlands: how much employers owe, and for how long",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Sick pay in the Netherlands: how much employers owe, and for how long",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2961,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 6394,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Rippling alternatives: 9 competitors compared on price and setup (2026)",
+              "The Working Hours Act in the Netherlands: shift limits, breaks and on-call contracts"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The Working Hours Act in the Netherlands: shift limits, breaks and on-call contracts",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The Working Hours Act in the Netherlands: shift limits, breaks and on-call contracts",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2961,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 6796,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "Rippling alternatives: 9 competitors compared on price and setup (2026)",
+              "Sick pay in the Netherlands: how much employers owe, and for how long"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How many days of annual leave are employees entitled to in Estonia?",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2213,7 +4050,8 @@
           "elements": {
             "headings": [
               "Employment contracts in Estonia: an employer's guide to terms,…",
-              "Sick pay in Estonia: how many days and how much the employer pays"
+              "Sick pay in Estonia: how many days and how much the employer pays",
+              "Employment contracts in Estonia: an employer's guide to terms, probation and minimum wage"
             ],
             "links": [
               "Employment contracts in Estonia: an employer's guide to terms,…",
@@ -2221,6 +4059,79 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Employment contracts in Estonia: an employer's guide to terms, probation and minimum wage",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Employment contracts in Estonia: an employer's guide to terms, probation and minimum wage",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3412,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 7600,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How many days of annual leave are employees entitled to in Estonia?",
+              "Sick pay in Estonia: how many days and how much the employer pays"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sick pay in Estonia: how many days and how much the employer pays",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Sick pay in Estonia: how many days and how much the employer pays",
+          "observation": "Groups 2 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3412,
+              "wrapperWidthPx": 371
+            },
+            "mobile": {
+              "anchorY": 8003,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How many days of annual leave are employees entitled to in Estonia?",
+              "Employment contracts in Estonia: an employer's guide to terms, probation and minimum wage"
             ]
           }
         },
@@ -2258,7 +4169,81 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Terminating employment in Estonia: a guide for employers Miikka Kataja · Aug 14, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Working time and overtime: an employer's guide to Estonia Miikka Kataja · Aug 14, 2026",
+              "type": "link"
+            },
+            {
+              "label": "The true cost of an employee in Finland: a guide to employer contributions Mikko Kivelä · Aug 13",
+              "type": "link"
+            },
+            {
+              "label": "Collective agreements in Norway: coverage and mandatory extension Miikka Kataja · Aug 11, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Non-compete agreements in Finland: what employers should know Mikko Kivelä · Aug 10, 2026",
+              "type": "link"
+            },
+            {
+              "label": "The day-one written statement: what UK employers owe every worker Mikko Kivelä · Aug 07, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Sick leave during annual leave in Sweden: what employers should know Miikka Kataja · Aug 06, 202",
+              "type": "link"
+            },
+            {
+              "label": "Working time rules in Norway: a guide for employers Miikka Kataja · Aug 04, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Parental leave in Finland: a guide for employers Mikko Kivelä · Aug 03, 2026",
+              "type": "link"
+            },
+            {
+              "label": "The 48-hour week: what an opt-out actually disapplies Mikko Kivelä · Jul 31, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Sick pay in Sweden: what employers pay for the first 14 days Miikka Kataja · Jul 30, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Sick pay in Norway: the employer-paid period explained Miikka Kataja · Jul 27, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Terminating employment in Finland: a guide for employers Mikko Kivelä · Jul 27, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Annual leave and holiday pay in Sweden: a guide for employers Miikka Kataja · Jul 23, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Holiday pay for irregular-hours and part-year workers: a guide for employers Mikko Kivelä · Jul ",
+              "type": "link"
+            },
+            {
+              "label": "Worker classification in Finland: a guide for employers Mikko Kivelä · Jul 20, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Holiday pay in Norway: 10.2, 12, 12.5 or 14.3 per cent? Miikka Kataja · Jul 17, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Sick pay in Finland: what employers must pay, and for how long Mikko Kivelä · Jul 16, 2026",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -2295,9 +4280,3413 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10673,
+          "mobileHeightPx": 19494
+        }
+      }
+    },
+    {
+      "id": "mcp-use-cases",
+      "type": "product",
+      "url": "https://taito.ai/mcp-use-cases",
+      "title": "MCP use cases",
+      "summary": "Public product page with hero, content grid, editorial section, faq sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Real people workflows, built on Taito.ai MCP",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Explore use cases",
+          "observation": "Groups 9 supporting headings or labels. Exposes 9 recorded controls. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1477,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1072,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Engineering performance reviews, grounded in Linear",
+              "GTM performance reviews, grounded in HubSpot",
+              "Ask HR anything, in Slack",
+              "Team availability, posted to Slack every Monday",
+              "Automated onboarding, triggered from Ashby",
+              "Payroll variance report before you send it",
+              "Quarterly sales bonuses, calculated from HubSpot",
+              "HR dashboards, built in Claude",
+              "Build a people dashboard in Lovable"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Engineering performance reviews, grounded in Linear",
+              "type": "link"
+            },
+            {
+              "label": "GTM performance reviews, grounded in HubSpot",
+              "type": "link"
+            },
+            {
+              "label": "Ask HR anything, in Slack",
+              "type": "link"
+            },
+            {
+              "label": "Team availability, posted to Slack every Monday",
+              "type": "link"
+            },
+            {
+              "label": "Automated onboarding, triggered from Ashby",
+              "type": "link"
+            },
+            {
+              "label": "Payroll variance report before you send it",
+              "type": "link"
+            },
+            {
+              "label": "Quarterly sales bonuses, calculated from HubSpot",
+              "type": "link"
+            },
+            {
+              "label": "HR dashboards, built in Claude",
+              "type": "link"
+            },
+            {
+              "label": "Build a people dashboard in Lovable",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "One source of truth, any tool",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2742,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3374,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Live data, no exports.",
+              "Your permissions apply in every tool.",
+              "Bring the tool you already use."
+            ]
+          },
+          "controls": [
+            {
+              "label": "performance",
+              "type": "link"
+            },
+            {
+              "label": "time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "agents",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Connect your MCP client",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4123,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Groups 4 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3972,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4842,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What is MCP?",
+              "Do I need a developer?",
+              "Which AI tools does Taito.ai MCP work with?",
+              "What can the AI see?"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4535,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5476,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5472,
+          "mobileHeightPx": 7069
+        }
+      }
+    },
+    {
+      "id": "solutions-startups",
+      "type": "product",
+      "url": "https://taito.ai/solutions/startups",
+      "title": "Startups",
+      "summary": "Public product page with hero, content grid, testimonials, editorial section sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Automated HR for startups",
+          "observation": "Contains picture, img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How startups use Taito.ai",
+          "observation": "Groups 4 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1499,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1022,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Time-off and attendance policies",
+              "Employee self-serve workflows",
+              "Onboarding and offboarding",
+              "Compliance"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Customer testimonial",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2253,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2107,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What runs itself from day one",
+          "observation": "Groups 6 supporting headings or labels. Exposes 6 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3209,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3479,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Time off",
+              "Attendance",
+              "Agents",
+              "Performance",
+              "Knowledge",
+              "Integrations"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Time off",
+              "type": "link"
+            },
+            {
+              "label": "Attendance",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Knowledge",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Enterprise‑grade security, by default",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5175,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "More about security",
+              "type": "link"
+            },
+            {
+              "label": "ISO 27001 certified",
+              "type": "link"
+            },
+            {
+              "label": "GDPR compliant",
+              "type": "link"
+            },
+            {
+              "label": "EU data residency",
+              "type": "link"
+            },
+            {
+              "label": "Field-level permissions",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Explore more",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5003,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6185,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+              "The startup founder's guide to HR: what to put in place at each stage of growth"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How Zero's Chief of Staff built HR ahead of a $10M seed round using Taito.ai",
+              "type": "link"
+            },
+            {
+              "label": "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+              "type": "link"
+            },
+            {
+              "label": "The startup founder's guide to HR: what to put in place at each stage of growth",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6659,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How Inven's two-person People team keeps up with a doubling headcount using Taito.ai agents",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "The startup founder's guide to HR: what to put in place at each stage of growth",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7062,
+              "wrapperWidthPx": 357
+            }
+          },
+          "elements": {
+            "headings": [
+              "The startup founder's guide to HR: what to put in place at each stage of growth"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The startup founder's guide to HR: what to put in place at each stage of growth",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5593,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7496,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6529,
+          "mobileHeightPx": 9089
+        }
+      }
+    },
+    {
+      "id": "security",
+      "type": "about",
+      "url": "https://taito.ai/security",
+      "title": "More about security",
+      "summary": "Public about page with hero, editorial section, content grid, team or story sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Salaries, contracts, personal IDs: secured by default",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore trust center",
+              "type": "link"
+            },
+            {
+              "label": "ISO 27001 certified",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Security is fundamental to how we work",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 769,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 823,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore trust center",
+              "type": "link"
+            },
+            {
+              "label": "ISO 27001 certified",
+              "type": "link"
+            },
+            {
+              "label": "GDPR compliant",
+              "type": "link"
+            },
+            {
+              "label": "EU data residency",
+              "type": "link"
+            },
+            {
+              "label": "Field-level permissions",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Secure defaults, for every account",
+          "observation": "Groups 6 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1474,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1857,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Encryption in transit and at rest",
+              "Granular field-level permissions",
+              "An activity log for every change",
+              "No model training on your data",
+              "Deletion we commit to",
+              "Independently tested"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Safe and secure AI, with human review",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2546,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3444,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Runs automatically",
+              "People make the decisions",
+              "Mistakes are visible and reversible"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "The paperwork your legal team will ask for",
+          "observation": "Groups 6 supporting headings or labels. Exposes 6 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3446,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4575,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Trust center",
+              "Data processing agreement",
+              "Privacy notice",
+              "Sub-processor list",
+              "Terms of service",
+              "Document archive"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Trust center",
+              "type": "link"
+            },
+            {
+              "label": "Data processing agreement",
+              "type": "link"
+            },
+            {
+              "label": "Privacy notice",
+              "type": "link"
+            },
+            {
+              "label": "Sub-processor list",
+              "type": "link"
+            },
+            {
+              "label": "Terms of service",
+              "type": "link"
+            },
+            {
+              "label": "Document archive",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Groups 11 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4363,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5886,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Where is our data hosted?",
+              "Do you train AI models on our data?",
+              "Which AI providers process our data?",
+              "Is data sent outside the EU for AI?",
+              "Can the assistant read identity codes or health data?",
+              "Can Taito.ai staff see our data?",
+              "Who can see salary and personal identifiers?",
+              "What happens if an agent gets something wrong?",
+              "Are you ISO 27001 certified?",
+              "Can we see a penetration test report?",
+              "Can we export or delete our data?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "trust center",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5532,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7213,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6468,
+          "mobileHeightPx": 8806
+        }
+      }
+    },
+    {
+      "id": "people-directory",
+      "type": "content",
+      "url": "https://taito.ai/people-directory",
+      "title": "People directory",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A people directory you update only once",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Your own fields, visible by role",
+          "observation": "A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1499,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1048,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Reporting lines that update everywhere",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2435,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2187,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Org chart that handles any structure",
+              "Groups that decide which policies apply",
+              "The same data for people and agents"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What changes when employee data stays up to date",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3335,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3310,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Employee data shared with the wrong people",
+              "A search for changes before every salary run",
+              "Automations running on last month's export"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Employee data, before and after Taito.ai",
+          "observation": "Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3972,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4245,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Every other feature reads from the directory",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5074,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5879,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Time off and attendance",
+              "Documents and eSign",
+              "Performance"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5659,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6776,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6596,
+          "mobileHeightPx": 8369
+        }
+      }
+    },
+    {
+      "id": "time-off-attendance",
+      "type": "content",
+      "url": "https://taito.ai/time-off-attendance",
+      "title": "Time off and attendance",
+      "summary": "Public content page with editorial section, content grid, testimonials sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Time-off policies for any country, built in",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "From Slack request to pre-payroll report",
+          "observation": "A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1499,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 998,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Country policies, ready from day one",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2435,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2145,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Regional policies with automatic accruals",
+              "Self-serve timesheets and overtime",
+              "Synced with your payroll provider"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Customer testimonial",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3189,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3209,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What stops being done by hand",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4145,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4460,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Time off approved in DMs and entered twice",
+              "Country policies kept in a Notion doc",
+              "Hand-building the payroll CSV at month-end"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Time off and attendance, before and after Taito.ai",
+          "observation": "Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4614,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5194,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "One employee profile behind every feature",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5743,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6869,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "People directory",
+              "Documents and eSign",
+              "Agents"
+            ]
+          },
+          "controls": [
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6306,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7726,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7243,
+          "mobileHeightPx": 9319
+        }
+      }
+    },
+    {
+      "id": "performance",
+      "type": "content",
+      "url": "https://taito.ai/performance",
+      "title": "Performance",
+      "summary": "Public content page with editorial section, content grid, testimonials, faq sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Performance reviews that run themselves",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Automated from cycle start to calibration",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1499,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1048,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Cycle setup and reminders",
+              "Draft reviews in Claude",
+              "Policy compliance, built in"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Every role knows what good looks like",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2480,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2324,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Expectations for every role and level",
+              "Coaching on real data",
+              "Insights to act on"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Customer testimonial",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3290,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3488,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Where performance cycles usually break",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4246,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4588,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Late reviews and 80 follow-ups",
+              "Calibration meetings with no data",
+              "Expectations nobody wrote down"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Groups 4 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4732,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5288,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Does Taito.ai write the reviews?",
+              "What can the agents see?",
+              "Where do review outcomes go?",
+              "How do performance cycles stay compliant with our policies?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Review outcomes are saved to the employee profile",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5424,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5949,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign"
+            ]
+          },
+          "controls": [
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6009,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6868,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6945,
+          "mobileHeightPx": 8461
+        }
+      }
+    },
+    {
+      "id": "documents",
+      "type": "content",
+      "url": "https://taito.ai/documents",
+      "title": "Documents and eSign",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Employee documents, signed without follow-ups",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 227,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Generated and signed in one flow",
+          "observation": "A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1495,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1045,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Local templates, verified signatures",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2431,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2233,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Templates designed to local requirements",
+              "Signing status for every document",
+              "Strong identification for new hires"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Where manual document work stops",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3331,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3338,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Employment contracts copied and edited by hand",
+              "Signed PDFs scattered across email and Drive",
+              "New hires signing their employment contract on day one"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Employee documents, before and after Taito.ai",
+          "observation": "Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3825,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4097,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built on the same employee profile",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4842,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5487,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "People directory",
+              "Time off and attendance",
+              "Performance"
+            ]
+          },
+          "controls": [
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5349,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6362,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6282,
+          "mobileHeightPx": 7953
+        }
+      }
+    },
+    {
+      "id": "agents",
+      "type": "content",
+      "url": "https://taito.ai/agents",
+      "title": "Agents",
+      "summary": "Public content page with editorial section, content grid, team or story, faq sections.",
+      "discoveredFrom": "https://taito.ai/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Agents that run work end to end",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 227,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 180,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Workflows you define once and run forever",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1495,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 994,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ready-made agents",
+              "Slack agent",
+              "Every agent run, visible"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Works with your team's tools",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2484,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2299,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Data sources",
+              "Triggers from your other tools",
+              "Payroll, storage, and eSign"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Where the agent is most useful",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3384,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3440,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Improvised onboarding for every new hire",
+              "One-off data questions take a whole afternoon",
+              "Review preparation rebuilt by hand every quarter"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "An HR hire vs. Taito.ai",
+          "observation": "Exposes 2 recorded controls. Contains table. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "table"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3899,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4256,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Source: BLS ECEC Q4 2025, Glassdoor 2026",
+              "type": "button"
+            },
+            {
+              "label": "Source: McLean & Company, 2024",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Groups 6 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4688,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5280,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What can agents access?",
+              "What happens when an agent is wrong?",
+              "Where can we see what agents did?",
+              "Do you train on our data?",
+              "Can we restrict which integrations agents can use?",
+              "Do we need to build the workflows?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Agents work across every feature",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5522,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6172,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "People directory",
+              "Time off and attendance",
+              "Documents and eSign"
+            ]
+          },
+          "controls": [
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6028,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7048,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start free trial",
+              "type": "link"
+            },
+            {
+              "label": "Taito.ai home",
+              "type": "link"
+            },
+            {
+              "label": "People directory",
+              "type": "link"
+            },
+            {
+              "label": "Time off and attendance",
+              "type": "link"
+            },
+            {
+              "label": "Documents and eSign",
+              "type": "link"
+            },
+            {
+              "label": "Performance",
+              "type": "link"
+            },
+            {
+              "label": "Engagement",
+              "type": "link"
+            },
+            {
+              "label": "Agents",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "For founders",
+              "type": "link"
+            },
+            {
+              "label": "For people leaders",
+              "type": "link"
+            },
+            {
+              "label": "For operators",
+              "type": "link"
+            },
+            {
+              "label": "For startups",
+              "type": "link"
+            },
+            {
+              "label": "For SMBs",
+              "type": "link"
+            },
+            {
+              "label": "MCP use cases",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Compliance",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6961,
+          "mobileHeightPx": 8639
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://taito.ai/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 8,
+        "attempts": [
+          {
+            "url": "https://hris.taito.ai/auth/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://hris.taito.ai/signup",
+            "type": "signup",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://taito.ai/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://taito.ai/solutions/small-business",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://taito.ai/integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://taito.ai/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://taito.ai/company",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://taito.ai/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 19,
+        "attempts": [
+          {
+            "url": "https://hris.taito.ai/signup",
+            "type": "signup",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://taito.ai/mcp-use-cases",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "mcp-use-cases"
+          },
+          {
+            "url": "https://taito.ai/solutions/startups",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "solutions-startups"
+          },
+          {
+            "url": "https://taito.ai/security",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "security"
+          },
+          {
+            "url": "https://taito.ai/people-directory",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "people-directory"
+          },
+          {
+            "url": "https://taito.ai/time-off-attendance",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "time-off-attendance"
+          },
+          {
+            "url": "https://taito.ai/performance",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "performance"
+          },
+          {
+            "url": "https://taito.ai/engagement",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://taito.ai/documents",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "documents"
+          },
+          {
+            "url": "https://taito.ai/agents",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "agents"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 22,
+        "attempts": [
+          {
+            "url": "https://hris.taito.ai/signup",
+            "type": "signup",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://taito.ai/mcp-use-cases",
+            "type": "product",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://taito.ai/solutions/startups",
+            "type": "product",
+            "outcome": "no-visible-content"
+          }
+        ]
+      }
+    }
+  }
 }

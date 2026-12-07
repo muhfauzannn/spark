@@ -153,6 +153,62 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Auto",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Download",
+              "type": "link"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Routing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Free company benchmark",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
             }
           ]
         },
@@ -170,9 +226,7 @@
           "layout": {
             "desktop": {
               "anchorY": 165,
-              "wrapperWidthPx": 1198,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1198
             },
             "mobile": {
               "anchorY": 133,
@@ -185,7 +239,17 @@
               "eligible AI subscriptions",
               "models outside your plans"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "eligible AI subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "models outside your plans",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -201,9 +265,7 @@
           "layout": {
             "desktop": {
               "anchorY": 510,
-              "wrapperWidthPx": 1198,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 329
             },
             "mobile": {
               "anchorY": 515,
@@ -223,8 +285,102 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Pro",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 510,
+              "wrapperWidthPx": 301
+            },
+            "mobile": {
+              "anchorY": 1030,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Free",
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Go Pro",
+              "type": "link"
+            },
+            {
+              "label": "Get Started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Enterprise",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 510,
+              "wrapperWidthPx": 1198,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1582,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Free",
+              "Pro"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            },
+            {
+              "label": "Go Pro",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -240,9 +396,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1378,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1200
             },
             "mobile": {
               "anchorY": 2402,
@@ -258,8 +412,25 @@
             ],
             "present": [
               "tables"
+            ],
+            "media": [
+              "table"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get in touch",
+              "type": "link"
+            },
+            {
+              "label": "Auto and LiteLLM",
+              "type": "link"
+            },
+            {
+              "label": "Auto and OpenRouter",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -332,6 +503,38 @@
             {
               "type": "disclosure",
               "label": "How does the free week of Pro work?"
+            },
+            {
+              "label": "support@autorouter.com",
+              "type": "link"
+            },
+            {
+              "label": "How much does Auto cost?",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need a subscription?",
+              "type": "summary"
+            },
+            {
+              "label": "What runs on my plan, and what uses Pro’s usage?",
+              "type": "summary"
+            },
+            {
+              "label": "How are paid models billed?",
+              "type": "summary"
+            },
+            {
+              "label": "Does Auto charge per API call or a flat monthly fee?",
+              "type": "summary"
+            },
+            {
+              "label": "Does Auto have seat or team pricing?",
+              "type": "summary"
+            },
+            {
+              "label": "Is Auto the same as LiteLLM’s Auto Router?",
+              "type": "summary"
             }
           ]
         },
@@ -351,15 +554,11 @@
           "layout": {
             "desktop": {
               "anchorY": 3014,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1200
             },
             "mobile": {
               "anchorY": 4657,
-              "wrapperWidthPx": 390,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -374,16 +573,94 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Privacy choices"
+            },
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "Routing and insights",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Mode",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "All supported apps",
+              "type": "link"
+            },
+            {
+              "label": "Plugin setup",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Updates",
+              "type": "link"
+            },
+            {
+              "label": "Comparisons",
+              "type": "link"
+            },
+            {
+              "label": "Research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "Savings calculator",
+              "type": "link"
+            },
+            {
+              "label": "Cost per PR calculator",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4042,
+          "mobileHeightPx": 5765
+        }
+      }
     },
     {
       "id": "integrations",
@@ -457,14 +734,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 261,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 1847,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 209,
-              "wrapperWidthPx": 390
+              "anchorY": 3509,
+              "wrapperWidthPx": 374
             }
           },
           "anchor": "hero-title",
@@ -502,6 +777,14 @@
             {
               "type": "button",
               "label": "Terminal"
+            },
+            {
+              "label": "Download for free",
+              "type": "link"
+            },
+            {
+              "label": "See every app",
+              "type": "link"
             }
           ]
         },
@@ -518,14 +801,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1324,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 13686,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 1258,
-              "wrapperWidthPx": 390
+              "anchorY": 7056,
+              "wrapperWidthPx": 374
             }
           },
           "anchor": "plugins-title",
@@ -542,7 +823,17 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "The ChatGPT plugin",
+              "type": "link"
+            },
+            {
+              "label": "Install from GitHub",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -557,14 +848,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2167,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "anchorY": 24051,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 2687,
-              "wrapperWidthPx": 390
+              "anchorY": 10233,
+              "wrapperWidthPx": 374
             }
           },
           "anchor": "apps-title",
@@ -576,7 +865,8 @@
               "Claude Desktop",
               "T3 Code",
               "Terminal",
-              "OpenCode"
+              "OpenCode",
+              "Pi"
             ],
             "links": [
               "Claude Opus 5.5 on your Claude plan Moved billing onto the…",
@@ -591,7 +881,41 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Claude Opus 5.5on your Claude plan Moved billing onto the ledger client and updated the six call",
+              "type": "link"
+            },
+            {
+              "label": "GPT-6.1 Solon your ChatGPT plan The test waits on a timer CI runs slower. I swapped it for a fak",
+              "type": "link"
+            },
+            {
+              "label": "Gemini 3.1 Prothrough Auto Renamed it in the routes, the models and the tests. Plan, @ for conte",
+              "type": "link"
+            },
+            {
+              "label": "GPT-6.1 Solon your ChatGPT plan Three steps: add the new columns, backfill in batches, then swit",
+              "type": "link"
+            },
+            {
+              "label": "Claude Sonnet 5.5on your Claude plan Added cursor pagination with 50 sessions a page. Ask anythi",
+              "type": "link"
+            },
+            {
+              "label": "GPT-6 Astraon your ChatGPT plan Upgraded the client and fixed three renamed methods. > Try \"writ",
+              "type": "link"
+            },
+            {
+              "label": "OpenCode /modelsAuto OpenCode Enable OpenCode, then pick Auto with /models. OpenCode’s own provi",
+              "type": "link"
+            },
+            {
+              "label": "Pi /modelAuto Pi Enable Pi, then pick Auto with /model, with no restart. Pi’s own sign-ins stay ",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -606,16 +930,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3788,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 51053,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 6530,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 18731,
+              "wrapperWidthPx": 374
             }
           },
           "anchor": "setup-title",
@@ -639,14 +959,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4708,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 51455,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 7765,
-              "wrapperWidthPx": 390
+              "anchorY": 19241,
+              "wrapperWidthPx": 374
             }
           },
           "anchor": "changes-title",
@@ -659,7 +977,13 @@
               "lists",
               "code blocks"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read about credentials and permissions.",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -674,12 +998,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5454,
-              "wrapperWidthPx": 1200
+              "anchorY": 51906,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 8688,
-              "wrapperWidthPx": 390
+              "anchorY": 19764,
+              "wrapperWidthPx": 374
             }
           },
           "anchor": "closing-title",
@@ -691,7 +1015,17 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -708,16 +1042,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5812,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 52158,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 9031,
-              "wrapperWidthPx": 390,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "anchorY": 20070,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -735,10 +1065,85 @@
             {
               "type": "disclosure",
               "label": "Privacy choices"
+            },
+            {
+              "label": "Subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "Routing and insights",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Mode",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "All supported apps",
+              "type": "link"
+            },
+            {
+              "label": "Plugin setup",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Updates",
+              "type": "link"
+            },
+            {
+              "label": "Comparisons",
+              "type": "link"
+            },
+            {
+              "label": "Research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "Savings calculator",
+              "type": "link"
+            },
+            {
+              "label": "Cost per PR calculator",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 52626,
+          "mobileHeightPx": 20900
+        }
+      }
     },
     {
       "id": "about",
@@ -798,6 +1203,62 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Auto",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Download",
+              "type": "link"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Routing",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Free company benchmark",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
             }
           ]
         },
@@ -815,12 +1276,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 60,
-              "wrapperWidthPx": 1198
+              "anchorY": 61,
+              "wrapperWidthPx": 396
             },
             "mobile": {
               "anchorY": 60,
-              "wrapperWidthPx": 388
+              "wrapperWidthPx": 387
             }
           },
           "elements": {
@@ -830,7 +1291,25 @@
               "blog",
               "get support"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "other coding agents",
+              "type": "link"
+            },
+            {
+              "label": "research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "blog",
+              "type": "link"
+            },
+            {
+              "label": "get support",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -848,15 +1327,11 @@
           "layout": {
             "desktop": {
               "anchorY": 551,
-              "wrapperWidthPx": 1198,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1198
             },
             "mobile": {
               "anchorY": 558,
-              "wrapperWidthPx": 388,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 388
             }
           },
           "elements": {
@@ -871,16 +1346,94 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Privacy choices"
+            },
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "Routing and insights",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Mode",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "All supported apps",
+              "type": "link"
+            },
+            {
+              "label": "Plugin setup",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Updates",
+              "type": "link"
+            },
+            {
+              "label": "Comparisons",
+              "type": "link"
+            },
+            {
+              "label": "Research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "Savings calculator",
+              "type": "link"
+            },
+            {
+              "label": "Cost per PR calculator",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1579,
+          "mobileHeightPx": 1667
+        }
+      }
     },
     {
       "id": "resources",
@@ -942,186 +1495,6 @@
         },
         {
           "region": "main",
-          "type": "Hero",
-          "locate": "Auto Blog",
-          "observation": "This section exposes fields for Search posts and controls such as All, Claude Code, Guides. A measured desktop group uses 2 columns.",
-          "bestFor": "Helping visitors browse editorial, help, or release material.",
-          "tags": [
-            "hero",
-            "headline",
-            "primary actions",
-            "resources",
-            "search",
-            "button",
-            "disclosure"
-          ],
-          "layout": {
-            "desktop": {
-              "anchorY": 164,
-              "wrapperWidthPx": 1198,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
-            },
-            "mobile": {
-              "anchorY": 132,
-              "wrapperWidthPx": 388
-            }
-          },
-          "elements": {
-            "links": [
-              "the original research and datasets",
-              "OpenRouter",
-              "LiteLLM",
-              "Portkey",
-              "Requesty",
-              "Vercel AI Gateway",
-              "Claude Code Router"
-            ]
-          },
-          "fields": [
-            {
-              "type": "search",
-              "label": "Search posts",
-              "required": false
-            }
-          ],
-          "controls": [
-            {
-              "type": "button",
-              "label": "All"
-            },
-            {
-              "type": "button",
-              "label": "Claude Code"
-            },
-            {
-              "type": "button",
-              "label": "Guides"
-            },
-            {
-              "type": "button",
-              "label": "Costs"
-            },
-            {
-              "type": "button",
-              "label": "Models"
-            },
-            {
-              "type": "disclosure",
-              "label": "More"
-            }
-          ]
-        },
-        {
-          "region": "main",
-          "type": "Resource section",
-          "locate": "How to choose and change models in Codex and Claude Code",
-          "observation": "This section exposes subsections such as An open scorecard for benchmarking coding agents on your own…, How to see which model handled each turn, and what it cost and links including An open scorecard for benchmarking coding agents on your own…, How to see which model handled each turn, and what it cost, Browse all supported models.",
-          "bestFor": "Helping visitors browse editorial, help, or release material.",
-          "tags": [
-            "resources",
-            "articles",
-            "library"
-          ],
-          "layout": {
-            "desktop": {
-              "anchorY": 508,
-              "wrapperWidthPx": 303
-            },
-            "mobile": {
-              "anchorY": 645,
-              "wrapperWidthPx": 348
-            }
-          },
-          "elements": {
-            "headings": [
-              "An open scorecard for benchmarking coding agents on your own…",
-              "How to see which model handled each turn, and what it cost"
-            ],
-            "links": [
-              "An open scorecard for benchmarking coding agents on your own…",
-              "How to see which model handled each turn, and what it cost",
-              "Browse all supported models",
-              "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…",
-              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov…",
-              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding…"
-            ]
-          }
-        },
-        {
-          "region": "main",
-          "type": "Resource section",
-          "locate": "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding",
-          "observation": "This section exposes subsections such as Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding, Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding and links including Browse all supported models, Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…, Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov….",
-          "bestFor": "Helping visitors browse editorial, help, or release material.",
-          "tags": [
-            "resources",
-            "articles",
-            "library"
-          ],
-          "layout": {
-            "desktop": {
-              "anchorY": 1200,
-              "wrapperWidthPx": 303
-            },
-            "mobile": {
-              "anchorY": 1541,
-              "wrapperWidthPx": 348,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
-            }
-          },
-          "elements": {
-            "headings": [
-              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding",
-              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding"
-            ],
-            "links": [
-              "Browse all supported models",
-              "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…",
-              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov…",
-              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding…"
-            ],
-            "present": [
-              "video",
-              "lists"
-            ]
-          }
-        },
-        {
-          "region": "main",
-          "type": "Resource section",
-          "locate": "Grading coding agents: tests, rubrics or an LLM judge",
-          "observation": "This section exposes subsections such as How to use Codex in Cursor, How to test an AGENTS.md change before it reaches your team and links including How to use Codex in Cursor, How to test an AGENTS.md change before it reaches your team.",
-          "bestFor": "Helping visitors browse editorial, help, or release material.",
-          "tags": [
-            "resources",
-            "articles",
-            "library"
-          ],
-          "layout": {
-            "desktop": {
-              "anchorY": 1319,
-              "wrapperWidthPx": 303
-            },
-            "mobile": {
-              "anchorY": 1696,
-              "wrapperWidthPx": 348
-            }
-          },
-          "elements": {
-            "headings": [
-              "How to use Codex in Cursor",
-              "How to test an AGENTS.md change before it reaches your team"
-            ],
-            "links": [
-              "How to use Codex in Cursor",
-              "How to test an AGENTS.md change before it reaches your team"
-            ]
-          }
-        },
-        {
-          "region": "main",
           "type": "Resource section",
           "locate": "How Ramp, Cursor and Uber build AI coding benchmarks, and how…",
           "observation": "This section exposes subsections such as How to use Codex in Claude Code, How to use Claude Code in Cursor and links including How to use Codex in Claude Code, How to use Claude Code in Cursor.",
@@ -1154,6 +1527,493 @@
         },
         {
           "region": "main",
+          "type": "Hero",
+          "locate": "Auto Blog",
+          "observation": "This section exposes fields for Search posts and controls such as All, Claude Code, Guides. A measured desktop group uses 2 columns.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "resources",
+            "search",
+            "button",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1829,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3491,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "links": [
+              "the original research and datasets",
+              "OpenRouter",
+              "LiteLLM",
+              "Portkey",
+              "Requesty",
+              "Vercel AI Gateway",
+              "Claude Code Router"
+            ]
+          },
+          "fields": [
+            {
+              "label": "Search posts",
+              "type": "search",
+              "required": false
+            }
+          ],
+          "controls": [
+            {
+              "label": "All",
+              "type": "button"
+            },
+            {
+              "label": "Claude Code",
+              "type": "button"
+            },
+            {
+              "label": "Guides",
+              "type": "button"
+            },
+            {
+              "label": "Costs",
+              "type": "button"
+            },
+            {
+              "label": "Models",
+              "type": "button"
+            },
+            {
+              "type": "disclosure",
+              "label": "More"
+            },
+            {
+              "label": "the original research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "OpenRouter",
+              "type": "link"
+            },
+            {
+              "label": "LiteLLM",
+              "type": "link"
+            },
+            {
+              "label": "Portkey",
+              "type": "link"
+            },
+            {
+              "label": "Requesty",
+              "type": "link"
+            },
+            {
+              "label": "Vercel AI Gateway",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code Router",
+              "type": "link"
+            },
+            {
+              "label": "browse every comparison",
+              "type": "link"
+            },
+            {
+              "label": "More",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "How to choose and change models in Codex and Claude Code",
+          "observation": "This section exposes subsections such as An open scorecard for benchmarking coding agents on your own…, How to see which model handled each turn, and what it cost and links including An open scorecard for benchmarking coding agents on your own…, How to see which model handled each turn, and what it cost, Browse all supported models.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3430,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 4114,
+              "wrapperWidthPx": 334
+            }
+          },
+          "elements": {
+            "headings": [
+              "An open scorecard for benchmarking coding agents on your own…",
+              "How to see which model handled each turn, and what it cost"
+            ],
+            "links": [
+              "An open scorecard for benchmarking coding agents on your own…",
+              "How to see which model handled each turn, and what it cost",
+              "Browse all supported models",
+              "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…",
+              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov…",
+              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding…"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to choose and change models in Codex and Claude Code",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "An open scorecard for benchmarking coding agents on your own codebase",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3586,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 4452,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "An open scorecard for benchmarking coding agents on your own codebase",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "How to see which model handled each turn, and what it cost",
+          "observation": "Exposes 4 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "resources",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3741,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 4807,
+              "wrapperWidthPx": 334
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How to see which model handled each turn, and what it cost",
+              "type": "link"
+            },
+            {
+              "label": "An open scorecard for benchmarking coding agents on your own codebase",
+              "type": "link"
+            },
+            {
+              "label": "Browse all supported models",
+              "type": "link"
+            },
+            {
+              "label": "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov 12, 2026",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding",
+          "observation": "This section exposes subsections such as Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding, Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding and links including Browse all supported models, Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…, Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov….",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4607,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 5855,
+              "wrapperWidthPx": 294
+            }
+          },
+          "elements": {
+            "headings": [
+              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding",
+              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding"
+            ],
+            "links": [
+              "Browse all supported models",
+              "Gemini 4 Hydrogen vs Gemini 4 Argon: which to use for coding Nov…",
+              "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding Nov…",
+              "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding…"
+            ],
+            "present": [
+              "video",
+              "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Gemini 4 Carbon vs Gemini 4 Argon: which to use for coding",
+          "observation": "The visible landmark starts around y=5353 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5353,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 6657,
+              "wrapperWidthPx": 294
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Muse Ember vs Claude Haiku 5.5: Meta's low-cost model for coding",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6099,
+              "wrapperWidthPx": 1344
+            },
+            "mobile": {
+              "anchorY": 7459,
+              "wrapperWidthPx": 294
+            }
+          },
+          "elements": {
+            "headings": [
+              "Grading coding agents: tests, rubrics or an LLM judge"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Resource section",
+          "locate": "Grading coding agents: tests, rubrics or an LLM judge",
+          "observation": "This section exposes subsections such as How to use Codex in Cursor, How to test an AGENTS.md change before it reaches your team and links including How to use Codex in Cursor, How to test an AGENTS.md change before it reaches your team.",
+          "bestFor": "Helping visitors browse editorial, help, or release material.",
+          "tags": [
+            "resources",
+            "articles",
+            "library"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6185,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 7601,
+              "wrapperWidthPx": 334
+            }
+          },
+          "elements": {
+            "headings": [
+              "How to use Codex in Cursor",
+              "How to test an AGENTS.md change before it reaches your team"
+            ],
+            "links": [
+              "How to use Codex in Cursor",
+              "How to test an AGENTS.md change before it reaches your team"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Grading coding agents: tests, rubrics or an LLM judge",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How to use Codex in Cursor",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6322,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 7874,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "How to use Codex in Cursor",
+              "type": "link"
+            },
+            {
+              "label": "Grading coding agents: tests, rubrics or an LLM judge",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "How to test an AGENTS.md change before it reaches your team",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6478,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 8156,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "How to test an AGENTS.md change before it reaches your team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Ramp, Cursor and Uber build AI coding benchmarks, and how you can",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6616,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 8440,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "How Ramp, Cursor and Uber build AI coding benchmarks, and how you can",
+              "type": "link"
+            },
+            {
+              "label": "How to test an AGENTS.md change before it reaches your team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How to use Codex in Claude Code",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6772,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 8814,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "How to use Codex in Claude Code",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How to use Claude Code in Cursor",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6928,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 9160,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "How to use Claude Code in Cursor",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Resource section",
           "locate": "How do you build an AI coding benchmark for your company?",
           "observation": "This section exposes subsections such as Do model routers charge per call or a flat monthly fee?, Which Portkey alternative fits your coding agents? and links including Do model routers charge per call or a flat monthly fee?, Which Portkey alternative fits your coding agents?.",
@@ -1165,12 +2025,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1751,
-              "wrapperWidthPx": 303
+              "anchorY": 7084,
+              "wrapperWidthPx": 1384
             },
             "mobile": {
-              "anchorY": 2871,
-              "wrapperWidthPx": 348
+              "anchorY": 9470,
+              "wrapperWidthPx": 334
             }
           },
           "elements": {
@@ -1182,7 +2042,75 @@
               "Do model routers charge per call or a flat monthly fee?",
               "Which Portkey alternative fits your coding agents?"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "How do you build an AI coding benchmark for your company?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Do model routers charge per call or a flat monthly fee?",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7221,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 9725,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "Do model routers charge per call or a flat monthly fee?",
+              "type": "link"
+            },
+            {
+              "label": "How do you build an AI coding benchmark for your company?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Which Portkey alternative fits your coding agents?",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7359,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 10017,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "Which Portkey alternative fits your coding agents?",
+              "type": "link"
+            },
+            {
+              "label": "Do model routers charge per call or a flat monthly fee?",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1197,12 +2125,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1967,
-              "wrapperWidthPx": 303
+              "anchorY": 7497,
+              "wrapperWidthPx": 1384
             },
             "mobile": {
-              "anchorY": 3491,
-              "wrapperWidthPx": 348
+              "anchorY": 10255,
+              "wrapperWidthPx": 334
             }
           },
           "elements": {
@@ -1214,7 +2142,71 @@
               "Gemini CLI vs Claude Code: which terminal agent to use",
               "Google Antigravity vs Claude Code: which agent to use"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Kiro vs Claude Code: which AI coding tool to use",
+              "type": "link"
+            },
+            {
+              "label": "Which Portkey alternative fits your coding agents?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Gemini CLI vs Claude Code: which terminal agent to use",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7653,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 10565,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "Gemini CLI vs Claude Code: which terminal agent to use",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Google Antigravity vs Claude Code: which agent to use",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7809,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 10875,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "Google Antigravity vs Claude Code: which agent to use",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1229,12 +2221,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2183,
-              "wrapperWidthPx": 303
+              "anchorY": 7964,
+              "wrapperWidthPx": 1384
             },
             "mobile": {
-              "anchorY": 4111,
-              "wrapperWidthPx": 348
+              "anchorY": 11202,
+              "wrapperWidthPx": 334
             }
           },
           "elements": {
@@ -1246,7 +2238,71 @@
               "GitHub Copilot vs Claude Code: which to use, and how to use both",
               "Gemini 4 Neon for coding: price, benchmarks and how to use it"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "When do Claude Code, Codex and Cursor usage limits reset?",
+              "type": "link"
+            },
+            {
+              "label": "Google Antigravity vs Claude Code: which agent to use",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "GitHub Copilot vs Claude Code: which to use, and how to use both",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8120,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 11530,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "GitHub Copilot vs Claude Code: which to use, and how to use both",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Gemini 4 Neon for coding: price, benchmarks and how to use it",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8276,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 11868,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "Gemini 4 Neon for coding: price, benchmarks and how to use it",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1261,12 +2317,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2399,
-              "wrapperWidthPx": 303
+              "anchorY": 8432,
+              "wrapperWidthPx": 1384
             },
             "mobile": {
-              "anchorY": 4731,
-              "wrapperWidthPx": 348
+              "anchorY": 12206,
+              "wrapperWidthPx": 334
             }
           },
           "elements": {
@@ -1278,7 +2334,71 @@
               "How much is a Claude or ChatGPT plan worth per model?",
               "CodexBar alternatives for Codex and Claude Code limits"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Not Diamond alternatives for model routing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How much is a Claude or ChatGPT plan worth per model?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8588,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 12516,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "How much is a Claude or ChatGPT plan worth per model?",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CodexBar alternatives for Codex and Claude Code limits",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8743,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 12889,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "CodexBar alternatives for Codex and Claude Code limits",
+              "type": "link"
+            },
+            {
+              "label": "How much is a Claude or ChatGPT plan worth per model?",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1293,12 +2413,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2615,
-              "wrapperWidthPx": 303
+              "anchorY": 8881,
+              "wrapperWidthPx": 1384
             },
             "mobile": {
-              "anchorY": 5330,
-              "wrapperWidthPx": 348
+              "anchorY": 13163,
+              "wrapperWidthPx": 334
             }
           },
           "elements": {
@@ -1311,7 +2431,79 @@
               "CLIProxyAPI alternatives for Codex and Claude Code",
               "Load more"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "ZenMux alternatives for Codex and Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "CodexBar alternatives for Codex and Claude Code limits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Magpie alternatives for Codex and Claude Code",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9019,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 13437,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "Magpie alternatives for Codex and Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "ZenMux alternatives for Codex and Claude Code",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CLIProxyAPI alternatives for Codex and Claude Code",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9157,
+              "wrapperWidthPx": 1384
+            },
+            "mobile": {
+              "anchorY": 13729,
+              "wrapperWidthPx": 334
+            }
+          },
+          "controls": [
+            {
+              "label": "CLIProxyAPI alternatives for Codex and Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Magpie alternatives for Codex and Claude Code",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1328,16 +2520,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3023,
-              "wrapperWidthPx": 1198,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 9327,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 6150,
-              "wrapperWidthPx": 388,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "anchorY": 14071,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -1358,10 +2546,1079 @@
             {
               "type": "disclosure",
               "label": "Privacy choices"
+            },
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "Routing and insights",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Mode",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "All supported apps",
+              "type": "link"
+            },
+            {
+              "label": "Plugin setup",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Updates",
+              "type": "link"
+            },
+            {
+              "label": "Comparisons",
+              "type": "link"
+            },
+            {
+              "label": "Research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "Savings calculator",
+              "type": "link"
+            },
+            {
+              "label": "Cost per PR calculator",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9983,
+          "mobileHeightPx": 15107
+        }
+      }
+    },
+    {
+      "id": "subscriptions",
+      "type": "pricing",
+      "url": "https://auto.sh/subscriptions",
+      "title": "Subscriptions",
+      "summary": "Public pricing page with editorial section, content group sections.",
+      "discoveredFrom": "https://auto.sh/pricing",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Stack every plan you have.",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1829,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3491,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Download for free",
+              "type": "link"
+            },
+            {
+              "label": "Compare plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Put every plan to work.",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3542,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4208,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Settings"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Codex usage limits",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code usage limits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Settings",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4346,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Settings"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Account rotation mode",
+              "type": "button"
+            },
+            {
+              "label": "Codex usage limits",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code usage limits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About twice the work per plan.",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5470,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 5176,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Sessions and credits",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6021,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Stay in the same session."
+            ]
+          },
+          "controls": [
+            {
+              "label": "See supported apps.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "In the apps you already use.",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6350,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 5903,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Stay in the same session."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Credits only past your plans.",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7971,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 6528,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Credits only past your plans."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Free for two. Pro for more.",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10977,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 7452,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Compare plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Free",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11231,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 7760,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Free",
+              "Pro First week free",
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            },
+            {
+              "label": "Start your free week",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            },
+            {
+              "label": "Compare plans",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Models change. Your setup doesn’t.",
+          "observation": "Exposes 11 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13019,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 9746,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "See every turn The model that ran it, why, and which plan paid.",
+              "type": "button"
+            },
+            {
+              "label": "Watch every plan What’s left on each, and when it resets.",
+              "type": "button"
+            },
+            {
+              "label": "Keep your rules New models arrive. Your rules carry over.",
+              "type": "button"
+            },
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Get in touch",
+              "type": "link"
+            },
+            {
+              "label": "Which plans can I connect?",
+              "type": "summary"
+            },
+            {
+              "label": "What happens when a plan runs out?",
+              "type": "summary"
+            },
+            {
+              "label": "Can a reply stop at a limit?",
+              "type": "summary"
+            },
+            {
+              "label": "How do the rotation modes differ?",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need a subscription?",
+              "type": "summary"
+            },
+            {
+              "label": "Does Auto earn anything on my plans?",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13408,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 10198,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "Routing and insights",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Mode",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "All supported apps",
+              "type": "link"
+            },
+            {
+              "label": "Plugin setup",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Updates",
+              "type": "link"
+            },
+            {
+              "label": "Comparisons",
+              "type": "link"
+            },
+            {
+              "label": "Research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "Savings calculator",
+              "type": "link"
+            },
+            {
+              "label": "Cost per PR calculator",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 14064,
+          "mobileHeightPx": 11234
+        }
+      }
+    },
+    {
+      "id": "integrations-codex",
+      "type": "integrations",
+      "url": "https://auto.sh/integrations/codex",
+      "title": "Codex",
+      "summary": "Public integrations page with editorial section, content group sections.",
+      "discoveredFrom": "https://auto.sh/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Auto",
+              "type": "link"
+            },
+            {
+              "label": "Download",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Auto for Codex",
+          "observation": "Exposes 4 recorded controls. Contains table, img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "table",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1829,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 133,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "table",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download for free",
+              "type": "link"
+            },
+            {
+              "label": "See setup",
+              "type": "link"
+            },
+            {
+              "label": "every supported app",
+              "type": "link"
+            },
+            {
+              "label": "every coding agent in the terminal",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "One block in config.toml",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3151,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "One block in config.toml"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "One profile for app and CLI",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3356,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "One profile for app and CLI"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Your default comes back",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3562,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Your default comes back"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Limits",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3743,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "Limits"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Set up Codex",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14832,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2167,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "In Auto",
+              "In Codex"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download Auto",
+              "type": "link"
+            },
+            {
+              "label": "every supported app",
+              "type": "link"
+            },
+            {
+              "label": "every coding agent in the terminal",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "What changes in Codex",
+          "observation": "Groups 4 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15108,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2989,
+              "wrapperWidthPx": 388
+            }
+          },
+          "elements": {
+            "headings": [
+              "One block in config.toml",
+              "One profile for app and CLI",
+              "Your default comes back",
+              "Limits"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download Auto",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Questions",
+          "observation": "Exposes 9 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15558,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4094,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Does Auto work with Codex?",
+              "type": "summary"
+            },
+            {
+              "label": "How do I pick AutoRouter in Codex?",
+              "type": "summary"
+            },
+            {
+              "label": "Which plans can I use in Codex?",
+              "type": "summary"
+            },
+            {
+              "label": "Can I use Claude models in Codex?",
+              "type": "summary"
+            },
+            {
+              "label": "What does Auto change in config.toml?",
+              "type": "summary"
+            },
+            {
+              "label": "Do I need to restart Codex?",
+              "type": "summary"
+            },
+            {
+              "label": "Why is Auto missing from the Codex model picker?",
+              "type": "summary"
+            },
+            {
+              "label": "Does it work on Windows or Linux?",
+              "type": "summary"
+            },
+            {
+              "label": "What does it cost?",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Pick AutoRouter in Codex",
+          "observation": "Exposes 2 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15976,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4950,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Every supported app",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16344,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 5455,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Download for macOS",
+              "type": "link"
+            },
+            {
+              "label": "Subscriptions",
+              "type": "link"
+            },
+            {
+              "label": "Routing and insights",
+              "type": "link"
+            },
+            {
+              "label": "Models",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Mode",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Codex",
+              "type": "link"
+            },
+            {
+              "label": "Claude Code",
+              "type": "link"
+            },
+            {
+              "label": "Cursor",
+              "type": "link"
+            },
+            {
+              "label": "All supported apps",
+              "type": "link"
+            },
+            {
+              "label": "Plugin setup",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Updates",
+              "type": "link"
+            },
+            {
+              "label": "Comparisons",
+              "type": "link"
+            },
+            {
+              "label": "Research and datasets",
+              "type": "link"
+            },
+            {
+              "label": "Savings calculator",
+              "type": "link"
+            },
+            {
+              "label": "Cost per PR calculator",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 17000,
+          "mobileHeightPx": 6563
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://auto.sh/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://auto.sh/sign-in",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://auto.sh/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://auto.sh/integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://auto.sh/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://auto.sh/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 55,
+        "attempts": [
+          {
+            "url": "https://auto.sh/sign-in",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://auto.sh/subscriptions",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "subscriptions"
+          },
+          {
+            "url": "https://auto.sh/integrations/codex",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations-codex"
+          }
+        ]
+      }
+    }
+  }
 }

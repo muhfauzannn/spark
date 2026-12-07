@@ -3,11 +3,125 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://telescope.fyi/login",
+      "pageId": "login"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://telescope.fyi/login",
+      "title": "LOGIN",
+      "summary": "Public login page with sign-in form sections.",
+      "discoveredFrom": "https://telescope.fyi/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Telescope",
+          "observation": "Shows 1 form fields. Exposes 5 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Continue",
+              "type": "button"
+            },
+            {
+              "label": "Terms of Use",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Code of Conduct",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://telescope.fyi/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://telescope.fyi/login",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "login"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

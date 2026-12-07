@@ -9,5 +9,240 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "projects",
+      "type": "work",
+      "url": "https://thomasthorstensson.com/projects",
+      "title": "Projects",
+      "summary": "Public work page with work gallery sections.",
+      "discoveredFrom": "https://thomasthorstensson.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Projects",
+          "observation": "The visible landmark starts around y=795 px in the inspected viewport.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 795,
+              "wrapperWidthPx": 319
+            },
+            "mobile": {
+              "anchorY": 769,
+              "wrapperWidthPx": 214
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://thomasthorstensson.com/about",
+      "title": "About",
+      "summary": "Public about page with editorial section sections.",
+      "discoveredFrom": "https://thomasthorstensson.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About",
+          "observation": "The visible landmark starts around y=795 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 795,
+              "wrapperWidthPx": 231
+            },
+            "mobile": {
+              "anchorY": 769,
+              "wrapperWidthPx": 155
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9369,
+              "wrapperWidthPx": 1408
+            },
+            "mobile": {
+              "anchorY": 8299,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Photography",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10269,
+          "mobileHeightPx": 9143
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://thomasthorstensson.com/contact",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://thomasthorstensson.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Contact",
+          "observation": "The visible landmark starts around y=795 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 795,
+              "wrapperWidthPx": 304
+            },
+            "mobile": {
+              "anchorY": 769,
+              "wrapperWidthPx": 204
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "blog",
+      "type": "blog",
+      "url": "https://thomasthorstensson.com/blog",
+      "title": "Blog",
+      "summary": "Public blog page with editorial section sections.",
+      "discoveredFrom": "https://thomasthorstensson.com/projects",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Blog",
+          "observation": "The visible landmark starts around y=795 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 795,
+              "wrapperWidthPx": 177
+            },
+            "mobile": {
+              "anchorY": 769,
+              "wrapperWidthPx": 118
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1800,
+          "mobileHeightPx": 1688
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://thomasthorstensson.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://thomasthorstensson.com/projects",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "projects"
+          },
+          {
+            "url": "https://thomasthorstensson.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://thomasthorstensson.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://thomasthorstensson.com/blog",
+            "type": "blog",
+            "outcome": "verified",
+            "pageId": "blog"
+          }
+        ]
+      }
+    }
+  }
 }

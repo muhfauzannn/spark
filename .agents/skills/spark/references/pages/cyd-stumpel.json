@@ -9,5 +9,5052 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://cydstumpel.nl/about/",
+      "title": "About",
+      "summary": "Public about page with hero, media section, content grid, content group sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "CREATIVE DEVELOPER",
+          "observation": "The visible landmark starts around y=24 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 24,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "I’m a creative developer & teacher from Amsterdam, the Netherlands. I creat",
+          "observation": "Exposes 1 recorded controls. Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 330,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 207,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "frontend design & development",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "From STUDIO SALLALI small studio’s and SOPHIE ZWARTKRUIS freelancers to BRO",
+          "observation": "Exposes 6 recorded controls. Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 846,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 942,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "STUDIO SALLALI small studio’s",
+              "type": "link"
+            },
+            {
+              "label": "SOPHIE ZWARTKRUIS freelancers",
+              "type": "link"
+            },
+            {
+              "label": "BROED campaigns",
+              "type": "link"
+            },
+            {
+              "label": "TALPA STUDIOS large international companies,",
+              "type": "link"
+            },
+            {
+              "label": "START A PROJECT",
+              "type": "link"
+            },
+            {
+              "label": "frontend design & development",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Sharing knowledge is a big part of what I like about being a developer, fro",
+          "observation": "Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1203,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1466,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MORE ABOUT MY SPEAKING ENGAGEMENTS",
+              "type": "link"
+            },
+            {
+              "label": "TALPA STUDIOS large international companies,",
+              "type": "link"
+            },
+            {
+              "label": "START A PROJECT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Conferences & meetups",
+          "observation": "Groups 9 supporting headings or labels. Exposes 8 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1747,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2081,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "TBD",
+              "Web Meetup (met W3C en Fronteers)",
+              "Prefers Enhanced Motion",
+              "You might not need JavaScript",
+              "You might not need JS",
+              "CSS tried to come for my job",
+              "Modern CSS for Creative Developers",
+              "A creative developer’s guide to creating accessible, award winning websites",
+              "Creative Development for dummies – how to make your animations ✨pop✨"
+            ]
+          },
+          "controls": [
+            {
+              "label": "TICKETS",
+              "type": "link"
+            },
+            {
+              "label": "Web Meetup (met W3C en Fronteers)",
+              "type": "summary"
+            },
+            {
+              "label": "FREE TICKETS",
+              "type": "link"
+            },
+            {
+              "label": "You might not need JS",
+              "type": "summary"
+            },
+            {
+              "label": "CSS tried to come for my job",
+              "type": "summary"
+            },
+            {
+              "label": "Modern CSS for Creative Developers",
+              "type": "summary"
+            },
+            {
+              "label": "A creative developer’s guide to creating accessible, award winning websites",
+              "type": "summary"
+            },
+            {
+              "label": "Creative Development for dummies – how to make your animations ✨pop✨",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Recognitions",
+          "observation": "Groups 11 supporting headings or labels. Exposes 13 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3151,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3613,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Smashing Magazine",
+              "Portfolio 2025 – Cyd Stumpel",
+              "Independent of the Year nominee",
+              "BROED",
+              "The KOTAVERSE",
+              "Featured in the GSAP 2023 showreel",
+              "Featured in the GSAP 2022 showreel",
+              "Athlon",
+              "Page – Futures Design – WordPress ist nicht wegzudenken",
+              "Portfolio 2022",
+              "Jury member"
+            ]
+          },
+          "controls": [
+            {
+              "label": "PERSON OF THE WEEK 😎",
+              "type": "link"
+            },
+            {
+              "label": "AWWWARDS SITE OF THE DAY",
+              "type": "link"
+            },
+            {
+              "label": "FWA OF THE DAY",
+              "type": "link"
+            },
+            {
+              "label": "2023 GSAP SHOWREEL",
+              "type": "link"
+            },
+            {
+              "label": "2022 GSAP SHOWREEL",
+              "type": "link"
+            },
+            {
+              "label": "CSS DESIGN AWARDS",
+              "type": "link"
+            },
+            {
+              "label": "PAGE 10.2022",
+              "type": "link"
+            },
+            {
+              "label": "SITE OF THE DAY – AWWWARDS",
+              "type": "link"
+            },
+            {
+              "label": "AWWWARDS",
+              "type": "link"
+            },
+            {
+              "label": "WEB DEVELOPMENT SERVICE AVAILABLE NOVEMBER 2026 CREATIVE DEVELOPMENT FRONT-END DEVELOPMENT SERVI",
+              "type": "summary"
+            },
+            {
+              "label": "CONSULTANCY SERVICE WEB DEVELOPMENT ACCESSIBILITY ANIMATION GSAP THREE.JS MODERNIZING NATIVE TEC",
+              "type": "summary"
+            },
+            {
+              "label": "SPEAKING CONFERENCES MEETUPS WORKSHOPS COMPANY TALKS CONFERENCES MEETUPS WORKSHOPS COMPANY TALKS",
+              "type": "summary"
+            },
+            {
+              "label": "Creative Development for dummies – how to make your animations ✨pop✨",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "WEB DEVELOPMENT",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5024,
+              "wrapperWidthPx": 447
+            },
+            "mobile": {
+              "anchorY": 5331,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "CONSULTANCY",
+              "SPEAKING"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "WEB DEVELOPMENT SERVICE AVAILABLE NOVEMBER 2026 CREATIVE DEVELOPMENT FRONT-END DEVELOPMENT SERVI",
+              "type": "summary"
+            },
+            {
+              "label": "CONSULTANCY SERVICE WEB DEVELOPMENT ACCESSIBILITY ANIMATION GSAP THREE.JS MODERNIZING NATIVE TEC",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CONSULTANCY",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5024,
+              "wrapperWidthPx": 446
+            },
+            "mobile": {
+              "anchorY": 5787,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "WEB DEVELOPMENT",
+              "SPEAKING"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CONSULTANCY SERVICE WEB DEVELOPMENT ACCESSIBILITY ANIMATION GSAP THREE.JS MODERNIZING NATIVE TEC",
+              "type": "summary"
+            },
+            {
+              "label": "SPEAKING CONFERENCES MEETUPS WORKSHOPS COMPANY TALKS CONFERENCES MEETUPS WORKSHOPS COMPANY TALKS",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "SPEAKING",
+          "observation": "Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5033,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6245,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "WEB DEVELOPMENT SERVICE AVAILABLE NOVEMBER 2026 CREATIVE DEVELOPMENT FRONT-END DEVELOPMENT SERVI",
+              "type": "summary"
+            },
+            {
+              "label": "CONSULTANCY SERVICE WEB DEVELOPMENT ACCESSIBILITY ANIMATION GSAP THREE.JS MODERNIZING NATIVE TEC",
+              "type": "summary"
+            },
+            {
+              "label": "SPEAKING CONFERENCES MEETUPS WORKSHOPS COMPANY TALKS CONFERENCES MEETUPS WORKSHOPS COMPANY TALKS",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5705,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6710,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6473,
+          "mobileHeightPx": 7380
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://cydstumpel.nl/contact/",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CONTACT",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "My services include leading-, collaborating- and consulting on web developm",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 330,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 923,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 929,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1690,
+          "mobileHeightPx": 1600
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "type": "work",
+      "url": "https://cydstumpel.nl/archive/",
+      "title": "ALL WORK",
+      "summary": "Public work page with hero, content group, content grid sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "ALL WORK",
+          "observation": "The visible landmark starts around y=43 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 43,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CLUB NAR",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "CLUB NAR"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Club NAR",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "ROTGANS MEDIA HOUSE",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 620,
+              "wrapperWidthPx": 363
+            }
+          },
+          "elements": {
+            "headings": [
+              "ROTGANS MEDIA HOUSE"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rotgans Media House",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "DE VISDEURBEL",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 719,
+              "wrapperWidthPx": 264
+            },
+            "mobile": {
+              "anchorY": 999,
+              "wrapperWidthPx": 360
+            }
+          },
+          "elements": {
+            "headings": [
+              "DE VISDEURBEL",
+              "ROTGANS MEDIA HOUSE",
+              "CLUB NAR"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Club NAR",
+              "type": "link"
+            },
+            {
+              "label": "Rotgans Media House",
+              "type": "link"
+            },
+            {
+              "label": "De Visdeurbel",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "RIDE OUT AMSTERDAM",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1179,
+              "wrapperWidthPx": 221
+            },
+            "mobile": {
+              "anchorY": 2145,
+              "wrapperWidthPx": 337
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOPHIE ZWARTKRUIS",
+              "BROED",
+              "RIDE OUT AMSTERDAM"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ride Out Amsterdam",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SOPHIE ZWARTKRUIS",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1380,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOPHIE ZWARTKRUIS"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sophie Zwartkruis",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "THE KOTAVERSE",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1643,
+              "wrapperWidthPx": 196
+            },
+            "mobile": {
+              "anchorY": 2531,
+              "wrapperWidthPx": 320
+            }
+          },
+          "elements": {
+            "headings": [
+              "STUDIO SALLALI",
+              "TALPA STUDIOS",
+              "THE KOTAVERSE"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The KOTAVERSE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "BROED",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1761,
+              "wrapperWidthPx": 348
+            }
+          },
+          "elements": {
+            "headings": [
+              "BROED"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "BROED",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "STUDIO MOAN",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2115,
+              "wrapperWidthPx": 196
+            },
+            "mobile": {
+              "anchorY": 3697,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "STUDIO MOAN"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Studio MOAN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "STUDIO SALLALI",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2920,
+              "wrapperWidthPx": 298
+            }
+          },
+          "elements": {
+            "headings": [
+              "STUDIO SALLALI"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Studio Sallali",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "TALPA STUDIOS",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3313,
+              "wrapperWidthPx": 268
+            }
+          },
+          "elements": {
+            "headings": [
+              "TALPA STUDIOS"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Talpa Studios",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2306,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4020,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3073,
+          "mobileHeightPx": 4691
+        }
+      }
+    },
+    {
+      "id": "work-club-nar",
+      "type": "case-study",
+      "url": "https://cydstumpel.nl/work/club-nar/",
+      "title": "Club NAR",
+      "summary": "Public case-study page with hero, content grid, content group, editorial section sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "CLUB NAR",
+          "observation": "The visible landmark starts around y=6 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Nar is a bar, club, restaurant, podium, festival, gallery and exhibition sp",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1121,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "NAR",
+              "type": "link"
+            },
+            {
+              "label": "Sjors Bazelier",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "ROTGANS MEDIA HOUSE",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2047,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "ROTGANS MEDIA HOUSE",
+              "NEXT CASE:"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rotgans Media House",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "STUDIO MOAN",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2446,
+              "wrapperWidthPx": 365
+            }
+          },
+          "elements": {
+            "headings": [
+              "STUDIO MOAN"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Studio MOAN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3004,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1722,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "video"
+            ],
+            "headings": [
+              "PREVIOUS CASE:",
+              "NEXT CASE:",
+              "STUDIO MOAN",
+              "ROTGANS MEDIA HOUSE"
+            ]
+          },
+          "controls": [
+            {
+              "label": "NAR",
+              "type": "link"
+            },
+            {
+              "label": "Sjors Bazelier",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4436,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2811,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5204,
+          "mobileHeightPx": 3482
+        }
+      }
+    },
+    {
+      "id": "work-sophie-zwartkruis",
+      "type": "case-study",
+      "url": "https://cydstumpel.nl/work/sophie-zwartkruis/",
+      "title": "SOPHIE ZWARTKRUIS freelancers",
+      "summary": "Public case-study page with hero, content grid, content group, media section sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOPHIE ZWARTKRUIS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "SOPHIE ZWARTKRUIS",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Website for corporate governance advisor, Sophie Zwartkruis. A minimalistic",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1121,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Sophie Zwartkruis",
+              "type": "link"
+            },
+            {
+              "label": "Hamid Sallali",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "BROED",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1981,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "BROED",
+              "NEXT CASE:"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "BROED",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual section",
+          "observation": "Groups 1 supporting headings or labels. Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2255,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 797,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "PREVIOUS CASE:",
+              "NEXT CASE:",
+              "DE VISDEURBEL",
+              "BROED"
+            ],
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "DE VISDEURBEL",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2379,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "DE VISDEURBEL"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "De Visdeurbel",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3685,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2690,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4453,
+          "mobileHeightPx": 3360
+        }
+      }
+    },
+    {
+      "id": "work-broed",
+      "type": "case-study",
+      "url": "https://cydstumpel.nl/work/broed/",
+      "title": "BROED campaigns",
+      "summary": "Public case-study page with hero, content grid, content group, media section sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BROED"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "BROED",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Broed is turning November 2024 into the Month of the Creative Professional,",
+          "observation": "Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1121,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "BROED",
+              "type": "link"
+            },
+            {
+              "label": "Studio Moan",
+              "type": "link"
+            },
+            {
+              "label": "Buro Dertig",
+              "type": "link"
+            },
+            {
+              "label": "Awwwards Site of the Day",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "RIDE OUT AMSTERDAM",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1441,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "RIDE OUT AMSTERDAM",
+              "NEXT CASE:"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ride Out Amsterdam",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SOPHIE ZWARTKRUIS",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1839,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOPHIE ZWARTKRUIS"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sophie Zwartkruis",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual section",
+          "observation": "Exposes 1 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2286,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1009,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ],
+            "headings": [
+              "PREVIOUS CASE:",
+              "NEXT CASE:",
+              "RIDE OUT AMSTERDAM",
+              "SOPHIE ZWARTKRUIS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Awwwards Site of the Day",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3717,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2150,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4484,
+          "mobileHeightPx": 2820
+        }
+      }
+    },
+    {
+      "id": "work-talpa-studios",
+      "type": "case-study",
+      "url": "https://cydstumpel.nl/work/talpa-studios/",
+      "title": "TALPA STUDIOS large international companies,",
+      "summary": "Public case-study page with hero, content grid, media section, content group sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "TALPA STUDIOS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "TALPA STUDIOS",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Talpa is a famous Dutch TV format creator, a global content house for non-s",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1121,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Talpa",
+              "type": "link"
+            },
+            {
+              "label": "Tim Borst",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual section",
+          "observation": "Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2221,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1623,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ],
+            "headings": [
+              "PREVIOUS CASE:",
+              "NEXT CASE:",
+              "STUDIO MOAN",
+              "STUDIO SALLALI"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "STUDIO MOAN",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2534,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "STUDIO MOAN",
+              "NEXT CASE:"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Studio MOAN",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "STUDIO SALLALI",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2932,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "STUDIO SALLALI"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Studio Sallali",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3368,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3243,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4135,
+          "mobileHeightPx": 3914
+        }
+      }
+    },
+    {
+      "id": "speaking",
+      "type": "content",
+      "url": "https://cydstumpel.nl/speaking/",
+      "title": "Speaking",
+      "summary": "Public content page with editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "TECH SPEAKER"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TECH SPEAKER",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "JS Heroes 2026 – 📷 Vlad Cupşa",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 970,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1014,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Over the years, I’ve built highly animated sites using libraries like GSAP.",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1513,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1604,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "(Former) CSS Day speakers watching my talk The audience watching my talk at",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2081,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2351,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2617,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2927,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Upcoming events",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4469,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3273,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Prefers enhanced motion",
+              "Upcoming events"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Prefers enhanced motion",
+              "type": "summary"
+            },
+            {
+              "label": "TICKETS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Past events",
+          "observation": "Groups 7 supporting headings or labels. Exposes 6 recorded controls. Contains iframe.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "iframe",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4937,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4053,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "You might not need JavaScript",
+              "Scroll driven animations",
+              "Prefers Enhanced Motion",
+              "You might not need JS",
+              "CSS came for my job",
+              "Modern CSS for Creative Developers",
+              "A creative developer’s guide to creating accessible, award winning websites"
+            ],
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Prefers Enhanced Motion",
+              "type": "summary"
+            },
+            {
+              "label": "You might not need JavaScript",
+              "type": "summary"
+            },
+            {
+              "label": "You might not need JS",
+              "type": "summary"
+            },
+            {
+              "label": "CSS came for my job",
+              "type": "summary"
+            },
+            {
+              "label": "Modern CSS for Creative Developers",
+              "type": "summary"
+            },
+            {
+              "label": "A creative developer’s guide to creating accessible, award winning websites",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "I will only speak at events that have a clear and enforceable code of condu",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img, iframe. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img",
+            "iframe",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5987,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5078,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "A creative developer’s guide to creating accessible, award winning websites"
+            ],
+            "media": [
+              "img",
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Modern CSS for Creative Developers",
+              "type": "summary"
+            },
+            {
+              "label": "A creative developer’s guide to creating accessible, award winning websites",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6523,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5842,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7290,
+          "mobileHeightPx": 6512
+        }
+      }
+    },
+    {
+      "id": "blogs",
+      "type": "content",
+      "url": "https://cydstumpel.nl/blogs/",
+      "title": "Blogs",
+      "summary": "Public content page with editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://cydstumpel.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BLOG ARCHIVE"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BLOG ARCHIVE",
+          "observation": "The visible landmark starts around y=285 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MY PICKS FOR INTEROP 2027",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 382,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MY PICKS FOR INTEROP 2027",
+              "type": "link"
+            },
+            {
+              "label": "15 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "All blogs",
+          "observation": "Groups 12 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 462,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 271,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "MY PICKS FOR INTEROP 2027",
+              "DEMO DEEP-DIVE, PRAISE AND THOUGHTS FROM FRONTEERS DARK MODE CONFERENCE",
+              "CSS SCROLL-TRIGGERED ANIMATIONS ARE HERE, AND I COMPLETELY MISSED THEM",
+              "A DEEP DIVE INTO HOW I SET UP VIEW TRANSITIONS",
+              "(SHOWING HOW) THE WHOLE WORLD RANG THE FISH DOORBELL THIS SEASON",
+              "WHY WE TEACH OUR STUDENTS PROGRESSIVE ENHANCEMENT",
+              "HOW I TURN STATIC DESIGNS INTO RICH EXPERIENCES",
+              "DEBUGGING IN PUBLIC",
+              "START USING SCROLL-DRIVEN ANIMATIONS TODAY!",
+              "BEING LAZY WITH VIEW-TRANSITION-OLD AND -NEW",
+              "TWO APPROACHES TO FALLBACK CSS SCROLL DRIVEN ANIMATIONS",
+              "FINDING FISH IN A SEA OF GREY AND GREEN"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MY PICKS FOR INTEROP 2027",
+              "type": "link"
+            },
+            {
+              "label": "15 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "DEMO DEEP-DIVE, PRAISE AND THOUGHTS FROM FRONTEERS DARK MODE CONFERENCE",
+              "type": "link"
+            },
+            {
+              "label": "26 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "CSS SCROLL-TRIGGERED ANIMATIONS ARE HERE, AND I COMPLETELY MISSED THEM",
+              "type": "link"
+            },
+            {
+              "label": "35 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "A DEEP DIVE INTO HOW I SET UP VIEW TRANSITIONS",
+              "type": "link"
+            },
+            {
+              "label": "42 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "(SHOWING HOW) THE WHOLE WORLD RANG THE FISH DOORBELL THIS SEASON",
+              "type": "link"
+            },
+            {
+              "label": "6 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "WHY WE TEACH OUR STUDENTS PROGRESSIVE ENHANCEMENT",
+              "type": "link"
+            },
+            {
+              "label": "55 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "HOW I TURN STATIC DESIGNS INTO RICH EXPERIENCES",
+              "type": "link"
+            },
+            {
+              "label": "18 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "DEBUGGING IN PUBLIC",
+              "type": "link"
+            },
+            {
+              "label": "4 WEBMENTIONS",
+              "type": "link"
+            },
+            {
+              "label": "START USING SCROLL-DRIVEN ANIMATIONS TODAY!",
+              "type": "link"
+            },
+            {
+              "label": "86 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DEMO DEEP-DIVE, PRAISE AND THOUGHTS FROM FRONTEERS DARK MODE CONFERENCE",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 644,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DEMO DEEP-DIVE, PRAISE AND THOUGHTS FROM FRONTEERS DARK MODE CONFERENCE",
+              "type": "link"
+            },
+            {
+              "label": "26 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CSS SCROLL-TRIGGERED ANIMATIONS ARE HERE, AND I COMPLETELY MISSED THEM",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 959,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CSS SCROLL-TRIGGERED ANIMATIONS ARE HERE, AND I COMPLETELY MISSED THEM",
+              "type": "link"
+            },
+            {
+              "label": "35 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A DEEP DIVE INTO HOW I SET UP VIEW TRANSITIONS",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1238,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "A DEEP DIVE INTO HOW I SET UP VIEW TRANSITIONS",
+              "type": "link"
+            },
+            {
+              "label": "42 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "(SHOWING HOW) THE WHOLE WORLD RANG THE FISH DOORBELL THIS SEASON",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1491,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "(SHOWING HOW) THE WHOLE WORLD RANG THE FISH DOORBELL THIS SEASON",
+              "type": "link"
+            },
+            {
+              "label": "6 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WHY WE TEACH OUR STUDENTS PROGRESSIVE ENHANCEMENT",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1764,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "WHY WE TEACH OUR STUDENTS PROGRESSIVE ENHANCEMENT",
+              "type": "link"
+            },
+            {
+              "label": "55 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "A PRACTICAL GUIDE TO THE CSS VIEW TRANSITION API",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1999,
+              "wrapperWidthPx": 281
+            },
+            "mobile": {
+              "anchorY": 3510,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "CSS SCROLL-DRIVEN ANIMATIONS FOR CREATIVE DEVELOPERS"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "A PRACTICAL GUIDE TO THE CSS VIEW TRANSITION API",
+              "type": "link"
+            },
+            {
+              "label": "62 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CSS SCROLL-DRIVEN ANIMATIONS FOR CREATIVE DEVELOPERS",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1999,
+              "wrapperWidthPx": 281
+            },
+            "mobile": {
+              "anchorY": 3764,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "A PRACTICAL GUIDE TO THE CSS VIEW TRANSITION API"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CSS SCROLL-DRIVEN ANIMATIONS FOR CREATIVE DEVELOPERS",
+              "type": "link"
+            },
+            {
+              "label": "18 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "HOW I TURN STATIC DESIGNS INTO RICH EXPERIENCES",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2014,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "HOW I TURN STATIC DESIGNS INTO RICH EXPERIENCES",
+              "type": "link"
+            },
+            {
+              "label": "18 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DEBUGGING IN PUBLIC",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2259,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DEBUGGING IN PUBLIC",
+              "type": "link"
+            },
+            {
+              "label": "4 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "START USING SCROLL-DRIVEN ANIMATIONS TODAY!",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2485,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "START USING SCROLL-DRIVEN ANIMATIONS TODAY!",
+              "type": "link"
+            },
+            {
+              "label": "86 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BEING LAZY WITH VIEW-TRANSITION-OLD AND -NEW",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2734,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "BEING LAZY WITH VIEW-TRANSITION-OLD AND -NEW",
+              "type": "link"
+            },
+            {
+              "label": "16 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TWO APPROACHES TO FALLBACK CSS SCROLL DRIVEN ANIMATIONS",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2987,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "TWO APPROACHES TO FALLBACK CSS SCROLL DRIVEN ANIMATIONS",
+              "type": "link"
+            },
+            {
+              "label": "14 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FINDING FISH IN A SEA OF GREY AND GREEN",
+          "observation": "Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3261,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "FINDING FISH IN A SEA OF GREY AND GREEN",
+              "type": "link"
+            },
+            {
+              "label": "9 WEBMENTIONS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2219,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3934,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2986,
+          "mobileHeightPx": 4604
+        }
+      }
+    },
+    {
+      "id": "work-de-visdeurbel",
+      "type": "case-study",
+      "url": "https://cydstumpel.nl/work/de-visdeurbel/",
+      "title": "De Visdeurbel",
+      "summary": "Public case-study page with hero, content grid, content group, media section sections.",
+      "discoveredFrom": "https://cydstumpel.nl/archive/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "DE VISDEURBEL",
+          "observation": "The visible landmark starts around y=43 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 43,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Every spring, thousands of fish swim through Utrecht’s canals and waterways",
+          "observation": "Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1121,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Visdeurbel",
+              "type": "link"
+            },
+            {
+              "label": "Studio Moan",
+              "type": "link"
+            },
+            {
+              "label": "Buro Dertig",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SOPHIE ZWARTKRUIS",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2206,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOPHIE ZWARTKRUIS",
+              "NEXT CASE:"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sophie Zwartkruis",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "In the heart of the city of Utrecht lies the beautiful Weerdsluis, a manually operated lock.",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2266,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 876,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "In the heart of the city of Utrecht lies the beautiful Weerdsluis, a manually operated lock."
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "ROTGANS MEDIA HOUSE",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2604,
+              "wrapperWidthPx": 365
+            }
+          },
+          "elements": {
+            "headings": [
+              "ROTGANS MEDIA HOUSE"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rotgans Media House",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "De Visdeurbel at Last Week Tonight with John Oliver De Visdeurbel at Dutch ",
+          "observation": "Contains video, img. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2713,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1257,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3359,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1819,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "video"
+            ],
+            "headings": [
+              "PREVIOUS CASE:",
+              "NEXT CASE:",
+              "ROTGANS MEDIA HOUSE",
+              "SOPHIE ZWARTKRUIS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Visdeurbel",
+              "type": "link"
+            },
+            {
+              "label": "Studio Moan",
+              "type": "link"
+            },
+            {
+              "label": "Buro Dertig",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5164,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2970,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5931,
+          "mobileHeightPx": 3640
+        }
+      }
+    },
+    {
+      "id": "work-ride-out-amsterdam",
+      "type": "case-study",
+      "url": "https://cydstumpel.nl/work/ride-out-amsterdam/",
+      "title": "Ride Out Amsterdam",
+      "summary": "Public case-study page with hero, content grid, media section, content group sections.",
+      "discoveredFrom": "https://cydstumpel.nl/archive/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 16 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 109,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "RIDE OUT AMSTERDAM"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "INFO@CYDSTUMPEL.NL",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "GITHUB",
+              "type": "link"
+            },
+            {
+              "label": "CODEPEN",
+              "type": "link"
+            },
+            {
+              "label": "BLUESKY",
+              "type": "link"
+            },
+            {
+              "label": "MASTODON",
+              "type": "link"
+            },
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "RIDE OUT AMSTERDAM",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "An inspirational and experimental platform for any kind of cyclist. Ride Ou",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1121,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 378,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Ride Out",
+              "type": "link"
+            },
+            {
+              "label": "Tim Borst",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual section",
+          "observation": "Contains img, video. A rendered group arranges content in columns.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "case-study",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2221,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1623,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "video"
+            ],
+            "headings": [
+              "PREVIOUS CASE:",
+              "NEXT CASE:",
+              "THE KOTAVERSE",
+              "BROED"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "THE KOTAVERSE",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2534,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "THE KOTAVERSE",
+              "NEXT CASE:"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "The KOTAVERSE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "BROED",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "case-study",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2932,
+              "wrapperWidthPx": 256
+            }
+          },
+          "elements": {
+            "headings": [
+              "BROED"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "BROED",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 15 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3486,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3243,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "CYD",
+              "type": "link"
+            },
+            {
+              "label": "Copy email",
+              "type": "button"
+            },
+            {
+              "label": "info@cydstumpel.nl",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            },
+            {
+              "label": "Blogs",
+              "type": "link"
+            },
+            {
+              "label": "Speaking",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Github",
+              "type": "link"
+            },
+            {
+              "label": "Codepen",
+              "type": "link"
+            },
+            {
+              "label": "Bluesky",
+              "type": "link"
+            },
+            {
+              "label": "Mastodon",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "RSS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4253,
+          "mobileHeightPx": 3914
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://cydstumpel.nl/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 14,
+        "attempts": [
+          {
+            "url": "https://cydstumpel.nl/about/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://cydstumpel.nl/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://cydstumpel.nl/archive/",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "archive"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/rotgans-media-house/",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/club-nar/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "work-club-nar"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/studio-sallali/",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/sophie-zwartkruis/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "work-sophie-zwartkruis"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/broed/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "work-broed"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/talpa-studios/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "work-talpa-studios"
+          },
+          {
+            "url": "https://cydstumpel.nl/speaking/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "speaking"
+          },
+          {
+            "url": "https://cydstumpel.nl/blogs/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "blogs"
+          },
+          {
+            "url": "https://www.cydstumpel.nl/feed",
+            "type": "content",
+            "outcome": "no-visible-content",
+            "resolvedUrl": "https://cydstumpel.nl/feed/"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 10,
+        "attempts": [
+          {
+            "url": "https://cydstumpel.nl/speaking/",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://cydstumpel.nl/blogs/",
+            "type": "case-study",
+            "outcome": "already-indexed",
+            "pageId": "blogs"
+          },
+          {
+            "url": "https://www.cydstumpel.nl/feed",
+            "type": "case-study",
+            "outcome": "no-visible-content",
+            "resolvedUrl": "https://cydstumpel.nl/feed/"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/de-visdeurbel/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "work-de-visdeurbel"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/ride-out-amsterdam/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "work-ride-out-amsterdam"
+          },
+          {
+            "url": "https://cydstumpel.nl/work/the-kotaverse/",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

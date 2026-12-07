@@ -3,11 +3,498 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://yolele.com/customer_authentication/redirect?locale=en"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "pages-about-us",
+      "type": "about",
+      "url": "https://yolele.com/pages/about-us",
+      "title": "About Us",
+      "summary": "Public about page with hero, editorial section, content grid, team or story sections.",
+      "discoveredFrom": "https://yolele.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 10 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 50,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 50,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Shop",
+              "type": "summary"
+            },
+            {
+              "label": "Go to Shop page",
+              "type": "link"
+            },
+            {
+              "label": "About Fonio",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Find Us",
+              "type": "link"
+            },
+            {
+              "label": "Recipes",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Cart",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "ABOUT US We’re bringing craveable, flavor-forward, “where-has-this- been-al",
+          "observation": "Contains img. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 150,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 130,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "We're turning every table into a vibrant celebration with the foods and flavors of West Africa",
+          "observation": "The visible landmark starts around y=1166 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1166,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1014,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2991,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1856,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Ingredients that are lively and dynamic. Unique spices, grains, fruits and vegetables that are s",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3924,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2611,
+              "wrapperWidthPx": 326
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "\"Sharing culture through food has always been my driving passion, and Yolélé was created in that",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4888,
+              "wrapperWidthPx": 1216
+            },
+            "mobile": {
+              "anchorY": 3428,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Shaping the future of West Africa",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5603,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4589,
+              "wrapperWidthPx": 326
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Meet Our Founders",
+          "observation": "Contains img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6268,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 5178,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Pierre Thiam",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6526,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 5464,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Philip Teverow",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7084,
+              "wrapperWidthPx": 1312
+            },
+            "mobile": {
+              "anchorY": 6130,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains img, form. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7528,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6667,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Go to Shop All page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Fonio page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Fonio Pilafs page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Fonio Chips page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Spice Mixes page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Books and More page",
+              "type": "link"
+            },
+            {
+              "label": "Go to About Fonio page",
+              "type": "link"
+            },
+            {
+              "label": "Go to About Us page",
+              "type": "link"
+            },
+            {
+              "label": "Go to FAQs page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Recipes page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Press page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Find Us page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Contact Us page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Wholesale page",
+              "type": "link"
+            },
+            {
+              "label": "Go to Blog page",
+              "type": "link"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            },
+            {
+              "label": "Link to Yolélé's Facebook page",
+              "type": "link"
+            },
+            {
+              "label": "Link to Yolélé's Instagram page",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8324,
+          "mobileHeightPx": 8340
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://yolele.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://yolele.com/customer_authentication/redirect?locale=en",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://yolele.com/pages/about-us",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "pages-about-us"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

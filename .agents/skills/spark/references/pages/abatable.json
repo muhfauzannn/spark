@@ -3,11 +3,4646 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://login.abatable.com/u/login"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://abatable.com/newsletter-signup"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "platform",
+      "type": "product",
+      "url": "https://abatable.com/platform",
+      "title": "Platform",
+      "summary": "Public product page with hero, editorial section, media section, testimonials sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "THE ABATABLE PLATFORM",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 216,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Built for environmental markets"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Built for environmental markets",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 261,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 203,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore the platform",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Video section",
+          "observation": "Exposes 1 recorded controls. Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 589,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 565,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore the platform",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by leading organisations",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1493,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 913,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "A platform shaped by real market experience",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2045,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1535,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "A platform shaped by real market experience"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Buyer tools",
+              "type": "link"
+            },
+            {
+              "label": "Intelligence tools",
+              "type": "link"
+            },
+            {
+              "label": "Supplier tools",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Carbon procurement built for how your team works",
+          "observation": "Exposes 2 recorded controls. Contains video.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2446,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 1846,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "The context behind every carbon market decision",
+          "observation": "Exposes 1 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3345,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 2760,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Access intelligence",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Turn every opportunity into a repeatable sales motion",
+          "observation": "Exposes 2 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4244,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 3586,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Access intelligence",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "HOW IT WORKS",
+          "observation": "Groups 1 supporting headings or labels. Contains video, iframe, img. A rendered group arranges content in columns.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow",
+            "video",
+            "iframe",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5144,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4486,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "A complete procurement system"
+            ],
+            "media": [
+              "video",
+              "iframe",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "See the platform in action",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6129,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5111,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6500,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5731,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7394,
+          "mobileHeightPx": 6943
+        }
+      }
+    },
+    {
+      "id": "resources-case-studies",
+      "type": "resources",
+      "url": "https://abatable.com/resources/case-studies",
+      "title": "Case studies",
+      "summary": "Public resources page with work gallery, editorial section, content grid sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "CASE STUDIES",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 434,
+              "wrapperWidthPx": 1336
+            },
+            "mobile": {
+              "anchorY": 369,
+              "wrapperWidthPx": 339
+            }
+          },
+          "elements": {
+            "headings": [
+              "Our customer success stories"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Our customer success stories",
+          "observation": "The visible landmark starts around y=478 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 478,
+              "wrapperWidthPx": 1336
+            },
+            "mobile": {
+              "anchorY": 408,
+              "wrapperWidthPx": 339
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Building an evidence-led view of a multinational mining group's carbon portfolio",
+          "observation": "Groups 8 supporting headings or labels. Shows 4 form fields. Exposes 2 recorded controls. Contains form, img. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "form",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 736,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 656,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Building an evidence-led view of a multinational mining group's carbon portfolio",
+              "Delivering fast, cost-effective carbon procurement for Astomos Energy",
+              "Partnering with Howden to advance climate resilience through carbon markets",
+              "Procuring independently sourced, CCP-Approved carbon credits for ICVCM",
+              "Enabling A.P. Moller Capital to meet its net-zero commitment with confidence",
+              "Enabling Autotrader to support targeted carbon removal projects",
+              "Natixis: A climate contribution solution for fund managers",
+              "Delivering a lasting climate legacy for the Olympic Games Paris 2024"
+            ],
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back to resources",
+              "type": "link"
+            },
+            {
+              "label": "Read article",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Procurement",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Intelligence",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Advisory",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Sign up to our newsletter",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2788,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5480,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3056,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5987,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3949,
+          "mobileHeightPx": 7198
+        }
+      }
+    },
+    {
+      "id": "contact-us",
+      "type": "contact",
+      "url": "https://abatable.com/contact-us",
+      "title": "Talk to us",
+      "summary": "Public contact page with call to action sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Contact us",
+          "observation": "Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 228,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 143,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Youtube",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1106,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1075,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1999,
+          "mobileHeightPx": 2287
+        }
+      }
+    },
+    {
+      "id": "u-login",
+      "type": "product",
+      "url": "https://app.abatable.com/intelligence",
+      "title": "Explore our platform",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "resolvedUrl": "https://login.abatable.com/u/login",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Welcome",
+          "observation": "Shows 2 form fields. Exposes 4 recorded controls. Contains form.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 145,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 145,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Show password",
+              "type": "switch"
+            },
+            {
+              "label": "Reset password",
+              "type": "link"
+            },
+            {
+              "label": "Continue",
+              "type": "button"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address *",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Password *",
+              "type": "password",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "developers",
+      "type": "docs",
+      "url": "https://abatable.com/developers",
+      "title": "Developers",
+      "summary": "Public docs page with content group, editorial section, content grid, testimonials sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "PROJECT DEVELOPERS",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 269,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 274,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Scale and grow your impact"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Scale and grow your impact",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 313,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 314,
+              "wrapperWidthPx": 355
+            }
+          },
+          "controls": [
+            {
+              "label": "Create your free account",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "$ 0 mn Tonnes of volume channelled through the platform annually 0 mn Credi",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by leading organisations",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1619,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1523,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "WHY ABATABLE",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2144,
+              "wrapperWidthPx": 506
+            },
+            "mobile": {
+              "anchorY": 2119,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Structural advantages, not just promises"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Structural advantages, not just promises",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs",
+            "img",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2189,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2159,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guaranteed access to demand",
+              "Standardised RFP for economies of scale",
+              "Conflict-free, no-inventory model"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Guaranteed access to demand Abatable signs formal procurement mandates with clients before suppl",
+              "type": "tab"
+            },
+            {
+              "label": "Standardised RFP for economies of scale Every RFP on our platform follows a consistent submissio",
+              "type": "tab"
+            },
+            {
+              "label": "Conflict-free, no-inventory model We hold no proprietary inventory and maintain no exclusive sup",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The support you need to bring your project to market, in one place",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2954,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 3263,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SOLUTION",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3266,
+              "wrapperWidthPx": 576
+            },
+            "mobile": {
+              "anchorY": 3532,
+              "wrapperWidthPx": 305
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get in front of qualified demand"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Get in front of qualified demand",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3311,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3572,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Access demand",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "img",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3818,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4137,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Next slide",
+              "type": "button"
+            },
+            {
+              "label": "Conflict-free, no-inventory model We hold no proprietary inventory and maintain no exclusive sup",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Featured insights",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4535,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4901,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "COP31 stalled, but carbon markets kept moving",
+              "CORSIA a decade in – what’s the picture on the ground?",
+              "COP31: What to expect for carbon markets",
+              "Introducing My supply: A faster route from your projects to buyer demand"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View all",
+              "type": "link"
+            },
+            {
+              "label": "View report",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Make sure the right buyers can find you",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5477,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5726,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Create your free account",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5949,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6059,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6842,
+          "mobileHeightPx": 7271
+        }
+      }
+    },
+    {
+      "id": "resources-reports",
+      "type": "resources",
+      "url": "https://abatable.com/resources/reports",
+      "title": "Reports",
+      "summary": "Public resources page with content group, editorial section, form, content grid sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "REPORTS",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 355,
+              "wrapperWidthPx": 1336
+            },
+            "mobile": {
+              "anchorY": 350,
+              "wrapperWidthPx": 339
+            }
+          },
+          "elements": {
+            "headings": [
+              "In-depth environmental market analysis"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "In-depth environmental market analysis",
+          "observation": "The visible landmark starts around y=400 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 400,
+              "wrapperWidthPx": 1336
+            },
+            "mobile": {
+              "anchorY": 390,
+              "wrapperWidthPx": 339
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Buyer signals – an interactive report on how corporate carbon credit buying is changing",
+          "observation": "Groups 9 supporting headings or labels. Shows 4 form fields. Exposes 3 recorded controls. Contains form, img. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 736,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 656,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Buyer signals – an interactive report on how corporate carbon credit buying is changing",
+              "How to structure your carbon portfolio under new net-zero standards",
+              "Unlocking the billion-dollar CORSIA potential in ASEAN",
+              "How to build a resilient carbon removals portfolio",
+              "The carbon market dimensions that matter in 2026",
+              "Explainer: SBTi Corporate Net Zero Standard V2 – Unlocked",
+              "What leading carbon credit buyers do differently",
+              "Internal carbon pricing: A strategic tool for corporate climate leadership",
+              "Buyer’s guide to high-quality cookstove carbon credits"
+            ],
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back to resources",
+              "type": "link"
+            },
+            {
+              "label": "Read article",
+              "type": "link"
+            },
+            {
+              "label": "Next Page",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Search",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Report",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Whitepaper",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "Guide",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Sign up to our newsletter",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2814,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6028,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3082,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6534,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3298,
+          "mobileHeightPx": 6685
+        }
+      }
+    },
+    {
+      "id": "procurement",
+      "type": "content",
+      "url": "https://abatable.com/procurement",
+      "title": "Run an RFP",
+      "summary": "Public content page with editorial section, testimonials, content group, role detail sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Run competitive RFPs without the friction",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 249,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 270,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by leading organisations",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1007,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 912,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How we execute market-leading RFPs with you",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1559,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1533,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How we execute market-leading RFPs with you"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Role detail",
+          "locate": "BUILD YOUR REQUIREMENTS",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Presenting information a candidate needs to apply",
+          "tags": [
+            "careers",
+            "requirements"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1995,
+              "wrapperWidthPx": 541
+            },
+            "mobile": {
+              "anchorY": 1703,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "We help define what you need before a single supplier is contacted"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "We help define what you need before a single supplier is contacted",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2039,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 1743,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get access to:"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "ACCESS THE LARGEST VCM DATABASE",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2925,
+              "wrapperWidthPx": 541
+            },
+            "mobile": {
+              "anchorY": 2640,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Reach the entire market with a single invitation"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Reach the entire market with a single invitation",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2970,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 2680,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get access to:"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "RUN A STRUCTURED RFP",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3796,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 3543,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get access to:"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "EVALUATE WITH CONFIDENCE",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4666,
+              "wrapperWidthPx": 541
+            },
+            "mobile": {
+              "anchorY": 4457,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Embedded risk screening and due diligence at multiple levels"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Embedded risk screening and due diligence at multiple levels",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4711,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 4497,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get access to:"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "BUILD YOUR PORTFOLIO",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5673,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 5497,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get access to:"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "PURCHASE THROUGH ONE CONTRACT",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6543,
+              "wrapperWidthPx": 541
+            },
+            "mobile": {
+              "anchorY": 6400,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Centralise your spend at competitive prices"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Centralise your spend at competitive prices",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6588,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 6440,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get access to:"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "First brief to final contract: one process, one partner, zero compromises",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7500,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7420,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "First brief to final contract: one process, one partner, zero compromises"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SUCCESS STORY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7945,
+              "wrapperWidthPx": 604
+            },
+            "mobile": {
+              "anchorY": 7766,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Powering nature-based carbon removal at scale"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Powering nature-based carbon removal at scale",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7990,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7806,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Services provided"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Run your next environmental asset procurement with us today",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9289,
+              "wrapperWidthPx": 355
+            }
+          },
+          "controls": [
+            {
+              "label": "Talk to our team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Procurement designed to work for you",
+          "observation": "The visible landmark starts around y=12445 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12445,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 9747,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Zero conflict of interest",
+          "observation": "The visible landmark starts around y=13101 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13101,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 10474,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Data and expertise at every stage",
+          "observation": "The visible landmark starts around y=13497 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13497,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 10858,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Complex, made accessible",
+          "observation": "The visible landmark starts around y=13892 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13892,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 11266,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Modular by design",
+          "observation": "The visible landmark starts around y=14288 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14288,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 11674,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "BUILT ON EVIDENCE",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14816,
+              "wrapperWidthPx": 1352,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12077,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Our clients consistently achieve better pricing, supply quality, and more confidence in every de"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Our clients consistently achieve better pricing, supply quality, and more confidence in every de",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14816,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 12133,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUILT ON EVIDENCE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Featured insights",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16065,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 13258,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "COP31 stalled, but carbon markets kept moving",
+              "CORSIA a decade in – what’s the picture on the ground?",
+              "COP31: What to expect for carbon markets",
+              "Introducing My supply: A faster route from your projects to buyer demand"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View all",
+              "type": "link"
+            },
+            {
+              "label": "View report",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Ready to run your most competitive RFP yet?",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 16932,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 14040,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 17364,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14661,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 18257,
+          "mobileHeightPx": 15872
+        }
+      }
+    },
+    {
+      "id": "advisory",
+      "type": "content",
+      "url": "https://abatable.com/advisory",
+      "title": "Build your strategy",
+      "summary": "Public content page with team or story, testimonials, feature overview, content group sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Make smarter carbon decisions with an advisory team backed by science",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 262,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 239,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by leading organisations",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1007,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 912,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Gain a competitive edge with solutions tailored to your unique challenges",
+          "observation": "Contains img.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1485,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 1492,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SOLUTION",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1797,
+              "wrapperWidthPx": 576
+            },
+            "mobile": {
+              "anchorY": 1761,
+              "wrapperWidthPx": 265
+            }
+          },
+          "elements": {
+            "headings": [
+              "Carbon procurement strategy"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Carbon procurement strategy",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1841,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1801,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Our expert team",
+          "observation": "Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2499,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2585,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Next slide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Rigorous guidance your leadership can defend",
+          "observation": "The visible landmark starts around y=3553 px in the inspected viewport.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3553,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 3589,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Benefit from unmatched market expertise",
+          "observation": "The visible landmark starts around y=3813 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3813,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 3954,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Rely on truly independent, conflict-free advice",
+          "observation": "The visible landmark starts around y=4209 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4209,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 4372,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Act on practical, commercial advice",
+          "observation": "The visible landmark starts around y=4604 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4604,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 4766,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Base your decisions on real market data",
+          "observation": "The visible landmark starts around y=5000 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5000,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 5126,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "0 Combined years of environmental market experience 0 Companies supported 0",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5453,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5568,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CUSTOMER STORY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6246,
+              "wrapperWidthPx": 604
+            },
+            "mobile": {
+              "anchorY": 6277,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Assessing CCS viability for a leading UK energy generator"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Assessing CCS viability for a leading UK energy generator",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6291,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6317,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Services provided"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Find out how we can support your strategic goals",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7756,
+              "wrapperWidthPx": 355
+            }
+          },
+          "controls": [
+            {
+              "label": "Talk to our team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Featured insights",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10671,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8123,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "COP31 stalled, but carbon markets kept moving",
+              "CORSIA a decade in – what’s the picture on the ground?",
+              "COP31: What to expect for carbon markets",
+              "Introducing My supply: A faster route from your projects to buyer demand"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View all",
+              "type": "link"
+            },
+            {
+              "label": "View report",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Ready to build a defensible environmental strategy?",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11538,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8906,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12029,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9594,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 12923,
+          "mobileHeightPx": 10805
+        }
+      }
+    },
+    {
+      "id": "due-diligence",
+      "type": "content",
+      "url": "https://abatable.com/due-diligence",
+      "title": "Conduct due diligence",
+      "summary": "Public content page with work gallery, testimonials, editorial section, feature overview sections.",
+      "discoveredFrom": "https://abatable.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Derisk your environmental portfolio with multi-level due diligence",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 249,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 249,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by leading organisations",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1007,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 912,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tiered to match your risk appetite",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1485,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 1492,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "FEATURES",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1737,
+              "wrapperWidthPx": 576
+            },
+            "mobile": {
+              "anchorY": 1727,
+              "wrapperWidthPx": 305
+            }
+          },
+          "elements": {
+            "headings": [
+              "Automated screening"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Automated screening",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1781,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1767,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Unbiased risk assessments delivered by market experts",
+          "observation": "The visible landmark starts around y=2414 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2414,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Conflict-free by design",
+          "observation": "The visible landmark starts around y=2867 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2867,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Analytical rigour, informed by real experience",
+          "observation": "The visible landmark starts around y=3299 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3299,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Due diligence scaled to your transaction",
+          "observation": "The visible landmark starts around y=3812 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3812,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Market intelligence aggregated from years of experience",
+          "observation": "The visible landmark starts around y=4243 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4243,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "0 + Hours saved for each due diligence report 0 + Projects covered with ris",
+          "observation": "Contains img.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4743,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CUSTOMER STORY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5451,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "A.P. Moller Capital accelerates due diligence with Abatable"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "A.P. Moller Capital accelerates due diligence with Abatable",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5491,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Services provided"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Complement your due diligence process with us",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6875,
+              "wrapperWidthPx": 355
+            }
+          },
+          "controls": [
+            {
+              "label": "Talk to our team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Featured insights",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7243,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "COP31 stalled, but carbon markets kept moving"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View all",
+              "type": "link"
+            },
+            {
+              "label": "View report",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Get third-party assurance today",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8025,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Groups 7 supporting headings or labels.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8690,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Can you assess a project that hasn't been rated by a third-party?",
+              "How do I know a project on the ground matches what its documents claim?",
+              "How do I make sure the depth of analysis matches the size of the deal?",
+              "What does your due diligence actually cover?",
+              "Why do you identify risks rather than give a project a quality score?",
+              "How do I know I can trust Abatable’s due diligence?",
+              "What happens after I've bought? How do I protect the portfolio over time?"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9472,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2207,
+          "mobileHeightPx": 10683
+        }
+      }
+    },
+    {
+      "id": "case-studies-building-an-evidence-led-view-of-a-multinational-mining-groups-carbon-p",
+      "type": "case-study",
+      "url": "https://abatable.com/case-studies/building-an-evidence-led-view-of-a-multinational-mining-groups-carbon-portfolio",
+      "title": "Read article",
+      "summary": "Public case-study page with hero, content grid, editorial section, pricing sections.",
+      "discoveredFrom": "https://abatable.com/resources/case-studies",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 22,
+              "wrapperWidthPx": 1352
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Talk to us",
+              "type": "link"
+            },
+            {
+              "label": "toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Building an evidence-led view of a multinational mining group's carbon portfolio",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 157,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back to case studies",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Overview",
+          "observation": "Contains iframe. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1330,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 928,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Challenge",
+          "observation": "Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2273,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2475,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The company had deployed and committed capital into a nature-based project ",
+          "observation": "Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2630,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2763,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Solution",
+          "observation": "Exposes 1 recorded controls. Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3387,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3709,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "price curves",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Results",
+          "observation": "The visible landmark starts around y=4856 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4856,
+              "wrapperWidthPx": 779
+            },
+            "mobile": {
+              "anchorY": 5787,
+              "wrapperWidthPx": 355
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "BUILT ON EVIDENCE",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5320,
+              "wrapperWidthPx": 1352,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6320,
+              "wrapperWidthPx": 355
+            }
+          },
+          "elements": {
+            "headings": [
+              "Our clients consistently achieve better pricing, better supply quality, and more confidence in e"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Our clients consistently achieve better pricing, better supply quality, and more confidence in e",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5320,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6377,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUILT ON EVIDENCE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Related case studies",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6407,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7351,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Delivering fast, cost-effective carbon procurement for Astomos Energy",
+              "Natixis: A climate contribution solution for fund managers",
+              "Enabling Autotrader to support targeted carbon removal projects",
+              "Delivering a lasting climate legacy for the Olympic Games Paris 2024"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back to case studies",
+              "type": "link"
+            },
+            {
+              "label": "Read article",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Let our experts walk you through our carbon market solutions. Get in touch ",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7146,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8050,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get in touch",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7977,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8594,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Go to the homepage",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Run an RFP",
+              "type": "link"
+            },
+            {
+              "label": "Build your strategy",
+              "type": "link"
+            },
+            {
+              "label": "Conduct due diligence",
+              "type": "link"
+            },
+            {
+              "label": "Get market intelligence",
+              "type": "link"
+            },
+            {
+              "label": "Access demand",
+              "type": "link"
+            },
+            {
+              "label": "Voluntary carbon market",
+              "type": "link"
+            },
+            {
+              "label": "CORSIA",
+              "type": "link"
+            },
+            {
+              "label": "Buyers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Developers",
+              "type": "link"
+            },
+            {
+              "label": "Platform",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Reports",
+              "type": "link"
+            },
+            {
+              "label": "Events & webinars",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8870,
+          "mobileHeightPx": 9805
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://abatable.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 24,
+        "attempts": [
+          {
+            "url": "https://login.abatable.com/u/login",
+            "type": "login",
+            "outcome": "unavailable",
+            "httpStatus": 400
+          },
+          {
+            "url": "https://abatable.com/newsletter-signup",
+            "type": "signup",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://abatable.com/platform",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "platform"
+          },
+          {
+            "url": "https://abatable.com/resources/case-studies",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources-case-studies"
+          },
+          {
+            "url": "https://abatable.com/about-us",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://abatable.com/contact-us",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact-us"
+          },
+          {
+            "url": "https://app.abatable.com/intelligence",
+            "type": "product",
+            "outcome": "verified",
+            "resolvedUrl": "https://login.abatable.com/u/login",
+            "pageId": "u-login"
+          },
+          {
+            "url": "https://abatable.com/developers",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "developers"
+          },
+          {
+            "url": "https://abatable.com/resources/reports",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources-reports"
+          },
+          {
+            "url": "https://abatable.com/procurement",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "procurement"
+          },
+          {
+            "url": "https://abatable.com/advisory",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "advisory"
+          },
+          {
+            "url": "https://abatable.com/due-diligence",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "due-diligence"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 31,
+        "attempts": [
+          {
+            "url": "https://app.abatable.com/intelligence",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://abatable.com/developers",
+            "type": "docs",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://abatable.com/case-studies/building-an-evidence-led-view-of-a-multinational-mining-groups-carbon-portfolio",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "case-studies-building-an-evidence-led-view-of-a-multinational-mining-groups-carbon-p"
+          },
+          {
+            "url": "https://login.abatable.com/u/signup/Username-Password-Authentication",
+            "type": "signup",
+            "outcome": "unavailable",
+            "httpStatus": 400
+          },
+          {
+            "url": "https://abatable.com/case-studies/delivering-fast-cost-effective-carbon-procurement-for-astomos-energy",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

@@ -3,11 +3,337 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://app.loopsii.com/login",
+      "pageId": "login"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://app.loopsii.com/sign-up",
+      "pageId": "sign-up"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "sign-up",
+      "type": "signup",
+      "url": "https://app.loopsii.com/sign-up",
+      "title": "Sign up for free",
+      "summary": "Public signup page with editorial section, account creation form sections.",
+      "discoveredFrom": "https://loopsii.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Welcome to Loopsii",
+          "observation": "Exposes 4 recorded controls. Contains form.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "signup",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 183,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 183,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Continue with Apple",
+              "type": "button"
+            },
+            {
+              "label": "Continue with GitHub",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Account creation form",
+          "locate": "Website Full Name Email Password At least 8 characters At least one letter ",
+          "observation": "Shows 3 form fields. Exposes 8 recorded controls. Contains form.",
+          "bestFor": "Collecting account details in a focused entry screen",
+          "tags": [
+            "signup",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 391,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 391,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Continue with Apple",
+              "type": "button"
+            },
+            {
+              "label": "Continue with GitHub",
+              "type": "button"
+            },
+            {
+              "label": "Show password",
+              "type": "button"
+            },
+            {
+              "label": "Create account",
+              "type": "button"
+            },
+            {
+              "label": "Terms & Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Full Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "login",
+      "type": "login",
+      "url": "https://app.loopsii.com/login",
+      "title": "Log in",
+      "summary": "Public login page with editorial section, sign-in form sections.",
+      "discoveredFrom": "https://app.loopsii.com/sign-up",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Welcome to Loopsii",
+          "observation": "Exposes 4 recorded controls. Contains form.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "login",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 183,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 183,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Continue with Apple",
+              "type": "button"
+            },
+            {
+              "label": "Continue with GitHub",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Account form",
+          "observation": "Shows 2 form fields. Exposes 9 recorded controls. Contains form.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 391,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 391,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Continue with Apple",
+              "type": "button"
+            },
+            {
+              "label": "Continue with GitHub",
+              "type": "button"
+            },
+            {
+              "label": "Forgot password?",
+              "type": "button"
+            },
+            {
+              "label": "Show password",
+              "type": "button"
+            },
+            {
+              "label": "Log in",
+              "type": "button"
+            },
+            {
+              "label": "Terms & Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://loopsii.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://app.loopsii.com/sign-up",
+            "type": "signup",
+            "outcome": "verified",
+            "pageId": "sign-up"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://app.loopsii.com/login",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "login"
+          }
+        ]
+      }
+    }
+  }
 }

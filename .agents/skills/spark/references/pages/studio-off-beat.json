@@ -9,5 +9,178 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.offbeat.kr/contact",
+      "title": "Contact",
+      "summary": "Public contact page with form sections.",
+      "discoveredFrom": "https://www.offbeat.kr/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Contact",
+          "observation": "Shows 4 form fields. Exposes 7 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Studio",
+              "type": "link"
+            },
+            {
+              "label": "Portrait",
+              "type": "link"
+            },
+            {
+              "label": "Project",
+              "type": "link"
+            },
+            {
+              "label": "Stage",
+              "type": "link"
+            },
+            {
+              "label": "Current",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "(이메일)*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "(성함)*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "(소속)*",
+              "type": "textarea",
+              "required": false
+            },
+            {
+              "label": "(어떤 순간을 담고 싶으신가요? 프로젝트 배경과 희망 일정을 자유롭게 적어주세요.)*",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "(이메일)* (성함)* (소속)* (어떤 순간을 담고 싶으신가요? 프로젝트 배경과 희망 일정을 자유롭게 적어주세요.)*",
+          "observation": "Shows 4 form fields. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 756,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "fields": [
+            {
+              "label": "(이메일)*",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "(성함)*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "(소속)*",
+              "type": "textarea",
+              "required": false
+            },
+            {
+              "label": "(어떤 순간을 담고 싶으신가요? 프로젝트 배경과 희망 일정을 자유롭게 적어주세요.)*",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2110,
+          "mobileHeightPx": 1358
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.offbeat.kr/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.offbeat.kr/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

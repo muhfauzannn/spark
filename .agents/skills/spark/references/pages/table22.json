@@ -55,7 +55,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -86,7 +112,17 @@
               "I’m launching a new offering You’re exploring a new membership,…",
               "I want to improve an existing offering You already have…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "I’m launching a new offering You’re exploring a new membership, club, or drop. We offer transpar",
+              "type": "link"
+            },
+            {
+              "label": "I want to improve an existing offering You already have something in place and want to streamlin",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -103,9 +139,11 @@
           "layout": {
             "desktop": {
               "anchorY": 326,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 346
+            },
+            "mobile": {
+              "anchorY": 196,
+              "wrapperWidthPx": 379
             }
           },
           "elements": {
@@ -121,9 +159,60 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "I’m launching a new offering You’re exploring a new membership, club, or drop. We offer transpar",
+              "type": "link"
+            },
+            {
+              "label": "I want to improve an existing offering You already have something in place and want to streamlin",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "I want to improve an existing offering",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 327,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 643,
+              "wrapperWidthPx": 379
+            }
+          },
+          "controls": [
+            {
+              "label": "I’m launching a new offering You’re exploring a new membership, club, or drop. We offer transpar",
+              "type": "link"
+            },
+            {
+              "label": "I want to improve an existing offering You already have something in place and want to streamlin",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1067
+        }
+      }
     },
     {
       "id": "landing",
@@ -168,7 +257,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -191,6 +306,11 @@
               "anchorY": 111,
               "wrapperWidthPx": 135
             }
+          },
+          "elements": {
+            "headings": [
+              "Made by you, powered by Table22"
+            ]
           }
         },
         {
@@ -227,6 +347,68 @@
         },
         {
           "region": "main",
+          "type": "Content group",
+          "locate": "Launch a subscription, club, or drop series in minutes — using the inventory, prep, and talent y",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1024,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 893,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Launch a subscription, club, or drop series in minutes — using the inventory, prep, and talent y"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Powering 1,000+ restaurants, shops, and retailers across the industry For R",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1597,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Solutions for Restaurants",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "A club system built for the way hospitality actually works Poweri",
           "observation": "This section exposes links including Solutions for Restaurants and images.",
@@ -239,8 +421,10 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2092,
-              "wrapperWidthPx": 1440
+              "anchorY": 2090,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
             }
           },
           "elements": {
@@ -249,8 +433,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Solutions for Restaurants",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -266,7 +459,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2896,
+              "anchorY": 2895,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
@@ -284,10 +477,14 @@
               "Launch with support",
               "Step 3.",
               "Focus on your craft",
-              "Step 4."
+              "Step 4.",
+              "Growth on autopilot"
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -305,9 +502,9 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5491,
+              "anchorY": 5489,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
+              "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
@@ -323,10 +520,18 @@
               "Real humans, real support",
               "Blending technology and taste, to help you do more of what you…",
               "Suggestions shaped by your voice, your story, and what your…",
-              "Storefronts and checkout experiences that reflect your brand,…"
+              "Storefronts and checkout experiences that reflect your brand,…",
+              "Blending technology and taste, to help you do more of what you love",
+              "Suggestions shaped by your voice, your story, and what your customers love.",
+              "Storefronts and checkout experiences that reflect your brand, built without guesswork.",
+              "Clear, practical guidance based on what’s working for businesses like yours.",
+              "Thoughtful, consistent communication across every touchpoint."
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -344,16 +549,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 7311,
+              "anchorY": 7310,
               "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "innerColumns": 2,
+              "innerDisplay": "flex"
             },
             "mobile": {
               "anchorY": 8753,
-              "wrapperWidthPx": 390,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -364,7 +567,12 @@
               "Third-party delivery platforms",
               "Add new revenue lines, on top of existing sales",
               "Own (and deepen) your customer relationships",
-              "Recurring income you can bank on"
+              "Recurring income you can bank on",
+              "White-glove delivery and shipping, handled for you",
+              "Personalized marketing campaigns, not templates",
+              "Branded storefronts, built to convert",
+              "Five-star human service, for you and your customers",
+              "Designed for long-term margins, not short-term volume"
             ]
           }
         },
@@ -382,17 +590,25 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8664,
-              "wrapperWidthPx": 1440
+              "anchorY": 8662,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 10019,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
             }
           },
           "elements": {
             "present": [
               "embedded content"
+            ],
+            "media": [
+              "iframe",
+              "img"
             ]
           }
         },
@@ -410,7 +626,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 10502,
+              "anchorY": 10500,
               "wrapperWidthPx": 1440
             },
             "mobile": {
@@ -421,6 +637,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -438,10 +657,8 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 11277,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "flex"
+              "anchorY": 11275,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 11592,
@@ -458,9 +675,90 @@
               "Butchers & Fish Shops",
               "Specialty Grocers"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 12371,
+          "mobileHeightPx": 13099
+        }
+      }
     },
     {
       "id": "product",
@@ -505,7 +803,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -545,7 +869,7 @@
           "layout": {
             "desktop": {
               "anchorY": 292,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 960
             },
             "mobile": {
               "anchorY": 246,
@@ -559,6 +883,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -576,7 +903,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1425,
+              "anchorY": 1424,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "flex"
@@ -594,6 +921,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -611,7 +941,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2188,
+              "anchorY": 2186,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
@@ -633,6 +963,85 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Table22 is a simple way to turn your hospitality into monthly revenue and deeper guest connectio",
+          "observation": "Groups 9 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4590,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 4032,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Table22 is a simple way to turn your hospitality into monthly revenue and deeper guest connectio",
+              "Table22 is trying to actually grow our club for us. Having a team member in your corner working ",
+              "Finding new ways to retain existing guests and reach new markets means thinking outside what we’",
+              "Kendall Antonelli",
+              "Antonelli’s Cheese",
+              "Melissa Miranda",
+              "Musang",
+              "Joanne Chang",
+              "Flour Bakery"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you can do with Table22",
+          "observation": "Groups 7 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5104,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5083,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you can do with Table22",
+              "Branded growth campaigns, on autopilot",
+              "Launch membershipsor curated drops",
+              "Manage monthly counts and pickup schedules",
+              "Build deeper guest relationships",
+              "We went from butcher boxes, to multiple subscriptions, to using Table22 to fulfill almost a thou",
+              "Your team stays focused"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -650,7 +1059,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 6318,
+              "anchorY": 6317,
               "wrapperWidthPx": 1133
             },
             "mobile": {
@@ -678,7 +1087,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 6520,
+              "anchorY": 6518,
               "wrapperWidthPx": 1440
             },
             "mobile": {
@@ -706,7 +1115,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 6721,
+              "anchorY": 6719,
               "wrapperWidthPx": 1133
             },
             "mobile": {
@@ -729,7 +1138,7 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 7045,
+              "anchorY": 7043,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "flex"
@@ -745,8 +1154,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -762,17 +1180,20 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 7530,
+              "anchorY": 7518,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 9069,
+              "anchorY": 9049,
               "wrapperWidthPx": 390
             }
           },
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -790,13 +1211,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8305,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "flex"
+              "anchorY": 8293,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 9151,
+              "anchorY": 9131,
               "wrapperWidthPx": 390
             }
           },
@@ -810,9 +1229,90 @@
               "Butchers & Fish Shops",
               "Specialty Grocers"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9389,
+          "mobileHeightPx": 10636
+        }
+      }
     },
     {
       "id": "customers",
@@ -857,7 +1357,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -896,12 +1422,63 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Category"
+            },
+            {
+              "label": "Restaurants Hop Alley: Turning a Monthly Club into Real Financial Stability Hop Alley: Turning a",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops How a Houston neighborhood shop turned curation into a growth engine Montrose Cheese ",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops How a Ballard butcher shop brought whole-animal quality to 300 doorsteps a",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants How Ava Gene’s turned handmade pasta into a scalable subscription experience Ava Gen",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops How Biondivino simplified wine club operations and modernized its membership program ",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants How Moon Rabbit generated thousands in new monthly revenue with a chef-driven subscr",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants How Trick Dog launched a high-demand cocktail subscription with Table22 Trick Dog Sa",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops How Publican Quality Meats created predictable monthly revenue with butche",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants How Rintaro built a sold-out monthly Japanese bento subscription Rintaro San Francis",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops How Négociant scaled its wine club without hiring a DTC manager Négociant Portland, O",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants How The Slanted Door turned Vietnamese dining into a subscription experience The Sla",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants How Vina Enoteca turned seasonal menus into recurring subscription revenue Vina Enot",
+              "type": "link"
             }
           ]
         },
@@ -930,6 +1507,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -948,9 +1528,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3854,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 7015,
@@ -967,9 +1545,90 @@
               "Butchers & Fish Shops",
               "Specialty Grocers"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4950,
+          "mobileHeightPx": 8521
+        }
+      }
     },
     {
       "id": "contact",
@@ -1014,7 +1673,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1043,10 +1728,20 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "careers",
@@ -1091,7 +1786,33 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1120,6 +1841,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -1195,6 +1919,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -1227,7 +1954,17 @@
               "careers@table22.com",
               "Read more"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "careers@table22.com",
+              "type": "link"
+            },
+            {
+              "label": "Read more",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1244,12 +1981,10 @@
           "layout": {
             "desktop": {
               "anchorY": 4417,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 3807,
+              "anchorY": 3805,
               "wrapperWidthPx": 390
             }
           },
@@ -1263,9 +1998,4399 @@
               "Butchers & Fish Shops",
               "Specialty Grocers"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5153,
+          "mobileHeightPx": 5093
+        }
+      }
+    },
+    {
+      "id": "platform-branded-storefront",
+      "type": "product",
+      "url": "https://www.table22.com/platform/branded-storefront",
+      "title": "Branded Storefronts",
+      "summary": "Public product page with hero, editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Branded storefronts designed for hospitality",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 593
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 361
+            }
+          },
+          "elements": {
+            "headings": [
+              "Tell the story of your club with stunning, conversion-optimized storefronts built and maintained"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tell the story of your club with stunning, conversion-optimized storefronts built and maintained",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 593
+            },
+            "mobile": {
+              "anchorY": 217,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Designed with your story at the center",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1389,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 973,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Personalized storefronts & checkout flows",
+              "Purpose-built by e-commerce experts",
+              "Secure payments and data"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Crafted to perform at every touchpoint",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2152,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1809,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Brand-first design",
+              "Seamless checkout",
+              "Built to drive growth"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The role that Table22 plays is so essential because I don’t have to do any of the logistics. The",
+          "observation": "Groups 9 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4116,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3325,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "The role that Table22 plays is so essential because I don’t have to do any of the logistics. The",
+              "It feels like the whole organization is invested in our growth, from top to bottom. That’s prett",
+              "We have used the Table22 platform to engage with guests in a very personal way. Our Butcher Boxe",
+              "Kendall Antonelli",
+              "Antonelli’s Cheese",
+              "Claire McDonald",
+              "David Barriball",
+              "Avec",
+              "One Off Hospitality"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you can do with Table22",
+          "observation": "Groups 7 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4608,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4311,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you can do with Table22",
+              "Branded growth campaigns, on autopilot",
+              "Launch membershipsor curated drops",
+              "Manage monthly counts and pickup schedules",
+              "Build deeper guest relationships",
+              "We went from butcher boxes, to multiple subscriptions, to using Table22 to fulfill almost a thou",
+              "Your team stays focused"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cook, prep, and take care of customers. Nothing changes in the kitchen or on the floor.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5821,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 6578,
+              "wrapperWidthPx": 365
+            }
+          },
+          "elements": {
+            "headings": [
+              "We handle the rest"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Storefronts, logistics, and communication run quietly in the background.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6022,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6787,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guests feel the difference"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Delight patrons and deepen relationships, beyond the dining room.",
+          "observation": "The visible landmark starts around y=6224 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6224,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 6996,
+              "wrapperWidthPx": 365
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6548,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7293,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Bring your membership to life with a beautifully branded storefront.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7023,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8278,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7798,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8360,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8894,
+          "mobileHeightPx": 9866
+        }
+      }
+    },
+    {
+      "id": "platform-white-glove-fulfillment",
+      "type": "product",
+      "url": "https://www.table22.com/platform/white-glove-fulfillment",
+      "title": "White-Glove Fulfillment",
+      "summary": "Public product page with hero, editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "A fulfillment experience that's worthy of your goods",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 756
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 361
+            }
+          },
+          "elements": {
+            "headings": [
+              "Running a membership is one thing. On-time, professional delivery is another. We handle the enti"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Running a membership is one thing. On-time, professional delivery is another. We handle the enti",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 756
+            },
+            "mobile": {
+              "anchorY": 217,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Manage it all from one portal",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1407,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 973,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Labels and pack lists, generated automatically",
+              "Packaging guidance, built in",
+              "Real-time delivery tracking"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "From your counter to their front door",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2169,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1791,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Enable pickup, delivery, and shipping",
+              "Our drivers, your brand’s reputation",
+              "Batched and scheduled around your operations",
+              "The furthest delivery radius you can get"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The role that Table22 plays is so essential because I don’t have to do any of the logistics. The",
+          "observation": "Groups 9 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4618,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3926,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "The role that Table22 plays is so essential because I don’t have to do any of the logistics. The",
+              "We’re a small team without an administrative employee. We run lean and all prefer to cut and mak",
+              "Table22 gives us an opportunity to reach a whole new audience. With the delivery, we can get our",
+              "Rob Levitt",
+              "Publican Quality Meats",
+              "Claire McDonald",
+              "Avec",
+              "Ross Flynn",
+              "Left Bank Butchery"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you can do with Table22",
+          "observation": "Groups 7 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5174,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5020,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you can do with Table22",
+              "Branded growth campaigns, on autopilot",
+              "Launch membershipsor curated drops",
+              "Manage monthly counts and pickup schedules",
+              "Build deeper guest relationships",
+              "We went from butcher boxes, to multiple subscriptions, to using Table22 to fulfill almost a thou",
+              "Your team stays focused"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cook, prep, and take care of customers. Nothing changes in the kitchen or on the floor.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6387,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 7287,
+              "wrapperWidthPx": 365
+            }
+          },
+          "elements": {
+            "headings": [
+              "We handle the rest"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Storefronts, logistics, and communication run quietly in the background.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6588,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7496,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guests feel the difference"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Delight patrons and deepen relationships, beyond the dining room.",
+          "observation": "The visible landmark starts around y=6789 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6789,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 7705,
+              "wrapperWidthPx": 365
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7113,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8002,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "We handle fulfillment so your members get a flawless experience.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7835,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9234,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8610,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9316,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9706,
+          "mobileHeightPx": 10821
+        }
+      }
+    },
+    {
+      "id": "platform-five-star-consumer-support",
+      "type": "support",
+      "url": "https://www.table22.com/platform/five-star-consumer-support",
+      "title": "Five-Star Consumer Support",
+      "summary": "Public support page with content group, editorial section, content grid, faq sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Human support that's here for you and your members",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 960
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 361
+            }
+          },
+          "elements": {
+            "headings": [
+              "Adding a membership program shouldn’t mean adding a customer service burden. Our in-house suppor"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Adding a membership program shouldn’t mean adding a customer service burden. Our in-house suppor",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 960
+            },
+            "mobile": {
+              "anchorY": 217,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built for your members. Built to protect your time.",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "support",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1424,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 986,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Member dashboard",
+              "Proactive outreach",
+              "Merchant insight summaries"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "We handle the inbox. You stay focused on your craft.",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "support",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2186,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1786,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Every inquiry, handled by our team",
+              "Feedback that flows back to you",
+              "A robust portal for your members",
+              "Hospitality-trained, not scripted"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Partnering with Table22 was an excellent idea, and allowed us to increase revenue without the op",
+          "observation": "Groups 9 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4635,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3936,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Partnering with Table22 was an excellent idea, and allowed us to increase revenue without the op",
+              "The role that Table22 plays is so essential because I don’t have to do any of the logistics. The",
+              "Working with Table22 and leveraging a platform designed to handle all of the admin, the back end",
+              "Claire McDonald",
+              "John Antonelli",
+              "Avec",
+              "Antonelli’s Cheese",
+              "Fernando Neves",
+              "Sarma"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you can do with Table22",
+          "observation": "Groups 7 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "support",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5149,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5030,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you can do with Table22",
+              "Branded growth campaigns, on autopilot",
+              "Launch membershipsor curated drops",
+              "Manage monthly counts and pickup schedules",
+              "Build deeper guest relationships",
+              "We went from butcher boxes, to multiple subscriptions, to using Table22 to fulfill almost a thou",
+              "Your team stays focused"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cook, prep, and take care of customers. Nothing changes in the kitchen or on the floor.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6362,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 7298,
+              "wrapperWidthPx": 365
+            }
+          },
+          "elements": {
+            "headings": [
+              "We handle the rest"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Storefronts, logistics, and communication run quietly in the background.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6563,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7506,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guests feel the difference"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Delight patrons and deepen relationships, beyond the dining room.",
+          "observation": "The visible landmark starts around y=6764 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6764,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 7715,
+              "wrapperWidthPx": 365
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7088,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8012,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Every inquiry handled. Every member delighted. We’ve got it covered.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7661,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9082,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8436,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9164,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9532,
+          "mobileHeightPx": 10669
+        }
+      }
+    },
+    {
+      "id": "consumer",
+      "type": "content",
+      "url": "https://www.table22.com/consumer",
+      "title": "Consumers",
+      "summary": "Public content page with content group, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Welcome to the Club",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 631
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 263
+            }
+          },
+          "elements": {
+            "headings": [
+              "Table22 lets you join the clubs of the restaurants, shops, and makers you love, unlocking member"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Table22 lets you join the clubs of the restaurants, shops, and makers you love, unlocking member",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 183,
+              "wrapperWidthPx": 390,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Find a club near you",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Memberships from your favorite spots. Powered by Table22.",
+          "observation": "Groups 8 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 922,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 655,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Step 1.",
+              "Find your place",
+              "Step 2.",
+              "Choose your cadence",
+              "Step 3.",
+              "Get it delivered",
+              "Step 4.",
+              "Savor it your way"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Supper Clubs",
+          "observation": "Groups 6 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3410,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2752,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Supper Clubs",
+              "Wine Clubs",
+              "Butcher Boxes",
+              "Bakery Subscriptions",
+              "Cheese + Provisions",
+              "Specialty Drops"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Bring the best in hospitality home with you",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5652,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5988,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Bring the best in hospitality home with you",
+              "Access menus, bottles, and limited drops you won’t find elsewhere.",
+              "Great food and goods, made with care by people who truly care.",
+              "Be part of a community that supports and celebrates independent makers.",
+              "Enjoy restaurant-quality experiences, delivered or ready when it suits you.",
+              "It’s like Christmas morning—there is so much good stuff in there!"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Discover what’s next, stay in the loop, and be part of a community centered around great food an",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6848,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8322,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7623,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8427,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "TikTok",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Wineries",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "Human TouchAI",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8394,
+          "mobileHeightPx": 9772
+        }
+      }
+    },
+    {
+      "id": "platform-automated-marketing-crm-tools",
+      "type": "product",
+      "url": "https://www.table22.com/platform/automated-marketing-crm-tools",
+      "title": "Automated Marketing & CRM Tools",
+      "summary": "Public product page with hero, editorial section, content grid, content group sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Branded campaigns, engineered to help you grow",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 155,
+              "wrapperWidthPx": 715
+            },
+            "mobile": {
+              "anchorY": 135,
+              "wrapperWidthPx": 361
+            }
+          },
+          "elements": {
+            "headings": [
+              "We combine automated marketing, thoughtful optimizations, and beautifully branded assets to help"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "We combine automated marketing, thoughtful optimizations, and beautifully branded assets to help",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 292,
+              "wrapperWidthPx": 715
+            },
+            "mobile": {
+              "anchorY": 217,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Campaigns tailored to your brand, running on autopilot",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1407,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 973,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Unmistakably yours",
+              "Always-on",
+              "Clear insights"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built to nurture relationships, just like your hospitality",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2169,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1801,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Always-on campaigns",
+              "Put your guest data to work",
+              "Creative that feels human",
+              "White-glove expertise"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "This experience with Table22 is a little more relaxing for me because they do the heavy lifting ",
+          "observation": "Groups 9 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4618,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3922,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "This experience with Table22 is a little more relaxing for me because they do the heavy lifting ",
+              "We still grow every month. We still have some of the original members from day one. Table22 has ",
+              "Table22 is trying to actually grow our club for us. Having a team member in your corner working ",
+              "Michelle Ma",
+              "Kendall Antonelli",
+              "The Slanted Door",
+              "Antonelli’s Cheese",
+              "Ian Krupp",
+              "Anajak Thai"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "What you can do with Table22",
+          "observation": "Groups 7 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5110,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4929,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What you can do with Table22",
+              "Branded growth campaigns, on autopilot",
+              "Launch membershipsor curated drops",
+              "Manage monthly counts and pickup schedules",
+              "Build deeper guest relationships",
+              "We went from butcher boxes, to multiple subscriptions, to using Table22 to fulfill almost a thou",
+              "Your team stays focused"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cook, prep, and take care of customers. Nothing changes in the kitchen or on the floor.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6323,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 7196,
+              "wrapperWidthPx": 365
+            }
+          },
+          "elements": {
+            "headings": [
+              "We handle the rest"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Storefronts, logistics, and communication run quietly in the background.",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6524,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7405,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Guests feel the difference"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Delight patrons and deepen relationships, beyond the dining room.",
+          "observation": "The visible landmark starts around y=6726 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6726,
+              "wrapperWidthPx": 1133
+            },
+            "mobile": {
+              "anchorY": 7614,
+              "wrapperWidthPx": 365
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7050,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7911,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Start with a custom strategy, then let campaigns drive growth and retention.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7623,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8981,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8398,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9063,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9494,
+          "mobileHeightPx": 10570
+        }
+      }
+    },
+    {
+      "id": "category-restaurants",
+      "type": "content",
+      "url": "https://www.table22.com/category/restaurants",
+      "title": "Restaurants",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Extend your hospitality with monthly at-home experiences for guests",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 303,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 131,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Shape your offering",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1116,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Shape your offering",
+              "We handle operations",
+              "Deliver your experience"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Replace your club’s patchwork with a single, modern system",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3592,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3616,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Imagine",
+              "Launch",
+              "Earn",
+              "Grow"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Everything you need, handled end to end",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4391,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5395,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Storefronts that convert",
+              "Billing made simple",
+              "Fulfillment, coordinated",
+              "Marketing that runs itself",
+              "Human-first support",
+              "AI-powered growth"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Table22 is a rare win-win-win for the restaurant, the guest, and the platform. It has enabled us",
+          "observation": "Groups 9 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7998,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8353,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Table22 is a rare win-win-win for the restaurant, the guest, and the platform. It has enabled us",
+              "The wonderful thing about working with Table22 is that we have a set number we can count on sell",
+              "Table22 supported us in every aspect of the business. From boots on the ground support every day",
+              "Aaron Silverman",
+              "Sylvan Brackett",
+              "David Barriball",
+              "Rose’s Luxury",
+              "Rintaro",
+              "One Off Hospitality"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Let’s build something that lasts. Try Table22 for free, cancel anytime.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8627,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9761,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9402,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9843,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10498,
+          "mobileHeightPx": 11347
+        }
+      }
+    },
+    {
+      "id": "category-wine-shops",
+      "type": "content",
+      "url": "https://www.table22.com/category/wine-shops",
+      "title": "Wine Shops",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Uncork a new phase of growth with a wine club",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 320,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 131,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Share what you love",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1097,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Share what you love",
+              "We handle the logistics",
+              "Build Community Beyond the shop"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Replace your club’s patchwork with a single, modern system",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3592,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3578,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Imagine your offering",
+              "Launch it",
+              "Start Earning",
+              "Grow sustainably"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Scale your wine club with support at every step",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4413,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5376,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Storefronts that convert",
+              "Billing made invisible",
+              "Fulfillment, coordinated",
+              "Marketing that runs itself",
+              "Human-first support",
+              "AI-powered growth insights"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Wine club is truly indispensable now because it’s so ingrained and integral, a factor in everyth",
+          "observation": "Groups 9 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8020,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8333,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Wine club is truly indispensable now because it’s so ingrained and integral, a factor in everyth",
+              "When our organization desperately needed support in customer service and fulfillment logistics, ",
+              "I’m very excited about the Table22 platform because they have helped in so many ways. It was rea",
+              "Carolyn Negri",
+              "Leon & Son",
+              "Emma Rosenbush",
+              "Helen Johannesen",
+              "Biondivino",
+              "Helen’s Wines"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Let’s build something that lasts. Try Table22 for free, cancel anytime.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8629,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9655,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9404,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9737,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10500,
+          "mobileHeightPx": 11241
+        }
+      }
+    },
+    {
+      "id": "category-butchers-fish-shops",
+      "type": "content",
+      "url": "https://www.table22.com/category/butchers-fish-shops",
+      "title": "Butchers & Fish Shops",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Grow your shop, beyond the counter with a butcher box",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 296,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 131,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Build boxes that showcase your specialty",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Build boxes that showcase your specialty",
+              "We handle everything behind the counter",
+              "Keep patrons coming back"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Replace your club’s patchwork with a single, modern system",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3592,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3654,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Imagine your offering",
+              "Launch it",
+              "Start earning",
+              "Grow sustainably"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Everything your shop needs to grow, in one place",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4391,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5413,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Storefronts that convert",
+              "Billing made invisible",
+              "Fulfillment, coordinated",
+              "Human-first support",
+              "Always-on marketing",
+              "AI-powered insights"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "It’s built-in monthly sales on top of usual business. It also gives us the opportunity to highli",
+          "observation": "Groups 9 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7998,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8371,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "It’s built-in monthly sales on top of usual business. It also gives us the opportunity to highli",
+              "We’re a small team without an administrative employee. We run lean and all prefer to cut and mak",
+              "Table22 gives us an opportunity to reach a whole new audience. With the delivery, we can get our",
+              "Audrey Grewe",
+              "Rob Levitt",
+              "McCall’s Meat & Fish",
+              "Publican Quality Meats",
+              "Ross Flynn",
+              "Left Bank Butchery"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Let’s build something that lasts. Try Table22 for free, cancel anytime.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8670,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9735,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9445,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9817,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10541,
+          "mobileHeightPx": 11325
+        }
+      }
+    },
+    {
+      "id": "category-bakeries",
+      "type": "content",
+      "url": "https://www.table22.com/category/bakeries",
+      "title": "Bakeries",
+      "summary": "Public content page with editorial section, content grid sections.",
+      "discoveredFrom": "https://www.table22.com/about-us",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Watch your revenue rise, with the power of subscriptions",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 296,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 131,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Showcase your best",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 6,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Showcase your best",
+              "We handle the hard parts",
+              "Bring your bakery to more tables"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Replace your club’s patchwork with a single, modern system",
+          "observation": "Groups 4 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3627,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3657,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Imagine your offering",
+              "Launch it",
+              "Start earning",
+              "Grow sustainably"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Growth, made manageable",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4426,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5417,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Beautiful storefronts, built for you",
+              "Simpler billing",
+              "Fulfillment that fits your schedule",
+              "Marketing that runs itself",
+              "Human support, end to end",
+              "Guided growth insights"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Finding new ways to retain existing guests and reach new markets means thinking outside what we’",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7966,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8326,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Finding new ways to retain existing guests and reach new markets means thinking outside what we’",
+              "If you’re interested in launching a subscription program, Table22 does literally everything for ",
+              "Megan Campbell",
+              "Ben’s Bread",
+              "Joanne Chang",
+              "Flour Bakery"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Let’s build something that lasts. Try Table22 for free, cancel anytime.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8595,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9377,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9370,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9459,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10466,
+          "mobileHeightPx": 10963
+        }
+      }
+    },
+    {
+      "id": "pricing-for-new-starts",
+      "type": "pricing",
+      "url": "https://www.table22.com/pricing-for-new-starts",
+      "title": "I’m launching a new offering You’re exploring a new membership, club, or drop. We offer transpar",
+      "summary": "Public pricing page with content grid, faq, editorial section sections.",
+      "discoveredFrom": "https://www.table22.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "One price. Everything included. Aligned with your success.",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 230,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 179,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Generate recurring income that builds on your existing revenue. Grow without starting over or ch",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1526,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1879,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Generate recurring income that builds on your existing revenue. Grow without starting over or ch",
+              "We take 15%. Delivery platforms take 25–30%. We help expand your business, while they commoditiz",
+              "We handle fulfillment, delivery, marketing, and e-commerce — replacing the need for multiple new"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Everything your business needs, handled in one place",
+          "observation": "Groups 6 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2629,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3426,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Branded storefronts",
+              "Flexible billing & subscriptions",
+              "Fulfillment & delivery",
+              "Customer support",
+              "Always-on marketing",
+              "Guided growth insights"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "It was an opportunity to be a little bit more playful and creative, and know that I could limit ",
+          "observation": "Groups 9 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6214,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 6345,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "It was an opportunity to be a little bit more playful and creative, and know that I could limit ",
+              "That concern, that anchor, went away. And the conversation moved to: this is easy, let’s just se",
+              "The wonderful thing about working with Table22 is that we have a set number we can count on sell",
+              "John Antonelli",
+              "Antonelli’s Cheese",
+              "Leah Ferrazzani",
+              "Ferrazzani’s",
+              "Sylvan Brackett",
+              "Rintaro"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6872,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7540,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Let’s build something that lasts. Try Table22 for free, cancel anytime.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7595,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8719,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8370,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8800,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Restaurants",
+              "type": "link"
+            },
+            {
+              "label": "Wine Shops",
+              "type": "link"
+            },
+            {
+              "label": "Butchers & Fish Shops",
+              "type": "link"
+            },
+            {
+              "label": "Specialty Grocers",
+              "type": "link"
+            },
+            {
+              "label": "Bakeries",
+              "type": "link"
+            },
+            {
+              "label": "Retailers",
+              "type": "link"
+            },
+            {
+              "label": "Branded Storefronts",
+              "type": "link"
+            },
+            {
+              "label": "Order Management System",
+              "type": "link"
+            },
+            {
+              "label": "White-Glove Fulfillment",
+              "type": "link"
+            },
+            {
+              "label": "Automated Marketing & CRM Tools",
+              "type": "link"
+            },
+            {
+              "label": "Five-Star Consumer Support",
+              "type": "link"
+            },
+            {
+              "label": "AI for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9466,
+          "mobileHeightPx": 10306
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.table22.com/about-us",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://www.table22.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://www.table22.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://www.table22.com/platform/ai-for-hospitality",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://www.table22.com/case-studies",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.table22.com/book-a-call",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.table22.com/careers",
+            "type": "careers",
+            "outcome": "verified",
+            "pageId": "careers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 15,
+        "attempts": [
+          {
+            "url": "https://www.table22.com/platform/branded-storefront",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "platform-branded-storefront"
+          },
+          {
+            "url": "https://www.table22.com/platform/order-management-system",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.table22.com/platform/white-glove-fulfillment",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "platform-white-glove-fulfillment"
+          },
+          {
+            "url": "https://www.table22.com/blog",
+            "type": "blog",
+            "outcome": "unavailable",
+            "httpStatus": 404
+          },
+          {
+            "url": "https://www.table22.com/platform/five-star-consumer-support",
+            "type": "support",
+            "outcome": "verified",
+            "pageId": "platform-five-star-consumer-support"
+          },
+          {
+            "url": "https://www.table22.com/consumer",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "consumer"
+          },
+          {
+            "url": "https://www.table22.com/platform/automated-marketing-crm-tools",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "platform-automated-marketing-crm-tools"
+          },
+          {
+            "url": "https://www.table22.com/category/restaurants",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "category-restaurants"
+          },
+          {
+            "url": "https://www.table22.com/category/wine-shops",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "category-wine-shops"
+          },
+          {
+            "url": "https://www.table22.com/category/butchers-fish-shops",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "category-butchers-fish-shops"
+          },
+          {
+            "url": "https://www.table22.com/category/specialty-grocers",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.table22.com/category/bakeries",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "category-bakeries"
+          },
+          {
+            "url": "https://www.table22.com/category/retailers",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 24,
+        "attempts": [
+          {
+            "url": "https://www.table22.com/platform/automated-marketing-crm-tools",
+            "type": "product",
+            "outcome": "already-indexed",
+            "pageId": "platform-automated-marketing-crm-tools"
+          },
+          {
+            "url": "https://www.table22.com/pricing-for-new-starts",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing-for-new-starts"
+          },
+          {
+            "url": "https://table22.com/category/restaurants",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

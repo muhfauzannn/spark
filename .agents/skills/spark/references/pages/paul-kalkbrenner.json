@@ -9,5 +9,666 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.paulkalkbrenner.net/about",
+      "title": "About",
+      "summary": "Public about page with hero, content grid sections.",
+      "discoveredFrom": "https://www.paulkalkbrenner.net/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "To homepage",
+              "type": "link"
+            },
+            {
+              "label": "Music",
+              "type": "link"
+            },
+            {
+              "label": "Tour",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Journey",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "News",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Store",
+              "type": "link"
+            },
+            {
+              "label": "menu toggle",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "The Sound of Tomorrow",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 200,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "LIFE",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1183,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 663,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "LIFE",
+              "Discover the life of Paul Kalkbrenner: Musician, Producer, and Innovator"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "VIEW HIS JOURNEY",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "MUSIC",
+          "observation": "Groups 3 supporting headings or labels. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2299,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1728,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "MUSIC",
+              "Paul’s Impact on Electronic Music",
+              "FOOTBALL"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Love for Football",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3847,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3940,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHOP PK MERCH",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4855,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5272,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Music",
+              "type": "link"
+            },
+            {
+              "label": "Tour",
+              "type": "link"
+            },
+            {
+              "label": "Merch store",
+              "type": "link"
+            },
+            {
+              "label": "Contact Us",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Imprint",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "Twitter/X",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Spotify",
+              "type": "link"
+            },
+            {
+              "label": "TikTok",
+              "type": "link"
+            },
+            {
+              "label": "SoundCloud",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5218,
+          "mobileHeightPx": 5719
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.paulkalkbrenner.net/contact",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section, content group, form sections.",
+      "discoveredFrom": "https://www.paulkalkbrenner.net/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "To homepage",
+              "type": "link"
+            },
+            {
+              "label": "Music",
+              "type": "link"
+            },
+            {
+              "label": "Tour",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Journey",
+              "type": "link"
+            },
+            {
+              "label": "Gallery",
+              "type": "link"
+            },
+            {
+              "label": "News",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Store",
+              "type": "link"
+            },
+            {
+              "label": "menu toggle",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Contact",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 132,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@theprincipals.de",
+              "type": "link"
+            },
+            {
+              "label": "roman.trystram@caa.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Visual section",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 393,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 423,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "NEWSLETTER"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "info@theprincipals.de",
+              "type": "link"
+            },
+            {
+              "label": "roman.trystram@caa.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "JOIN PK NEWSLETTER",
+          "observation": "Shows 2 form fields. Exposes 2 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1315,
+              "wrapperWidthPx": 370
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "JOIN PK NEWSLETTER",
+              "type": "button"
+            },
+            {
+              "label": "TERMS AND CONDITIONS",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your Email Here",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Phone (Inlude country code)",
+              "type": "tel",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Join the newsletter for exclusive updates on new music, tours and special content.",
+          "observation": "Groups 1 supporting headings or labels. Shows 2 form fields. Exposes 2 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1434,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 951,
+              "wrapperWidthPx": 410
+            }
+          },
+          "elements": {
+            "headings": [
+              "NEWSLETTER"
+            ],
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "JOIN PK NEWSLETTER",
+              "type": "button"
+            },
+            {
+              "label": "TERMS AND CONDITIONS",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your Email Here",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Phone (Inlude country code)",
+              "type": "tel",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2190,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2088,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Music",
+              "type": "link"
+            },
+            {
+              "label": "Tour",
+              "type": "link"
+            },
+            {
+              "label": "Merch store",
+              "type": "link"
+            },
+            {
+              "label": "Contact Us",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Imprint",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "Twitter/X",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Spotify",
+              "type": "link"
+            },
+            {
+              "label": "TikTok",
+              "type": "link"
+            },
+            {
+              "label": "SoundCloud",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2552,
+          "mobileHeightPx": 2535
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.paulkalkbrenner.net/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.paulkalkbrenner.net/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.paulkalkbrenner.net/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

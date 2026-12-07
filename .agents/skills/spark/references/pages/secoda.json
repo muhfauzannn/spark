@@ -50,12 +50,29 @@
             ],
             "present": [
               "images"
+            ],
+            "headings": [
+              "Getting started with Secoda"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Open table of contents"
+              "label": "Open table of contents",
+              "type": "button"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Ask or search",
+              "type": "text",
+              "required": false
             }
           ]
         },
@@ -74,7 +91,7 @@
           "layout": {
             "desktop": {
               "anchorY": 96,
-              "wrapperWidthPx": 768
+              "wrapperWidthPx": 652
             },
             "mobile": {
               "anchorY": 124,
@@ -88,16 +105,20 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy"
+              "label": "Copy",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More"
+              "label": "More",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "On this page"
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Sign up for free",
+              "type": "link"
             }
           ]
         },
@@ -127,7 +148,17 @@
             "links": [
               "Direct link to heading"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Sign up for free",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -166,7 +197,37 @@
               "Viewer",
               "as a viewer"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Admin",
+              "type": "link"
+            },
+            {
+              "label": "as an admin",
+              "type": "link"
+            },
+            {
+              "label": "Editor",
+              "type": "link"
+            },
+            {
+              "label": "as an editor",
+              "type": "link"
+            },
+            {
+              "label": "Viewer",
+              "type": "link"
+            },
+            {
+              "label": "as a viewer",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -186,7 +247,7 @@
               "wrapperWidthPx": 768
             },
             "mobile": {
-              "anchorY": 1791,
+              "anchorY": 1786,
               "wrapperWidthPx": 358
             }
           },
@@ -210,6 +271,26 @@
             {
               "type": "button",
               "label": "No"
+            },
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Viewer",
+              "type": "link"
+            },
+            {
+              "label": "as a viewer",
+              "type": "link"
+            },
+            {
+              "label": "customer case studies",
+              "type": "link"
+            },
+            {
+              "label": "Slack community",
+              "type": "link"
             }
           ]
         },
@@ -228,26 +309,33 @@
           ],
           "layout": {
             "mobile": {
-              "anchorY": 2223,
+              "anchorY": 2218,
               "wrapperWidthPx": 390
             }
           },
           "controls": [
             {
-              "type": "radio",
-              "label": "Switch to light theme"
+              "label": "Switch to light theme",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Switch to system theme"
+              "label": "Switch to system theme",
+              "type": "radio"
             },
             {
-              "type": "radio",
-              "label": "Switch to dark theme"
+              "label": "Switch to dark theme",
+              "type": "radio"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1509,
+          "mobileHeightPx": 2316
+        }
+      }
     },
     {
       "id": "integrations",
@@ -1608,7 +1696,7 @@
           "layout": {
             "desktop": {
               "anchorY": 160,
-              "wrapperWidthPx": 1280
+              "wrapperWidthPx": 339
             },
             "mobile": {
               "anchorY": 184,
@@ -1617,11 +1705,40 @@
           },
           "elements": {
             "headings": [
-              "Set up a tour of the platform and learn how Secoda AI can…"
+              "Set up a tour of the platform and learn how Secoda AI can…",
+              "Set up a tour of the platform and learn how Secoda AI can accelerate your workflows and deliver "
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Set up a tour of the platform and learn how Secoda AI can accelerate your workflows and deliver ",
+          "observation": "The visible landmark starts around y=196 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 220,
+              "wrapperWidthPx": 390
+            }
+          }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 980,
+          "mobileHeightPx": 1012
+        }
+      }
     },
     {
       "id": "customers",
@@ -1679,6 +1796,26 @@
             {
               "type": "disclosure",
               "label": "menu"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
             }
           ]
         },
@@ -1696,11 +1833,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 176,
+              "anchorY": 196,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 216,
+              "anchorY": 221,
               "wrapperWidthPx": 390
             }
           },
@@ -1708,7 +1845,13 @@
             "links": [
               "ECOMMERCE / MID-SIZE How Miinto embedded AI into data workflows…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "ECOMMERCE / MID-SIZE How Miinto embedded AI into data workflows using Secoda",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1741,8 +1884,99 @@
             ],
             "present": [
               "images"
+            ],
+            "headings": [
+              "How Dialpad uses Secoda as a core layer in its AI infrastructure",
+              "How LichtBlick established scalable data governance with Secoda",
+              "How Deezer automated data quality and compliance with Secoda",
+              "How Alegeus drove company-wide engagement with data",
+              "How Transformco automated documentation and data quality at scale",
+              "How Homebot took the lead in data quality with Secoda’s scoring system",
+              "How 6sense automated data documentation to strengthen governance and collaboration",
+              "How Hotel Oversight automated and enhanced data quality with Secoda",
+              "How Vanta automates data governance with Secoda",
+              "How Paystack accelerated data discovery with Secoda",
+              "How Loop Returns enabled self-serve analytics with Secoda",
+              "How Pathfinder improved data governance for a Fortune 50 healthcare enterprise"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "AI NATIVE / ENTERPRISE How Dialpad uses Secoda as a core layer in its AI infrastructure",
+              "type": "link"
+            },
+            {
+              "label": "ENERGY / ENTERPRISE How LichtBlick established scalable data governance with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "MUSIC / ENTERPRISE How Deezer automated data quality and compliance with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "FINTECH / ENTERPRISE How Alegeus drove company-wide engagement with data",
+              "type": "link"
+            },
+            {
+              "label": "FINANCIAL SERVICES & REAL ESTATE / SMB How Homebot took the lead in data quality with Secoda’s s",
+              "type": "link"
+            },
+            {
+              "label": "RETAIL & HOME SERVICES / ENTERPRISE How Transformco automated documentation and data quality at ",
+              "type": "link"
+            },
+            {
+              "label": "SOFTWARE DEVELOPMENT / ENTERPRISE How 6sense automated data documentation to strengthen governan",
+              "type": "link"
+            },
+            {
+              "label": "HOSPITALITY / SMB How Hotel Oversight automated and enhanced data quality with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "SOFTWARE DEVELOPMENT / MID-SIZE How Vanta automates data governance with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "SOFTWARE DEVELOPMENT CONSULTING / ENTERPRISE How Pathfinder improved data governance for a Fortu",
+              "type": "link"
+            },
+            {
+              "label": "FINTECH / MID-SIZE How Paystack accelerated data discovery with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "ECOMMERCE / MID-SIZE How Loop Returns enabled self-serve analytics with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "TECHNOLOGY / ENTERPRISE How Panasonic built trust in data at scale with Secoda",
+              "type": "link"
+            },
+            {
+              "label": "BUSINESS & CONSULTING SERVICES / SMB How Upsell used Secoda AI to automate documentation",
+              "type": "link"
+            },
+            {
+              "label": "HEALTHCARE / MID-SIZE How Fullscript scaled data reporting and enabled company-wide self-serve a",
+              "type": "link"
+            },
+            {
+              "label": "RETAIL / ENTERPRISE How Kaufland e-commerce automates data governance at scale",
+              "type": "link"
+            },
+            {
+              "label": "TECHNOLOGY / SMB How TextUs transformed data reporting through automated documentation",
+              "type": "link"
+            },
+            {
+              "label": "ECOMMERCE / MID-SIZE How Ankorstore scaled data access and saved 5 hours a week per analyst",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1781,8 +2015,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "ENERGY / ENTERPRISE How LichtBlick established scalable data governance with Secoda",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1821,8 +2064,46 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "FINANCIAL SERVICES & REAL ESTATE / SMB How Homebot took the lead in data quality with Secoda’s s",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How LichtBlick established scalable data governance with Secoda",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2065,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MUSIC / ENTERPRISE How Deezer automated data quality and compliance with Secoda",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1866,6 +2147,35 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "How Deezer automated data quality and compliance with Secoda",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2541,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "FINTECH / ENTERPRISE How Alegeus drove company-wide engagement with data",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "How Paystack accelerated data discovery with Secoda",
           "observation": "This section exposes subsections such as How Loop Returns enabled self-serve analytics with Secoda, How Pathfinder improved data governance for a Fortune 50… and links including SOFTWARE DEVELOPMENT CONSULTING / ENTERPRISE How Pathfinder…, FINTECH / MID-SIZE How Paystack accelerated data discovery with…, ECOMMERCE / MID-SIZE How Loop Returns enabled self-serve….",
@@ -1901,8 +2211,17 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "ECOMMERCE / MID-SIZE How Loop Returns enabled self-serve analytics with Secoda",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1941,6 +2260,38 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "BUSINESS & CONSULTING SERVICES / SMB How Upsell used Secoda AI to automate documentation",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Homebot took the lead in data quality with Secoda’s scoring system",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3514,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
             ]
           }
         },
@@ -1980,6 +2331,38 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "TECHNOLOGY / SMB How TextUs transformed data reporting through automated documentation",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Transformco automated documentation and data quality at scale",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4010,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
             ]
           }
         },
@@ -1998,7 +2381,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4336,
-              "wrapperWidthPx": 384
+              "wrapperWidthPx": 320
             },
             "mobile": {
               "anchorY": 10423,
@@ -2015,6 +2398,68 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SOFTWARE / MID-SIZE How 7shifts saved over 10 hours per analyst, per week",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How 7shifts saved over 10 hours per analyst, per week",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4336,
+              "wrapperWidthPx": 320
+            },
+            "mobile": {
+              "anchorY": 10899,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "How PartnerStack doubled their data team output by 2.5x"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How 6sense automated data documentation to strengthen governance and collaboration",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4534,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
             ]
           }
         },
@@ -2062,13 +2507,361 @@
           },
           "fields": [
             {
-              "type": "email",
               "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Glossary",
+              "type": "link"
+            },
+            {
+              "label": "Secoda AI",
+              "type": "link"
+            },
+            {
+              "label": "Data governance",
+              "type": "link"
+            },
+            {
+              "label": "Data observability",
+              "type": "link"
+            },
+            {
+              "label": "Data catalog",
+              "type": "link"
+            },
+            {
+              "label": "Data dictionary",
+              "type": "link"
+            },
+            {
+              "label": "Data lineage",
+              "type": "link"
+            },
+            {
+              "label": "Data ticketing",
+              "type": "link"
+            },
+            {
+              "label": "Data Lead",
+              "type": "link"
+            },
+            {
+              "label": "Data Engineer",
+              "type": "link"
+            },
+            {
+              "label": "Data Analyst",
+              "type": "link"
+            },
+            {
+              "label": "Data Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Governance Manager",
+              "type": "link"
+            },
+            {
+              "label": "Business Operations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Hotel Oversight automated and enhanced data quality with Secoda",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5039,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SOFTWARE DEVELOPMENT / MID-SIZE How Vanta automates data governance with Secoda",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Vanta automates data governance with Secoda",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5515,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SOFTWARE DEVELOPMENT CONSULTING / ENTERPRISE How Pathfinder improved data governance for a Fortu",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Pathfinder improved data governance for a Fortune 50 healthcare enterprise",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6032,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Loop Returns enabled self-serve analytics with Secoda",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7012,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "TECHNOLOGY / ENTERPRISE How Panasonic built trust in data at scale with Secoda",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Upsell used Secoda AI to automate documentation",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7985,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Fullscript scaled data reporting and enabled company-wide self-serve analytics",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8461,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "RETAIL / ENTERPRISE How Kaufland e-commerce automates data governance at scale",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How TextUs transformed data reporting through automated documentation",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9442,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ECOMMERCE / MID-SIZE How Ankorstore scaled data access and saved 5 hours a week per analyst",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Ankorstore scaled data access and saved 5 hours a week per analyst",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9947,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SOFTWARE DEVELOPMENT / MID-SIZE How PartnerStack doubled their data team output by 2.5x",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Newsletter",
+          "observation": "Shows 1 form fields. Exposes 4 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 13639,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Youtube",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Use",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
               "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6096,
+          "mobileHeightPx": 14197
+        }
+      }
     },
     {
       "id": "about",
@@ -2126,6 +2919,26 @@
             {
               "type": "disclosure",
               "label": "menu"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
             }
           ]
         },
@@ -2176,7 +2989,12 @@
               "wrapperWidthPx": 390
             }
           },
-          "anchor": "w-node-_546f8f79-84f2-5d9f-d07a-56aa956892e6-692ebb20"
+          "anchor": "w-node-_546f8f79-84f2-5d9f-d07a-56aa956892e6-692ebb20",
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -2208,7 +3026,13 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "View open roles",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2230,7 +3054,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 2509,
+              "anchorY": 2566,
               "wrapperWidthPx": 390
             }
           },
@@ -2240,8 +3064,29 @@
               "View customer stories",
               "View Secoda Automations",
               "View full story"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "View integrations",
+              "type": "link"
+            },
+            {
+              "label": "View customer stories",
+              "type": "link"
+            },
+            {
+              "label": "View Secoda Automations",
+              "type": "link"
+            },
+            {
+              "label": "View full story",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2324,7 +3169,13 @@
             "links": [
               "View brand guidelines"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "View brand guidelines",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2370,13 +3221,141 @@
           },
           "fields": [
             {
-              "type": "email",
               "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Glossary",
+              "type": "link"
+            },
+            {
+              "label": "Secoda AI",
+              "type": "link"
+            },
+            {
+              "label": "Data governance",
+              "type": "link"
+            },
+            {
+              "label": "Data observability",
+              "type": "link"
+            },
+            {
+              "label": "Data catalog",
+              "type": "link"
+            },
+            {
+              "label": "Data dictionary",
+              "type": "link"
+            },
+            {
+              "label": "Data lineage",
+              "type": "link"
+            },
+            {
+              "label": "Data ticketing",
+              "type": "link"
+            },
+            {
+              "label": "Data Lead",
+              "type": "link"
+            },
+            {
+              "label": "Data Engineer",
+              "type": "link"
+            },
+            {
+              "label": "Data Analyst",
+              "type": "link"
+            },
+            {
+              "label": "Data Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Governance Manager",
+              "type": "link"
+            },
+            {
+              "label": "Business Operations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Stay in the know Get the newsletter for the latest updates, events, and bes",
+          "observation": "Shows 1 form fields. Exposes 4 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8279,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Youtube",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Use",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
               "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6172,
+          "mobileHeightPx": 8837
+        }
+      }
     },
     {
       "id": "resources",
@@ -2419,8 +3398,33 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Start free trial",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2437,15 +3441,11 @@
           "layout": {
             "desktop": {
               "anchorY": 200,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 272,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -2457,8 +3457,49 @@
               "Secoda News",
               "Data Discovery",
               "Modern Data Stacks"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Data Leadership",
+              "type": "link"
+            },
+            {
+              "label": "Data Monitoring and Observability",
+              "type": "link"
+            },
+            {
+              "label": "Data Governance",
+              "type": "link"
+            },
+            {
+              "label": "Data Engineering",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Data Discovery",
+              "type": "link"
+            },
+            {
+              "label": "Modern Data Stacks",
+              "type": "link"
+            },
+            {
+              "label": "Atlassian acquires Secoda Secoda is officially joining Atlassian. Learn what’s next, how custome",
+              "type": "link"
+            },
+            {
+              "label": "All",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2474,9 +3515,9 @@
           "layout": {
             "desktop": {
               "anchorY": 508,
-              "wrapperWidthPx": 1200,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1280,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 892,
@@ -2494,8 +3535,99 @@
             ],
             "present": [
               "images"
+            ],
+            "headings": [
+              "Secoda AI is powering the next era of business intelligence",
+              "Implementing scalable AI: A complete guide to using Secoda AI",
+              "The ultimate guide to AI outputs",
+              "Workshop recap: Build governed dashboards with Secoda AI",
+              "Letter from the CEO - October 2025",
+              "AI Analytics: Visibility into how your organization uses Secoda AI",
+              "Create dashboards with Secoda AI",
+              "The best Git for data tools in 2025",
+              "The best data versioning tools to consider in 2025",
+              "Secoda showcases new AI capabilities, agents, and automated data workflows at dbt Labs’ Coalesce",
+              "The best natural language AI tools for analytics in 2025",
+              "Workshop recap: Supercharge your workflows with Agents"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Atlassian acquires Secoda Secoda is officially joining Atlassian. Learn what’s next, how custome",
+              "type": "link"
+            },
+            {
+              "label": "Secoda AI is powering the next era of business intelligence Our latest AI usage report reveals h",
+              "type": "link"
+            },
+            {
+              "label": "Implementing scalable AI: A complete guide to using Secoda AI In this workshop, we covered how S",
+              "type": "link"
+            },
+            {
+              "label": "Modern Data Stacks",
+              "type": "link"
+            },
+            {
+              "label": "The ultimate guide to AI outputs Discover how data teams can move from AI experimentation to rel",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Build governed dashboards with Secoda AI In this workshop, we walked through how",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - October 2025 In this October 2025 CEO letter, we introduce Secoda Dashboar",
+              "type": "link"
+            },
+            {
+              "label": "AI Analytics: Visibility into how your organization uses Secoda AI AI Analytics gives data leade",
+              "type": "link"
+            },
+            {
+              "label": "Create dashboards with Secoda AI Secoda Dashboards let anyone go from prompt to report in minute",
+              "type": "link"
+            },
+            {
+              "label": "DATA ENGINEERING",
+              "type": "link"
+            },
+            {
+              "label": "The best Git for data tools in 2025 Learn about the best Git-for-Data tools, including DVC, Proj",
+              "type": "link"
+            },
+            {
+              "label": "The best data versioning tools to consider in 2025 Explore the best data versioning tools of 202",
+              "type": "link"
+            },
+            {
+              "label": "Secoda showcases new AI capabilities, agents, and automated data workflows at dbt Labs’ Coalesce",
+              "type": "link"
+            },
+            {
+              "label": "DATA LEADERSHIP",
+              "type": "link"
+            },
+            {
+              "label": "The best natural language AI tools for analytics in 2025 A deep dive into how the best natural l",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Supercharge your workflows with Agents In this workshop, we explored how Secoda ",
+              "type": "link"
+            },
+            {
+              "label": "Introducing the AI Automation Block: Automate metadata updates with AI in Secoda Secoda’s new AI",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2537,7 +3669,21 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda AI is powering the next era of business intelligence Our latest AI usage report reveals h",
+              "type": "link"
+            },
+            {
+              "label": "Implementing scalable AI: A complete guide to using Secoda AI In this workshop, we covered how S",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2576,8 +3722,60 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Build governed dashboards with Secoda AI In this workshop, we walked through how",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - October 2025 In this October 2025 CEO letter, we introduce Secoda Dashboar",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Implementing scalable AI: A complete guide to using Secoda AI",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2129,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Implementing scalable AI: A complete guide to using Secoda AI In this workshop, we covered how S",
+              "type": "link"
+            },
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "The ultimate guide to AI outputs Discover how data teams can move from AI experimentation to rel",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2616,8 +3814,56 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Create dashboards with Secoda AI Secoda Dashboards let anyone go from prompt to report in minute",
+              "type": "link"
+            },
+            {
+              "label": "DATA ENGINEERING",
+              "type": "link"
+            },
+            {
+              "label": "The best Git for data tools in 2025 Learn about the best Git-for-Data tools, including DVC, Proj",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The ultimate guide to AI outputs",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2806,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "The ultimate guide to AI outputs Discover how data teams can move from AI experimentation to rel",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2701,6 +3947,37 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "Letter from the CEO - October 2025",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4018,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - October 2025 In this October 2025 CEO letter, we introduce Secoda Dashboar",
+              "type": "link"
+            },
+            {
+              "label": "AI Analytics: Visibility into how your organization uses Secoda AI AI Analytics gives data leade",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Resource section",
           "locate": "A technical deep-dive into Secoda’s AI multi-agent system",
           "observation": "This section exposes subsections such as Workshop recap: Using AI to monitor, document, and govern your…, Letter from the CEO - July 2025 and links including DATA ENGINEERING, A technical deep-dive into Secoda’s AI multi-agent system…, SECODA NEWS.",
@@ -2737,7 +4014,56 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "DATA ENGINEERING",
+              "type": "link"
+            },
+            {
+              "label": "A technical deep-dive into Secoda’s AI multi-agent system Explore how Secoda’s multi-agent AI ar",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Using AI to monitor, document, and govern your data Explore how Secoda AI uses i",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "AI Analytics: Visibility into how your organization uses Secoda AI",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4571,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "AI Analytics: Visibility into how your organization uses Secoda AI AI Analytics gives data leade",
+              "type": "link"
+            },
+            {
+              "label": "Create dashboards with Secoda AI Secoda Dashboards let anyone go from prompt to report in minute",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2777,7 +4103,21 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Introducing Secoda AI suggestions Secoda AI-powered suggestions help data teams automate monitor",
+              "type": "link"
+            },
+            {
+              "label": "Introducing granular query permissions in Secoda Secoda’s new granular query permissions let you",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2822,6 +4162,43 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "The best Git for data tools in 2025",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5851,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DATA ENGINEERING",
+              "type": "link"
+            },
+            {
+              "label": "The best Git for data tools in 2025 Learn about the best Git-for-Data tools, including DVC, Proj",
+              "type": "link"
+            },
+            {
+              "label": "The best data versioning tools to consider in 2025 Explore the best data versioning tools of 202",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Resource section",
           "locate": "Letter from the CEO - June 2025",
           "observation": "This section exposes subsections such as Secoda vs Snowflake Horizon: A complete guide, Secoda named 2025 IDC Innovator for Data Intelligence Platform… and links including SECODA NEWS, Letter from the CEO - June 2025 AI adoption is accelerating and…, Secoda vs Snowflake Horizon: A complete guide Learn the….",
@@ -2858,7 +4235,56 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - June 2025 AI adoption is accelerating and the role of metadata in building",
+              "type": "link"
+            },
+            {
+              "label": "Secoda vs Snowflake Horizon: A complete guide Learn the differences between how Snowflake Horizo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The best data versioning tools to consider in 2025",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6452,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "DATA ENGINEERING",
+              "type": "link"
+            },
+            {
+              "label": "The best data versioning tools to consider in 2025 Explore the best data versioning tools of 202",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda showcases new AI capabilities, agents, and automated data workflows at dbt Labs’ Coalesce",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2898,7 +4324,60 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Building trusted AI on Snowflake with Secoda Learn how Secoda and Snowflake work together to hel",
+              "type": "link"
+            },
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "Why there isn't an LLM for data (...yet) Despite major advances in AI, a universal LLM for data ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Secoda showcases new AI capabilities, agents, and automated data workflows at dbt Labs’ Coalesce",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7032,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda showcases new AI capabilities, agents, and automated data workflows at dbt Labs’ Coalesce",
+              "type": "link"
+            },
+            {
+              "label": "DATA LEADERSHIP",
+              "type": "link"
+            },
+            {
+              "label": "The best natural language AI tools for analytics in 2025 A deep dive into how the best natural l",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2915,6 +4394,10 @@
             "desktop": {
               "anchorY": 7528,
               "wrapperWidthPx": 384
+            },
+            "mobile": {
+              "anchorY": 19608,
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
@@ -2934,7 +4417,56 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - May 2025 Secoda CEO Etai Mizrahi shares a major update on how Secoda AI is",
+              "type": "link"
+            },
+            {
+              "label": "Instant insights: AI-generated charts in Secoda Discover how Secoda’s new AI-generated charting ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The best natural language AI tools for analytics in 2025",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7717,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "DATA LEADERSHIP",
+              "type": "link"
+            },
+            {
+              "label": "The best natural language AI tools for analytics in 2025 A deep dive into how the best natural l",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Supercharge your workflows with Agents In this workshop, we explored how Secoda ",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2951,6 +4483,10 @@
             "desktop": {
               "anchorY": 8152,
               "wrapperWidthPx": 384
+            },
+            "mobile": {
+              "anchorY": 21393,
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
@@ -2970,7 +4506,52 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - April 2025 Today, with the introduction of AI-generated visualizations and",
+              "type": "link"
+            },
+            {
+              "label": "Secoda Launches Monitoring and Catalog Application as a Snowflake Native App on Snowflake Market",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Workshop recap: Supercharge your workflows with Agents",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8273,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Supercharge your workflows with Agents In this workshop, we explored how Secoda ",
+              "type": "link"
+            },
+            {
+              "label": "Introducing the AI Automation Block: Automate metadata updates with AI in Secoda Secoda’s new AI",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2987,6 +4568,10 @@
             "desktop": {
               "anchorY": 8812,
               "wrapperWidthPx": 384
+            },
+            "mobile": {
+              "anchorY": 23290,
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
@@ -3006,7 +4591,56 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "Build AI, BI and analytics you can trust | MDS Fest 3.0 Join us at MDS Fest from May 5 - 9 to ex",
+              "type": "link"
+            },
+            {
+              "label": "DATA GOVERNANCE",
+              "type": "link"
+            },
+            {
+              "label": "What healthcare can teach us about data privacy, compliance, and AI readiness Discover how healt",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Introducing the AI Automation Block: Automate metadata updates with AI in Secoda",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8925,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Introducing the AI Automation Block: Automate metadata updates with AI in Secoda Secoda’s new AI",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - September 2025 In this September 2025 CEO letter, see how Secoda AI’s mult",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -3023,6 +4657,10 @@
             "desktop": {
               "anchorY": 9444,
               "wrapperWidthPx": 384
+            },
+            "mobile": {
+              "anchorY": 25087,
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
@@ -3042,7 +4680,52 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "DATA GOVERNANCE",
+              "type": "link"
+            },
+            {
+              "label": "What we launched at the Secoda Spring ‘25 keynote Discover what we launched at the Secoda Spring",
+              "type": "link"
+            },
+            {
+              "label": "Why data governance is having its moment (and what that means for you) | MDS Fest 3.0 Join us at",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Letter from the CEO - September 2025",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9658,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - September 2025 In this September 2025 CEO letter, see how Secoda AI’s mult",
+              "type": "link"
+            },
+            {
+              "label": "Meet AI Agents in Secoda Discover how Secoda AI Agents help data teams automate repetitive gover",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -3079,6 +4762,41 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "Meet AI Agents in Secoda",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 10210,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Meet AI Agents in Secoda Discover how Secoda AI Agents help data teams automate repetitive gover",
+              "type": "link"
+            },
+            {
+              "label": "DATA ENGINEERING",
+              "type": "link"
+            },
+            {
+              "label": "A technical deep-dive into Secoda’s AI multi-agent system Explore how Secoda’s multi-agent AI ar",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Resource section",
           "locate": "Get started in minutes",
           "observation": "This section exposes fields for Enter your email and subsections such as Product, Solutions, Use cases.",
@@ -3093,6 +4811,10 @@
             "desktop": {
               "anchorY": 10736,
               "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 28825,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -3116,13 +4838,927 @@
           },
           "fields": [
             {
-              "type": "email",
               "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Glossary",
+              "type": "link"
+            },
+            {
+              "label": "Secoda AI",
+              "type": "link"
+            },
+            {
+              "label": "Data governance",
+              "type": "link"
+            },
+            {
+              "label": "Data observability",
+              "type": "link"
+            },
+            {
+              "label": "Data catalog",
+              "type": "link"
+            },
+            {
+              "label": "Data dictionary",
+              "type": "link"
+            },
+            {
+              "label": "Data lineage",
+              "type": "link"
+            },
+            {
+              "label": "Data ticketing",
+              "type": "link"
+            },
+            {
+              "label": "Data Lead",
+              "type": "link"
+            },
+            {
+              "label": "Data Engineer",
+              "type": "link"
+            },
+            {
+              "label": "Data Analyst",
+              "type": "link"
+            },
+            {
+              "label": "Data Consumers",
+              "type": "link"
+            },
+            {
+              "label": "Governance Manager",
+              "type": "link"
+            },
+            {
+              "label": "Business Operations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Workshop recap: Using AI to monitor, document, and govern your data",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 11487,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Workshop recap: Using AI to monitor, document, and govern your data Explore how Secoda AI uses i",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - July 2025 Read CEO of Secoda Etai Mizrahi’s thoughts on why AI should act ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Letter from the CEO - July 2025",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 12071,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - July 2025 Read CEO of Secoda Etai Mizrahi’s thoughts on why AI should act ",
+              "type": "link"
+            },
+            {
+              "label": "Introducing Secoda AI suggestions Secoda AI-powered suggestions help data teams automate monitor",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Introducing granular query permissions in Secoda",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 13176,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Introducing granular query permissions in Secoda Secoda’s new granular query permissions let you",
+              "type": "link"
+            },
+            {
+              "label": "New Secoda connector in Glean to power seamless data discovery Extend Glean with Secoda to bring",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "New Secoda connector in Glean to power seamless data discovery",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 13732,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "New Secoda connector in Glean to power seamless data discovery Extend Glean with Secoda to bring",
+              "type": "link"
+            },
+            {
+              "label": "DATA LEADERSHIP",
+              "type": "link"
+            },
+            {
+              "label": "How data teams use AI in 2025: 4 practical case studies from data professionals Four data practi",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "How data teams use AI in 2025: 4 practical case studies from data professionals",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 14293,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "DATA LEADERSHIP",
+              "type": "link"
+            },
+            {
+              "label": "How data teams use AI in 2025: 4 practical case studies from data professionals Four data practi",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Smarter conversations with advanced memory in Secoda AI Secoda AI now features Advanced Memory, ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Smarter conversations with advanced memory in Secoda AI",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 14925,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Smarter conversations with advanced memory in Secoda AI Secoda AI now features Advanced Memory, ",
+              "type": "link"
+            },
+            {
+              "label": "Visualize your data relationships with ERDs in Secoda Learn how Secoda’s Entity Relationship Dia",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visualize your data relationships with ERDs in Secoda",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 15481,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Visualize your data relationships with ERDs in Secoda Learn how Secoda’s Entity Relationship Dia",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - June 2025 AI adoption is accelerating and the role of metadata in building",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Secoda vs Snowflake Horizon: A complete guide",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 16734,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda vs Snowflake Horizon: A complete guide Learn the differences between how Snowflake Horizo",
+              "type": "link"
+            },
+            {
+              "label": "Secoda named 2025 IDC Innovator for Data Intelligence Platform Software Secoda has been named a ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Secoda named 2025 IDC Innovator for Data Intelligence Platform Software",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 17315,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda named 2025 IDC Innovator for Data Intelligence Platform Software Secoda has been named a ",
+              "type": "link"
+            },
+            {
+              "label": "Building trusted AI on Snowflake with Secoda Learn how Secoda and Snowflake work together to hel",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why there isn't an LLM for data (...yet)",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 18475,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "Why there isn't an LLM for data (...yet) Despite major advances in AI, a universal LLM for data ",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda brings structure to AI with the Model Context Protocol (MCP) Secoda now supports the Mode",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Secoda brings structure to AI with the Model Context Protocol (MCP)",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 19028,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda brings structure to AI with the Model Context Protocol (MCP) Secoda now supports the Mode",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - May 2025 Secoda CEO Etai Mizrahi shares a major update on how Secoda AI is",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Instant insights: AI-generated charts in Secoda",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 20232,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Instant insights: AI-generated charts in Secoda Discover how Secoda’s new AI-generated charting ",
+              "type": "link"
+            },
+            {
+              "label": "Why AI drives better data experiences in Secoda After seeing that users who engage with Secoda A",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why AI drives better data experiences in Secoda",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 20837,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Why AI drives better data experiences in Secoda After seeing that users who engage with Secoda A",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - April 2025 Today, with the introduction of AI-generated visualizations and",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Secoda Launches Monitoring and Catalog Application as a Snowflake Native App on Snowflake Market",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 22018,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda Launches Monitoring and Catalog Application as a Snowflake Native App on Snowflake Market",
+              "type": "link"
+            },
+            {
+              "label": "Secoda introduces integration with Omni to bring trusted BI into the data catalog Secoda’s new i",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Secoda introduces integration with Omni to bring trusted BI into the data catalog",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 22706,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Secoda introduces integration with Omni to bring trusted BI into the data catalog Secoda’s new i",
+              "type": "link"
+            },
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "Build AI, BI and analytics you can trust | MDS Fest 3.0 Join us at MDS Fest from May 5 - 9 to ex",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What healthcare can teach us about data privacy, compliance, and AI readiness",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 23871,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "DATA GOVERNANCE",
+              "type": "link"
+            },
+            {
+              "label": "What healthcare can teach us about data privacy, compliance, and AI readiness Discover how healt",
+              "type": "link"
+            },
+            {
+              "label": "Governance innovations powering the energy sector forward Discover how governance is transformin",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Governance innovations powering the energy sector forward",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 24479,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "DATA GOVERNANCE",
+              "type": "link"
+            },
+            {
+              "label": "Governance innovations powering the energy sector forward Discover how governance is transformin",
+              "type": "link"
+            },
+            {
+              "label": "What we launched at the Secoda Spring ‘25 keynote Discover what we launched at the Secoda Spring",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Why data governance is having its moment (and what that means for you) | MDS Fest 3.0",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 25692,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "DATA GOVERNANCE",
+              "type": "link"
+            },
+            {
+              "label": "Why data governance is having its moment (and what that means for you) | MDS Fest 3.0 Join us at",
+              "type": "link"
+            },
+            {
+              "label": "What finance, identity verification and fintech can teach us about data governance Learn how fin",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What finance, identity verification and fintech can teach us about data governance",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 26300,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DATA GOVERNANCE",
+              "type": "link"
+            },
+            {
+              "label": "What finance, identity verification and fintech can teach us about data governance Learn how fin",
+              "type": "link"
+            },
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "MDS Fest 3.0: Recaps & replays of Secoda’s free community data conference (2025) See what’s in s",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MDS Fest 3.0: Recaps & replays of Secoda’s free community data conference (2025)",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 26909,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "MDS Fest 3.0: Recaps & replays of Secoda’s free community data conference (2025) See what’s in s",
+              "type": "link"
+            },
+            {
+              "label": "How to do a cloud warehouse migration Cloud data warehouse migrations can unlock scalability, pe",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How to do a cloud warehouse migration",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 27517,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "MODERN DATA STACKS",
+              "type": "link"
+            },
+            {
+              "label": "How to do a cloud warehouse migration Cloud data warehouse migrations can unlock scalability, pe",
+              "type": "link"
+            },
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - March 2025 Data governance was once an afterthought, but AI and analytics ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Letter from the CEO - March 2025",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 28141,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "SECODA NEWS",
+              "type": "link"
+            },
+            {
+              "label": "Letter from the CEO - March 2025 Data governance was once an afterthought, but AI and analytics ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Stay in the know Get the newsletter for the latest updates, events, and bes",
+          "observation": "Shows 1 form fields. Exposes 4 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "resources"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 31065,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Youtube",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Use",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
               "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 12012,
+          "mobileHeightPx": 31623
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.secoda.co/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://docs.secoda.co/",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://www.secoda.co/integrations",
+            "type": "integrations",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.secoda.co/contact-sales",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.secoda.co/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.secoda.co/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.secoda.co/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

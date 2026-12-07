@@ -9,5 +9,159 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "fr",
+      "type": "content",
+      "url": "https://c2montreal.com/fr",
+      "title": "Fr",
+      "summary": "Public content page with media section sections.",
+      "discoveredFrom": "https://c2montreal.com/",
+      "resolvedUrl": "https://c2montreal.com/fr/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 50,
+              "wrapperWidthPx": 63
+            },
+            "mobile": {
+              "anchorY": 20,
+              "wrapperWidthPx": 63
+            }
+          },
+          "controls": [
+            {
+              "label": "Fr",
+              "type": "link"
+            },
+            {
+              "label": "En",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "C2MTL",
+          "observation": "Exposes 3 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Fr",
+              "type": "link"
+            },
+            {
+              "label": "En",
+              "type": "link"
+            },
+            {
+              "label": "info@c2.biz",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual stage",
+          "observation": "Exposes 1 recorded controls. Contains video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 755,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "info@c2.biz",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1176
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://c2montreal.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://c2montreal.com/fr",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://c2montreal.com/fr/",
+            "pageId": "fr"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

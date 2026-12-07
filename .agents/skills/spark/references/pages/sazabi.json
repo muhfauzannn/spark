@@ -6,8 +6,3873 @@
       "status": "not-reviewed"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://app.sazabi.com/sign-up"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://www.sazabi.com/pricing",
+      "title": "Pricing",
+      "summary": "Public pricing page with pricing, content grid, team or story, editorial section sections.",
+      "discoveredFrom": "https://www.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=3 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3,
+              "wrapperWidthPx": 1440
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "PRICING THAT DELIVERS UPTIME",
+          "observation": "The visible landmark starts around y=599 px in the inspected viewport.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 599,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 417,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "EXPLORE SUBSCRIPTIONS",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1011,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 880,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "HOBBY",
+              "STARTUP",
+              "GROWTH",
+              "ENTERPRISE"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GET STARTED",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT SALES",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "COMPARE PLANS",
+          "observation": "The visible landmark starts around y=2657 px in the inspected viewport.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2657,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 4132,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "PAY FOR WHAT YOU USE",
+          "observation": "Groups 1 supporting headings or labels. Exposes 8 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2954,
+              "wrapperWidthPx": 1232,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4290,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "PAY FOR WHAT YOU USE"
+            ]
+          },
+          "controls": [
+            {
+              "label": "About Issues surfaced",
+              "type": "button"
+            },
+            {
+              "label": "About Issue rejections",
+              "type": "button"
+            },
+            {
+              "label": "About Logs ingested",
+              "type": "button"
+            },
+            {
+              "label": "About Logs scanned",
+              "type": "button"
+            },
+            {
+              "label": "About AI usage",
+              "type": "button"
+            },
+            {
+              "label": "About Automation runs",
+              "type": "button"
+            },
+            {
+              "label": "GET STARTED",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT SALES",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "BUILT FOR TEAMS",
+          "observation": "Groups 1 supporting headings or labels. Exposes 9 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3747,
+              "wrapperWidthPx": 1232,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5457,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUILT FOR TEAMS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "About Members",
+              "type": "button"
+            },
+            {
+              "label": "About Projects",
+              "type": "button"
+            },
+            {
+              "label": "About Connected repositories",
+              "type": "button"
+            },
+            {
+              "label": "About Log retention",
+              "type": "button"
+            },
+            {
+              "label": "About Automations",
+              "type": "button"
+            },
+            {
+              "label": "About Code review",
+              "type": "button"
+            },
+            {
+              "label": "About Slack · Microsoft Teams",
+              "type": "button"
+            },
+            {
+              "label": "About GitHub · Bitbucket",
+              "type": "button"
+            },
+            {
+              "label": "About Automation runs",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "TOOLS FOR YOUR TEAM",
+          "observation": "Groups 2 supporting headings or labels. Exposes 12 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4587,
+              "wrapperWidthPx": 1232,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6630,
+              "wrapperWidthPx": 358,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "TOOLS FOR YOUR TEAM",
+              "NOT SURE WHICH PLAN TO PICK?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "About Teams",
+              "type": "button"
+            },
+            {
+              "label": "About Webhooks",
+              "type": "button"
+            },
+            {
+              "label": "About Tool approvals",
+              "type": "button"
+            },
+            {
+              "label": "About Custom MCP connectors",
+              "type": "button"
+            },
+            {
+              "label": "About Custom sandbox CLIs",
+              "type": "button"
+            },
+            {
+              "label": "About Jira · Linear",
+              "type": "button"
+            },
+            {
+              "label": "About PagerDuty · VictorOps · incident.io",
+              "type": "button"
+            },
+            {
+              "label": "About Sandbox env vars",
+              "type": "button"
+            },
+            {
+              "label": "About Sandbox init scripts",
+              "type": "button"
+            },
+            {
+              "label": "About Support",
+              "type": "button"
+            },
+            {
+              "label": "About GitHub · Bitbucket",
+              "type": "button"
+            },
+            {
+              "label": "CONTACT SALES",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "LOGS FOR LESS",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6064,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8414,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cost breakdown for Sazabi",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for Axiom",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for Elastic",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for Better Stack",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for New Relic",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for Grafana",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for Sentry",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for CloudWatch",
+              "type": "button"
+            },
+            {
+              "label": "Cost breakdown for Datadog",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "ESTIMATE YOUR MONTHLY BILL",
+          "observation": "Groups 1 supporting headings or labels. Shows 5 form fields. Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7018,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 9923,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Usage"
+            ]
+          },
+          "controls": [
+            {
+              "label": "HOBBY $50",
+              "type": "radio"
+            },
+            {
+              "label": "STARTUP $200",
+              "type": "radio"
+            },
+            {
+              "label": "GROWTH $1000",
+              "type": "radio"
+            },
+            {
+              "label": "ENTERPRISE CUSTOM",
+              "type": "radio"
+            },
+            {
+              "label": "GET STARTUP PLAN",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Issues surfaced",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Logs ingested",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "AI credits",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Logs scanned",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "Automation runs",
+              "type": "range",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "How does billing work?",
+          "observation": "Groups 7 supporting headings or labels. Exposes 7 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7965,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "How does billing work?",
+              "PRICING, EXPLAINED",
+              "What is the difference between Hobby, Startup, and Growth?",
+              "What happens when I go over my included usage?",
+              "How do AI credits work, and do they roll over?",
+              "Is there a separate charge for pull requests or code reviews?",
+              "When should I choose Enterprise?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "READ DOCS",
+              "type": "link"
+            },
+            {
+              "label": "How does billing work?",
+              "type": "button"
+            },
+            {
+              "label": "What is the difference between Hobby, Startup, and Growth?",
+              "type": "button"
+            },
+            {
+              "label": "What happens when I go over my included usage?",
+              "type": "button"
+            },
+            {
+              "label": "How do AI credits work, and do they roll over?",
+              "type": "button"
+            },
+            {
+              "label": "Is there a separate charge for pull requests or code reviews?",
+              "type": "button"
+            },
+            {
+              "label": "When should I choose Enterprise?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "PRICING, EXPLAINED",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8129,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11252,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How does billing work?",
+              "What is the difference between Hobby, Startup, and Growth?",
+              "What happens when I go over my included usage?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "READ DOCS",
+              "type": "link"
+            },
+            {
+              "label": "How does billing work?",
+              "type": "button"
+            },
+            {
+              "label": "What is the difference between Hobby, Startup, and Growth?",
+              "type": "button"
+            },
+            {
+              "label": "What happens when I go over my included usage?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Hobby, Startup, and Growth each include 200 GB of logs, 50 GB of logs scann",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 11784,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "How do AI credits work, and do they roll over?",
+              "Is there a separate charge for pull requests or code reviews?",
+              "When should I choose Enterprise?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "What happens when I go over my included usage?",
+              "type": "button"
+            },
+            {
+              "label": "How do AI credits work, and do they roll over?",
+              "type": "button"
+            },
+            {
+              "label": "Is there a separate charge for pull requests or code reviews?",
+              "type": "button"
+            },
+            {
+              "label": "When should I choose Enterprise?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8764,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12326,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            },
+            {
+              "label": "Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "SUBSCRIBE",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Get in Touch",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Brand",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Glossary",
+              "type": "link"
+            },
+            {
+              "label": "Detection",
+              "type": "link"
+            },
+            {
+              "label": "Dependency failures",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9779,
+          "mobileHeightPx": 13879
+        }
+      }
+    },
+    {
+      "id": "customers",
+      "type": "customers",
+      "url": "https://www.sazabi.com/customers",
+      "title": "Customers",
+      "summary": "Public customers page with editorial section, content grid, work gallery sections.",
+      "discoveredFrom": "https://www.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=3 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3,
+              "wrapperWidthPx": 1440
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CUSTOMERS",
+          "observation": "The visible landmark starts around y=139 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 139,
+              "wrapperWidthPx": 1232
+            },
+            "mobile": {
+              "anchorY": 75,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "HOW WEAVE RECLAIMS 20+ ENGINEERING HOURS A WEEK BY REPLACING MANUAL DETECTION WITH SAZABI",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 293,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 395,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "HOW WEAVE RECLAIMS 20+ ENGINEERING HOURS A WEEK BY REPLACING MANUAL DETECTION WITH SAZABI “Sazab",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "ALL CASE STUDIES",
+          "observation": "Groups 4 supporting headings or labels. Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1099,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1357,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "CATEGORIES",
+              "Mastra x Sazabi",
+              "XMTP Labs x Sazabi",
+              "FILTERS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "DEV TOOLS",
+              "type": "button"
+            },
+            {
+              "label": "AGENTS",
+              "type": "button"
+            },
+            {
+              "label": "MESSAGING",
+              "type": "button"
+            },
+            {
+              "label": "Mastra x Sazabi Discover how this TypeScript agent framework uses Sazabi to uncover and diagnose",
+              "type": "link"
+            },
+            {
+              "label": "XMTP Labs x Sazabi Discover how this secure, decentralized messaging protocol partnered with Saz",
+              "type": "link"
+            },
+            {
+              "label": "CATEGORIES",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1581,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2551,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            },
+            {
+              "label": "Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "SUBSCRIBE",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Get in Touch",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Brand",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Glossary",
+              "type": "link"
+            },
+            {
+              "label": "Detection",
+              "type": "link"
+            },
+            {
+              "label": "Dependency failures",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2596,
+          "mobileHeightPx": 4104
+        }
+      }
+    },
+    {
+      "id": "company",
+      "type": "about",
+      "url": "https://www.sazabi.com/company",
+      "title": "Company",
+      "summary": "Public about page with editorial section, content grid, content group, team or story sections.",
+      "discoveredFrom": "https://www.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=3 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3,
+              "wrapperWidthPx": 1440
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MEET SAZABI",
+          "observation": "The visible landmark starts around y=673 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 673,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 579,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "OUR VALUES",
+          "observation": "Groups 6 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1011,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 880,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "INTEGRITY",
+              "URGENCY",
+              "CRAFTSMANSHIP",
+              "SERVICE",
+              "KINDNESS",
+              "FUN"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "INTEGRITY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1075,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "INTEGRITY"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "URGENCY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1277,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "URGENCY"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "CRAFTSMANSHIP",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1479,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "CRAFTSMANSHIP"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "SERVICE",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1681,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "SERVICE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "KINDNESS",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1883,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "KINDNESS"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "ORIGINS Our team founded the infrastructure and observability teams at Brex",
+          "observation": "The visible landmark starts around y=1912 px in the inspected viewport.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1912,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2323,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "FUN",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2105,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "FUN"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "OUR TEAM",
+          "observation": "Exposes 12 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3935,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3954,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SHERWOOD CALLAWAY FOUNDER",
+              "type": "button"
+            },
+            {
+              "label": "ASIF ARMAN SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "ED CARREL SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "ALEX HOLOVACH SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "JUSTIN KO SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "LEWIS LIU SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "RUT MEHTA SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "CHARLOTTE MELLGARD HEAD OF OPERATIONS",
+              "type": "button"
+            },
+            {
+              "label": "RUPA VEMULAPALLI SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "DANIEL YOUNG SOFTWARE ENGINEER",
+              "type": "button"
+            },
+            {
+              "label": "HADLEY CALLAWAY CHIEF OF STAFF",
+              "type": "button"
+            },
+            {
+              "label": "CÉLINE GAUCHEY HEAD OF CUSTOMER EXPERIENCE",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "OPEN POSITIONS",
+          "observation": "Exposes 16 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5454,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5534,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "ENGINEERING Security Engineer #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Software Engineer, Agents #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Software Engineer, Infra/Data #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Software Engineer, Product #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "MARKETING Marketing Lead #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "OPERATIONS Operations Lead #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "SALES Account Executive #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT Customer Support Lead #SAN FRANCISCO #FULL TIME APPLY NOW",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Security Engineer #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Software Engineer, Agents #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Software Engineer, Infra/Data #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "ENGINEERING Software Engineer, Product #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "MARKETING Marketing Lead #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "OPERATIONS Operations Lead #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "SALES Account Executive #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT Customer Support Lead #SAN FRANCISCO #FULL TIME",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6097,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6685,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get Started",
+              "type": "link"
+            },
+            {
+              "label": "Book a Demo",
+              "type": "link"
+            },
+            {
+              "label": "SUBSCRIBE",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Get in Touch",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Brand",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Compare",
+              "type": "link"
+            },
+            {
+              "label": "Alternatives",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Glossary",
+              "type": "link"
+            },
+            {
+              "label": "Detection",
+              "type": "link"
+            },
+            {
+              "label": "Dependency failures",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7112,
+          "mobileHeightPx": 8237
+        }
+      }
+    },
+    {
+      "id": "docs",
+      "type": "docs",
+      "url": "https://docs.sazabi.com/",
+      "title": "Docs",
+      "summary": "Public docs page with contents, editorial section, feature overview, content group sections.",
+      "discoveredFrom": "https://www.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Reference",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "cve.now",
+              "type": "link"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Get started What is Sazabi",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "What is Sazabi"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "What Sazabi does",
+              "type": "link"
+            },
+            {
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "label": "Connect your data",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What is Sazabi",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What Sazabi does",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 516,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 762,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: What Sazabi does",
+              "type": "link"
+            },
+            {
+              "label": "Quickstart",
+              "type": "link"
+            },
+            {
+              "label": "Copy the contents from the code block",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "How it works",
+          "observation": "Groups 4 supporting headings or labels. Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1036,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1562,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Connect your data",
+              "Get alerted, or ask",
+              "Get answers with evidence",
+              "Use it from anywhere"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: How it works",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Connect your data",
+              "type": "link"
+            },
+            {
+              "label": "Send data",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Get alerted, or ask",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Get answers with evidence",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Use it from anywhere",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "In this section",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1704,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2538,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Quickstart",
+              "How Sazabi works"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: In this section",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Use it from anywhere",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Quickstart",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1783,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2617,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Sazabi works"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: In this section",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How Sazabi works",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1783,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2775,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Quickstart"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: In this section",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Setup checklist",
+          "observation": "A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1941,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2909,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Start with what you need",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2082,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 3050,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Security",
+              "Issue detection"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Start with what you need",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Security",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2161,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3129,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Issue detection"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Start with what you need",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Issue detection",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2161,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3263,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Security"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Start with what you need",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Log search",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2295,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3397,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Dashboards"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Dashboards",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2295,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3531,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Log search"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Where to go next",
+          "observation": "Groups 2 supporting headings or labels. Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2436,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 3672,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Send data",
+              "Detect issues"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Where to go next",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Send data",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2515,
+              "wrapperWidthPx": 286
+            },
+            "mobile": {
+              "anchorY": 3751,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Detect issues"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Detect issues",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2515,
+              "wrapperWidthPx": 286
+            },
+            "mobile": {
+              "anchorY": 3885,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Send data"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Ask Sazabi",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2649,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4019,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ship fixes"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Ship fixes",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2649,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4153,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ask Sazabi"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Manage account",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2783,
+              "wrapperWidthPx": 286
+            },
+            "mobile": {
+              "anchorY": 4287,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Integrations"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Integrations",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2783,
+              "wrapperWidthPx": 286
+            },
+            "mobile": {
+              "anchorY": 4421,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Manage account"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3050,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4680,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "website",
+              "type": "link"
+            },
+            {
+              "label": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platfor",
+              "type": "link"
+            },
+            {
+              "label": "Switch to system theme",
+              "type": "button"
+            },
+            {
+              "label": "Switch to light theme",
+              "type": "button"
+            },
+            {
+              "label": "Switch to dark theme",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3426,
+          "mobileHeightPx": 5084
+        }
+      }
+    },
+    {
+      "id": "manage-pricing",
+      "type": "pricing",
+      "url": "https://docs.sazabi.com/manage/pricing",
+      "title": "Pricing and credits",
+      "summary": "Public pricing page with contents, pricing, editorial section, content group sections.",
+      "discoveredFrom": "https://docs.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 12 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sazabi home page",
+              "type": "link"
+            },
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Reference",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "cve.now",
+              "type": "link"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Manage account Pricing and credits",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pricing and credits"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Two kinds of charge",
+              "type": "link"
+            },
+            {
+              "label": "What is metered",
+              "type": "link"
+            },
+            {
+              "label": "Included usage",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Pricing and credits",
+          "observation": "Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "pricing page",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Billing",
+              "type": "link"
+            },
+            {
+              "label": "Billing",
+              "type": "link"
+            },
+            {
+              "label": "Credits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Two kinds of charge",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 544,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 762,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Two kinds of charge",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Billing",
+              "type": "link"
+            },
+            {
+              "label": "Billing",
+              "type": "link"
+            },
+            {
+              "label": "Credits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What is metered",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 854,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1240,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: What is metered",
+              "type": "link"
+            },
+            {
+              "label": "Credits",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Included usage",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1116,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1614,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Included usage",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Credits",
+          "observation": "Groups 5 supporting headings or labels. Exposes 7 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1286,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1840,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "What credits are",
+              "The rollover guarantee",
+              "Topping up",
+              "The cycle spending limit",
+              "Running out"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Credits",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: What credits are",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Billing",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: The rollover guarantee",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Topping up",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: The cycle spending limit",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Running out",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Where to find the numbers",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2566,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 3820,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Where to find the numbers",
+              "type": "link"
+            },
+            {
+              "label": "pricing page",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Billing",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Usage",
+              "type": "link"
+            },
+            {
+              "label": "Billing and usage",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Further reading",
+          "observation": "Groups 2 supporting headings or labels. Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2828,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 4166,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Billing",
+              "Members and teams"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Further reading",
+              "type": "link"
+            },
+            {
+              "label": "pricing page",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Billing",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Usage",
+              "type": "link"
+            },
+            {
+              "label": "Billing and usage",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Billing",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2907,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4245,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Members and teams"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Settings > Usage",
+              "type": "link"
+            },
+            {
+              "label": "Billing and usage",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Further reading",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Members and teams",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2907,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4355,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Billing"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Settings > Usage",
+              "type": "link"
+            },
+            {
+              "label": "Billing and usage",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Further reading",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 9 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3150,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4590,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sazabi home page",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "website",
+              "type": "link"
+            },
+            {
+              "label": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platfor",
+              "type": "link"
+            },
+            {
+              "label": "Switch to system theme",
+              "type": "button"
+            },
+            {
+              "label": "Switch to light theme",
+              "type": "button"
+            },
+            {
+              "label": "Switch to dark theme",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3526,
+          "mobileHeightPx": 4994
+        }
+      }
+    },
+    {
+      "id": "send-data-backend",
+      "type": "services",
+      "url": "https://docs.sazabi.com/send-data/backend",
+      "title": "Backend services",
+      "summary": "Public services page with hero, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://docs.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Reference",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "cve.now",
+              "type": "link"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Send data Instrument your backend",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Instrument your backend"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Choose how to send",
+              "type": "link"
+            },
+            {
+              "label": "Send from the SDK",
+              "type": "link"
+            },
+            {
+              "label": "Send through a Collector",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Instrument your backend",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Choose how to send",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 496,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 686,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Choose how to send",
+              "type": "link"
+            },
+            {
+              "label": "How data gets into Sazabi",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Send from the SDK",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 806,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1164,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Send from the SDK",
+              "type": "link"
+            },
+            {
+              "label": "How data gets into Sazabi",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Log streams",
+              "type": "link"
+            },
+            {
+              "label": "OpenTelemetry",
+              "type": "link"
+            },
+            {
+              "label": "Copy the contents from the code block",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Send through a Collector",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1690,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2412,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Send through a Collector",
+              "type": "link"
+            },
+            {
+              "label": "Copy the contents from the code block",
+              "type": "button"
+            },
+            {
+              "label": "OpenTelemetry Collector",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Send metrics and traces separately",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2440,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 3246,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Send metrics and traces separately",
+              "type": "link"
+            },
+            {
+              "label": "OpenTelemetry Collector",
+              "type": "link"
+            },
+            {
+              "label": "Send metrics",
+              "type": "link"
+            },
+            {
+              "label": "Send traces",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Verify",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2890,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 4008,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Verify",
+              "type": "link"
+            },
+            {
+              "label": "Send traces",
+              "type": "link"
+            },
+            {
+              "label": "Intake page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Troubleshooting",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3228,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 4514,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Troubleshooting",
+              "type": "link"
+            },
+            {
+              "label": "Send metrics and traces separately",
+              "type": "link"
+            },
+            {
+              "label": "Troubleshooting ingestion",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Next steps",
+          "observation": "Exposes 13 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3666,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 5120,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Next steps",
+              "type": "link"
+            },
+            {
+              "label": "Send metrics and traces separately",
+              "type": "link"
+            },
+            {
+              "label": "Troubleshooting ingestion",
+              "type": "link"
+            },
+            {
+              "label": "Grafana Alloy",
+              "type": "link"
+            },
+            {
+              "label": "Vector",
+              "type": "link"
+            },
+            {
+              "label": "Fluent Bit",
+              "type": "link"
+            },
+            {
+              "label": "evlog",
+              "type": "link"
+            },
+            {
+              "label": "Sentry SDK",
+              "type": "link"
+            },
+            {
+              "label": "Temporal",
+              "type": "link"
+            },
+            {
+              "label": "Inngest",
+              "type": "link"
+            },
+            {
+              "label": "Trigger.dev",
+              "type": "link"
+            },
+            {
+              "label": "LangChain",
+              "type": "link"
+            },
+            {
+              "label": "Mastra",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Further reading",
+          "observation": "Groups 2 supporting headings or labels. Exposes 7 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3992,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 5614,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Instrument your frontend",
+              "Search logs"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Further reading",
+              "type": "link"
+            },
+            {
+              "label": "Sentry SDK",
+              "type": "link"
+            },
+            {
+              "label": "Temporal",
+              "type": "link"
+            },
+            {
+              "label": "Inngest",
+              "type": "link"
+            },
+            {
+              "label": "Trigger.dev",
+              "type": "link"
+            },
+            {
+              "label": "LangChain",
+              "type": "link"
+            },
+            {
+              "label": "Mastra",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Instrument your frontend",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4071,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5693,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Search logs"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mastra",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Further reading",
+              "type": "link"
+            },
+            {
+              "label": "LangChain",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Search logs",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "services"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4071,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5827,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Instrument your frontend"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mastra",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Further reading",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4338,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6086,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "website",
+              "type": "link"
+            },
+            {
+              "label": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platfor",
+              "type": "link"
+            },
+            {
+              "label": "Switch to system theme",
+              "type": "button"
+            },
+            {
+              "label": "Switch to light theme",
+              "type": "button"
+            },
+            {
+              "label": "Switch to dark theme",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4714,
+          "mobileHeightPx": 6490
+        }
+      }
+    },
+    {
+      "id": "manage-organizations",
+      "type": "work",
+      "url": "https://docs.sazabi.com/manage/organizations",
+      "title": "Organizations and projects",
+      "summary": "Public work page with hero, work gallery, editorial section sections.",
+      "discoveredFrom": "https://docs.sazabi.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Open app",
+              "type": "link"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Reference",
+              "type": "link"
+            },
+            {
+              "label": "Trust",
+              "type": "link"
+            },
+            {
+              "label": "cve.now",
+              "type": "link"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Manage account Organizations and projects",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Organizations and projects"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "What the organization owns",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Create a project",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Organizations and projects",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Settings > Organization",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What the organization owns",
+          "observation": "Exposes 7 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 544,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 762,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: What the organization owns",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Organization",
+              "type": "link"
+            },
+            {
+              "label": "Manage members",
+              "type": "link"
+            },
+            {
+              "label": "Billing",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Manage keys",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Projects",
+          "observation": "Groups 1 supporting headings or labels. Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 962,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1404,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Create a project"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Projects",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Create a project",
+              "type": "link"
+            },
+            {
+              "label": "Dashboard",
+              "type": "tab"
+            },
+            {
+              "label": "CLI",
+              "type": "tab"
+            },
+            {
+              "label": "Choosing a region",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1470,
+          "mobileHeightPx": 2080
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.sazabi.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 54,
+        "attempts": [
+          {
+            "url": "https://app.sazabi.com/sign-up",
+            "type": "signup",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.sazabi.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://www.sazabi.com/legal/product/data-processing-addendum",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.sazabi.com/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          },
+          {
+            "url": "https://www.sazabi.com/company",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "company"
+          },
+          {
+            "url": "https://docs.sazabi.com/",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 72,
+        "attempts": [
+          {
+            "url": "https://docs.sazabi.com/manage/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "manage-pricing"
+          },
+          {
+            "url": "https://docs.sazabi.com/send-data/backend",
+            "type": "services",
+            "outcome": "verified",
+            "pageId": "send-data-backend"
+          },
+          {
+            "url": "https://docs.sazabi.com/manage/organizations",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "manage-organizations"
+          }
+        ]
+      }
+    }
+  }
 }

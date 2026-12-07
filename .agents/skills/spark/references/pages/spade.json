@@ -40,32 +40,32 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Back to Home"
+              "label": "Back to Home",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Solutions"
+              "label": "Solutions",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Customers"
+              "label": "Customers",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Company"
+              "label": "Company",
+              "type": "button"
             },
             {
-              "type": "link",
-              "label": "Docs"
+              "label": "Docs",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Contact sales"
+              "label": "Contact sales",
+              "type": "link"
             },
             {
-              "type": "button",
-              "label": "Open menu"
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -82,16 +82,69 @@
           "layout": {
             "desktop": {
               "anchorY": 435,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 772
             },
             "mobile": {
-              "anchorY": 148,
-              "wrapperWidthPx": 390
+              "anchorY": 150,
+              "wrapperWidthPx": 350
             }
           },
           "elements": {
             "headings": [
               "Making transaction data make sense"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Making transaction data make sense",
+          "observation": "The visible landmark starts around y=470 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 470,
+              "wrapperWidthPx": 772
+            },
+            "mobile": {
+              "anchorY": 205,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Enriching billions of transactions for category-defining fintechs & Fortune",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 966,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 622,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
             ]
           }
         },
@@ -113,9 +166,14 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 799,
+              "anchorY": 801,
               "wrapperWidthPx": 390
             }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -132,11 +190,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1923,
+              "anchorY": 1931,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 1794,
+              "anchorY": 1848,
               "wrapperWidthPx": 390
             }
           },
@@ -162,13 +220,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2539,
+              "anchorY": 2547,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 2323,
+              "anchorY": 2377,
               "wrapperWidthPx": 390,
               "innerColumns": 2,
               "innerDisplay": "flex"
@@ -186,8 +244,8 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Read more"
+              "label": "Read more",
+              "type": "link"
             }
           ]
         },
@@ -206,13 +264,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3192,
+              "anchorY": 3200,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 2694,
+              "anchorY": 2748,
               "wrapperWidthPx": 390
             }
           },
@@ -224,8 +282,12 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Learn more about our security measures"
+              "label": "Learn more about our security measures",
+              "type": "link"
+            },
+            {
+              "label": "Read more",
+              "type": "link"
             }
           ]
         },
@@ -244,16 +306,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4156,
+              "anchorY": 4164,
               "wrapperWidthPx": 1440,
               "innerColumns": 3,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 3836,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 3890,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -276,11 +336,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4806,
-              "wrapperWidthPx": 1416
+              "anchorY": 4814,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4260,
+              "anchorY": 4314,
               "wrapperWidthPx": 390
             }
           },
@@ -291,8 +351,8 @@
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Join our team"
+              "label": "Join our team",
+              "type": "link"
             }
           ]
         },
@@ -308,66 +368,5789 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5260,
+              "anchorY": 5268,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4621,
+              "anchorY": 4644,
               "wrapperWidthPx": 390
             }
           },
           "controls": [
             {
-              "type": "link",
-              "label": "Contact sales"
+              "label": "Contact sales",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Risk & Authorization"
+              "label": "Risk & Authorization",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Rewards & Attribution"
+              "label": "Rewards & Attribution",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Analytics & AI"
+              "label": "Analytics & AI",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "User Experience"
+              "label": "User Experience",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Predictions"
+              "label": "Predictions",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Fintechs"
+              "label": "Fintechs",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Banks"
+              "label": "Banks",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "AI"
+              "label": "AI",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Ecosystem Partners"
+              "label": "Ecosystem Partners",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "About"
+              "label": "About",
+              "type": "link"
             },
             {
-              "type": "link",
-              "label": "Careers"
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6260,
+          "mobileHeightPx": 5705
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://spade.com/contact/",
+      "title": "Contact sales",
+      "summary": "Public contact page with content grid, content group, testimonials sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "See what better transaction data can do",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 272,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 154,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "How Mercury Scaled Financial Workflows with Transaction Enrichment",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 871,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Mercury Scaled Financial Workflows with Transaction Enrichment",
+              "How Cash App Delivers a High-Quality User Experience with Transaction Intelligence"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "[FINTECHS] How Mercury Scaled Financial Workflows with Transaction Enrichment Read more",
+              "type": "link"
+            },
+            {
+              "label": "[FINTECHS] How Cash App Delivers a High-Quality User Experience with Transaction Intelligence Re",
+              "type": "link"
+            },
+            {
+              "label": "See all case studies",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by customers processing $100B+ in payments each year",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 925,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 692,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "See all case studies",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How Cash App Delivers a High-Quality User Experience with Transaction Intelligence",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1116,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Cash App Delivers a High-Quality User Experience with Transaction Intelligence",
+              "How Mercury Scaled Financial Workflows with Transaction Enrichment"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "[FINTECHS] How Mercury Scaled Financial Workflows with Transaction Enrichment Read more",
+              "type": "link"
+            },
+            {
+              "label": "[FINTECHS] How Cash App Delivers a High-Quality User Experience with Transaction Intelligence Re",
+              "type": "link"
+            },
+            {
+              "label": "See all case studies",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "STAT U.S. STARTUPS RELY ON TRANSACTION DATA ENRICHED BY SPADE STAT ENRICHME",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1802,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1539,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2276,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3241,
+          "mobileHeightPx": 3337
+        }
+      }
+    },
+    {
+      "id": "reference-introduction",
+      "type": "docs",
+      "url": "https://docs.spade.com/",
+      "title": "Docs",
+      "summary": "Public docs page with contents, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://spade.com/",
+      "resolvedUrl": "https://docs.spade.com/reference/introduction",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "API Reference",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Toggle assistant panel",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Welcome Introduction",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Introduction"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "About Spade",
+              "type": "link"
+            },
+            {
+              "label": "Getting Started",
+              "type": "link"
+            },
+            {
+              "label": "Browse by product",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Introduction",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 201
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "About Spade",
+          "observation": "Exposes 1 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 305,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 355,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: About Spade",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Getting Started",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 699,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 762,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Getting Started",
+              "type": "link"
+            },
+            {
+              "label": "Request API access",
+              "type": "link"
+            },
+            {
+              "label": "Integrate with Spade’s API",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Browse by product",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 922,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 985,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Card data",
+              "Transfer data",
+              "Universal data"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Browse by product",
+              "type": "link"
+            },
+            {
+              "label": "Integrate with Spade’s API",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Card data",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1244,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Transfer data"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Merchant registration",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1327,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1646,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Category registration",
+              "Custom categories",
+              "Merchant search"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Category registration",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1327,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1732,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Merchant registration",
+              "Custom categories",
+              "Merchant search"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Transfer data",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1330,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Universal data"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Custom categories",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1413,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1818,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Merchant search"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Merchant search",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1413,
+              "wrapperWidthPx": 689,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1904,
+              "wrapperWidthPx": 300
+            }
+          },
+          "elements": {
+            "headings": [
+              "Custom categories"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Universal data",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1416,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1632,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2115,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platfor",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1805,
+          "mobileHeightPx": 2288
+        }
+      }
+    },
+    {
+      "id": "industry-ecosystem-partners",
+      "type": "integrations",
+      "url": "https://spade.com/industry/ecosystem-partners/",
+      "title": "Ecosystem Partners",
+      "summary": "Public integrations page with editorial section, content grid, integrations sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Build stronger connections across the payments ecosystem",
+          "observation": "Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 309,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 183,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Enriched payments data is table stakes — and your customers expect it. Inco",
+          "observation": "Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1036,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1107,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "“ Enriched transaction data isn't just a feature; it's what makes new reven",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "integrations",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3730,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2104,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Build with Spade to power a cleaner, more connected ecosystem.",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4354,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2661,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Instantly standardize messy payment data",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4767,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 3117,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Plug in once, power every partner",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5372,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 3650,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Support billions of transactions in real time",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5907,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 3966,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Turn clean data into competitive advantage",
+          "observation": "The visible landmark starts around y=6438 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6438,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 4543,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Ecosystem partners building on Spade",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6931,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4763,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "“ We need partners who can move at our pace and deliver quality at the same time. Spade's been g",
+              "Cardless turns brand loyalty into co-branded credit cards with accurate transaction intelligence",
+              "How Sardine Uses Transaction Intelligence to Improve Real-Time Fraud Decisions"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See all case studies",
+              "type": "link"
+            },
+            {
+              "label": "[ECOSYSTEM PARTNERS] Cardless turns brand loyalty into co-branded credit cards with accurate tra",
+              "type": "link"
+            },
+            {
+              "label": "[FINTECHS] How Sardine Uses Transaction Intelligence to Improve Real-Time Fraud Decisions Read m",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7774,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5974,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8745,
+          "mobileHeightPx": 7035
+        }
+      }
+    },
+    {
+      "id": "customers-bilt-enrichment-ai-agent",
+      "type": "case-study",
+      "url": "https://spade.com/customers/bilt-enrichment-ai-agent/",
+      "title": "“ Spade's granular merchant data allows us to deliver new and innovative rewards on the more tha",
+      "summary": "Public case-study page with hero, editorial section sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "How Bilt Delivers Hyper-Localized Rewards with Transaction Enrichment and Agentic Workflows",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 190,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Impact at a glance"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back",
+              "type": "link"
+            },
+            {
+              "label": "Share on X (Twitter)",
+              "type": "button"
+            },
+            {
+              "label": "Share on LinkedIn",
+              "type": "button"
+            },
+            {
+              "label": "Copy URL",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Opportunity",
+          "observation": "The visible landmark starts around y=1093 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1093,
+              "wrapperWidthPx": 650
+            },
+            "mobile": {
+              "anchorY": 906,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Before Spade",
+          "observation": "The visible landmark starts around y=1435 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1435,
+              "wrapperWidthPx": 650
+            },
+            "mobile": {
+              "anchorY": 1287,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "With Spade",
+          "observation": "The visible landmark starts around y=1776 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1776,
+              "wrapperWidthPx": 650
+            },
+            "mobile": {
+              "anchorY": 1668,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Applications beyond Bilt",
+          "observation": "The visible landmark starts around y=2292 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "case-study"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2292,
+              "wrapperWidthPx": 650
+            },
+            "mobile": {
+              "anchorY": 2338,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2680,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2756,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3651,
+          "mobileHeightPx": 3817
+        }
+      }
+    },
+    {
+      "id": "careers",
+      "type": "careers",
+      "url": "https://spade.com/careers/",
+      "title": "Careers",
+      "summary": "Public careers page with editorial section, team or story, content grid, testimonials sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Help build the foundation of modern finance",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "careers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 190,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 149,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View open roles",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Join a team that believes better data leads to better decisions.",
+          "observation": "Contains picture, img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 759,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 757,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Our customers are some of the biggest names in banking and fintech",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "careers",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1223,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1006,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Testimonials from our team",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1491,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1181,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How we work is as intentional as what we build.",
+          "observation": "Groups 7 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2497,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2760,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How we work is as intentional as what we build.",
+              "LEAD WITH EMPATHY",
+              "STRIVE FOR QUALITY",
+              "BE RELENTLESS",
+              "OWN THE OUTCOME",
+              "BRING JOY TO THE JOURNEY",
+              "BE INTENTIONALLY INCLUSIVE"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Just some of the perks of working at Spade",
+          "observation": "Groups 2 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "careers",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3401,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3796,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Real ownership",
+              "Comprehensive benefits to keep you happy and healthy"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Open roles",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "careers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4126,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4272,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "All Departments",
+              "type": "button"
+            },
+            {
+              "label": "All Locations",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4726,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4550,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View open roles",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5861,
+          "mobileHeightPx": 5694
+        }
+      }
+    },
+    {
+      "id": "use-case-predictions",
+      "type": "blog",
+      "url": "https://spade.com/use-case/predictions/",
+      "title": "News, Introducing Spade Predictions",
+      "summary": "Public blog page with editorial section, content grid sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Turn your transaction data into new revenue",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 225,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 183,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "{ \"name\": \"United Airlines\" \"categoryName\": \"Airlines and Aviation\" \"id\": \"",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "blog"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 647,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 523,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Know who to reach, with what, and when",
+          "observation": "Groups 4 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2447,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1029,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Find who is ready for the next product",
+              "Know which segment each customer belongs to",
+              "Spot risky users early",
+              "Personalize every offer"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Predictions in action",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3796,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2590,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Three ways to use it",
+          "observation": "Groups 3 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4545,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3671,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Run the model as it stands, with no data science team required.",
+              "Have Spade fine-tune the model for the outcome you care about.",
+              "Use Spade’s software, infrastructure, and embeddings to train a model of your own."
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "A model built to understand both sides of every transaction",
+          "observation": "Groups 2 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5106,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4676,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Learns what each business is",
+              "Learns what a customer’s spending says about them"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Powered by Spade’s Merchant Graph",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "blog",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6059,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5706,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6679,
+          "mobileHeightPx": 6193
+        }
+      }
+    },
+    {
+      "id": "security",
+      "type": "security",
+      "url": "https://spade.com/security/",
+      "title": "Security",
+      "summary": "Public security page with content grid, editorial section sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Security built into every layer",
+          "observation": "Exposes 1 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 314,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 163,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Report a security concern",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Data protection and encryption",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1379,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1186,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Encryption at every layer",
+              "Secure infrastructure"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Next slide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Security built into every line of code",
+          "observation": "Groups 2 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2959,
+              "wrapperWidthPx": 986,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1818,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Encryption at every layer",
+              "Secure infrastructure"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Continuous testing and validation",
+          "observation": "Groups 2 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3528,
+              "wrapperWidthPx": 986,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2250,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Penetration testing",
+              "Automated vulnerability scanning"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Trusted people, trusted processes",
+          "observation": "Groups 2 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4098,
+              "wrapperWidthPx": 986,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2675,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Background checks",
+              "Access controls"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Industry-recognized compliance standards",
+          "observation": "Groups 2 supporting headings or labels. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4667,
+              "wrapperWidthPx": 986,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 3122,
+              "wrapperWidthPx": 350,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "SOC 2 Type II Certified",
+              "OWASP Top 10 Development Standards"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Report a security concern",
+          "observation": "Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "security",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5339,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 3605,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "security@spade.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5683,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3837,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6654,
+          "mobileHeightPx": 4898
+        }
+      }
+    },
+    {
+      "id": "msa",
+      "type": "content",
+      "url": "https://spade.com/msa/",
+      "title": "MSA",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "MASTER SERVICES AND API LICENSE AGREEMENT"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "MASTER SERVICES AND API LICENSE AGREEMENT",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 196,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 130,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "SLA",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Exposes 3 recorded controls. Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 473,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 325,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "SLA",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1765,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1397,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2736,
+          "mobileHeightPx": 2458
+        }
+      }
+    },
+    {
+      "id": "sla",
+      "type": "content",
+      "url": "https://spade.com/sla/",
+      "title": "SLA",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "SERVICE LEVEL AGREEMENT",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 167,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "MSA",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Exposes 3 recorded controls. Contains iframe.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 425,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 323,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "MSA",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1717,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1395,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2688,
+          "mobileHeightPx": 2456
+        }
+      }
+    },
+    {
+      "id": "dpa",
+      "type": "content",
+      "url": "https://spade.com/dpa/",
+      "title": "DPA",
+      "summary": "Public content page with editorial section, content group sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Data Processing Agreement",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 160,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "MSA",
+              "type": "link"
+            },
+            {
+              "label": "SLA",
+              "type": "link"
+            },
+            {
+              "label": "1. Data Processing, Subject matter, and roles",
+              "type": "link"
+            },
+            {
+              "label": "2. Processing instructions",
+              "type": "link"
+            },
+            {
+              "label": "3. Personnel",
+              "type": "link"
+            },
+            {
+              "label": "4. CCPA limitations on processing",
+              "type": "link"
+            },
+            {
+              "label": "5. Security and security incident",
+              "type": "link"
+            },
+            {
+              "label": "6. Subprocessing",
+              "type": "link"
+            },
+            {
+              "label": "7. Assistance",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "1. Data Processing, Subject matter, and roles",
+          "observation": "The visible landmark starts around y=735 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 735,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 574,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "2. Processing instructions",
+          "observation": "The visible landmark starts around y=1322 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1322,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 1413,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "3. Personnel",
+          "observation": "The visible landmark starts around y=1586 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1586,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 1737,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "4. CCPA limitations on processing",
+          "observation": "The visible landmark starts around y=1750 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1750,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 1883,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "5. Security and security incident",
+          "observation": "The visible landmark starts around y=2090 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2090,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 2297,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "6. Subprocessing",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2529,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 2866,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Spade Trust Center",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "7. Assistance",
+          "observation": "The visible landmark starts around y=3292 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3292,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 3924,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "8. Audit",
+          "observation": "The visible landmark starts around y=3881 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3881,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 4717,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "9 International data transfers",
+          "observation": "The visible landmark starts around y=4448 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4448,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 5534,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "10. Return and deletion",
+          "observation": "The visible landmark starts around y=6131 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6131,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 8071,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Description of the transfer",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6320,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 8262,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "A. List of parties"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "A. List of parties",
+          "observation": "The visible landmark starts around y=6410 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6410,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 8320,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "B. Categories of data subjects whose personal data is transferred",
+          "observation": "The visible landmark starts around y=6953 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6953,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 8955,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "C. Categories of personal data transferred",
+          "observation": "The visible landmark starts around y=7201 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7201,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 9243,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "D. Sensitive data transferred (if applicable)",
+          "observation": "The visible landmark starts around y=7441 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7441,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 9527,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "E. Frequency of the transfer",
+          "observation": "The visible landmark starts around y=7680 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7680,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 9833,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "F. Nature of the processing",
+          "observation": "The visible landmark starts around y=7844 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7844,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 10001,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "G. Purpose(s) of the international data transfer and future processing",
+          "observation": "The visible landmark starts around y=8008 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8008,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 10124,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "H. Duration of processing",
+          "observation": "The visible landmark starts around y=8206 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8206,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 10323,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "I. Sub-processor transfers",
+          "observation": "The visible landmark starts around y=8446 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8446,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 10580,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "J. Competent supervisory authority",
+          "observation": "The visible landmark starts around y=8660 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8660,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 10815,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "K. Technical and organizational measures",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8995,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 11206,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "https://spade.com/security",
+              "type": "link"
+            },
+            {
+              "label": "Download DPA",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9400,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 11537,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10371,
+          "mobileHeightPx": 12597
+        }
+      }
+    },
+    {
+      "id": "use-case-risk-authorization",
+      "type": "resources",
+      "url": "https://spade.com/use-case/risk-authorization/",
+      "title": "Risk & Authorization | Spade",
+      "summary": "Public resources page with editorial section, content grid, testimonials sections.",
+      "discoveredFrom": "https://spade.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 45,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 36,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to Home",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Confidence in every authorization",
+          "observation": "Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 388,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 190,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Enriching billions of transactions for category-defining fintechs & Fortune",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 861,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 853,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "When issuer systems rely on unenriched data, every transaction becomes hard",
+          "observation": "Contains img, picture.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "img",
+            "picture"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1104,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1070,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "picture"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The intelligence layer beneath every authorization",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2904,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2008,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Reduce false declines",
+              "Enrich data in real time"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Next slide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "“ When we can correctly identify the type of spend that’s happening at a co",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4640,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2703,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "TWO PATHS. ONE INTELLIGENCE PLATFORM. Whether you’re enriching data directl",
+          "observation": "The visible landmark starts around y=5100 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5100,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3270,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Real-time enrichment. Full control.",
+          "observation": "Groups 4 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5761,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3754,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "CAPTURE LIVE TRANSACTION DATA",
+              "ADD STRUCTURE AND CONTEXT",
+              "RETURN ENRICHED INSIGHTS",
+              "MANAGE LOGIC INTERNALLY"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Using Spade Data",
+              "type": "tab"
+            },
+            {
+              "label": "Using our intelligence platform",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Agentic commerce starts with structured intelligence",
+          "observation": "Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7052,
+              "wrapperWidthPx": 1416
+            },
+            "mobile": {
+              "anchorY": 4721,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Built for every layer of modern finance",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7606,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5491,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Built for every layer of modern finance",
+              "Infrastructure for innovation",
+              "Clarity at enterprise scale"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by customers processing $100B+ in payments each year",
+          "observation": "Groups 2 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8522,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6468,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "How Mercury Scaled Financial Workflows with Transaction Enrichment",
+              "How Sardine Uses Transaction Intelligence to Improve Real-Time Fraud Decisions"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See all case studies",
+              "type": "link"
+            },
+            {
+              "label": "[FINTECHS] How Mercury Scaled Financial Workflows with Transaction Enrichment Read more",
+              "type": "link"
+            },
+            {
+              "label": "[FINTECHS] How Sardine Uses Transaction Intelligence to Improve Real-Time Fraud Decisions Read m",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Why stop at risk and authorization",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9413,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 7326,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Connect every purchase to the right reward",
+              "Feed cleaner data into every model",
+              "Turn transaction data into customer clarity"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "REWARDS & ATTRIBUTION Connect every purchase to the right reward Learn more",
+              "type": "link"
+            },
+            {
+              "label": "ANALYTICS & AI Feed cleaner data into every model Learn more",
+              "type": "link"
+            },
+            {
+              "label": "USER EXPERIENCE Turn transaction data into customer clarity Learn more",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains picture, img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10012,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8359,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Risk & Authorization",
+              "type": "link"
+            },
+            {
+              "label": "Rewards & Attribution",
+              "type": "link"
+            },
+            {
+              "label": "Analytics & AI",
+              "type": "link"
+            },
+            {
+              "label": "User Experience",
+              "type": "link"
+            },
+            {
+              "label": "Predictions",
+              "type": "link"
+            },
+            {
+              "label": "Fintechs",
+              "type": "link"
+            },
+            {
+              "label": "Banks",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            },
+            {
+              "label": "Ecosystem Partners",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe to newsletter",
+              "type": "button"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email address",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10983,
+          "mobileHeightPx": 9420
+        }
+      }
+    },
+    {
+      "id": "reference-enrichment-guides",
+      "type": "docs",
+      "url": "https://docs.spade.com/reference/enrichment-guides",
+      "title": "Overview",
+      "summary": "Public docs page with contents, content group, editorial section, integrations sections.",
+      "discoveredFrom": "https://docs.spade.com/reference/introduction",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "API Reference",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Toggle assistant panel",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Enrichment Guides Overview",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Overview"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Endpoints",
+              "type": "link"
+            },
+            {
+              "label": "Integration methods",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Overview",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 147
+            },
+            "mobile": {
+              "anchorY": 306,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Overview"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            },
+            {
+              "label": "Navigate to header: Overview",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Endpoints",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 426,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 560,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Endpoints",
+              "type": "link"
+            },
+            {
+              "label": "/transactions/cards/enrich/parse",
+              "type": "link"
+            },
+            {
+              "label": "/transactions/cards/enrich",
+              "type": "link"
+            },
+            {
+              "label": "transfer enrichment API reference",
+              "type": "link"
+            },
+            {
+              "label": "universal enrichment API reference",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Integration methods",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1020,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 1574,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Integration methods",
+              "type": "link"
+            },
+            {
+              "label": "universal enrichment API reference",
+              "type": "link"
+            },
+            {
+              "label": "here",
+              "type": "link"
+            },
+            {
+              "label": "batch card",
+              "type": "link"
+            },
+            {
+              "label": "batch transfers",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Enriched data types",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1310,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2088,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Enriched data types",
+              "type": "link"
+            },
+            {
+              "label": "here",
+              "type": "link"
+            },
+            {
+              "label": "batch card",
+              "type": "link"
+            },
+            {
+              "label": "batch transfers",
+              "type": "link"
+            },
+            {
+              "label": "sales@spade.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1782,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 2720,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platfor",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1955,
+          "mobileHeightPx": 2893
+        }
+      }
+    },
+    {
+      "id": "reference-card-enrichment-guide",
+      "type": "docs",
+      "url": "https://docs.spade.com/reference/card-enrichment-guide",
+      "title": "Card enrichment guide",
+      "summary": "Public docs page with contents, content group, editorial section sections.",
+      "discoveredFrom": "https://docs.spade.com/reference/introduction",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "API Reference",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Toggle assistant panel",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Enrichment Guides Card enrichment guide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Card enrichment guide"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Best practices",
+              "type": "link"
+            },
+            {
+              "label": "Choosing the correct card endpoint",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Card enrichment guide",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 352
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Overview"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Overview",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 256,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 306,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Overview",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Best practices",
+          "observation": "Groups 7 supporting headings or labels. Exposes 18 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 398,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 504,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Choosing the correct card endpoint",
+              "Mapping card data to required Spade fields",
+              "Using identifiers",
+              "Calling Spade in the authorization flow",
+              "Batch vs real-time",
+              "Example request and response",
+              "Error handling"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Best practices",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Overview",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Choosing the correct card endpoint",
+              "type": "link"
+            },
+            {
+              "label": "/transactions/cards/enrich",
+              "type": "link"
+            },
+            {
+              "label": "Copy the contents from the code block",
+              "type": "button"
+            },
+            {
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "/transactions/cards/enrich/parse",
+              "type": "link"
+            },
+            {
+              "label": "this regex validator",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Mapping card data to required Spade fields",
+              "type": "link"
+            },
+            {
+              "label": "support@spade.com",
+              "type": "link"
+            },
+            {
+              "label": "Enrich",
+              "type": "tab"
+            },
+            {
+              "label": "Parse",
+              "type": "tab"
+            },
+            {
+              "label": "Marqeta",
+              "type": "tab"
+            },
+            {
+              "label": "Galileo",
+              "type": "tab"
+            },
+            {
+              "label": "Stripe",
+              "type": "tab"
+            },
+            {
+              "label": "Lithic",
+              "type": "tab"
+            },
+            {
+              "label": "Adyen",
+              "type": "tab"
+            },
+            {
+              "label": "Fiserv",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Using enriched card data",
+          "observation": "Groups 2 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4811,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 6325,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Counterparty, third party, and location info",
+              "Spade industries"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Using enriched card data",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Counterparty, third party, and location info",
+              "type": "link"
+            },
+            {
+              "label": "understanding enriched data",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Spade industries",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Scrollable table",
+          "observation": "Groups 5 supporting headings or labels. Exposes 14 recorded controls. Contains table.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs",
+            "table",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5439,
+              "wrapperWidthPx": 729
+            },
+            "mobile": {
+              "anchorY": 7327,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Using identifiers",
+              "Calling Spade in the authorization flow",
+              "Batch vs real-time",
+              "Example request and response",
+              "Error handling"
+            ],
+            "media": [
+              "table"
+            ]
+          },
+          "controls": [
+            {
+              "label": "cards/enrich",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Using identifiers",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Calling Spade in the authorization flow",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Batch vs real-time",
+              "type": "link"
+            },
+            {
+              "label": "here",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Example request and response",
+              "type": "link"
+            },
+            {
+              "label": "Enrich",
+              "type": "tab"
+            },
+            {
+              "label": "Parse",
+              "type": "tab"
+            },
+            {
+              "label": "Copy the contents from the code block",
+              "type": "button"
+            },
+            {
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "See all 83 lines",
+              "type": "button"
+            },
+            {
+              "label": "Risk Insights",
+              "type": "link"
+            },
+            {
+              "label": "sales@spade.com",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Error handling",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5704,
+          "mobileHeightPx": 7592
+        }
+      }
+    },
+    {
+      "id": "reference-transfer-enrichment",
+      "type": "docs",
+      "url": "https://docs.spade.com/reference/transfer-enrichment",
+      "title": "Transfer enrichment guide",
+      "summary": "Public docs page with contents, content group, editorial section sections.",
+      "discoveredFrom": "https://docs.spade.com/reference/introduction",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Search...",
+              "type": "button"
+            },
+            {
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "API Reference",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Toggle assistant panel",
+              "type": "button"
+            },
+            {
+              "label": "Navigation Enrichment Guides Transfer enrichment guide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 152,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Transfer enrichment guide"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Best practices",
+              "type": "link"
+            },
+            {
+              "label": "Description",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Transfer enrichment guide",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 184,
+              "wrapperWidthPx": 403
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Overview"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Copy page",
+              "type": "button"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Overview",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 256,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 306,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Overview",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Best practices",
+          "observation": "Groups 6 supporting headings or labels. Exposes 9 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs",
+            "disclosure",
+            "accordion"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 474,
+              "wrapperWidthPx": 689
+            },
+            "mobile": {
+              "anchorY": 608,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Description",
+              "Memo",
+              "Transaction type",
+              "Transaction amount and direction",
+              "Using identifiers",
+              "Example transfer enrichment requests and responses"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Best practices",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Description",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Memo",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Transaction type",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Transaction amount and direction",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Using identifiers",
+              "type": "link"
+            },
+            {
+              "label": "custom categories",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Example transfer enrichment requests and responses",
+              "type": "link"
+            },
+            {
+              "label": "ACH withdrawal",
+              "type": "summary"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2822,
+          "mobileHeightPx": 3776
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://spade.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://spade.com/about/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 21,
+        "attempts": [
+          {
+            "url": "https://spade.com/customers/",
+            "type": "customers",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://spade.com/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://docs.spade.com/",
+            "type": "docs",
+            "outcome": "verified",
+            "resolvedUrl": "https://docs.spade.com/reference/introduction",
+            "pageId": "reference-introduction"
+          },
+          {
+            "url": "https://spade.com/industry/ecosystem-partners/",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "industry-ecosystem-partners"
+          },
+          {
+            "url": "https://spade.com/customers/bilt-enrichment-ai-agent/",
+            "type": "case-study",
+            "outcome": "verified",
+            "pageId": "customers-bilt-enrichment-ai-agent"
+          },
+          {
+            "url": "https://spade.com/customers/coast/",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://spade.com/resources/",
+            "type": "resources",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://spade.com/careers/",
+            "type": "careers",
+            "outcome": "verified",
+            "pageId": "careers"
+          },
+          {
+            "url": "https://spade.com/use-case/predictions/",
+            "type": "blog",
+            "outcome": "verified",
+            "pageId": "use-case-predictions"
+          },
+          {
+            "url": "https://spade.com/security/",
+            "type": "security",
+            "outcome": "verified",
+            "pageId": "security"
+          },
+          {
+            "url": "https://spade.com/msa/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "msa"
+          },
+          {
+            "url": "https://spade.com/sla/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "sla"
+          },
+          {
+            "url": "https://spade.com/dpa/",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "dpa"
+          },
+          {
+            "url": "https://spade.com/use-case/risk-authorization/",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "use-case-risk-authorization"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 33,
+        "attempts": [
+          {
+            "url": "https://docs.spade.com/reference/enrichment-guides",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "reference-enrichment-guides"
+          },
+          {
+            "url": "https://docs.spade.com/reference/card-enrichment-guide",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "reference-card-enrichment-guide"
+          },
+          {
+            "url": "https://docs.spade.com/reference/transfer-enrichment",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "reference-transfer-enrichment"
+          }
+        ]
+      }
+    }
+  }
 }

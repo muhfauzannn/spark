@@ -3,11 +3,879 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://pebblelife.com/login"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "company",
+      "type": "about",
+      "url": "https://pebblelife.com/company",
+      "title": "About",
+      "summary": "Public about page with hero, team or story, editorial section sections.",
+      "discoveredFrom": "https://pebblelife.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 39,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Pebble Flow",
+              "type": "link"
+            },
+            {
+              "label": "Experience",
+              "type": "link"
+            },
+            {
+              "label": "Community",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "SEE IT IN PERSON Book a Tour",
+              "type": "button"
+            },
+            {
+              "label": "SHIPPING NOW Order",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Future Natural",
+          "observation": "Contains picture, img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 401,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 243,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Our team",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 983,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 881,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Our team"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View our team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Designing the future is a team sport.",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2119,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1595,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Designing the future is a team sport."
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See open positions",
+              "type": "link"
+            },
+            {
+              "label": "View our team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Expand your range",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3013,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2483,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore the features",
+              "type": "link"
+            },
+            {
+              "label": "Build your Pebble",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 18 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4656,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3230,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Join us",
+              "type": "button"
+            },
+            {
+              "label": "Pebble Flow",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "Power & Charging",
+              "type": "link"
+            },
+            {
+              "label": "Interior",
+              "type": "link"
+            },
+            {
+              "label": "Exterior",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Technology",
+              "type": "link"
+            },
+            {
+              "label": "Safety",
+              "type": "link"
+            },
+            {
+              "label": "Specs",
+              "type": "link"
+            },
+            {
+              "label": "Experience",
+              "type": "link"
+            },
+            {
+              "label": "Book a tour",
+              "type": "link"
+            },
+            {
+              "label": "Travel spontaneously",
+              "type": "link"
+            },
+            {
+              "label": "Off-grid freedom",
+              "type": "link"
+            },
+            {
+              "label": "Backyard studio",
+              "type": "link"
+            },
+            {
+              "label": "Remote working",
+              "type": "link"
+            },
+            {
+              "label": "Home resilience",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email*",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Postal Code*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "I agree to receive other communications from Pebble.*",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5533,
+          "mobileHeightPx": 4877
+        }
+      }
+    },
+    {
+      "id": "company-contact",
+      "type": "contact",
+      "url": "https://pebblelife.com/company/contact",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section, content grid, form, content group sections.",
+      "discoveredFrom": "https://pebblelife.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 39,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 84,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Pebble Flow",
+              "type": "link"
+            },
+            {
+              "label": "Experience",
+              "type": "link"
+            },
+            {
+              "label": "Community",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "SEE IT IN PERSON Book a Tour",
+              "type": "button"
+            },
+            {
+              "label": "SHIPPING NOW Order",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Contact Pebble",
+          "observation": "The visible landmark starts around y=321 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 321,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 259,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "General inquiries and sales",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 432,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 370,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "General inquiries and sales",
+              "Pebble headquarters",
+              "Customer support"
+            ]
+          },
+          "controls": [
+            {
+              "label": "hello@pebblelife.com",
+              "type": "link"
+            },
+            {
+              "label": "Visit our support page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "What can we handle for you today?",
+          "observation": "Shows 9 form fields. Exposes 2 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1287,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1217,
+              "wrapperWidthPx": 294
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Last Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Email*",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Phone Number*",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "Postal Code*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Who would you like to speak to? Sales Inquiry Service Inquiry Delivery Inquiry Marketing Other",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "When are you looking to buy? Ready to purchase 4 - 6 Months More than 6 months Just exploring",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "What would you like to discuss?",
+              "type": "textarea",
+              "required": false
+            },
+            {
+              "label": "I agree to receive other communications from Pebble.*",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Leave this field blank First Name Last Name Email* Phone Number* Postal Cod",
+          "observation": "Shows 8 form fields. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1402,
+              "wrapperWidthPx": 294
+            }
+          },
+          "fields": [
+            {
+              "label": "First Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Last Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Email*",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Phone Number*",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "Postal Code*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Who would you like to speak to? Sales Inquiry Service Inquiry Delivery Inquiry Marketing Other",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "When are you looking to buy? Ready to purchase 4 - 6 Months More than 6 months Just exploring",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "What would you like to discuss?",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "By checking the boxes below, you agree to receive communications from Pebbl",
+          "observation": "Shows 2 form fields. Exposes 2 recorded controls.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2222,
+              "wrapperWidthPx": 294
+            }
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Submit",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "I agree to receive other communications from Pebble.*",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "What would you like to discuss?",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Have questions?",
+          "observation": "Groups 1 supporting headings or labels. Exposes 5 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2317,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2710,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Have questions?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "How do I get physical service or replacement parts if I am thousands of miles from California?",
+              "type": "button"
+            },
+            {
+              "label": "What is Scout, and how does it help me manage my trailer?",
+              "type": "button"
+            },
+            {
+              "label": "How does the roadside assistance program handle electric vehicle charging emergencies?",
+              "type": "button"
+            },
+            {
+              "label": "How do I reach Pebble Support in an emergency, and what are your operating hours?",
+              "type": "button"
+            },
+            {
+              "label": "View the full FAQs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 3 form fields. Exposes 18 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3101,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3451,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Join us",
+              "type": "button"
+            },
+            {
+              "label": "Pebble Flow",
+              "type": "link"
+            },
+            {
+              "label": "Automations",
+              "type": "link"
+            },
+            {
+              "label": "Power & Charging",
+              "type": "link"
+            },
+            {
+              "label": "Interior",
+              "type": "link"
+            },
+            {
+              "label": "Exterior",
+              "type": "link"
+            },
+            {
+              "label": "Design",
+              "type": "link"
+            },
+            {
+              "label": "Technology",
+              "type": "link"
+            },
+            {
+              "label": "Safety",
+              "type": "link"
+            },
+            {
+              "label": "Specs",
+              "type": "link"
+            },
+            {
+              "label": "Experience",
+              "type": "link"
+            },
+            {
+              "label": "Book a tour",
+              "type": "link"
+            },
+            {
+              "label": "Travel spontaneously",
+              "type": "link"
+            },
+            {
+              "label": "Off-grid freedom",
+              "type": "link"
+            },
+            {
+              "label": "Backyard studio",
+              "type": "link"
+            },
+            {
+              "label": "Remote working",
+              "type": "link"
+            },
+            {
+              "label": "Home resilience",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email*",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Postal Code*",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "I agree to receive other communications from Pebble.*",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3978,
+          "mobileHeightPx": 5098
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://pebblelife.com/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://pebblelife.com/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://pebblelife.com/company",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "company"
+          },
+          {
+            "url": "https://pebblelife.com/company/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "company-contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

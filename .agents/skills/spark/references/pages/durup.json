@@ -9,5 +9,493 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "studio",
+      "type": "about",
+      "url": "https://www.durup.com/studio",
+      "title": "StudioStudio",
+      "summary": "Public about page with hero, content grid, editorial section, form sections.",
+      "discoveredFrom": "https://www.durup.com/",
+      "resolvedUrl": "https://www.durup.com/studio/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Following a career in the fashion industry, Nicoline Durup founded her eponymous company Durup i",
+          "observation": "The visible landmark starts around y=711 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 711,
+              "wrapperWidthPx": 449
+            },
+            "mobile": {
+              "anchorY": 442,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Durup is a multidisciplinary practice that works with commercial and reside",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1800,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 844,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2498,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1676,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Name Email Phone Message SEND REQUEST",
+          "observation": "Shows 4 form fields. Exposes 1 recorded controls.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3771,
+              "wrapperWidthPx": 230
+            }
+          },
+          "controls": [
+            {
+              "label": "SEND REQUEST",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Phone",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "Message",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "BOOK AN APPOINTMENT Name Email Phone Message SEND REQUEST",
+          "observation": "Shows 4 form fields. Exposes 1 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4298,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2927,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SEND REQUEST",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Phone",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "label": "Message",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 4 recorded controls. Contains img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6003,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4317,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SIGN UP SIGN UP",
+              "type": "button"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Pinterest",
+              "type": "link"
+            },
+            {
+              "label": "BOOK AN APPOINTMENT",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6903,
+          "mobileHeightPx": 5161
+        }
+      }
+    },
+    {
+      "id": "inspiration",
+      "type": "content",
+      "url": "https://www.durup.com/inspiration",
+      "title": "UniverseUniverse",
+      "summary": "Public content page with content grid sections.",
+      "discoveredFrom": "https://www.durup.com/",
+      "resolvedUrl": "https://www.durup.com/inspiration/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1100,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 944,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "STAY UPDATED Sign up for occasional news and updates from the world of Duru",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2000,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1788,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SIGN UP",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "elements": {
+            "media": [
+              "form"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 4 recorded controls. Contains img, form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3122,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2774,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img",
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "SIGN UP SIGN UP",
+              "type": "button"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Pinterest",
+              "type": "link"
+            },
+            {
+              "label": "BOOK AN APPOINTMENT",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4022,
+          "mobileHeightPx": 3618
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.durup.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 4,
+        "attempts": [
+          {
+            "url": "https://www.durup.com/services",
+            "type": "services",
+            "outcome": "unavailable",
+            "failure": "ERR_CONNECTION_CLOSED"
+          },
+          {
+            "url": "https://www.durup.com/portfolio",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.durup.com/studio",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://www.durup.com/studio/",
+            "pageId": "studio"
+          },
+          {
+            "url": "https://www.durup.com/inspiration",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://www.durup.com/inspiration/",
+            "pageId": "inspiration"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

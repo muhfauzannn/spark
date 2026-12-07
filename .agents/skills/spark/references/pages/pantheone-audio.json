@@ -9,5 +9,88 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "pages-contact",
+      "type": "contact",
+      "url": "https://www.pantheoneaudio.com/pages/contact",
+      "title": "Contact",
+      "summary": "Public contact page with call to action sections.",
+      "discoveredFrom": "https://www.pantheoneaudio.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Contact Us | Pantheone Audio",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Skip to content",
+              "type": "link"
+            },
+            {
+              "label": "Invitation to Our Annual Holiday Session",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.pantheoneaudio.com/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.pantheoneaudio.com/pages/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "pages-contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

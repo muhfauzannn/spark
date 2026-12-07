@@ -9,5 +9,159 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://visualcreatures.com/about",
+      "title": "About",
+      "summary": "Public about page with hero sections.",
+      "discoveredFrom": "https://visualcreatures.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Visual Creatures",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1596,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 510,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "www.shortlistmgmt.com",
+              "type": "link"
+            },
+            {
+              "label": "www.norelation.nyc",
+              "type": "link"
+            },
+            {
+              "label": "www.collectivemanagement.tv",
+              "type": "link"
+            },
+            {
+              "label": "View Openings",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13298,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4534,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "all about us here",
+              "type": "link"
+            },
+            {
+              "label": "more work on vimeo",
+              "type": "link"
+            },
+            {
+              "label": "our instagram",
+              "type": "link"
+            },
+            {
+              "label": "424.433",
+              "type": "link"
+            },
+            {
+              "label": "3000",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "LET'S Collaborate drop us a line",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 15892,
+          "mobileHeightPx": 5745
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://visualcreatures.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://visualcreatures.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://visualcreatures.com/cdn-cgi/l/email-protection",
+            "type": "content",
+            "outcome": "unavailable",
+            "httpStatus": 404
+          }
+        ]
+      }
+    }
+  }
 }

@@ -3,11 +3,75 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://app.netlify.com/login"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://app.netlify.com/signup"
     }
   },
-  "pages": []
+  "pages": [],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.netlify.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 25,
+        "attempts": [
+          {
+            "url": "https://app.netlify.com/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://app.netlify.com/signup",
+            "type": "signup",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.netlify.com/pricing/",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.netlify.com/customers/",
+            "type": "customers",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.netlify.com/agency-directory/",
+            "type": "about",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.netlify.com/contact/",
+            "type": "contact",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

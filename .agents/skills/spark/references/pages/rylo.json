@@ -9,5 +9,675 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://rylo.com/about",
+      "title": "About",
+      "summary": "Public about page with hero, editorial section, content grid sections.",
+      "discoveredFrom": "https://rylo.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home Page",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "For Audiologists",
+              "type": "link"
+            },
+            {
+              "label": "Download",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "We create so everyone can communicate",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 311,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 160,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Accessibility isn’t just a feature, it’s a right.",
+          "observation": "The visible landmark starts around y=1087 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1087,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 972,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "We’re building the future we want to see",
+          "observation": "Groups 3 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1819,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1550,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Built with, and for the community",
+              "Fueling sign language research",
+              "Never accepting the status quo"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Our values are non negotiable",
+          "observation": "Groups 4 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2622,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2446,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Unreasonable User Experience",
+              "Craft Matters",
+              "Bias Towards Action",
+              "People Above All"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "The investors backing our mission",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3498,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3753,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Join us in making communication a right, not a privilege.",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4589,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5406,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "See open positions",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5463,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5863,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Phone Call Captioning",
+              "type": "link"
+            },
+            {
+              "label": "Live Transcribe",
+              "type": "link"
+            },
+            {
+              "label": "Rylo Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Sign",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Free Hearing Test",
+              "type": "link"
+            },
+            {
+              "label": "Audiologist Hub",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Help Center",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "911 Notice",
+              "type": "link"
+            },
+            {
+              "label": "Accessibility",
+              "type": "link"
+            },
+            {
+              "label": "Google User Data",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Your Privacy Choices",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7062,
+          "mobileHeightPx": 7492
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://rylo.com/contact",
+      "title": "Contact",
+      "summary": "Public contact page with content group, faq, editorial section sections.",
+      "discoveredFrom": "https://rylo.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home Page",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "For Audiologists",
+              "type": "link"
+            },
+            {
+              "label": "Download",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "We are here to help",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 191,
+              "wrapperWidthPx": 415
+            },
+            "mobile": {
+              "anchorY": 147,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Frequently Asked Questions"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Frequently Asked Questions Find quick answers to common questions",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently Asked Questions",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 739
+            },
+            "mobile": {
+              "anchorY": 426,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Frequently Asked Questions Find quick answers to common questions",
+              "type": "link"
+            },
+            {
+              "label": "Start Live Chat Chat with our support team",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Start Live Chat",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 368,
+              "wrapperWidthPx": 739
+            },
+            "mobile": {
+              "anchorY": 619,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Start Live Chat Chat with our support team",
+              "type": "link"
+            },
+            {
+              "label": "Email us at hello@rylo.com We usually respond within 24 hours",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Email us at hello@rylo.com",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 500,
+              "wrapperWidthPx": 739
+            },
+            "mobile": {
+              "anchorY": 771,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Email us at hello@rylo.com We usually respond within 24 hours",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 594,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 847,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Phone Call Captioning",
+              "type": "link"
+            },
+            {
+              "label": "Live Transcribe",
+              "type": "link"
+            },
+            {
+              "label": "Rylo Desktop",
+              "type": "link"
+            },
+            {
+              "label": "Sign",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Free Hearing Test",
+              "type": "link"
+            },
+            {
+              "label": "Audiologist Hub",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Help Center",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "911 Notice",
+              "type": "link"
+            },
+            {
+              "label": "Accessibility",
+              "type": "link"
+            },
+            {
+              "label": "Google User Data",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Your Privacy Choices",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2192,
+          "mobileHeightPx": 2476
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://rylo.com/",
+            "type": "showcase",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://rylo.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://rylo.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

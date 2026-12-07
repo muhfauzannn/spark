@@ -23,6 +23,126 @@
         {
           "region": "main",
           "type": "Sign-in form",
+          "locate": "Sign in Continue with Google or Sign in Create an account Forgot password?",
+          "observation": "Shows 2 form fields. Exposes 7 recorded controls.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 242,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Sign in",
+              "type": "button"
+            },
+            {
+              "label": "Create an account",
+              "type": "button"
+            },
+            {
+              "label": "Forgot password?",
+              "type": "button"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Account form",
+          "observation": "Shows 2 form fields. Exposes 7 recorded controls.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 270,
+              "wrapperWidthPx": 300
+            }
+          },
+          "controls": [
+            {
+              "label": "Continue with Google",
+              "type": "button"
+            },
+            {
+              "label": "Sign in",
+              "type": "button"
+            },
+            {
+              "label": "Create an account",
+              "type": "button"
+            },
+            {
+              "label": "Forgot password?",
+              "type": "button"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Password",
+              "type": "password",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
           "locate": "Sign in · Blueprint",
           "observation": "This section exposes fields for Email, Password and controls such as Sign in, Create an account.",
           "bestFor": "Designing a public sign-in entry with visible fields and alternate routes.",
@@ -141,7 +261,14 @@
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "docs",
@@ -177,7 +304,13 @@
             "links": [
               "Back to projects"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Back to projects",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -193,13 +326,11 @@
           "layout": {
             "desktop": {
               "anchorY": 100,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 632
             },
             "mobile": {
               "anchorY": 100,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 342
             }
           },
           "elements": {
@@ -207,7 +338,17 @@
               "Sign in",
               "hello@blueprint.page"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "hello@blueprint.page",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -228,9 +369,7 @@
             },
             "mobile": {
               "anchorY": 749,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -241,9 +380,38 @@
               "Privacy",
               "Legal notice"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "resources",
@@ -283,7 +451,41 @@
               "Sign in",
               "Get started"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Features",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -312,7 +514,17 @@
               "Blueprint",
               "Build Blueprint tools with Claude Code, Codex or Cursor Connect…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Blueprint",
+              "type": "link"
+            },
+            {
+              "label": "Build Blueprint tools with Claude Code, Codex or Cursor Connect your own coding agent to Bluepri",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -331,7 +543,7 @@
               "wrapperWidthPx": 672
             },
             "mobile": {
-              "anchorY": 365,
+              "anchorY": 339,
               "wrapperWidthPx": 342
             }
           },
@@ -340,7 +552,17 @@
               "Build Blueprint tools with Claude Code, Codex or Cursor Connect…",
               "What is a generative design tool? A generative design tool makes…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Build Blueprint tools with Claude Code, Codex or Cursor Connect your own coding agent to Bluepri",
+              "type": "link"
+            },
+            {
+              "label": "What is a generative design tool? A generative design tool makes images from rules and parameter",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -359,7 +581,7 @@
               "wrapperWidthPx": 672
             },
             "mobile": {
-              "anchorY": 617,
+              "anchorY": 591,
               "wrapperWidthPx": 342
             }
           },
@@ -368,7 +590,17 @@
               "What is a generative design tool? A generative design tool makes…",
               "Dithering explained: Bayer, Floyd–Steinberg and Atkinson How…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "What is a generative design tool? A generative design tool makes images from rules and parameter",
+              "type": "link"
+            },
+            {
+              "label": "Dithering explained: Bayer, Floyd–Steinberg and Atkinson How dithering works and which algorithm",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -387,7 +619,7 @@
               "wrapperWidthPx": 672
             },
             "mobile": {
-              "anchorY": 865,
+              "anchorY": 839,
               "wrapperWidthPx": 342
             }
           },
@@ -396,7 +628,17 @@
               "Dithering explained: Bayer, Floyd–Steinberg and Atkinson How…",
               "How to make your own halftone generator, without code A…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Dithering explained: Bayer, Floyd–Steinberg and Atkinson How dithering works and which algorithm",
+              "type": "link"
+            },
+            {
+              "label": "How to make your own halftone generator, without code A step-by-step guide to making a custom ha",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -415,7 +657,7 @@
               "wrapperWidthPx": 672
             },
             "mobile": {
-              "anchorY": 1117,
+              "anchorY": 1091,
               "wrapperWidthPx": 342
             }
           },
@@ -423,7 +665,13 @@
             "links": [
               "How to make your own halftone generator, without code A…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "How to make your own halftone generator, without code A step-by-step guide to making a custom ha",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -441,12 +689,10 @@
           "layout": {
             "desktop": {
               "anchorY": 1093,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 1441,
+              "anchorY": 1415,
               "wrapperWidthPx": 390
             }
           },
@@ -463,12 +709,1673 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Feedback"
+              "label": "Feedback",
+              "type": "button"
+            },
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Features",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1445,
+          "mobileHeightPx": 1868
+        }
+      }
+    },
+    {
+      "id": "status",
+      "type": "content",
+      "url": "https://blueprint.page/status",
+      "title": "System status",
+      "summary": "Public content page with content group, editorial section sections.",
+      "discoveredFrom": "https://blueprint.page/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 760
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Some systems degraded"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Open Blueprint",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Some systems degraded",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 113,
+              "wrapperWidthPx": 239
+            },
+            "mobile": {
+              "anchorY": 87,
+              "wrapperWidthPx": 202
+            }
+          },
+          "elements": {
+            "headings": [
+              "Components"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Components",
+          "observation": "Groups 4 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 213,
+              "wrapperWidthPx": 728
+            },
+            "mobile": {
+              "anchorY": 172,
+              "wrapperWidthPx": 370
+            }
+          },
+          "elements": {
+            "headings": [
+              "Generation",
+              "Studio & publishing",
+              "Accounts & sign-in",
+              "Files & exports"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Past incidents",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 862,
+              "wrapperWidthPx": 724
+            },
+            "mobile": {
+              "anchorY": 811,
+              "wrapperWidthPx": 366
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1006,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 935,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1080,
+          "mobileHeightPx": 1030
+        }
+      }
+    },
+    {
+      "id": "legal",
+      "type": "content",
+      "url": "https://blueprint.page/legal",
+      "title": "Legal notice",
+      "summary": "Public content page with content group, editorial section sections.",
+      "discoveredFrom": "https://blueprint.page/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Legal notice",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 100,
+              "wrapperWidthPx": 632
+            },
+            "mobile": {
+              "anchorY": 100,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Publisher"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Publisher",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 195,
+              "wrapperWidthPx": 632
+            },
+            "mobile": {
+              "anchorY": 195,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "hello@blueprint.page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Hosting",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 376,
+              "wrapperWidthPx": 632
+            },
+            "mobile": {
+              "anchorY": 445,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "hello@blueprint.page",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Intellectual property",
+          "observation": "The visible landmark starts around y=545 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 545,
+              "wrapperWidthPx": 632
+            },
+            "mobile": {
+              "anchorY": 660,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Personal data",
+          "observation": "The visible landmark starts around y=656 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 656,
+              "wrapperWidthPx": 632
+            },
+            "mobile": {
+              "anchorY": 817,
+              "wrapperWidthPx": 342
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 826,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 972,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1067
+        }
+      }
+    },
+    {
+      "id": "tools",
+      "type": "content",
+      "url": "https://blueprint.page/tools",
+      "title": "Tools",
+      "summary": "Public content page with form, editorial section, content group sections.",
+      "discoveredFrom": "https://blueprint.page/blog",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Features",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Generative design tools",
+          "observation": "Groups 12 supporting headings or labels. Shows 9 form fields. Exposes 18 recorded controls. Contains form, img. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 143,
+              "wrapperWidthPx": 1152,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 142,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Halftone generator",
+              "Dither generator",
+              "Signal Tear",
+              "Orbit Sphere",
+              "ASCII art generator for logos",
+              "Brush Bloom",
+              "Op art generator",
+              "Tick Field",
+              "Topographic map generator",
+              "Dither Mosaic",
+              "Pattern generator",
+              "System Diagrams"
+            ],
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Make it",
+              "type": "button"
+            },
+            {
+              "label": "Blueprint",
+              "type": "link"
+            },
+            {
+              "label": "Halftone generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix",
+              "type": "button"
+            },
+            {
+              "label": "Learn more about Riso Halftone",
+              "type": "link"
+            },
+            {
+              "label": "Remix Signal Tear: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Signal Tear full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Dither generator",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Dither Studio",
+              "type": "link"
+            },
+            {
+              "label": "Remix Orbit Sphere: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Orbit Sphere full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "ASCII art generator for logos",
+              "type": "link"
+            },
+            {
+              "label": "Remix ASCII Logo Extrude: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open ASCII Logo Extrude full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about ASCII Logo Extrude",
+              "type": "link"
+            },
+            {
+              "label": "Remix Brush Bloom: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Brush Bloom full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Op art generator",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Need something else?",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "All 20",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Interactive 11",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "New 7",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Image effects 4",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Patterns 9",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Lines & optical 10",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "Pixel & print 8",
+              "type": "radio",
+              "required": false
+            },
+            {
+              "label": "3D & technical 6",
+              "type": "radio",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Halftone generator",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 937,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Halftone generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix",
+              "type": "button"
+            },
+            {
+              "label": "Learn more about Riso Halftone",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Signal Tear",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1397,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix Signal Tear: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Signal Tear full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Dither generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Dither generator",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1836,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Dither generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix",
+              "type": "button"
+            },
+            {
+              "label": "Learn more about Dither Studio",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Orbit Sphere",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2296,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix Orbit Sphere: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Orbit Sphere full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "ASCII art generator for logos",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "ASCII art generator for logos",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2714,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ASCII art generator for logos",
+              "type": "link"
+            },
+            {
+              "label": "Remix ASCII Logo Extrude: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open ASCII Logo Extrude full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about ASCII Logo Extrude",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Brush Bloom",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3153,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix Brush Bloom: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Brush Bloom full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Op art generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Op art generator",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3592,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Op art generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Op Art Vibrations: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Op Art Vibrations full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Op Art Vibrations",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Kinetic typography generator",
+          "observation": "Groups 1 supporting headings or labels. Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3620,
+              "wrapperWidthPx": 337
+            },
+            "mobile": {
+              "anchorY": 8965,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Cross stitch effect generator"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Kinetic typography generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Letter Dash Lines: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Letter Dash Lines full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Letter Dash Lines",
+              "type": "link"
+            },
+            {
+              "label": "Cross stitch effect generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cross stitch effect generator",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3620,
+              "wrapperWidthPx": 337
+            },
+            "mobile": {
+              "anchorY": 9404,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Kinetic typography generator"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Cross stitch effect generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Cross Stitch Clusters: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Cross Stitch Clusters full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Cross Stitch Clusters",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "What tool do you need?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3959,
+              "wrapperWidthPx": 1152
+            },
+            "mobile": {
+              "anchorY": 9748,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "See how it works",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tick Field",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4052,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix Tick Field: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Tick Field full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Topographic map generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Topographic map generator",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4470,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Topographic map generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Contour Field: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Contour Field full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Contour Field",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Dither Mosaic",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4930,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix Dither Mosaic: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Dither Mosaic full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Pattern generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Pattern generator",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5369,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pattern generator",
+              "type": "link"
+            },
+            {
+              "label": "Make one like it",
+              "type": "button"
+            },
+            {
+              "label": "Learn more about Truchet Patterns",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "System Diagrams",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5829,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix System Diagrams: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open System Diagrams full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Cross stitch pattern generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Cross stitch pattern generator",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6247,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Cross stitch pattern generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Cross-Stitch Tile: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Cross-Stitch Tile full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Cross-Stitch Tile",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Threshold Press",
+          "observation": "Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6707,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Remix Threshold Press: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Threshold Press full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Moiré pattern generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Moiré pattern generator",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7146,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Moiré pattern generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Math Plot Grid: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Math Plot Grid full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Math Plot Grid",
+              "type": "link"
+            },
+            {
+              "label": "Pixel art pattern generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Pixel art pattern generator",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7606,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pixel art pattern generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Mirror Pixel Totem: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Mirror Pixel Totem full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Mirror Pixel Totem",
+              "type": "link"
+            },
+            {
+              "label": "Circuit board pattern generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Circuit board pattern generator",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8045,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Circuit board pattern generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Circuit Blueprint: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Circuit Blueprint full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Circuit Blueprint",
+              "type": "link"
+            },
+            {
+              "label": "Isometric illustration generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Isometric illustration generator",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8505,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Isometric illustration generator",
+              "type": "link"
+            },
+            {
+              "label": "Remix Isometric Wireframe Scene: copy it to your account and edit it",
+              "type": "button"
+            },
+            {
+              "label": "Open Isometric Wireframe Scene full screen (new tab)",
+              "type": "link"
+            },
+            {
+              "label": "Learn more about Isometric Wireframe Scene",
+              "type": "link"
+            },
+            {
+              "label": "Kinetic typography generator",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4244,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10030,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Examples",
+              "type": "link"
+            },
+            {
+              "label": "Features",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Feedback",
+              "type": "button"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Legal notice",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4596,
+          "mobileHeightPx": 10483
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://blueprint.page/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://blueprint.page/login",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "login"
+          },
+          {
+            "url": "https://blueprint.page/support",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://blueprint.page/blog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 4,
+        "attempts": [
+          {
+            "url": "https://blueprint.page/welcome",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://blueprint.page/tools",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://blueprint.page/status",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "status"
+          },
+          {
+            "url": "https://blueprint.page/legal",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "legal"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 8,
+        "attempts": [
+          {
+            "url": "https://blueprint.page/welcome",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://blueprint.page/legal",
+            "type": "content",
+            "outcome": "already-indexed",
+            "pageId": "legal"
+          },
+          {
+            "url": "https://blueprint.page/tools",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "tools"
+          }
+        ]
+      }
+    }
+  }
 }

@@ -9,5 +9,146 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://pacomepertant.com/about",
+      "title": "about",
+      "summary": "Public about page with hero sections.",
+      "discoveredFrom": "https://pacomepertant.com/",
+      "resolvedUrl": "https://pacomepertant.com/about/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Pacôme Pertant ✲ Portfolio",
+          "observation": "Exposes 12 recorded controls. Contains canvas, img. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "work",
+            "portfolio",
+            "gallery",
+            "canvas",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "menu",
+              "type": "button"
+            },
+            {
+              "label": "close",
+              "type": "button"
+            },
+            {
+              "label": "works",
+              "type": "link"
+            },
+            {
+              "label": "about",
+              "type": "link"
+            },
+            {
+              "label": "contact",
+              "type": "link"
+            },
+            {
+              "label": "pertantpacome@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "Behance",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "X / Twitter",
+              "type": "link"
+            },
+            {
+              "label": "@louis_bcqt",
+              "type": "link"
+            },
+            {
+              "label": "@colindmg",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 14604,
+          "mobileHeightPx": 5334
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://pacomepertant.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://pacomepertant.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://pacomepertant.com/about/",
+            "pageId": "about"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

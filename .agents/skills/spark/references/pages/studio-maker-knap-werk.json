@@ -9,5 +9,527 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.studiomaker.nl/contact",
+      "title": "Keep in contact",
+      "summary": "Public contact page with editorial section, form sections.",
+      "discoveredFrom": "https://www.studiomaker.nl/knap-merk",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Shiny things Shiny things Shiny things Shiny things Shiny things Shiny things Shiny things Shiny",
+              "type": "link"
+            },
+            {
+              "label": "Keep in contact Keep in contact Keep in contact Keep in contact Keep in contact Keep in contact ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Hi! It's me Linds",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 520,
+              "wrapperWidthPx": 250
+            },
+            "mobile": {
+              "anchorY": 325,
+              "wrapperWidthPx": 200
+            }
+          },
+          "controls": [
+            {
+              "label": "Plan je plekkie Plan je plekkie Plan je plekkie Plan je plekkie Plan je plekkie Plan je plekkie ",
+              "type": "link"
+            },
+            {
+              "label": "Snel even bellen? Snel even bellen? Snel even bellen? Snel even bellen? Snel even bellen? Snel e",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Klaar om ook jouw bezoekers te laten verwonderen?",
+          "observation": "Shows 6 form fields. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1179,
+              "wrapperWidthPx": 1360,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 998,
+              "wrapperWidthPx": 276
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "fields": [
+            {
+              "label": "Naam",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Telefoonummer",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Waar-ken-je-mij-van",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "Wat voor project heb je?",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Heb-je-een-deadline",
+              "type": "select-one",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Laten we kijken of we een goede match zijn Over jou Waar ken je mij van? Mi",
+          "observation": "Shows 10 form fields. Exposes 1 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1688,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Verzend bericht Plan de meeting Plan de meeting Plan de meeting Plan de meeting Plan de meeting ",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Naam",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Telefoonummer",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Waar-ken-je-mij-van",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "Wat voor project heb je?",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Heb-je-een-deadline",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "Vertel kort wat je bedrijf doet.",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "4-6k",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "6-8k",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "8-15k",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Kan je niet wachten? Snap ik. Boek meteen je belafspraak.",
+          "observation": "Shows 6 form fields. Exposes 2 recorded controls.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1833,
+              "wrapperWidthPx": 1360
+            },
+            "mobile": {
+              "anchorY": 2462,
+              "wrapperWidthPx": 352
+            }
+          },
+          "controls": [
+            {
+              "label": "Plan je digitale meeting Plan je digitale meeting Plan je digitale meeting Plan je digitale meet",
+              "type": "link"
+            },
+            {
+              "label": "Verzend bericht Plan de meeting Plan de meeting Plan de meeting Plan de meeting Plan de meeting ",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Wat voor project heb je?",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Heb-je-een-deadline",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "Vertel kort wat je bedrijf doet.",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "4-6k",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "6-8k",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "label": "8-15k",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2476,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2720,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "hello@studiomaker.nl",
+              "type": "link"
+            },
+            {
+              "label": "+31 6 53 40 02 73",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Aert van Nesstraat 45",
+              "type": "link"
+            },
+            {
+              "label": "Alle kleine letters",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3372,
+          "mobileHeightPx": 3987
+        }
+      }
+    },
+    {
+      "id": "shiny-things",
+      "type": "content",
+      "url": "https://www.studiomaker.nl/shiny-things",
+      "title": "Shiny things Shiny things Shiny things Shiny things Shiny things Shiny things Shiny things Shiny",
+      "summary": "Public content page with work gallery sections.",
+      "discoveredFrom": "https://www.studiomaker.nl/knap-merk",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Shiny things Shiny things Shiny things Shiny things Shiny things Shiny things Shiny things Shiny",
+              "type": "link"
+            },
+            {
+              "label": "Keep in contact Keep in contact Keep in contact Keep in contact Keep in contact Keep in contact ",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Shiny things | Portfolio webdesign & apps | Studio Maker",
+          "observation": "Exposes 5 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Bransen group",
+              "type": "link"
+            },
+            {
+              "label": "Your Corporate Notary",
+              "type": "link"
+            },
+            {
+              "label": "Gezonde Buurten",
+              "type": "link"
+            },
+            {
+              "label": "Vorige project",
+              "type": "button"
+            },
+            {
+              "label": "Volgende project",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 905,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Boek je digitale bakkie ☕ Boek je digitale bakkie ☕ Boek je digitale bakkie ☕ Boek je digitale b",
+              "type": "link"
+            },
+            {
+              "label": "hello@studiomaker.nl",
+              "type": "link"
+            },
+            {
+              "label": "+31 6 53 40 02 73",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Aert van Nesstraat 45",
+              "type": "link"
+            },
+            {
+              "label": "Alle kleine letters",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1842,
+          "mobileHeightPx": 2273
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.studiomaker.nl/knap-merk",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.studiomaker.nl/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.studiomaker.nl/shiny-things",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "shiny-things"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

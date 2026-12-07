@@ -57,16 +57,51 @@
               "Pricing",
               "Login",
               "Contact sales"
+            ],
+            "headings": [
+              "Scale predictably"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search Cloudflare"
+              "label": "Search Cloudflare",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -109,20 +144,20 @@
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Network & CDN tab"
+              "label": "Network & CDN tab",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "SASE / Zero Trust tab"
+              "label": "SASE / Zero Trust tab",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Compute & Storage tab"
+              "label": "Compute & Storage tab",
+              "type": "tab"
             },
             {
-              "type": "button",
-              "label": "Expand all"
+              "label": "Expand all",
+              "type": "button"
             },
             {
               "type": "disclosure",
@@ -147,6 +182,38 @@
             {
               "type": "disclosure",
               "label": "Platform categories"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "See plans",
+              "type": "link"
+            },
+            {
+              "label": "Core Features",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "button"
+            },
+            {
+              "label": "Rules & Routing",
+              "type": "button"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "button"
+            },
+            {
+              "label": "Platform categories",
+              "type": "combobox"
             }
           ]
         },
@@ -179,8 +246,46 @@
               "Speed Up My Site",
               "Register",
               "Get started"
+            ],
+            "headings": [
+              "Smart Shield + Argo Smart Routing",
+              "Load Balancing",
+              "Stream",
+              "Automatic Platform Optimization (APO)",
+              "Cache Reserve",
+              "Log Explorer",
+              "Advanced Certificate Manager",
+              "Client-Side Security",
+              "Cloudflare Registrar",
+              "Workers"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Activate",
+              "type": "link"
+            },
+            {
+              "label": "Speed Up My Site",
+              "type": "link"
+            },
+            {
+              "label": "Register",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "button"
+            },
+            {
+              "label": "Platform",
+              "type": "button"
+            }
+          ]
         },
         {
           "region": "main",
@@ -198,13 +303,11 @@
           "layout": {
             "desktop": {
               "anchorY": 3063,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 519
             },
             "mobile": {
               "anchorY": 4842,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 346
             }
           },
           "elements": {
@@ -270,6 +373,184 @@
         },
         {
           "region": "main",
+          "type": "Content grid",
+          "locate": "Customer stories",
+          "observation": "Groups 2 supporting headings or labels. Exposes 11 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3254,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5003,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "“ For Shopify, the real challenge is not about how many different pieces of complex technology w",
+              "Powerful primitives, seamlessly integrated."
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Currently showing the Shopify customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Intercom customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the DoorDash customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Discord customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Zendesk customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Lovable customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the npm customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the SiteGPT customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Liveblocks customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Leagued customer story",
+              "type": "button"
+            },
+            {
+              "label": "Pause customer story and logo rotation",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Compute Browser Run Automated browsers Containers Any language, anywhere Du",
+          "observation": "Exposes 18 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4179,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6021,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Compute",
+              "type": "link"
+            },
+            {
+              "label": "Browser Run Automated browsers",
+              "type": "link"
+            },
+            {
+              "label": "Containers Any language, anywhere",
+              "type": "link"
+            },
+            {
+              "label": "Durable Objects Stateful compute",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes Secure code execution",
+              "type": "link"
+            },
+            {
+              "label": "Workers Global serverless functions",
+              "type": "link"
+            },
+            {
+              "label": "Workers for Platforms Programmable Platform Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Workflows Process orchestration",
+              "type": "link"
+            },
+            {
+              "label": "Storage",
+              "type": "link"
+            },
+            {
+              "label": "Artifacts Git-native versioned storage",
+              "type": "link"
+            },
+            {
+              "label": "D1 Serverless SQL",
+              "type": "link"
+            },
+            {
+              "label": "Basin Ingest, catalog & query data",
+              "type": "link"
+            },
+            {
+              "label": "Hyperdrive Global databases",
+              "type": "link"
+            },
+            {
+              "label": "K2 Publish and subscribe to durable, ordered event streams",
+              "type": "link"
+            },
+            {
+              "label": "Queues Message processing",
+              "type": "link"
+            },
+            {
+              "label": "R2 Egress-free storage",
+              "type": "link"
+            },
+            {
+              "label": "KV Ultra-fast key-value storage",
+              "type": "link"
+            },
+            {
+              "label": "AI",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "Build without boundaries",
           "observation": "This section exposes links including Start building for free, View docs. A measured desktop group uses 2 columns.",
@@ -283,9 +564,7 @@
           "layout": {
             "desktop": {
               "anchorY": 5661,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 9631,
@@ -296,6 +575,38 @@
             "links": [
               "Start building for free",
               "View docs"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start building for free",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Powerful primitives, seamlessly integrated.",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5719,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Powerful primitives, seamlessly integrated."
             ]
           }
         },
@@ -315,15 +626,11 @@
           "layout": {
             "desktop": {
               "anchorY": 6068,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 10357,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -341,10 +648,85 @@
             {
               "type": "button",
               "label": "Your privacy choices"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Find a partner",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Under attack?",
+              "type": "link"
+            },
+            {
+              "label": "Domain name search",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "Press kit",
+              "type": "link"
+            },
+            {
+              "label": "Global network",
+              "type": "link"
+            },
+            {
+              "label": "Project Galileo",
+              "type": "link"
+            },
+            {
+              "label": "Athenian Project",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare for Campaigns",
+              "type": "link"
+            },
+            {
+              "label": "Project Fairshot",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6968,
+          "mobileHeightPx": 11790
+        }
+      }
     },
     {
       "id": "landing",
@@ -391,12 +773,48 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search Cloudflare"
+              "label": "Search Cloudflare",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Under attack?",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -415,7 +833,7 @@
           "layout": {
             "desktop": {
               "anchorY": 289,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 1424
             },
             "mobile": {
               "anchorY": 150,
@@ -430,7 +848,13 @@
               "images",
               "video"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start building for free",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -461,6 +885,9 @@
               "Run everywhere",
               "Run anywhere",
               "Run at massive scale"
+            ],
+            "media": [
+              "canvas"
             ]
           }
         },
@@ -480,9 +907,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1803,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 854
             },
             "mobile": {
               "anchorY": 2050,
@@ -542,6 +967,85 @@
         },
         {
           "region": "main",
+          "type": "Content grid",
+          "locate": "Customer stories",
+          "observation": "Groups 1 supporting headings or labels. Exposes 11 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1946,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2211,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "“ For Shopify, the real challenge is not about how many different pieces of complex technology w"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Currently showing the Shopify customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Intercom customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the DoorDash customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Discord customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Zendesk customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Lovable customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the npm customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the SiteGPT customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Liveblocks customer story",
+              "type": "button"
+            },
+            {
+              "label": "Show the Leagued customer story",
+              "type": "button"
+            },
+            {
+              "label": "Pause customer story and logo rotation",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "Why choose Cloudflare",
           "observation": "This section exposes subsections such as Fighting infra with “cloud”, Shipping with Cloudflare.",
@@ -555,10 +1059,40 @@
           "layout": {
             "desktop": {
               "anchorY": 2712,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 1080
             },
             "mobile": {
               "anchorY": 3109,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Fighting infra with “cloud”",
+              "Shipping with Cloudflare"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Fighting infra with “cloud”",
+          "observation": "Groups 2 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2887,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 3255,
               "wrapperWidthPx": 390
             }
           },
@@ -587,7 +1121,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3499,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 1080
             },
             "mobile": {
               "anchorY": 4285,
@@ -635,6 +1169,103 @@
         },
         {
           "region": "main",
+          "type": "Content grid",
+          "locate": "Pay for clean traffic",
+          "observation": "Groups 6 supporting headings or labels. Exposes 8 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3675,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4438,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Pay for clean traffic",
+              "$0",
+              "$20",
+              "$200",
+              "Custom",
+              "Tailored to your team"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Network & CDN tab",
+              "type": "tab"
+            },
+            {
+              "label": "SASE / Zero Trust tab",
+              "type": "tab"
+            },
+            {
+              "label": "Compute & Storage tab",
+              "type": "tab"
+            },
+            {
+              "label": "See Free plan",
+              "type": "link"
+            },
+            {
+              "label": "See Pro plan",
+              "type": "link"
+            },
+            {
+              "label": "See Business plan",
+              "type": "link"
+            },
+            {
+              "label": "See Contract plan",
+              "type": "link"
+            },
+            {
+              "label": "Platform categories",
+              "type": "combobox"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "One network for users, apps, and data",
+          "observation": "Groups 4 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "landing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4663,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "One network for users, apps, and data",
+              "Fits into your existing workflows",
+              "Fast path to AI adoption",
+              "Secure by default"
+            ]
+          }
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "Build without boundaries",
           "observation": "This section exposes links including Start building for free, View docs. A measured desktop group uses 2 columns.",
@@ -648,9 +1279,7 @@
           "layout": {
             "desktop": {
               "anchorY": 5633,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 7711,
@@ -661,6 +1290,41 @@
             "links": [
               "Start building for free",
               "View docs"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Start building for free",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Fits into your existing workflows",
+          "observation": "Groups 4 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6466,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Fits into your existing workflows",
+              "One network for users, apps, and data",
+              "Secure by default",
+              "Fast path to AI adoption"
             ]
           }
         },
@@ -680,15 +1344,11 @@
           "layout": {
             "desktop": {
               "anchorY": 6040,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 8436,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -706,10 +1366,85 @@
             {
               "type": "button",
               "label": "Your privacy choices"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Find a partner",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Under attack?",
+              "type": "link"
+            },
+            {
+              "label": "Domain name search",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "Press kit",
+              "type": "link"
+            },
+            {
+              "label": "Global network",
+              "type": "link"
+            },
+            {
+              "label": "Project Galileo",
+              "type": "link"
+            },
+            {
+              "label": "Athenian Project",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare for Campaigns",
+              "type": "link"
+            },
+            {
+              "label": "Project Fairshot",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6940,
+          "mobileHeightPx": 9869
+        }
+      }
     },
     {
       "id": "product",
@@ -756,12 +1491,44 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search Cloudflare"
+              "label": "Search Cloudflare",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -823,7 +1590,69 @@
               "See solution about Healthcare",
               "See solution about Network"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "See solution about Agentic Commerce",
+              "type": "link"
+            },
+            {
+              "label": "See solution about AI",
+              "type": "link"
+            },
+            {
+              "label": "See solution about AI Security",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Financial Services",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Frontends",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Healthcare",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Network",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Platforms",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Public Sector",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Retail",
+              "type": "link"
+            },
+            {
+              "label": "See solution about SASE for Airlines",
+              "type": "link"
+            },
+            {
+              "label": "See solution about SASE for Hospitality",
+              "type": "link"
+            },
+            {
+              "label": "See solution about SASE for Retail",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Security",
+              "type": "link"
+            },
+            {
+              "label": "See solution about Workflows",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -840,9 +1669,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1751,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 3763,
@@ -854,7 +1681,17 @@
               "Start building for free",
               "View docs"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start building for free",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -872,15 +1709,11 @@
           "layout": {
             "desktop": {
               "anchorY": 2159,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 4489,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -898,10 +1731,85 @@
             {
               "type": "button",
               "label": "Your privacy choices"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Find a partner",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Under attack?",
+              "type": "link"
+            },
+            {
+              "label": "Domain name search",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "Press kit",
+              "type": "link"
+            },
+            {
+              "label": "Global network",
+              "type": "link"
+            },
+            {
+              "label": "Project Galileo",
+              "type": "link"
+            },
+            {
+              "label": "Athenian Project",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare for Campaigns",
+              "type": "link"
+            },
+            {
+              "label": "Project Fairshot",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3059,
+          "mobileHeightPx": 5922
+        }
+      }
     },
     {
       "id": "docs",
@@ -927,12 +1835,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 0,
-              "wrapperWidthPx": 1440
+              "anchorY": 26,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 0,
-              "wrapperWidthPx": 390
+              "anchorY": 26,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -947,6 +1855,9 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -961,6 +1872,26 @@
             {
               "type": "disclosure",
               "label": "Open navigation"
+            },
+            {
+              "label": "Cloudflare Docs",
+              "type": "link"
+            },
+            {
+              "label": "Directory",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "SDKs",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
             }
           ]
         },
@@ -978,12 +1909,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 139,
-              "wrapperWidthPx": 1025
+              "anchorY": 8,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 121,
-              "wrapperWidthPx": 358
+              "anchorY": 8,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -992,12 +1923,39 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "button",
               "label": "Copy prompt"
+            },
+            {
+              "label": "Skip to content",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare Docs",
+              "type": "link"
+            },
+            {
+              "label": "Directory",
+              "type": "link"
+            },
+            {
+              "label": "API",
+              "type": "link"
+            },
+            {
+              "label": "SDKs",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
             }
           ]
         },
@@ -1372,7 +2330,14 @@
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     },
     {
       "id": "contact",
@@ -1419,12 +2384,44 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search Cloudflare"
+              "label": "Search Cloudflare",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1458,6 +2455,38 @@
             ],
             "links": [
               "00180349248340049"
+            ]
+          },
+          "controls": [
+            {
+              "label": "00180349248340049",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "International sales phone numbers",
+          "observation": "Groups 1 supporting headings or labels. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1018,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1709,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "International sales phone numbers"
             ]
           }
         },
@@ -1496,7 +2525,81 @@
               "Call now about Colombia",
               "Call now about Costa Rica"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Call now about Argentina",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Brazil",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Bolivia",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Canada",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Chile",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Colombia",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Costa Rica",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Dominican Republic",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Ecuador",
+              "type": "link"
+            },
+            {
+              "label": "Call now about El Salvador",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Honduras",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Mexico",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Panama",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Paraguay",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Peru",
+              "type": "link"
+            },
+            {
+              "label": "Call now about United States",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Uruguay",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Venezuela",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1533,7 +2636,61 @@
               "Call now about Japan",
               "Call now about Malaysia"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Call now about Australia",
+              "type": "link"
+            },
+            {
+              "label": "Call now about China",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Hong Kong",
+              "type": "link"
+            },
+            {
+              "label": "Call now about India",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Indonesia",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Japan",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Malaysia",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Philippines",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Singapore",
+              "type": "link"
+            },
+            {
+              "label": "Call now about South Korea",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Taiwan",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Thailand",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Venezuela",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1579,6 +2736,135 @@
               "Call now about Portugal",
               "Call now about Romania"
             ]
+          },
+          "controls": [
+            {
+              "label": "Call now about France",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Germany",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Italy",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Netherlands",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Poland",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Portugal",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Romania",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Russia",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Spain",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Turkey",
+              "type": "link"
+            },
+            {
+              "label": "Call now about United Kingdom",
+              "type": "link"
+            },
+            {
+              "label": "Call now about United Arab Emirates",
+              "type": "link"
+            },
+            {
+              "label": "+1 (650) 319 8930",
+              "type": "link"
+            },
+            {
+              "label": "Call now about Thailand",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Take the fast path to safe AI adoption",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4120,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8689,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Take the fast path to safe AI adoption"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore Cloudflare Cybersecurity",
+              "type": "link"
+            },
+            {
+              "label": "+1 (650) 319 8930",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Run the modern enterprise on one network",
+          "observation": "Groups 6 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4626,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9281,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Run the modern enterprise on one network",
+              "Unified by design",
+              "Built for safe AI adoption",
+              "Hybrid work, anywhere",
+              "Ship faster on a programmable edge",
+              "Proven at the enterprise tier"
+            ],
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -1596,12 +2882,10 @@
           "layout": {
             "desktop": {
               "anchorY": 5411,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 10447,
+              "anchorY": 10460,
               "wrapperWidthPx": 390
             }
           },
@@ -1610,7 +2894,17 @@
               "Start building for free",
               "View docs"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Start building for free",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1644,6 +2938,39 @@
           }
         },
         {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Knowing that we don’t have to worry about DDoS attacks against our API and gateway servers gives",
+          "observation": "Groups 1 supporting headings or labels. Contains img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5899,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 11234,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Knowing that we don’t have to worry about DDoS attacks against our API and gateway servers gives"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
           "region": "footer",
           "type": "Footer",
           "locate": "Site footer",
@@ -1659,15 +2986,11 @@
           "layout": {
             "desktop": {
               "anchorY": 6261,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 11915,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 11928,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1685,10 +3008,85 @@
             {
               "type": "button",
               "label": "Your privacy choices"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Find a partner",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Under attack?",
+              "type": "link"
+            },
+            {
+              "label": "Domain name search",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "Press kit",
+              "type": "link"
+            },
+            {
+              "label": "Global network",
+              "type": "link"
+            },
+            {
+              "label": "Project Galileo",
+              "type": "link"
+            },
+            {
+              "label": "Athenian Project",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare for Campaigns",
+              "type": "link"
+            },
+            {
+              "label": "Project Fairshot",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7161,
+          "mobileHeightPx": 13361
+        }
+      }
     },
     {
       "id": "customers",
@@ -1735,12 +3133,44 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search Cloudflare"
+              "label": "Search Cloudflare",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1767,7 +3197,916 @@
             }
           }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "es-es-plans",
+      "type": "pricing",
+      "url": "https://www.cloudflare.com/es-es/plans/",
+      "title": "español (España)",
+      "summary": "Public pricing page with editorial section, content group sections.",
+      "discoveredFrom": "https://www.cloudflare.com/plans/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Me interesa",
+              "type": "link"
+            },
+            {
+              "label": "Plataforma",
+              "type": "button"
+            },
+            {
+              "label": "Conectividad cloud La conectividad cloud de Cloudflare ofrece más de 60 servicios de red, seguri",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise Para grandes y medianas empresas",
+              "type": "link"
+            },
+            {
+              "label": "Pequeña empresa Para pequeñas empresas",
+              "type": "link"
+            },
+            {
+              "label": "Socio ¡Hazte socio de Cloudflare!",
+              "type": "link"
+            },
+            {
+              "label": "Moderniza tus aplicaciones",
+              "type": "link"
+            },
+            {
+              "label": "Acelera el rendimiento",
+              "type": "link"
+            },
+            {
+              "label": "Protege la disponibilidad de tus aplicaciones",
+              "type": "link"
+            },
+            {
+              "label": "Optimiza tu experiencia web",
+              "type": "link"
+            },
+            {
+              "label": "Moderniza tu seguridad",
+              "type": "link"
+            },
+            {
+              "label": "Reemplaza tu VPN",
+              "type": "link"
+            },
+            {
+              "label": "Protégete contra el phishing",
+              "type": "link"
+            },
+            {
+              "label": "Protege las aplicaciones web y las API",
+              "type": "link"
+            },
+            {
+              "label": "Moderniza tus redes",
+              "type": "link"
+            },
+            {
+              "label": "Modelo de \"red de cafetería\"",
+              "type": "link"
+            },
+            {
+              "label": "Moderniza tu WAN",
+              "type": "link"
+            },
+            {
+              "label": "Protege tu red",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Seguridad, rendimiento y fiabilidad en un solo paquete",
+          "observation": "Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 256,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 274,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Ver paquetes >",
+              "type": "link"
+            },
+            {
+              "label": "Servicios para aplicaciones Rendimiento y seguridad de aplicaciones",
+              "type": "link"
+            },
+            {
+              "label": "SASE y seguridad en el espacio de trabajo Empleados, aplicaciones, correo electrónico y datos",
+              "type": "link"
+            },
+            {
+              "label": "Servicios de red Redes locales e híbridas",
+              "type": "link"
+            },
+            {
+              "label": "Plataforma para desarrolladores Aplicaciones sin servidor",
+              "type": "link"
+            },
+            {
+              "label": "Comparar funciones",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "¿Necesitas ayuda para empezar? Te asesoramos de forma personalizada.",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 907,
+              "wrapperWidthPx": 1128
+            },
+            "mobile": {
+              "anchorY": 805,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Responde a 4 sencillas preguntas",
+              "type": "button"
+            },
+            {
+              "label": "Rendimiento",
+              "type": "button"
+            },
+            {
+              "label": "Seguridad",
+              "type": "button"
+            },
+            {
+              "label": "Fiabilidad",
+              "type": "button"
+            },
+            {
+              "label": "Sin servidor",
+              "type": "button"
+            },
+            {
+              "label": "Más información",
+              "type": "link"
+            },
+            {
+              "label": "Activar",
+              "type": "button"
+            },
+            {
+              "label": "Acelerar mi sitio",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "PREGUNTAS FRECUENTES",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4785,
+              "wrapperWidthPx": 1128
+            },
+            "mobile": {
+              "anchorY": 8668,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Fácil configuración"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "¿Cómo funciona Cloudflare?",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4922,
+              "wrapperWidthPx": 1128
+            },
+            "mobile": {
+              "anchorY": 8805,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "¿Dónde puedo conseguir más información sobre cómo usar Cloudflare?"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "¿Cuál es mi fecha de facturación?",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5068,
+              "wrapperWidthPx": 1128
+            },
+            "mobile": {
+              "anchorY": 8975,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "¿Qué ocurre si amplío mi suscripción?"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Visita nuestra página de preguntas frecuentes",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Regístrate, de forma gratuita, en solo 5 minutos. Prueba Cloudflare hoy mismo.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5446,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9289,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Empezar",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6193,
+          "mobileHeightPx": 10457
+        }
+      }
+    },
+    {
+      "id": "products",
+      "type": "product",
+      "url": "https://www.cloudflare.com/products/",
+      "title": "Products",
+      "summary": "Public product page with hero, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.cloudflare.com/plans/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Search Cloudflare",
+              "type": "button"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Cloudflare Products",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 173,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 107,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "All Products tab",
+              "type": "tab"
+            },
+            {
+              "label": "Compute tab",
+              "type": "tab"
+            },
+            {
+              "label": "Storage tab",
+              "type": "tab"
+            },
+            {
+              "label": "AI tab",
+              "type": "tab"
+            },
+            {
+              "label": "Media tab",
+              "type": "tab"
+            },
+            {
+              "label": "Security tab",
+              "type": "tab"
+            },
+            {
+              "label": "Network tab",
+              "type": "tab"
+            },
+            {
+              "label": "SASE / Zero Trust tab",
+              "type": "tab"
+            },
+            {
+              "label": "Product category filter",
+              "type": "combobox"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "COMPUTE Browser Run Automated browsers Cloudflare Pages Build & deploy fron",
+          "observation": "Exposes 18 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 436,
+              "wrapperWidthPx": 1200,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 328,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Browser Run Automated browsers",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare Pages Build & deploy frontend sites",
+              "type": "link"
+            },
+            {
+              "label": "Containers Any language, anywhere",
+              "type": "link"
+            },
+            {
+              "label": "Durable Objects Stateful compute",
+              "type": "link"
+            },
+            {
+              "label": "Email Service Send and receive email",
+              "type": "link"
+            },
+            {
+              "label": "Sandboxes Secure code execution",
+              "type": "link"
+            },
+            {
+              "label": "Workers Global serverless functions",
+              "type": "link"
+            },
+            {
+              "label": "Workers for Platforms Programmable Platform Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Workers Observability First-party observability for Workers",
+              "type": "link"
+            },
+            {
+              "label": "Workflows Process orchestration",
+              "type": "link"
+            },
+            {
+              "label": "Artifacts Git-native versioned storage",
+              "type": "link"
+            },
+            {
+              "label": "Basin Ingest, catalog & query data",
+              "type": "link"
+            },
+            {
+              "label": "Cache Reserve Persistent caching for static content",
+              "type": "link"
+            },
+            {
+              "label": "D1 Serverless SQL",
+              "type": "link"
+            },
+            {
+              "label": "Hyperdrive Global databases",
+              "type": "link"
+            },
+            {
+              "label": "K2 Publish and subscribe to durable, ordered event streams",
+              "type": "link"
+            },
+            {
+              "label": "KV Ultra-fast key-value storage",
+              "type": "link"
+            },
+            {
+              "label": "Queues Message processing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Build without boundaries",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4486,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9727,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Start building for free",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4894,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 10453,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Find a partner",
+              "type": "link"
+            },
+            {
+              "label": "Startups",
+              "type": "link"
+            },
+            {
+              "label": "Under attack?",
+              "type": "link"
+            },
+            {
+              "label": "Domain name search",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Investors",
+              "type": "link"
+            },
+            {
+              "label": "Press",
+              "type": "link"
+            },
+            {
+              "label": "Press kit",
+              "type": "link"
+            },
+            {
+              "label": "Global network",
+              "type": "link"
+            },
+            {
+              "label": "Project Galileo",
+              "type": "link"
+            },
+            {
+              "label": "Athenian Project",
+              "type": "link"
+            },
+            {
+              "label": "Cloudflare for Campaigns",
+              "type": "link"
+            },
+            {
+              "label": "Project Fairshot",
+              "type": "link"
+            },
+            {
+              "label": "Impact",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5794,
+          "mobileHeightPx": 11886
+        }
+      }
+    },
+    {
+      "id": "sase",
+      "type": "product",
+      "url": "https://www.cloudflare.com/sase/",
+      "title": "SSE and SASE platform",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://www.cloudflare.com/plans/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Search Cloudflare",
+              "type": "button"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Cloudflare One | The agile SASE platform | Cloudflare",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "controls": [
+            {
+              "label": "Cloudflare logo",
+              "type": "link"
+            },
+            {
+              "label": "Products",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            },
+            {
+              "label": "Search Cloudflare",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.cloudflare.com/products/browser-run/",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://www.cloudflare.com/plans/",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://www.cloudflare.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://www.cloudflare.com/solutions/",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://developers.cloudflare.com/",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.cloudflare.com/case-studies/",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 136,
+        "attempts": [
+          {
+            "url": "https://www.cloudflare.com/es-es/plans/",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "es-es-plans"
+          },
+          {
+            "url": "https://www.cloudflare.com/products/",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "products"
+          },
+          {
+            "url": "https://www.cloudflare.com/sase/",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "sase"
+          }
+        ]
+      }
+    }
+  }
 }

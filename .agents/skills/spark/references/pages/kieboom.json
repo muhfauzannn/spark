@@ -9,5 +9,1469 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.kieboom.org/contact",
+      "title": "Contact",
+      "summary": "Public contact page with form, editorial section, content group sections.",
+      "discoveredFrom": "https://www.kieboom.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@kieboom.org",
+              "type": "link"
+            },
+            {
+              "label": "+31 10 307 09 58",
+              "type": "link"
+            },
+            {
+              "label": "Vacatures",
+              "type": "link"
+            },
+            {
+              "label": "Wat we doen",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "Over ons",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu openen",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Kennismaking inplannen",
+          "observation": "Shows 5 form fields. Exposes 2 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 285,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 567,
+              "wrapperWidthPx": 366
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "privacy verklaring",
+              "type": "link"
+            },
+            {
+              "label": "Verstuur ​ ​ ​",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Volledige naam",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "E-mailadres",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Telefoonnummer",
+              "type": "tel",
+              "required": true
+            },
+            {
+              "label": "Bedrijfsnaam",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "Je bericht",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Onze kantoren",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1220,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1346,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rotterdam (HQ) Marten Meesweg 8 3068 AV Rotterdam",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Rotterdam (HQ)",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1397,
+              "wrapperWidthPx": 1267
+            },
+            "mobile": {
+              "anchorY": 1722,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rotterdam (HQ) Marten Meesweg 8 3068 AV Rotterdam",
+              "type": "link"
+            },
+            {
+              "label": "Amsterdam Overschiestraat 63 1062 XD Amsterdam",
+              "type": "link"
+            },
+            {
+              "label": "Zwolle Hanzelaan 351 8017 JM Zwolle",
+              "type": "link"
+            },
+            {
+              "label": "Utrecht Van Deventerlaan 30 3528 AE Utrecht",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Amsterdam",
+          "observation": "Groups 2 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1928,
+              "wrapperWidthPx": 135
+            },
+            "mobile": {
+              "anchorY": 2145,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "headings": [
+              "Zwolle",
+              "Utrecht"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Zwolle",
+          "observation": "The visible landmark starts around y=2568 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2568,
+              "wrapperWidthPx": 343
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Utrecht",
+          "observation": "The visible landmark starts around y=2991 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2991,
+              "wrapperWidthPx": 343
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2652,
+          "mobileHeightPx": 3854
+        }
+      }
+    },
+    {
+      "id": "vacatures",
+      "type": "content",
+      "url": "https://www.kieboom.org/vacatures",
+      "title": "Vacatures",
+      "summary": "Public content page with form, editorial section sections.",
+      "discoveredFrom": "https://www.kieboom.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@kieboom.org",
+              "type": "link"
+            },
+            {
+              "label": "+31 10 307 09 58",
+              "type": "link"
+            },
+            {
+              "label": "Vacatures",
+              "type": "link"
+            },
+            {
+              "label": "Wat we doen",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "Over ons",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu openen",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Filters ​ ​ ​",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "content"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 76,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Filter menu openen",
+              "type": "link"
+            },
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Zoek op vacature...",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Sr. Netwerk Consultant (Logistieke Automatisering)",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 760,
+              "wrapperWidthPx": 837
+            },
+            "mobile": {
+              "anchorY": 610,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Implementatie Manager",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 915,
+              "wrapperWidthPx": 837
+            },
+            "mobile": {
+              "anchorY": 765,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Integratiespecialist",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1071,
+              "wrapperWidthPx": 837
+            },
+            "mobile": {
+              "anchorY": 897,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Junior Orderverwerker",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1226,
+              "wrapperWidthPx": 837
+            },
+            "mobile": {
+              "anchorY": 1029,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Senior Orderverwerker",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1382,
+              "wrapperWidthPx": 837
+            },
+            "mobile": {
+              "anchorY": 1161,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Business Analist Supply Chain en Productie",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1537,
+              "wrapperWidthPx": 837
+            },
+            "mobile": {
+              "anchorY": 1293,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "Lees meer over deze vacature",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2250,
+          "mobileHeightPx": 2225
+        }
+      }
+    },
+    {
+      "id": "expertises-overzicht",
+      "type": "content",
+      "url": "https://www.kieboom.org/expertises/overzicht",
+      "title": "Wat we doen",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://www.kieboom.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@kieboom.org",
+              "type": "link"
+            },
+            {
+              "label": "+31 10 307 09 58",
+              "type": "link"
+            },
+            {
+              "label": "Vacatures",
+              "type": "link"
+            },
+            {
+              "label": "Wat we doen",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "Over ons",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu openen",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Mensen vinden",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 591,
+              "wrapperWidthPx": 1267
+            },
+            "mobile": {
+              "anchorY": 416,
+              "wrapperWidthPx": 343
+            }
+          },
+          "controls": [
+            {
+              "label": "01 Mensen vinden De juiste persoon op de juiste plek. Wij vinden hem of haar, ook als die niet z",
+              "type": "link"
+            },
+            {
+              "label": "02 Organisaties ontwikkelen Jouw organisatie groeit. Zorg dat de structuur meegroeit.",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Organisaties ontwikkelen",
+          "observation": "Exposes 2 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 881,
+              "wrapperWidthPx": 1267
+            },
+            "mobile": {
+              "anchorY": 616,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "02 Organisaties ontwikkelen Jouw organisatie groeit. Zorg dat de structuur meegroeit.",
+              "type": "link"
+            },
+            {
+              "label": "03 Mensen ontwikkelen Sterke mensen maken sterke organisaties. Wij halen het beste in ze naar bo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Mensen ontwikkelen",
+          "observation": "Exposes 1 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1170,
+              "wrapperWidthPx": 1267
+            },
+            "mobile": {
+              "anchorY": 853,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "03 Mensen ontwikkelen Sterke mensen maken sterke organisaties. Wij halen het beste in ze naar bo",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2435,
+          "mobileHeightPx": 2228
+        }
+      }
+    },
+    {
+      "id": "cases",
+      "type": "content",
+      "url": "https://www.kieboom.org/cases",
+      "title": "Cases",
+      "summary": "Public content page with content group, editorial section sections.",
+      "discoveredFrom": "https://www.kieboom.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@kieboom.org",
+              "type": "link"
+            },
+            {
+              "label": "+31 10 307 09 58",
+              "type": "link"
+            },
+            {
+              "label": "Vacatures",
+              "type": "link"
+            },
+            {
+              "label": "Wat we doen",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "Over ons",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu openen",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "“Groeien zonder de grip te verliezen”",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1077,
+              "wrapperWidthPx": 622
+            },
+            "mobile": {
+              "anchorY": 771,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "headings": [
+              "“Weer één richting op”"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "“Weer één richting op”",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1077,
+              "wrapperWidthPx": 622
+            },
+            "mobile": {
+              "anchorY": 1227,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "headings": [
+              "“Groeien zonder de grip te verliezen”"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "“Rust en richting door bewust eigenaarschap”",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1725,
+              "wrapperWidthPx": 622
+            },
+            "mobile": {
+              "anchorY": 1656,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "headings": [
+              "“Van hard werken naar slim samenwerken”"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "“Van hard werken naar slim samenwerken”",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1725,
+              "wrapperWidthPx": 622
+            },
+            "mobile": {
+              "anchorY": 2089,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "headings": [
+              "“Rust en richting door bewust eigenaarschap”"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "“Eindelijk met een gerust hart op vakantie”",
+          "observation": "The visible landmark starts around y=2411 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2411,
+              "wrapperWidthPx": 622
+            },
+            "mobile": {
+              "anchorY": 2545,
+              "wrapperWidthPx": 343
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3071,
+          "mobileHeightPx": 3411
+        }
+      }
+    },
+    {
+      "id": "over-ons",
+      "type": "content",
+      "url": "https://www.kieboom.org/over-ons",
+      "title": "Over ons",
+      "summary": "Public content page with editorial section, content grid, team or story sections.",
+      "discoveredFrom": "https://www.kieboom.org/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@kieboom.org",
+              "type": "link"
+            },
+            {
+              "label": "+31 10 307 09 58",
+              "type": "link"
+            },
+            {
+              "label": "Vacatures",
+              "type": "link"
+            },
+            {
+              "label": "Wat we doen",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "Over ons",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu openen",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 108,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3232,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Bekijk USP",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Waar het begon",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1286,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 5,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 769,
+              "wrapperWidthPx": 390,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Waar we voor staan",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2377,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1453,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Button",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Hoe wij werken",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3172,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 1981,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "headings": [
+              "We beginnen met luisteren",
+              "We zoomen in op jouw behoefte",
+              "We geven inzicht en richting"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Vorige slide",
+              "type": "button"
+            },
+            {
+              "label": "Volgende slide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Onze focus ligt op duurzaam resultaat",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "content",
+            "img",
+            "tabs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4116,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 2661,
+              "wrapperWidthPx": 343
+            }
+          },
+          "elements": {
+            "headings": [
+              "Maatwerk",
+              "Authentiek",
+              "Resultaatgericht"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Bekijk USP",
+              "type": "tab"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Het team",
+          "observation": "Groups 9 supporting headings or labels.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5381,
+              "wrapperWidthPx": 1274
+            },
+            "mobile": {
+              "anchorY": 3892,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Hans",
+              "Kieboom",
+              "Bart",
+              "de Kloe",
+              "Jessy",
+              "Tinneveld",
+              "Levi",
+              "Bas",
+              "Gobee"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10549,
+          "mobileHeightPx": 8399
+        }
+      }
+    },
+    {
+      "id": "cases-groeien-zonder-de-grip-te-verliezen",
+      "type": "work",
+      "url": "https://www.kieboom.org/cases/groeien-zonder-de-grip-te-verliezen",
+      "title": "Lees meer over dit project",
+      "summary": "Public work page with editorial section, hero sections.",
+      "discoveredFrom": "https://www.kieboom.org/cases",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 8 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "info@kieboom.org",
+              "type": "link"
+            },
+            {
+              "label": "+31 10 307 09 58",
+              "type": "link"
+            },
+            {
+              "label": "Vacatures",
+              "type": "link"
+            },
+            {
+              "label": "Wat we doen",
+              "type": "link"
+            },
+            {
+              "label": "Cases",
+              "type": "link"
+            },
+            {
+              "label": "Over ons",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Menu openen",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "De organisatie groeide snel. Wat ooit overzichtelijk begon als een ondernem",
+          "observation": "The visible landmark starts around y=1164 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1164,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 725,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Groei die de ondernemer inhaalde",
+          "observation": "The visible landmark starts around y=1555 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1555,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1146,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Structuur brengen in leiderschap en eigenaarschap",
+          "observation": "Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2242,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1786,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Visual section",
+          "observation": "Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2838,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2342,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Resultaat Een leiderschapsteam dat zelfstandig staat Het resultaat is een o",
+          "observation": "The visible landmark starts around y=3429 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3429,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2535,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5000,
+          "mobileHeightPx": 4309
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.kieboom.org/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://www.kieboom.org/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.kieboom.org/vacatures",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "vacatures"
+          },
+          {
+            "url": "https://www.kieboom.org/expertises/overzicht",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "expertises-overzicht"
+          },
+          {
+            "url": "https://www.kieboom.org/cases",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "cases"
+          },
+          {
+            "url": "https://www.kieboom.org/over-ons",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "over-ons"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://www.kieboom.org/cases/groeien-zonder-de-grip-te-verliezen",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "cases-groeien-zonder-de-grip-te-verliezen"
+          },
+          {
+            "url": "https://www.kieboom.org/over-ons",
+            "type": "content",
+            "outcome": "no-visible-content"
+          }
+        ]
+      }
+    }
+  }
 }

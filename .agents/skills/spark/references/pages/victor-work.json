@@ -9,5 +9,765 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "expertise",
+      "type": "services",
+      "url": "https://victor.work/expertise",
+      "title": "EXPERTISE",
+      "summary": "Public services page with hero sections.",
+      "discoveredFrom": "https://victor.work/",
+      "resolvedUrl": "https://victor.work/expertise/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "projects",
+      "type": "work",
+      "url": "https://victor.work/projects",
+      "title": "PROJECTS",
+      "summary": "Public work page with content group, editorial section, hero sections.",
+      "discoveredFrom": "https://victor.work/",
+      "resolvedUrl": "https://victor.work/projects/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "THINGS THAT",
+          "observation": "Groups 2 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 164,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "VICTOR WORK",
+              "I’VE BEEN UP TO"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "I’VE BEEN UP TO",
+          "observation": "The visible landmark starts around y=233 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 233,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "VICTOR WORK",
+          "observation": "Groups 1 supporting headings or labels. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "inline-flex"
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 352
+            }
+          },
+          "elements": {
+            "headings": [
+              "I’VE BEEN UP TO"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PORT",
+          "observation": "The visible landmark starts around y=528 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 528,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FOLIO",
+          "observation": "The visible landmark starts around y=827 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 827,
+              "wrapperWidthPx": 281
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 965
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://victor.work/about",
+      "title": "ABOUT",
+      "summary": "Public about page with hero sections.",
+      "discoveredFrom": "https://victor.work/",
+      "resolvedUrl": "https://victor.work/about/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://victor.work/contact",
+      "title": "CONTACT",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://victor.work/",
+      "resolvedUrl": "https://victor.work/contact/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "lifestyle",
+      "type": "content",
+      "url": "https://victor.work/lifestyle",
+      "title": "LIFESTYLE",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://victor.work/",
+      "resolvedUrl": "https://victor.work/lifestyle/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "courses",
+      "type": "content",
+      "url": "https://victor.work/courses",
+      "title": "COURSES",
+      "summary": "Public content page with editorial section sections.",
+      "discoveredFrom": "https://victor.work/",
+      "resolvedUrl": "https://victor.work/courses/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "content"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "animations",
+      "type": "case-study",
+      "url": "https://victor.work/animations",
+      "title": "ANIMATIONS",
+      "summary": "Public case-study page with hero sections.",
+      "discoveredFrom": "https://victor.work/projects/",
+      "resolvedUrl": "https://victor.work/animations/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "recognitions",
+      "type": "case-study",
+      "url": "https://victor.work/recognitions",
+      "title": "RECOGNITIONS",
+      "summary": "Public case-study page with hero sections.",
+      "discoveredFrom": "https://victor.work/projects/",
+      "resolvedUrl": "https://victor.work/recognitions/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 41,
+              "wrapperWidthPx": 175
+            },
+            "mobile": {
+              "anchorY": 33,
+              "wrapperWidthPx": 156
+            }
+          },
+          "controls": [
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "VICTOR WORK",
+          "observation": "The visible landmark starts around y=237 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 237,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 227,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://victor.work/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 8,
+        "attempts": [
+          {
+            "url": "https://victor.work/expertise",
+            "type": "services",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/expertise/",
+            "pageId": "expertise"
+          },
+          {
+            "url": "https://victor.work/projects",
+            "type": "work",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/projects/",
+            "pageId": "projects"
+          },
+          {
+            "url": "https://victor.work/about",
+            "type": "about",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/about/",
+            "pageId": "about"
+          },
+          {
+            "url": "https://victor.work/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/contact/",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://victor.work/lifestyle",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/lifestyle/",
+            "pageId": "lifestyle"
+          },
+          {
+            "url": "https://victor.work/courses",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/courses/",
+            "pageId": "courses"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://victor.work/animations",
+            "type": "case-study",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/animations/",
+            "pageId": "animations"
+          },
+          {
+            "url": "https://victor.work/recognitions",
+            "type": "case-study",
+            "outcome": "verified",
+            "resolvedUrl": "https://victor.work/recognitions/",
+            "pageId": "recognitions"
+          }
+        ]
+      }
+    }
+  }
 }

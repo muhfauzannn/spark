@@ -3,7 +3,9 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "observed",
+      "url": "https://vwlab.io/account/login",
+      "pageId": "account-login"
     },
     "signup": {
       "status": "not-reviewed"
@@ -51,7 +53,1511 @@
         "ScrollTrigger",
         "Flip",
         "SplitText"
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 902,
+          "mobileHeightPx": 846
+        }
+      }
+    },
+    {
+      "id": "products-creative-code",
+      "type": "product",
+      "url": "https://vwlab.io/products/creative-code",
+      "title": "Creative Code",
+      "summary": "Public product page with hero, form, editorial section, media section sections.",
+      "discoveredFrom": "https://vwlab.io/pages/showcase",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 13 recorded controls. Contains form, video.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "form",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MEMORABLE EXPERIENCE",
+              "type": "link"
+            },
+            {
+              "label": "WEB ANIMATIONS",
+              "type": "link"
+            },
+            {
+              "label": "LEARN WEB3D",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "ANIMATIONS WITH WEBFLOW",
+              "type": "link"
+            },
+            {
+              "label": "Updates / Report",
+              "type": "link"
+            },
+            {
+              "label": "Experiments",
+              "type": "link"
+            },
+            {
+              "label": "The Showcase",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X /Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Memorable Web Experience",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "CREATIVE CODE",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form, video. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "form",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 177,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 501,
+              "wrapperWidthPx": 332
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "CREATIVE CODE",
+              "type": "link"
+            },
+            {
+              "label": "START LEARNING",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "allocation",
+              "type": "radio",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Purchase options: YEARLY /month 6 MONTHS /month 3 MONTHS /month MONTHLY /mo",
+          "observation": "Shows 1 form fields. Exposes 1 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 784,
+              "wrapperWidthPx": 332
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "START LEARNING",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "allocation",
+              "type": "radio",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Driving your skills to the next level",
+          "observation": "The visible landmark starts around y=1406 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1406,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1352,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CHAPTERS INDEX",
+          "observation": "The visible landmark starts around y=1907 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1907,
+              "wrapperWidthPx": 375
+            },
+            "mobile": {
+              "anchorY": 1907,
+              "wrapperWidthPx": 258
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "ADVANCED TIMELINE",
+          "observation": "Groups 3 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2146,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 2085,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "PARALLAX ANIMATIONS",
+              "SMOOTH TRANSITION",
+              "MOUSE INTERACTIONS"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "PARALLAX ANIMATIONS",
+          "observation": "Groups 3 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2146,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 3077,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "ADVANCED TIMELINE",
+              "SMOOTH TRANSITION",
+              "MOUSE INTERACTIONS"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "SMOOTH TRANSITION",
+          "observation": "Groups 1 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2236,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 2581,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "MOUSE INTERACTIONS"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "MOUSE INTERACTIONS",
+          "observation": "Groups 1 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2236,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 3597,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "SMOOTH TRANSITION"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "ANIMATIONS ON SCROLL",
+          "observation": "Groups 3 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2863,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 4116,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "TEXT ANIMATIONS",
+              "CLIP-PATH ANIMATIONS",
+              "CUSTOM PRELOADER"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "TEXT ANIMATIONS",
+          "observation": "Groups 3 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2863,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 5109,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "ANIMATIONS ON SCROLL",
+              "CLIP-PATH ANIMATIONS",
+              "CUSTOM PRELOADER"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "CLIP-PATH ANIMATIONS",
+          "observation": "Groups 1 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2953,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 4613,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "CUSTOM PRELOADER"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "CUSTOM PRELOADER",
+          "observation": "Groups 1 supporting headings or labels. Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2953,
+              "wrapperWidthPx": 251
+            },
+            "mobile": {
+              "anchorY": 5628,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "headings": [
+              "CLIP-PATH ANIMATIONS"
+            ],
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3555,
+          "mobileHeightPx": 6226
+        }
+      }
+    },
+    {
+      "id": "products-learn-web-3d",
+      "type": "product",
+      "url": "https://vwlab.io/products/learn-web-3d",
+      "title": "Learn Web3D",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://vwlab.io/pages/showcase",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 13 recorded controls. Contains form, video.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "form",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MEMORABLE EXPERIENCE",
+              "type": "link"
+            },
+            {
+              "label": "WEB ANIMATIONS",
+              "type": "link"
+            },
+            {
+              "label": "LEARN WEB3D",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "ANIMATIONS WITH WEBFLOW",
+              "type": "link"
+            },
+            {
+              "label": "Updates / Report",
+              "type": "link"
+            },
+            {
+              "label": "Experiments",
+              "type": "link"
+            },
+            {
+              "label": "The Showcase",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X /Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Memorable Web Experience",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "LEARN WEB 3D",
+          "observation": "Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 209,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 215,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LEARN WEB 3D",
+              "type": "link"
+            },
+            {
+              "label": "GET STARTED",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 957,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "account-login",
+      "type": "login",
+      "url": "https://vwlab.io/account/login",
+      "title": "Login",
+      "summary": "Public login page with editorial section, sign-in form sections.",
+      "discoveredFrom": "https://vwlab.io/products/creative-code",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "LOGIN",
+          "observation": "The visible landmark starts around y=129 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "login"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 129,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 124,
+              "wrapperWidthPx": 71
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Account form",
+          "observation": "Shows 2 form fields. Exposes 4 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 216,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "submit login",
+              "type": "button"
+            },
+            {
+              "label": "DON’T HAVE AN ACCOUNT? SIGN UP",
+              "type": "link"
+            },
+            {
+              "label": "Forgot Password?",
+              "type": "button"
+            },
+            {
+              "label": "submit recover",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email address",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Your password",
+              "type": "password",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Sign-in form",
+          "locate": "Email Password SIGN IN",
+          "observation": "Shows 2 form fields. Exposes 4 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Presenting email or password entry and related account options",
+          "tags": [
+            "login",
+            "form",
+            "authentication"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 272,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "submit login",
+              "type": "button"
+            },
+            {
+              "label": "DON’T HAVE AN ACCOUNT? SIGN UP",
+              "type": "link"
+            },
+            {
+              "label": "Forgot Password?",
+              "type": "button"
+            },
+            {
+              "label": "submit recover",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Your email address",
+              "type": "email",
+              "required": false
+            },
+            {
+              "label": "Your password",
+              "type": "password",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 9 recorded controls. Contains form.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 743,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 667,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Web Animations",
+              "type": "link"
+            },
+            {
+              "label": "Learn Web3D",
+              "type": "link"
+            },
+            {
+              "label": "Creative Code",
+              "type": "link"
+            },
+            {
+              "label": "Email",
+              "type": "link"
+            },
+            {
+              "label": "X / Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Subscribe",
+              "type": "button"
+            },
+            {
+              "label": "Social Link",
+              "type": "link"
+            },
+            {
+              "label": "VICTOR WORK",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Email",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1210,
+          "mobileHeightPx": 1678
+        }
+      }
+    },
+    {
+      "id": "products-memorable-web-experience",
+      "type": "product",
+      "url": "https://vwlab.io/products/memorable-web-experience",
+      "title": "MEMORABLE EXPERIENCE",
+      "summary": "Public product page with hero sections.",
+      "discoveredFrom": "https://vwlab.io/products/creative-code",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 13 recorded controls. Contains form, video.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "form",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MEMORABLE EXPERIENCE",
+              "type": "link"
+            },
+            {
+              "label": "WEB ANIMATIONS",
+              "type": "link"
+            },
+            {
+              "label": "LEARN WEB3D",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "ANIMATIONS WITH WEBFLOW",
+              "type": "link"
+            },
+            {
+              "label": "Updates / Report",
+              "type": "link"
+            },
+            {
+              "label": "Experiments",
+              "type": "link"
+            },
+            {
+              "label": "The Showcase",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X /Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Memorable Web Experience",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "MEMORABLE WEB EXPERIENCE",
+          "observation": "Exposes 2 recorded controls. Contains form, video. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "form",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 209,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 216,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MEMORABLE WEB EXPERIENCE",
+              "type": "link"
+            },
+            {
+              "label": "GRAB A SEAT Rp 18.137.000",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1099,
+          "mobileHeightPx": 844
+        }
+      }
+    },
+    {
+      "id": "products-animations-with-webflow",
+      "type": "product",
+      "url": "https://vwlab.io/products/animations-with-webflow",
+      "title": "ANIMATIONS WITH WEBFLOW",
+      "summary": "Public product page with hero, editorial section, media section sections.",
+      "discoveredFrom": "https://vwlab.io/products/creative-code",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 15 recorded controls. Contains video.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "MEMORABLE EXPERIENCE",
+              "type": "link"
+            },
+            {
+              "label": "WEB ANIMATIONS",
+              "type": "link"
+            },
+            {
+              "label": "LEARN WEB3D",
+              "type": "link"
+            },
+            {
+              "label": "MENU",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "GET STARTED",
+              "type": "link"
+            },
+            {
+              "label": "GET STARTED",
+              "type": "button"
+            },
+            {
+              "label": "ANIMATIONS WITH WEBFLOW",
+              "type": "link"
+            },
+            {
+              "label": "Updates / Report",
+              "type": "link"
+            },
+            {
+              "label": "Experiments",
+              "type": "link"
+            },
+            {
+              "label": "The Showcase",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X /Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Memorable Web Experience",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "ANIMATIONS WITH WEBFLOW INTERACTIONS",
+          "observation": "Exposes 3 recorded controls. Contains video. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 209,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 199,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "ANIMATIONS WITH WEBFLOW INTERACTIONS",
+              "type": "link"
+            },
+            {
+              "label": "GET STARTED",
+              "type": "link"
+            },
+            {
+              "label": "GET STARTED",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "The Ultimate Guide for Webflow Interactions",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1429,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 978,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "SEE PROJECT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CHAPTERS INDEX",
+          "observation": "The visible landmark starts around y=1667 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1667,
+              "wrapperWidthPx": 258
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "INTERACTIONS DASHBOARD",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1782,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "SET ACTIONS",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2255,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "PRESETS & TRIGGER ACTIONS",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2728,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "TIMELINE",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3201,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "ONSCROLL (SCRUB)",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3674,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "ONSCROLL (ACTIONS)",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4147,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "VARIABLE ANIMATIONS",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4620,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "ACCESSIBILITY",
+          "observation": "Contains picture, img, video.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "picture",
+            "img",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5093,
+              "wrapperWidthPx": 303
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img",
+              "video"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2202,
+          "mobileHeightPx": 5644
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://vwlab.io/pages/showcase",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://vwlab.io/pages/report",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "pages-report"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://vwlab.io/products/web-animations",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://vwlab.io/products/creative-code",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "products-creative-code"
+          },
+          {
+            "url": "https://vwlab.io/products/learn-web-3d",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "products-learn-web-3d"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 4,
+        "attempts": [
+          {
+            "url": "https://vwlab.io/account/login",
+            "type": "login",
+            "outcome": "verified",
+            "pageId": "account-login"
+          },
+          {
+            "url": "https://vwlab.io/products/memorable-web-experience",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "products-memorable-web-experience"
+          },
+          {
+            "url": "https://vwlab.io/products/animations-with-webflow",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "products-animations-with-webflow"
+          }
+        ]
+      }
+    }
+  }
 }

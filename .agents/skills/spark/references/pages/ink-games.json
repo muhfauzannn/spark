@@ -3,11 +3,1418 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://dashboard.inkgames.com/login"
     },
     "signup": {
-      "status": "not-reviewed"
+      "status": "unavailable",
+      "url": "https://dashboard.inkgames.com/sign-up"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "studio",
+      "type": "about",
+      "url": "https://inkgames.com/studio/",
+      "title": "STUDIO",
+      "summary": "Public about page with hero, editorial section, content grid, call to action sections.",
+      "discoveredFrom": "https://inkgames.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "GAMES GAMES GAMES GAMES",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO STUDIO STUDIO STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT SUPPORT SUPPORT SUPPORT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN LOGIN LOGIN",
+              "type": "link"
+            },
+            {
+              "label": "SIGN UP SIGN UP SIGN UP SIGN UP",
+              "type": "link"
+            },
+            {
+              "label": "INK ID INK ID INK ID INK ID",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            },
+            {
+              "label": "GAMES",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "STEP INSIDE THE INK HQ",
+          "observation": "Contains video, img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 252,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 271,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "LEADERS OF MOBILE GAMING INNOVATION.",
+          "observation": "Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1783,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1126,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "DESIGNERS, DEVELOPERS & STORYTELLERS.",
+          "observation": "The visible landmark starts around y=2804 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2804,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2210,
+              "wrapperWidthPx": 360
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "STATE OF THE ART HEADQUARTERS",
+          "observation": "Exposes 2 recorded controls. Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4123,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3358,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous",
+              "type": "button"
+            },
+            {
+              "label": "Next",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "POWERED BY EXPERT INSIGHT",
+          "observation": "Exposes 6 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5101,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 4333,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View ROBERT TOWLES profile",
+              "type": "button"
+            },
+            {
+              "label": "View JOSH GAUSE profile",
+              "type": "button"
+            },
+            {
+              "label": "View BRIAN HODOUS profile",
+              "type": "button"
+            },
+            {
+              "label": "View LISA BUNDAY profile",
+              "type": "button"
+            },
+            {
+              "label": "View CHANNING CORN profile",
+              "type": "button"
+            },
+            {
+              "label": "View Bryan G. Crane profile",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6262,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 5554,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "LET'S TALK THE FUTURE OF GAMING",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls. Contains picture, img.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7549,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5954,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "LET'S TALK THE FUTURE OF GAMING"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "GET IN TOUCH GET IN TOUCH GET IN TOUCH GET IN TOUCH",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8404,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6589,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Games Games Games Games",
+              "type": "link"
+            },
+            {
+              "label": "INK HQ INK HQ INK HQ INK HQ",
+              "type": "link"
+            },
+            {
+              "label": "Support Support Support Support",
+              "type": "link"
+            },
+            {
+              "label": "Invest Invest Invest Invest",
+              "type": "link"
+            },
+            {
+              "label": "INK ID INK ID INK ID INK ID",
+              "type": "link"
+            },
+            {
+              "label": "Instagram Instagram Instagram Instagram",
+              "type": "link"
+            },
+            {
+              "label": "X X X X",
+              "type": "link"
+            },
+            {
+              "label": "TikTok TikTok TikTok TikTok",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn LinkedIn LinkedIn LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Info Info Info Info",
+              "type": "link"
+            },
+            {
+              "label": "HQ HQ HQ HQ",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Privacy Privacy Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms & Conditions Terms & Conditions Terms & Conditions Terms & Conditions",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 9046,
+          "mobileHeightPx": 7499
+        }
+      }
+    },
+    {
+      "id": "support",
+      "type": "support",
+      "url": "https://inkgames.com/support/",
+      "title": "SUPPORT",
+      "summary": "Public support page with content group, editorial section, content grid sections.",
+      "discoveredFrom": "https://inkgames.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "GAMES GAMES GAMES GAMES",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO STUDIO STUDIO STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT SUPPORT SUPPORT SUPPORT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN LOGIN LOGIN",
+              "type": "link"
+            },
+            {
+              "label": "SIGN UP SIGN UP SIGN UP SIGN UP",
+              "type": "link"
+            },
+            {
+              "label": "INK ID INK ID INK ID INK ID",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            },
+            {
+              "label": "GAMES",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "HELP IS ON THE WAY",
+          "observation": "Groups 3 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 100,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 100,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "FOR GENERAL",
+              "FOR SUPPORT",
+              "FOR HQ"
+            ]
+          },
+          "controls": [
+            {
+              "label": "INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FOR GENERAL",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 649,
+              "wrapperWidthPx": 360
+            }
+          },
+          "controls": [
+            {
+              "label": "INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FOR SUPPORT",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 853,
+              "wrapperWidthPx": 360
+            }
+          },
+          "controls": [
+            {
+              "label": "SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM",
+              "type": "link"
+            },
+            {
+              "label": "INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "FOR CAREERS",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1034,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1281,
+              "wrapperWidthPx": 360
+            }
+          },
+          "elements": {
+            "headings": [
+              "FOR INVESTMENT"
+            ]
+          },
+          "controls": [
+            {
+              "label": "INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM",
+              "type": "link"
+            },
+            {
+              "label": "JOBS@INKGAMES.COM JOBS@INKGAMES.COM JOBS@INKGAMES.COM JOBS@INKGAMES.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "FOR INVESTMENT",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1034,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1485,
+              "wrapperWidthPx": 360
+            }
+          },
+          "elements": {
+            "headings": [
+              "FOR CAREERS"
+            ]
+          },
+          "controls": [
+            {
+              "label": "INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM",
+              "type": "link"
+            },
+            {
+              "label": "JOBS@INKGAMES.COM JOBS@INKGAMES.COM JOBS@INKGAMES.COM JOBS@INKGAMES.COM",
+              "type": "link"
+            },
+            {
+              "label": "INVESTOR@INKHQ.COM INVESTOR@INKHQ.COM INVESTOR@INKHQ.COM INVESTOR@INKHQ.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "FOR HQ",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "support"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1077,
+              "wrapperWidthPx": 360
+            }
+          },
+          "controls": [
+            {
+              "label": "INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM INFO@INKGAMES.COM",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM SUPPORT@INKHQ.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "SOME HAVE ASKED...",
+          "observation": "Exposes 12 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "support"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1372,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1814,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "VIEW ALL FAQ'S VIEW ALL FAQ'S VIEW ALL FAQ'S VIEW ALL FAQ'S",
+              "type": "link"
+            },
+            {
+              "label": "How do I contact support?",
+              "type": "link"
+            },
+            {
+              "label": "What is an INK ID?",
+              "type": "link"
+            },
+            {
+              "label": "Can I change my INK ID?",
+              "type": "link"
+            },
+            {
+              "label": "How do I get an INK ID?",
+              "type": "link"
+            },
+            {
+              "label": "When do my royalties become available for withdrawal?",
+              "type": "link"
+            },
+            {
+              "label": "How do I withdraw royalties i’ve earned?",
+              "type": "link"
+            },
+            {
+              "label": "How do I make conncections?",
+              "type": "link"
+            },
+            {
+              "label": "How do I earn royalties on my connections?",
+              "type": "link"
+            },
+            {
+              "label": "What is the difference between Direct and Viral Connections?",
+              "type": "link"
+            },
+            {
+              "label": "VIEW ALL VIEW ALL VIEW ALL VIEW ALL",
+              "type": "link"
+            },
+            {
+              "label": "INVESTOR@INKHQ.COM INVESTOR@INKHQ.COM INVESTOR@INKHQ.COM INVESTOR@INKHQ.COM",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "IN-GAME PRIZE KINGDOM SUPPORT",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "support",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2319,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2842,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "IN-GAME PRIZE KINGDOM SUPPORT"
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "PRIZE KINGDOMS SUPPORT PRIZE KINGDOMS SUPPORT PRIZE KINGDOMS SUPPORT PRIZE KINGDOMS SUPPORT",
+              "type": "link"
+            },
+            {
+              "label": "VIEW ALL VIEW ALL VIEW ALL VIEW ALL",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2749,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3272,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Games Games Games Games",
+              "type": "link"
+            },
+            {
+              "label": "INK HQ INK HQ INK HQ INK HQ",
+              "type": "link"
+            },
+            {
+              "label": "Support Support Support Support",
+              "type": "link"
+            },
+            {
+              "label": "Invest Invest Invest Invest",
+              "type": "link"
+            },
+            {
+              "label": "INK ID INK ID INK ID INK ID",
+              "type": "link"
+            },
+            {
+              "label": "Instagram Instagram Instagram Instagram",
+              "type": "link"
+            },
+            {
+              "label": "X X X X",
+              "type": "link"
+            },
+            {
+              "label": "TikTok TikTok TikTok TikTok",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn LinkedIn LinkedIn LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Info Info Info Info",
+              "type": "link"
+            },
+            {
+              "label": "HQ HQ HQ HQ",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Privacy Privacy Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms & Conditions Terms & Conditions Terms & Conditions Terms & Conditions",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3391,
+          "mobileHeightPx": 4182
+        }
+      }
+    },
+    {
+      "id": "games",
+      "type": "product",
+      "url": "https://inkgames.com/games/",
+      "title": "GAMES",
+      "summary": "Public product page with hero, editorial section, media section, content group sections.",
+      "discoveredFrom": "https://inkgames.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "GAMES GAMES GAMES GAMES",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO STUDIO STUDIO STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT SUPPORT SUPPORT SUPPORT",
+              "type": "link"
+            },
+            {
+              "label": "LOGIN LOGIN LOGIN LOGIN",
+              "type": "link"
+            },
+            {
+              "label": "SIGN UP SIGN UP SIGN UP SIGN UP",
+              "type": "link"
+            },
+            {
+              "label": "INK ID INK ID INK ID INK ID",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            },
+            {
+              "label": "GAMES",
+              "type": "link"
+            },
+            {
+              "label": "STUDIO",
+              "type": "link"
+            },
+            {
+              "label": "SUPPORT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "PRIZE KINGDOMS",
+          "observation": "Exposes 3 recorded controls. Contains picture, img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 360,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 360,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "WATCH TRAILER WATCH TRAILER WATCH TRAILER WATCH TRAILER",
+              "type": "button"
+            },
+            {
+              "label": "App Store",
+              "type": "link"
+            },
+            {
+              "label": "Play Store",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EXPLORE THE WORLD OF PRIZE KINGDOMS",
+          "observation": "Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1470,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1136,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EPIC BOARDS.",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2686,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2054,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "EPIC BOARDS EPIC BOARDS EPIC BOARDS EPIC BOARDS",
+              "type": "button"
+            },
+            {
+              "label": "PRIZE VAULT PRIZE VAULT PRIZE VAULT PRIZE VAULT",
+              "type": "button"
+            },
+            {
+              "label": "CARD SETS & EVENTS CARD SETS & EVENTS CARD SETS & EVENTS CARD SETS & EVENTS",
+              "type": "button"
+            },
+            {
+              "label": "TEAM UP TEAM UP TEAM UP TEAM UP",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "EXPLORE THE KINGDOMS BEYOND",
+          "observation": "Exposes 2 recorded controls. Contains video, picture, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "product",
+            "video",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4024,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3245,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Previous",
+              "type": "button"
+            },
+            {
+              "label": "Next",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "PLAY PLAY",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10293,
+              "wrapperWidthPx": 808
+            },
+            "mobile": {
+              "anchorY": 5119,
+              "wrapperWidthPx": 360
+            }
+          },
+          "elements": {
+            "headings": [
+              "WIN WIN"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "WIN WIN",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10428,
+              "wrapperWidthPx": 808
+            },
+            "mobile": {
+              "anchorY": 5190,
+              "wrapperWidthPx": 360
+            }
+          },
+          "elements": {
+            "headings": [
+              "EARN EARN"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "EARN EARN",
+          "observation": "Contains picture, img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10564,
+              "wrapperWidthPx": 808
+            },
+            "mobile": {
+              "anchorY": 5260,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "YOUR ADVENTURE BEGINS HERE.",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 12898,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7572,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "YOUR ADVENTURE BEGINS HERE."
+            ],
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "App Store",
+              "type": "link"
+            },
+            {
+              "label": "Play Store",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "GAMING THAT PAYS YOU BACK.",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13848,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8468,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "EXPLORE EXPLORE EXPLORE EXPLORE",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 15193,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9608,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Games Games Games Games",
+              "type": "link"
+            },
+            {
+              "label": "INK HQ INK HQ INK HQ INK HQ",
+              "type": "link"
+            },
+            {
+              "label": "Support Support Support Support",
+              "type": "link"
+            },
+            {
+              "label": "Invest Invest Invest Invest",
+              "type": "link"
+            },
+            {
+              "label": "INK ID INK ID INK ID INK ID",
+              "type": "link"
+            },
+            {
+              "label": "Instagram Instagram Instagram Instagram",
+              "type": "link"
+            },
+            {
+              "label": "X X X X",
+              "type": "link"
+            },
+            {
+              "label": "TikTok TikTok TikTok TikTok",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn LinkedIn LinkedIn LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Info Info Info Info",
+              "type": "link"
+            },
+            {
+              "label": "HQ HQ HQ HQ",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Privacy Privacy Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms & Conditions Terms & Conditions Terms & Conditions Terms & Conditions",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 15835,
+          "mobileHeightPx": 10518
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://inkgames.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://dashboard.inkgames.com/login",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://dashboard.inkgames.com/sign-up",
+            "type": "signup",
+            "outcome": "unavailable",
+            "failure": "ERR_CERT_DATE_INVALID"
+          },
+          {
+            "url": "https://inkgames.com/studio/",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "studio"
+          },
+          {
+            "url": "https://inkgames.com/support/",
+            "type": "support",
+            "outcome": "verified",
+            "pageId": "support"
+          },
+          {
+            "url": "https://inkgames.com/games/",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "games"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

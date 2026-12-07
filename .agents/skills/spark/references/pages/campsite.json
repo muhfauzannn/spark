@@ -120,9 +120,7 @@
           "layout": {
             "desktop": {
               "anchorY": 260,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1280
             },
             "mobile": {
               "anchorY": 212,
@@ -150,10 +148,160 @@
             {
               "type": "button",
               "label": "Toggle Site Navigation Menu"
+            },
+            {
+              "label": "NEW Campsite is winding down",
+              "type": "link"
+            },
+            {
+              "label": "Campsite’s founders have joined Notion",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Feature overview",
+          "locate": "Our latest features and updates",
+          "observation": "Exposes 14 recorded controls.",
+          "bestFor": "Explaining capabilities and the jobs they support",
+          "tags": [
+            "features",
+            "workflow"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 339,
+              "wrapperWidthPx": 1216
+            },
+            "mobile": {
+              "anchorY": 270,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Campsite’s founders have joined Notion",
+              "type": "link"
+            },
+            {
+              "label": "Next",
+              "type": "link"
+            },
+            {
+              "label": "Campsite",
+              "type": "link"
+            },
+            {
+              "label": "X/Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Threads",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "GitHub",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Privacy",
+              "type": "link"
+            },
+            {
+              "label": "Terms",
+              "type": "link"
+            },
+            {
+              "label": "DPA",
+              "type": "link"
+            },
+            {
+              "label": "Cookies",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1045,
+          "mobileHeightPx": 956
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.campsite.com/",
+            "type": "landing",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.campsite.com/contact",
+            "type": "contact",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.campsite.com/changelog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://www.campsite.com/blog",
+            "type": "blog",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.campsite.com/changelog/page/2",
+            "type": "changelog",
+            "outcome": "unavailable",
+            "httpStatus": 404
+          },
+          {
+            "url": "https://www.campsite.com/blog/campsite-winding-down",
+            "type": "article",
+            "outcome": "no-visible-content"
+          }
+        ]
+      }
+    }
+  }
 }

@@ -9,5 +9,64 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.benjaminrighetti.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://www.benjaminrighetti.com/about",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.benjaminrighetti.com/contact",
+            "type": "contact",
+            "outcome": "blocked",
+            "httpStatus": 429
+          },
+          {
+            "url": "https://www.benjaminrighetti.com/events",
+            "type": "community",
+            "outcome": "blocked",
+            "httpStatus": 429
+          },
+          {
+            "url": "https://www.benjaminrighetti.com/media",
+            "type": "content",
+            "outcome": "blocked",
+            "httpStatus": 429
+          },
+          {
+            "url": "https://www.benjaminrighetti.com/swiss",
+            "type": "content",
+            "outcome": "blocked",
+            "httpStatus": 429
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

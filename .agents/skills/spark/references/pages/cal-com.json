@@ -126,6 +126,39 @@
       "discoveredFrom": "https://cal.com/",
       "sections": [
         {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 682
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sign in",
+              "type": "link"
+            }
+          ]
+        },
+        {
           "region": "main",
           "type": "Account creation form",
           "locate": "Claim cal.com/you",
@@ -147,9 +180,7 @@
             },
             "mobile": {
               "anchorY": 108,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -165,28 +196,70 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Continue with Google"
+              "label": "Continue with Google",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Continue with Microsoft"
+              "label": "Continue with Microsoft",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Continue with Email"
+              "label": "Continue with Email",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Continue with SAML"
+              "label": "Continue with SAML",
+              "type": "button"
+            },
+            {
+              "label": "Rated 4.5 out of 5 on Trustpilot",
+              "type": "link"
+            },
+            {
+              "label": "Rated 5 out of 5 on Product Hunt",
+              "type": "link"
+            },
+            {
+              "label": "Rated 4.5 out of 5 on G2",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            },
+            {
+              "label": "Data Processing Agreement",
+              "type": "link"
+            },
+            {
+              "label": "SCC Schedule",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 1266
+        }
+      }
     },
     {
       "id": "pricing",
@@ -231,6 +304,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -257,6 +333,50 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "AI",
+              "type": "button"
+            },
+            {
+              "label": "Features",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -286,7 +406,17 @@
               "Talk to sales",
               "See feature breakdown"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "See feature breakdown",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -303,12 +433,10 @@
           "layout": {
             "desktop": {
               "anchorY": 416,
-              "wrapperWidthPx": 1320,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 103
             },
             "mobile": {
-              "anchorY": 502,
+              "anchorY": 441,
               "wrapperWidthPx": 346
             }
           },
@@ -367,6 +495,127 @@
             {
               "type": "disclosure",
               "label": "1-click import Calendly events"
+            },
+            {
+              "label": "Use for free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Teams",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 416,
+              "wrapperWidthPx": 60
+            },
+            "mobile": {
+              "anchorY": 1031,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Individuals",
+              "Organizations",
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try for free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Organizations",
+          "observation": "Groups 3 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 416,
+              "wrapperWidthPx": 131
+            },
+            "mobile": {
+              "anchorY": 1622,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Individuals",
+              "Teams",
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Try for free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Enterprise",
+          "observation": "Groups 3 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 416,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2235,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Individuals",
+              "Teams",
+              "Organizations"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Use for free",
+              "type": "link"
+            },
+            {
+              "label": "Try for free",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "See feature breakdown",
+              "type": "link"
             }
           ]
         },
@@ -384,16 +633,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1020,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 6,
-              "innerDisplay": "flex"
+              "anchorY": 997,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 2756,
-              "wrapperWidthPx": 390,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "anchorY": 2694,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -407,8 +652,33 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Deel case study",
+              "type": "link"
+            },
+            {
+              "label": "Retell AI case study",
+              "type": "link"
+            },
+            {
+              "label": "Storyblok case study",
+              "type": "link"
+            },
+            {
+              "label": "AngelList case study",
+              "type": "link"
+            },
+            {
+              "label": "Collective case study",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -425,16 +695,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1340,
+              "anchorY": 1317,
               "wrapperWidthPx": 1320,
               "innerColumns": 5,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 3188,
-              "wrapperWidthPx": 374,
-              "innerColumns": 4,
-              "innerDisplay": "flex"
+              "anchorY": 3070,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -442,6 +710,9 @@
               "Use for free",
               "Try for free",
               "Talk to sales"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -484,6 +755,38 @@
             {
               "type": "disclosure",
               "label": "Meeting reassignment"
+            },
+            {
+              "label": "Use for free",
+              "type": "link"
+            },
+            {
+              "label": "Try for free",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Advanced features",
+              "type": "button"
+            },
+            {
+              "label": "Teams",
+              "type": "button"
+            },
+            {
+              "label": "Set meeting limits",
+              "type": "button"
+            },
+            {
+              "label": "Customization",
+              "type": "button"
+            },
+            {
+              "label": "Data management & security",
+              "type": "button"
             }
           ]
         },
@@ -501,13 +804,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4479,
+              "anchorY": 4432,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 6279,
+              "anchorY": 6162,
               "wrapperWidthPx": 390
             }
           },
@@ -515,8 +818,21 @@
             "links": [
               "List your service",
               "How Discover works"
+            ],
+            "media": [
+              "canvas"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "List your service",
+              "type": "link"
+            },
+            {
+              "label": "How Discover works",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -533,13 +849,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5004,
+              "anchorY": 4957,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 6788,
+              "anchorY": 6671,
               "wrapperWidthPx": 390
             }
           },
@@ -551,12 +867,24 @@
               "tables",
               "lists",
               "code blocks"
+            ],
+            "media": [
+              "canvas",
+              "table"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy code"
+              "label": "Copy code",
+              "type": "button"
+            },
+            {
+              "label": "See the scheduling API",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
             }
           ]
         },
@@ -574,16 +902,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 6135,
-              "wrapperWidthPx": 1320,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "anchorY": 6046,
+              "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 8189,
-              "wrapperWidthPx": 374,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 8071,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -596,8 +920,33 @@
             ],
             "present": [
               "lists"
+            ],
+            "media": [
+              "canvas"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started for free",
+              "type": "link"
+            },
+            {
+              "label": "or talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on Trustpilot",
+              "type": "link"
+            },
+            {
+              "label": "4.8 on Product Hunt",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on G2",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -615,16 +964,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 6814,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 7,
-              "innerDisplay": "grid"
+              "anchorY": 6726,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 8900,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 8782,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -640,6 +985,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -648,16 +996,16 @@
               "label": "Language"
             },
             {
-              "type": "button",
-              "label": "System"
+              "label": "System",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Light"
+              "label": "Light",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Dark"
+              "label": "Dark",
+              "type": "button"
             },
             {
               "type": "button",
@@ -678,10 +1026,53 @@
             {
               "type": "button",
               "label": "HIPAA compliant"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "cal.com/help",
+              "type": "link"
+            },
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "combobox"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "iPhone",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8306,
+          "mobileHeightPx": 12429
+        }
+      }
     },
     {
       "id": "product",
@@ -726,6 +1117,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -752,6 +1146,50 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "AI",
+              "type": "button"
+            },
+            {
+              "label": "Features",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -771,15 +1209,11 @@
           "layout": {
             "desktop": {
               "anchorY": 224,
-              "wrapperWidthPx": 1320,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 192,
-              "wrapperWidthPx": 374,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -796,6 +1230,14 @@
             {
               "type": "disclosure",
               "label": "Ask Cal.ai"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Browse apps",
+              "type": "link"
             }
           ]
         },
@@ -814,15 +1256,11 @@
           "layout": {
             "desktop": {
               "anchorY": 1350,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 6,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 1338,
-              "wrapperWidthPx": 390,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -836,8 +1274,33 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Deel case study",
+              "type": "link"
+            },
+            {
+              "label": "Retell AI case study",
+              "type": "link"
+            },
+            {
+              "label": "Storyblok case study",
+              "type": "link"
+            },
+            {
+              "label": "AngelList case study",
+              "type": "link"
+            },
+            {
+              "label": "Collective case study",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -854,13 +1317,11 @@
           "layout": {
             "desktop": {
               "anchorY": 1638,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 1762,
-              "wrapperWidthPx": 390
+              "anchorY": 1706,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -875,6 +1336,40 @@
             "present": [
               "images",
               "lists"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Find the app",
+          "observation": "Groups 6 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1827,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1901,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Find the app",
+              "Install it where you need it",
+              "Sign in once",
+              "Pick it on the link",
+              "Every booking gets its own meeting",
+              "Put Zoom on a link in a sentence"
             ]
           }
         },
@@ -897,7 +1392,7 @@
               "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 5313,
+              "anchorY": 5257,
               "wrapperWidthPx": 374
             }
           },
@@ -905,32 +1400,35 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Play Install and use an app"
+              "label": "Play Install and use an app",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "1 Find the app 0:09"
+              "label": "1 Find the app 0:09",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "2 Install it where you need it 0:22"
+              "label": "2 Install it where you need it 0:22",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "3 Sign in once 0:46"
+              "label": "3 Sign in once 0:46",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "4 Pick it on the link 0:56"
+              "label": "4 Pick it on the link 0:56",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "5 Every booking gets its own meeting 1:12"
+              "label": "5 Every booking gets its own meeting 1:12",
+              "type": "button"
             }
           ]
         },
@@ -954,7 +1452,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 6041,
+              "anchorY": 5985,
               "wrapperWidthPx": 374
             }
           },
@@ -967,7 +1465,17 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Browse apps",
+              "type": "link"
+            },
+            {
+              "label": "Build an app",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -989,8 +1497,8 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 8055,
-              "wrapperWidthPx": 374
+              "anchorY": 7999,
+              "wrapperWidthPx": 346
             }
           },
           "elements": {
@@ -1004,7 +1512,105 @@
               "Automation Mobile & desktop apps iOS, Android, macOS, Windows.",
               "Scheduling Recurring events Book a series in one go."
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Automation Webhooks Push every booking anywhere.",
+              "type": "link"
+            },
+            {
+              "label": "Automation Mobile & desktop apps iOS, Android, macOS, Windows.",
+              "type": "link"
+            },
+            {
+              "label": "Scheduling Recurring events Book a series in one go.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Webhooks",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8137,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Webhooks"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Automation Webhooks Push every booking anywhere.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Mobile & desktop apps",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8324,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Mobile & desktop apps"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Automation Mobile & desktop apps iOS, Android, macOS, Windows.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Recurring events",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8511,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Recurring events"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Scheduling Recurring events Book a series in one go.",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1023,13 +1629,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8662,
+              "anchorY": 8636,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 8874,
+              "anchorY": 8818,
               "wrapperWidthPx": 390
             }
           },
@@ -1047,12 +1653,15 @@
             ],
             "present": [
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "text",
               "label": "Ask anything else",
+              "type": "text",
               "required": false
             }
           ],
@@ -1082,8 +1691,36 @@
               "label": "Can I build my own app?"
             },
             {
-              "type": "button",
-              "label": "Ask"
+              "label": "Ask",
+              "type": "button"
+            },
+            {
+              "label": "Ask a question",
+              "type": "link"
+            },
+            {
+              "label": "Are the apps free?",
+              "type": "button"
+            },
+            {
+              "label": "Can I connect more than one calendar?",
+              "type": "button"
+            },
+            {
+              "label": "Where do I choose which app a link uses?",
+              "type": "button"
+            },
+            {
+              "label": "What does a CRM app do with a booking?",
+              "type": "button"
+            },
+            {
+              "label": "My tool isn't in the store. What now?",
+              "type": "button"
+            },
+            {
+              "label": "Can I build my own app?",
+              "type": "button"
             }
           ]
         },
@@ -1101,14 +1738,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 9524,
+              "anchorY": 9498,
               "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 9840,
-              "wrapperWidthPx": 374,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 9784,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -1122,7 +1757,29 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on Trustpilot",
+              "type": "link"
+            },
+            {
+              "label": "4.8 on Product Hunt",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on G2",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1140,16 +1797,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 10177,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 7,
-              "innerDisplay": "grid"
+              "anchorY": 10125,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 10472,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 10375,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1165,6 +1818,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1173,16 +1829,16 @@
               "label": "Language"
             },
             {
-              "type": "button",
-              "label": "System"
+              "label": "System",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Light"
+              "label": "Light",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Dark"
+              "label": "Dark",
+              "type": "button"
             },
             {
               "type": "button",
@@ -1203,10 +1859,53 @@
             {
               "type": "button",
               "label": "HIPAA compliant"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "cal.com/help",
+              "type": "link"
+            },
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "combobox"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "iPhone",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11706,
+          "mobileHeightPx": 14022
+        }
+      }
     },
     {
       "id": "docs",
@@ -1254,28 +1953,76 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search..."
+              "label": "Search...",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Ask Assistant"
+              "label": "Ask Assistant",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Change theme preference"
             },
             {
-              "type": "button",
-              "label": "Toggle assistant panel"
+              "label": "Toggle assistant panel",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More actions"
+              "label": "More actions",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Navigation Getting Started Introduction to API v2"
+              "label": "Navigation Getting Started Introduction to API v2",
+              "type": "button"
+            },
+            {
+              "label": "Support",
+              "type": "link"
+            },
+            {
+              "label": "Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Contents",
+          "locate": "On this page",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Helping readers navigate a long page",
+          "tags": [
+            "navigation",
+            "contents"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 104,
+              "wrapperWidthPx": 264
+            }
+          },
+          "elements": {
+            "headings": [
+              "Introduction to API v2"
+            ]
+          },
+          "controls": [
+            {
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "Authentication",
+              "type": "link"
+            },
+            {
+              "label": "1. Create an OAuth client and “Continue with Cal.com”",
+              "type": "link"
             }
           ]
         },
@@ -1321,12 +2068,16 @@
               "label": "On this page"
             },
             {
-              "type": "button",
-              "label": "Copy page"
+              "label": "Copy page",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "More actions"
+            },
+            {
+              "label": "More actions",
+              "type": "button"
             }
           ]
         },
@@ -1368,6 +2119,9 @@
               "Calendar invite descriptions",
               "AI agents",
               "Cal.com agent quickstart"
+            ],
+            "media": [
+              "img"
             ]
           },
           "fields": [
@@ -1407,16 +2161,32 @@
               "label": "DEPRECATED"
             },
             {
-              "type": "button",
-              "label": "Copy the contents from the code block"
+              "label": "Copy the contents from the code block",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Ask Assistant"
+              "label": "Ask Assistant",
+              "type": "button"
             },
             {
               "type": "button",
               "label": "Send message"
+            },
+            {
+              "label": "Navigate to header: Authentication",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: 1. Create an OAuth client and “Continue with Cal.com”",
+              "type": "link"
+            },
+            {
+              "label": "https://cal.com/docs/api-reference/v2/oauth",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: 2. API key",
+              "type": "link"
             }
           ]
         },
@@ -1437,7 +2207,7 @@
               "wrapperWidthPx": 689
             },
             "mobile": {
-              "anchorY": 2215,
+              "anchorY": 2327,
               "wrapperWidthPx": 350
             }
           },
@@ -1450,7 +2220,13 @@
               "Discover location",
               "Navigate to header: Teams endpoints"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Teams endpoints",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1465,11 +2241,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2029,
+              "anchorY": 2057,
               "wrapperWidthPx": 689
             },
             "mobile": {
-              "anchorY": 2357,
+              "anchorY": 2497,
               "wrapperWidthPx": 350
             }
           },
@@ -1483,7 +2259,17 @@
               "Sign out everywhere",
               "Navigate to header: Organizations endpoints"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Organizations endpoints",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: Teams endpoints",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1498,11 +2284,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2199,
+              "anchorY": 2227,
               "wrapperWidthPx": 689
             },
             "mobile": {
-              "anchorY": 2583,
+              "anchorY": 2723,
               "wrapperWidthPx": 350
             }
           },
@@ -1517,7 +2303,13 @@
               "Cal Video reactions",
               "Cal Video layouts"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Rate limits",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1532,11 +2324,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3033,
+              "anchorY": 3061,
               "wrapperWidthPx": 689
             },
             "mobile": {
-              "anchorY": 3977,
+              "anchorY": 4173,
               "wrapperWidthPx": 350
             }
           },
@@ -1555,7 +2347,37 @@
               "https://app.cal.com/settings/platform",
               "Navigate to header: 3. Platform Managed user access token"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Navigate to header: Deprecated & Maintenance for existing users only",
+              "type": "link"
+            },
+            {
+              "label": "coss.com Scheduling",
+              "type": "link"
+            },
+            {
+              "label": "“Continue with Cal.com” OAuth client",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: 2. Platform OAuth client credentials",
+              "type": "link"
+            },
+            {
+              "label": "API reference",
+              "type": "link"
+            },
+            {
+              "label": "https://app.cal.com/settings/platform",
+              "type": "link"
+            },
+            {
+              "label": "Navigate to header: 3. Platform Managed user access token",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1571,11 +2393,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4442,
+              "anchorY": 4554,
               "wrapperWidthPx": 689
             },
             "mobile": {
-              "anchorY": 6209,
+              "anchorY": 6573,
               "wrapperWidthPx": 350
             }
           },
@@ -1594,6 +2416,14 @@
             {
               "type": "button",
               "label": "No"
+            },
+            {
+              "label": "Navigate to header: Platform endpoints",
+              "type": "link"
+            },
+            {
+              "label": "API reference",
+              "type": "link"
             }
           ]
         },
@@ -1611,11 +2441,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 4964,
+              "anchorY": 5076,
               "wrapperWidthPx": 689
             },
             "mobile": {
-              "anchorY": 6835,
+              "anchorY": 7199,
               "wrapperWidthPx": 350
             }
           },
@@ -1626,10 +2456,35 @@
               "linkedin",
               "Powered by This documentation is built and hosted on Mintlify, a…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "x",
+              "type": "link"
+            },
+            {
+              "label": "github",
+              "type": "link"
+            },
+            {
+              "label": "linkedin",
+              "type": "link"
+            },
+            {
+              "label": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platfor",
+              "type": "link"
+            }
+          ]
         }
       ],
-      "resolvedUrl": "https://cal.com/docs/api-reference/v2/introduction"
+      "resolvedUrl": "https://cal.com/docs/api-reference/v2/introduction",
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5249,
+          "mobileHeightPx": 7372
+        }
+      }
     },
     {
       "id": "contact",
@@ -1674,6 +2529,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1700,6 +2558,50 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "AI",
+              "type": "button"
+            },
+            {
+              "label": "Features",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1719,13 +2621,13 @@
           "layout": {
             "desktop": {
               "anchorY": 192,
-              "wrapperWidthPx": 1440,
+              "wrapperWidthPx": 1320,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 176,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -1741,12 +2643,43 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "Ask Cal.ai"
+            },
+            {
+              "label": "Email support",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Support Questions about your account, bookings, calendars, integrations or billing. Email [email",
+              "type": "link"
+            },
+            {
+              "label": "Sales and enterprise Organizations, Enterprise, custom contracts, procurement, HIPAA and SOC 2 p",
+              "type": "link"
+            },
+            {
+              "label": "Security Report a vulnerability responsibly. We run a disclosure program and respond to security",
+              "type": "link"
+            },
+            {
+              "label": "Developers Bugs, feature requests and pull requests live on GitHub. API questions are best asked",
+              "type": "link"
+            },
+            {
+              "label": "Service status",
+              "type": "link"
             }
           ]
         },
@@ -1767,15 +2700,11 @@
           "layout": {
             "desktop": {
               "anchorY": 1098,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 7,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 1805,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 1760,
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1791,6 +2720,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1799,16 +2731,16 @@
               "label": "Language"
             },
             {
-              "type": "button",
-              "label": "System"
+              "label": "System",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Light"
+              "label": "Light",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Dark"
+              "label": "Dark",
+              "type": "button"
             },
             {
               "type": "button",
@@ -1829,10 +2761,53 @@
             {
               "type": "button",
               "label": "HIPAA compliant"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "cal.com/help",
+              "type": "link"
+            },
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "combobox"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "iPhone",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2678,
+          "mobileHeightPx": 5407
+        }
+      }
     },
     {
       "id": "about",
@@ -1877,6 +2852,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1903,6 +2881,50 @@
             {
               "type": "disclosure",
               "label": "Open menu"
+            },
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "AI",
+              "type": "button"
+            },
+            {
+              "label": "Features",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
             }
           ]
         },
@@ -1948,6 +2970,30 @@
             {
               "type": "disclosure",
               "label": "Ask Cal.ai"
+            },
+            {
+              "label": "Join us",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Cal.ai Agents that book, and phone calls that confirm.",
+              "type": "link"
+            },
+            {
+              "label": "Integrate with Cal.com API v2, React Atoms and embeds.",
+              "type": "link"
+            },
+            {
+              "label": "Open startup Revenue, growth and team metrics, public.",
+              "type": "link"
+            },
+            {
+              "label": "coss.com Email, SMS, scheduling and more for developers, from the same team.",
+              "type": "link"
             }
           ]
         },
@@ -1965,13 +3011,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1156,
+              "anchorY": 1126,
               "wrapperWidthPx": 1320,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 1639,
+              "anchorY": 1595,
               "wrapperWidthPx": 374
             }
           },
@@ -1986,8 +3032,39 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "canvas",
+              "img"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "100+ Countries where individuals, teams and organizations book on Cal.com. ",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1805,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 3036,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Revenue, growth and team metrics on cal.com/open",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2003,13 +3080,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2282,
-              "wrapperWidthPx": 1320,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "anchorY": 2252,
+              "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 3932,
+              "anchorY": 3836,
               "wrapperWidthPx": 374
             }
           },
@@ -2022,7 +3097,13 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Revenue, growth and team metrics on cal.com/open",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2038,16 +3119,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3048,
-              "wrapperWidthPx": 1320,
-              "innerColumns": 8,
-              "innerDisplay": "grid"
+              "anchorY": 3018,
+              "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 5207,
-              "wrapperWidthPx": 374,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "anchorY": 5112,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -2063,8 +3140,86 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "canvas",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "GitHub",
+              "type": "link"
+            },
+            {
+              "label": "Open roles",
+              "type": "link"
+            },
+            {
+              "label": "Open startup",
+              "type": "link"
+            },
+            {
+              "label": "Peer Richelsen on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Bailey Pumfleet on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Alexandra Nunez on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Andreas Kruszakin-Liboska on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Anik Dhabal Babu on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Hariom Balhara on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Joe Au-Yeung on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Jorge Gonzalez on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Keith Williams on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Lauris Skraucis on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Matt Litherland on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Pedro Castro on LinkedIn",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2080,14 +3235,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5630,
+              "anchorY": 5600,
               "wrapperWidthPx": 1320,
               "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 8475,
-              "wrapperWidthPx": 374
+              "anchorY": 8346,
+              "wrapperWidthPx": 346
             }
           },
           "elements": {
@@ -2098,7 +3253,8 @@
               "Cal Video and Notes",
               "Cal.ai",
               "API, Atoms and embeds",
-              "Events and Discover"
+              "Events and Discover",
+              "Enterprise"
             ],
             "links": [
               "Team scheduling Round-robin by weight or priority, collective…",
@@ -2109,7 +3265,37 @@
               "Events and Discover A registration page for webinars and…",
               "Enterprise SSO, SCIM, audit logs, custom domains and admin…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Team scheduling Round-robin by weight or priority, collective events and routing forms send ever",
+              "type": "link"
+            },
+            {
+              "label": "Workflows Emails, SMS, WhatsApp, webhooks and AI calls before or after a booking, with no third-",
+              "type": "link"
+            },
+            {
+              "label": "Cal Video and Notes Built-in video with recording and transcription, and a readable summary of e",
+              "type": "link"
+            },
+            {
+              "label": "Cal.ai A scheduling agent in Slack, Telegram, email and the terminal, and phone calls that confi",
+              "type": "link"
+            },
+            {
+              "label": "API, Atoms and embeds API v2, React Atoms and embeds put the whole booking flow inside your prod",
+              "type": "link"
+            },
+            {
+              "label": "Events and Discover A registration page for webinars and launches, and local services people can",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise SSO, SCIM, audit logs, custom domains and admin controls across many teams, SOC 2, IS",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2125,14 +3311,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 6510,
+              "anchorY": 6480,
               "wrapperWidthPx": 1320,
               "innerColumns": 3,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 10439,
-              "wrapperWidthPx": 374
+              "anchorY": 10310,
+              "wrapperWidthPx": 346
             }
           },
           "elements": {
@@ -2160,13 +3346,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 7315,
+              "anchorY": 7264,
               "wrapperWidthPx": 1320,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 11959,
+              "anchorY": 11830,
               "wrapperWidthPx": 374
             }
           },
@@ -2178,7 +3364,8 @@
               "Software and marketplaces",
               "Education",
               "Professional services",
-              "Beauty, fitness and wellness"
+              "Beauty, fitness and wellness",
+              "Founders and freelancers"
             ],
             "links": [
               "Sales and customer success Routing inbound demos and renewals at…",
@@ -2192,7 +3379,123 @@
             "present": [
               "lists"
             ]
+          },
+          "controls": [
+            {
+              "label": "Sales and customer success Routing inbound demos and renewals at B2B SaaS teams of 20 to 2,000",
+              "type": "link"
+            },
+            {
+              "label": "Recruiting Interview loops across time zones, scheduled without the email chain",
+              "type": "link"
+            },
+            {
+              "label": "Healthcare and telehealth Clinics and single practices booking patients on HIPAA-ready pages",
+              "type": "link"
+            },
+            {
+              "label": "Software and marketplaces Products with booking built in through the API and Atoms",
+              "type": "link"
+            },
+            {
+              "label": "Professional services Law firms, financial advisors, consultants and agencies",
+              "type": "link"
+            },
+            {
+              "label": "Education Universities, schools, tutors and admissions teams",
+              "type": "link"
+            },
+            {
+              "label": "Beauty, fitness and wellness Salons, studios and spas taking appointments around the clock",
+              "type": "link"
+            },
+            {
+              "label": "Founders and freelancers One free booking link, shared everywhere you are",
+              "type": "link"
+            },
+            {
+              "label": "Customer stories",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Scheduling links and booking pages",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8521,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Scheduling links and booking pages"
+            ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Team scheduling",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8747,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Team scheduling"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Team scheduling Round-robin by weight or priority, collective events and routing forms send ever",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Workflows",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 8952,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Workflows"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Workflows Emails, SMS, WhatsApp, webhooks and AI calls before or after a booking, with no third-",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2208,14 +3511,14 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 9103,
+              "anchorY": 9052,
               "wrapperWidthPx": 1320,
               "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 15197,
-              "wrapperWidthPx": 374
+              "anchorY": 15046,
+              "wrapperWidthPx": 346
             }
           },
           "elements": {
@@ -2229,7 +3532,101 @@
               "Enterprise onboarding A scoping call, a security review with the…",
               "Developers API v2 with an API key, embedded scheduling with…"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Enterprise onboarding A scoping call, a security review with the SOC 2 and ISO 27001 reports, th",
+              "type": "link"
+            },
+            {
+              "label": "Developers API v2 with an API key, embedded scheduling with Atoms, and webhooks for everything e",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cal Video and Notes",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9157,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Cal Video and Notes"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Cal Video and Notes Built-in video with recording and transcription, and a readable summary of e",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cal.ai",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9362,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Cal.ai"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Cal.ai A scheduling agent in Slack, Telegram, email and the terminal, and phone calls that confi",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "API, Atoms and embeds",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9567,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "API, Atoms and embeds"
+            ]
+          },
+          "controls": [
+            {
+              "label": "API, Atoms and embeds API v2, React Atoms and embeds put the whole booking flow inside your prod",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -2246,13 +3643,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 9667,
+              "anchorY": 9616,
               "wrapperWidthPx": 1320,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 16253,
+              "anchorY": 16101,
               "wrapperWidthPx": 374
             }
           },
@@ -2274,8 +3671,154 @@
             {
               "type": "disclosure",
               "label": "Every release since 2022 (48)"
+            },
+            {
+              "label": "Cal.com v7.0Cal.com Events, Discover, Desktop app, Cal Video update, & more... Nov 16",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.9Workflows 2.0, Cal.ai back in app store, Troubleshooter 2.0 & more Sep 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.8Cal Events, New troubleshooter, AI chat in routing forms & more Aug 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.7Cal.com Notes, Cal Pay, Private Event Notes & more... Jul 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.6New Design System and UI Overhaul, New Scheduling Link Settings, Audit Logs & more..",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.5Salesforce improvements, Scheduling link history, Insights/booking page speed improv",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.4Our origin story, Changes to Open Source license & performance improvements & more..",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.3Cal.com Agents Launch, Custom domain & SMTP configuration & more... Mar 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.2Bookings page new look, link cloaking with URL scanners, Custom round robin location",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.1Cal.com Companion launch, OAuth updates & referral terms Jan 15",
+              "type": "link"
+            },
+            {
+              "label": "Every release since 2022 (48)",
+              "type": "summary"
+            },
+            {
+              "label": "Cal.com v7.0 Nov 16",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.9 Sep 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.8 Aug 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.7 Jul 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.6 Jun 15",
+              "type": "link"
+            },
+            {
+              "label": "Cal.com v6.5 May 15",
+              "type": "link"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Events and Discover",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9772,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Events and Discover"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Events and Discover A registration page for webinars and launches, and local services people can",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Enterprise",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9977,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Enterprise"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Enterprise SSO, SCIM, audit logs, custom domains and admin controls across many teams, SOC 2, IS",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "API first",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 10493,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "API first"
+            ]
+          }
         },
         {
           "region": "main",
@@ -2291,13 +3834,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 10614,
+              "anchorY": 10563,
               "wrapperWidthPx": 1320,
               "innerColumns": 4,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 17229,
+              "anchorY": 17078,
               "wrapperWidthPx": 374
             }
           },
@@ -2306,7 +3849,10 @@
               "8 Best LeanData Alternatives for Lead Routing in 2027 (Reviewed)",
               "How to Run a Project Kickoff Meeting, With Agenda Templates and…",
               "10 Best Sales Engagement Platforms in 2027",
-              "9 Best Planner Apps for Students in 2027"
+              "9 Best Planner Apps for Students in 2027",
+              "Round-Robin Calendar Scheduling: A Complete Guide for Businesses",
+              "Dover now works with Cal.com: interviews that keep your hiring pipeline up to date",
+              "How to Run a Project Kickoff Meeting, With Agenda Templates and an Example"
             ],
             "links": [
               "All posts",
@@ -2314,6 +3860,76 @@
               "Evergreens Nov 30, 2026 How to Run a Project Kickoff Meeting,…",
               "Apps Nov 27, 2026 10 Best Sales Engagement Platforms in 2027",
               "Use cases Nov 25, 2026 9 Best Planner Apps for Students in 2027"
+            ]
+          },
+          "controls": [
+            {
+              "label": "All posts",
+              "type": "link"
+            },
+            {
+              "label": "Product features Dec 7, 2026 Round-Robin Calendar Scheduling: A Complete Guide for Businesses",
+              "type": "link"
+            },
+            {
+              "label": "Apps Dec 7, 2026 Dover now works with Cal.com: interviews that keep your hiring pipeline up to d",
+              "type": "link"
+            },
+            {
+              "label": "Apps Dec 1, 2026 8 Best LeanData Alternatives for Lead Routing in 2027 (Reviewed)",
+              "type": "link"
+            },
+            {
+              "label": "Evergreens Nov 30, 2026 How to Run a Project Kickoff Meeting, With Agenda Templates and an Examp",
+              "type": "link"
+            },
+            {
+              "label": "Every release since 2022 (48)",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Built to be embedded",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 10698,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Built to be embedded"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "A free plan without limits",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 10903,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "A free plan without limits"
             ]
           }
         },
@@ -2331,16 +3947,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 11104,
-              "wrapperWidthPx": 1320,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 11053,
+              "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 18267,
-              "wrapperWidthPx": 374,
-              "innerColumns": 3,
-              "innerDisplay": "flex"
+              "anchorY": 18116,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -2354,6 +3966,101 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "x.com/calcom",
+              "type": "link"
+            },
+            {
+              "label": "linkedin.com/company/cal-com",
+              "type": "link"
+            },
+            {
+              "label": "youtube.com/@calcominc",
+              "type": "link"
+            },
+            {
+              "label": "github.com/calcom",
+              "type": "link"
+            },
+            {
+              "label": "producthunt.com/products/cal-com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "AI that books and answers",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 11108,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "AI that books and answers"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Compliance that passes the audit",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 11313,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Compliance that passes the audit"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Ships every month",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 11518,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Ships every month"
             ]
           }
         },
@@ -2374,13 +4081,13 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 12781,
+              "anchorY": 12730,
               "wrapperWidthPx": 1440,
               "innerColumns": 2,
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 21259,
+              "anchorY": 21048,
               "wrapperWidthPx": 390
             }
           },
@@ -2399,12 +4106,16 @@
             ],
             "present": [
               "forms"
+            ],
+            "media": [
+              "form",
+              "img"
             ]
           },
           "fields": [
             {
-              "type": "text",
               "label": "Ask anything else",
+              "type": "text",
               "required": false
             }
           ],
@@ -2438,8 +4149,40 @@
               "label": "Where is Cal.com based?"
             },
             {
-              "type": "button",
-              "label": "Ask"
+              "label": "Ask",
+              "type": "button"
+            },
+            {
+              "label": "Ask a question",
+              "type": "link"
+            },
+            {
+              "label": "Is Cal.com free?",
+              "type": "button"
+            },
+            {
+              "label": "How is Cal.com different from Calendly?",
+              "type": "button"
+            },
+            {
+              "label": "Can I embed Cal.com in my own product?",
+              "type": "button"
+            },
+            {
+              "label": "Is Cal.com HIPAA compliant?",
+              "type": "button"
+            },
+            {
+              "label": "Which calendars and tools does Cal.com connect to?",
+              "type": "button"
+            },
+            {
+              "label": "Does Cal.com have AI features?",
+              "type": "button"
+            },
+            {
+              "label": "Where is Cal.com based?",
+              "type": "button"
             }
           ]
         },
@@ -2457,14 +4200,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 13731,
+              "anchorY": 13680,
               "wrapperWidthPx": 1320
             },
             "mobile": {
-              "anchorY": 22255,
-              "wrapperWidthPx": 374,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 22044,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -2478,7 +4219,129 @@
             "present": [
               "lists"
             ]
+          },
+          "controls": [
+            {
+              "label": "Get started for free",
+              "type": "link"
+            },
+            {
+              "label": "or talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on Trustpilot",
+              "type": "link"
+            },
+            {
+              "label": "4.8 on Product Hunt",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on G2",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Get started",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 15153,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Get started"
+            ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Support",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 15358,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Support"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Enterprise onboarding",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 15563,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Enterprise onboarding"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Enterprise onboarding A scoping call, a security review with the SOC 2 and ISO 27001 reports, th",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Developers",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "about"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 15768,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Developers"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Developers API v2 with an API key, embedded scheduling with Atoms, and webhooks for everything e",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -2562,7 +4425,733 @@
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 14312,
+          "mobileHeightPx": 22707
+        }
+      }
+    },
+    {
+      "id": "features-round-robin",
+      "type": "product",
+      "url": "https://cal.com/features/round-robin",
+      "title": "Round-robin scheduling",
+      "summary": "Public product page with hero, testimonials, editorial section, team or story sections.",
+      "discoveredFrom": "https://cal.com/pricing",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls. Contains img.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Products",
+              "type": "button"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "AI",
+              "type": "button"
+            },
+            {
+              "label": "Features",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Open menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "One link, and the team takes turns",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 224,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 192,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Testimonials",
+          "locate": "Trusted by fast-growing companies around the world Case study Case study Ca",
+          "observation": "Exposes 5 recorded controls. Contains img.",
+          "bestFor": "Placing quotes, client names or other evidence near related content",
+          "tags": [
+            "social proof",
+            "testimonials",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1270,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1188,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Deel case study",
+              "type": "link"
+            },
+            {
+              "label": "Retell AI case study",
+              "type": "link"
+            },
+            {
+              "label": "Storyblok case study",
+              "type": "link"
+            },
+            {
+              "label": "AngelList case study",
+              "type": "link"
+            },
+            {
+              "label": "Collective case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Four reps, one discovery call",
+          "observation": "The visible landmark starts around y=1558 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1558,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 1556,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Make it round robin and add the team",
+          "observation": "Groups 6 supporting headings or labels. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1747,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1776,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Make it round robin and add the team",
+              "Choose how the turns fall",
+              "Clara sees every time someone is free",
+              "The host whose turn it is gets the call",
+              "Hand it on when plans change",
+              "Hand a booking to someone else"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Watch it set up",
+          "observation": "Exposes 6 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5947,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 5132,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Play Set up a round-robin link",
+              "type": "button"
+            },
+            {
+              "label": "1 Make it round robin and add the team 0:09",
+              "type": "button"
+            },
+            {
+              "label": "2 Choose how the turns fall 0:31",
+              "type": "button"
+            },
+            {
+              "label": "3 Clara sees every time someone is free 0:49",
+              "type": "button"
+            },
+            {
+              "label": "4 The host whose turn it is gets the call 0:54",
+              "type": "button"
+            },
+            {
+              "label": "5 Hand it on when plans change 1:19",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Smart routing",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 5997,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Smart routing"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Teams & routing Smart routing Qualify, then route to the right person.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Managed links",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6184,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Managed links"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Teams & routing Managed links Define once, roll out to everyone.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Teams & organizations",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6371,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Teams & organizations"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Teams & routing Teams & organizations Sub-teams, SSO, SCIM and roles.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Try another feature",
+          "observation": "Groups 3 supporting headings or labels. Exposes 3 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7154,
+              "wrapperWidthPx": 1320,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5859,
+              "wrapperWidthPx": 346
+            }
+          },
+          "elements": {
+            "headings": [
+              "Smart routing",
+              "Managed links",
+              "Teams & organizations"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Teams & routing Smart routing Qualify, then route to the right person.",
+              "type": "link"
+            },
+            {
+              "label": "Teams & routing Managed links Define once, roll out to everyone.",
+              "type": "link"
+            },
+            {
+              "label": "Teams & routing Teams & organizations Sub-teams, SSO, SCIM and roles.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Questions about round robin",
+          "observation": "Groups 6 supporting headings or labels. Shows 1 form fields. Exposes 8 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7688,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 6678,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What's round-robin scheduling?",
+              "How does Cal.com decide whose turn it is?",
+              "How is it different from a collective event?",
+              "What do weights do?",
+              "What happens if a host can't make it?",
+              "Can bookers keep the same host when they reschedule?"
+            ],
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Ask a question",
+              "type": "link"
+            },
+            {
+              "label": "What's round-robin scheduling?",
+              "type": "button"
+            },
+            {
+              "label": "How does Cal.com decide whose turn it is?",
+              "type": "button"
+            },
+            {
+              "label": "How is it different from a collective event?",
+              "type": "button"
+            },
+            {
+              "label": "What do weights do?",
+              "type": "button"
+            },
+            {
+              "label": "What happens if a host can't make it?",
+              "type": "button"
+            },
+            {
+              "label": "Can bookers keep the same host when they reschedule?",
+              "type": "button"
+            },
+            {
+              "label": "Ask",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Ask anything else",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Let the team take turns",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8550,
+              "wrapperWidthPx": 1320
+            },
+            "mobile": {
+              "anchorY": 7686,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on Trustpilot",
+              "type": "link"
+            },
+            {
+              "label": "4.8 on Product Hunt",
+              "type": "link"
+            },
+            {
+              "label": "4.5 on G2",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 18 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9101,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 8277,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "[email protected]",
+              "type": "link"
+            },
+            {
+              "label": "cal.com/help",
+              "type": "link"
+            },
+            {
+              "label": "System status",
+              "type": "link"
+            },
+            {
+              "label": "Language",
+              "type": "combobox"
+            },
+            {
+              "label": "System",
+              "type": "button"
+            },
+            {
+              "label": "Light",
+              "type": "button"
+            },
+            {
+              "label": "Dark",
+              "type": "button"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "YouTube",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "iPhone",
+              "type": "link"
+            },
+            {
+              "label": "Android",
+              "type": "link"
+            },
+            {
+              "label": "Mac",
+              "type": "link"
+            },
+            {
+              "label": "Windows",
+              "type": "link"
+            },
+            {
+              "label": "Linux",
+              "type": "link"
+            },
+            {
+              "label": "Chrome",
+              "type": "link"
+            },
+            {
+              "label": "Safari",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 10682,
+          "mobileHeightPx": 11924
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://cal.com/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://app.cal.com/auth/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://app.cal.com/signup",
+            "type": "signup",
+            "outcome": "verified",
+            "pageId": "signup"
+          },
+          {
+            "url": "https://cal.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://cal.com/features/app-store",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://cal.com/docs",
+            "type": "docs",
+            "outcome": "verified",
+            "resolvedUrl": "https://cal.com/docs/api-reference/v2/introduction",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://cal.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://cal.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 185,
+        "attempts": [
+          {
+            "url": "https://cal.com/docs/features/event-type-pricing-and-add-ons",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://cal.com/features/cal-video",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://cal.com/features/round-robin",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "features-round-robin"
+          }
+        ]
+      }
+    }
+  }
 }

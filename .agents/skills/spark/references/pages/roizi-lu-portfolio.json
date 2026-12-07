@@ -9,5 +9,183 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://roizi.info/contact/",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://roizi.info/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 341
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 267
+            }
+          },
+          "controls": [
+            {
+              "label": "Home,",
+              "type": "link"
+            },
+            {
+              "label": "Works,",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Have something in mind? Let's chat!",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 122,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 134,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "roiziproject@gmail.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 10 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 709,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "we[dot]art — curated creative directory",
+              "type": "link"
+            },
+            {
+              "label": "GSAP showcase - Site of the Day",
+              "type": "link"
+            },
+            {
+              "label": "Developer - Shiuan Yi Chen",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Works",
+              "type": "link"
+            },
+            {
+              "label": "Playground",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Facebook",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Linkedin",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1412,
+          "mobileHeightPx": 1565
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://roizi.info/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://roizi.info/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

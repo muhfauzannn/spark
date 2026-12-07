@@ -9,5 +9,143 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "gallery",
+      "type": "resources",
+      "url": "https://www.unbelievablycrap.com/gallery",
+      "title": "GALLERY",
+      "summary": "Public resources page with editorial section sections.",
+      "discoveredFrom": "https://www.unbelievablycrap.com/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Gallery — Liubomyr Ulytskyi - Digital Designer",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "BACK",
+              "type": "button"
+            },
+            {
+              "label": "NEXT",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 872,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 816,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "INDEX",
+              "type": "link"
+            },
+            {
+              "label": "WORK",
+              "type": "link"
+            },
+            {
+              "label": "GALLERY",
+              "type": "link"
+            },
+            {
+              "label": "ERROR",
+              "type": "link"
+            },
+            {
+              "label": "DON’T CONTACT ME",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.unbelievablycrap.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://www.unbelievablycrap.com/work",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.unbelievablycrap.com/gallery",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "gallery"
+          },
+          {
+            "url": "https://www.unbelievablycrap.com/404",
+            "type": "content",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

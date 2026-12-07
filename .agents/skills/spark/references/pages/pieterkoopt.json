@@ -9,5 +9,628 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://www.pieterkoopt.nl/about",
+      "title": "ABOUT US",
+      "summary": "Public about page with hero, media section, content grid, editorial section sections.",
+      "discoveredFrom": "https://www.pieterkoopt.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1051
+            }
+          },
+          "controls": [
+            {
+              "label": "EN",
+              "type": "link"
+            },
+            {
+              "label": "NL",
+              "type": "link"
+            },
+            {
+              "label": "HOW IT WORKS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "STORIES",
+              "type": "link"
+            },
+            {
+              "label": "CITY TOUR",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "staggering button",
+              "type": "link"
+            },
+            {
+              "label": "Whatsapp",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "YOU LOOK. AND LOOK AGAIN.",
+          "observation": "The visible landmark starts around y=401 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 401,
+              "wrapperWidthPx": 454
+            },
+            "mobile": {
+              "anchorY": 733,
+              "wrapperWidthPx": 329
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "EACH PAINTING CARRIES MEMORIES:",
+          "observation": "Contains video, img. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2082,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1332,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "TRUST AS A STARTING POINT",
+          "observation": "A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3030,
+              "wrapperWidthPx": 1344,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2189,
+              "wrapperWidthPx": 312
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "WE LISTEN. REALLY.",
+          "observation": "The visible landmark starts around y=3559 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3559,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3046,
+              "wrapperWidthPx": 364
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "READY TO SELL?",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4477,
+              "wrapperWidthPx": 605
+            },
+            "mobile": {
+              "anchorY": 3570,
+              "wrapperWidthPx": 364
+            }
+          },
+          "controls": [
+            {
+              "label": "staggering button",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5046,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 4121,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "staggering button",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "SELL YOUR PAINTING",
+              "type": "link"
+            },
+            {
+              "label": "HOW IT WORKS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "STORIES",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "info@pieterkoopt.nl",
+              "type": "link"
+            },
+            {
+              "label": "+31 6 53 29 29 39",
+              "type": "link"
+            },
+            {
+              "label": "Johan de Wittstraat 33, 3311 KG Dordrecht",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY SETTINGS",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS & CONDITIONS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5689,
+          "mobileHeightPx": 5159
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.pieterkoopt.nl/contact",
+      "title": "CONTACT",
+      "summary": "Public contact page with form sections.",
+      "discoveredFrom": "https://www.pieterkoopt.nl/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 9 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "EN",
+              "type": "link"
+            },
+            {
+              "label": "NL",
+              "type": "link"
+            },
+            {
+              "label": "HOW IT WORKS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "STORIES",
+              "type": "link"
+            },
+            {
+              "label": "CITY TOUR",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "staggering button",
+              "type": "link"
+            },
+            {
+              "label": "Whatsapp",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "WE'RE HERE TO HELP",
+          "observation": "Shows 4 form fields. Exposes 7 recorded controls. Contains form. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 248,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 130,
+              "wrapperWidthPx": 364
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy.",
+              "type": "link"
+            },
+            {
+              "label": "staggering button",
+              "type": "link"
+            },
+            {
+              "label": "+31 6 53 29 29 39",
+              "type": "link"
+            },
+            {
+              "label": "info@pieterkoopt.nl",
+              "type": "link"
+            },
+            {
+              "label": "Johan de Wittstraat 33, 3311 KG Dordrecht",
+              "type": "link"
+            },
+            {
+              "label": "Open Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Open TikTok",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email Address *",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "+31 6 53 29 29 39",
+              "type": "tel",
+              "required": true
+            },
+            {
+              "label": "Type a message...",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "First- lastname * Email Address * Phone number * Message * By submitting th",
+          "observation": "Shows 4 form fields. Exposes 7 recorded controls. Contains form. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 365,
+              "wrapperWidthPx": 364
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Privacy Policy.",
+              "type": "link"
+            },
+            {
+              "label": "staggering button",
+              "type": "link"
+            },
+            {
+              "label": "+31 6 53 29 29 39",
+              "type": "link"
+            },
+            {
+              "label": "info@pieterkoopt.nl",
+              "type": "link"
+            },
+            {
+              "label": "Johan de Wittstraat 33, 3311 KG Dordrecht",
+              "type": "link"
+            },
+            {
+              "label": "Open Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Open TikTok",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email Address *",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "+31 6 53 29 29 39",
+              "type": "tel",
+              "required": true
+            },
+            {
+              "label": "Type a message...",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 902,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1336,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "staggering button",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "SELL YOUR PAINTING",
+              "type": "link"
+            },
+            {
+              "label": "HOW IT WORKS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT US",
+              "type": "link"
+            },
+            {
+              "label": "STORIES",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            },
+            {
+              "label": "info@pieterkoopt.nl",
+              "type": "link"
+            },
+            {
+              "label": "+31 6 53 29 29 39",
+              "type": "link"
+            },
+            {
+              "label": "Johan de Wittstraat 33, 3311 KG Dordrecht",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY SETTINGS",
+              "type": "link"
+            },
+            {
+              "label": "PRIVACY POLICY",
+              "type": "link"
+            },
+            {
+              "label": "TERMS & CONDITIONS",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1544,
+          "mobileHeightPx": 2374
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.pieterkoopt.nl/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://www.pieterkoopt.nl/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://www.pieterkoopt.nl/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

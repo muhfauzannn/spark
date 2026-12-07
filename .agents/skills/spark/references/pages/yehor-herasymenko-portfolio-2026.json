@@ -9,5 +9,228 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "connect",
+      "type": "contact",
+      "url": "https://herasymenkox.com/connect",
+      "title": "CONNECT",
+      "summary": "Public contact page with editorial section sections.",
+      "discoveredFrom": "https://herasymenkox.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13,
+              "wrapperWidthPx": 368
+            }
+          },
+          "controls": [
+            {
+              "label": "WORK (05)",
+              "type": "link"
+            },
+            {
+              "label": "PROFILE",
+              "type": "link"
+            },
+            {
+              "label": "CONNECT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Yehor Herasymenko — Digital Designer",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "YEHOR HERASYMENKO",
+              "type": "link"
+            },
+            {
+              "label": "WORK (05)",
+              "type": "link"
+            },
+            {
+              "label": "PROFILE",
+              "type": "link"
+            },
+            {
+              "label": "CONNECT",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2880,
+          "mobileHeightPx": 2701
+        }
+      }
+    },
+    {
+      "id": "profile",
+      "type": "content",
+      "url": "https://herasymenkox.com/profile",
+      "title": "PROFILE",
+      "summary": "Public content page with media section sections.",
+      "discoveredFrom": "https://herasymenkox.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 3 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13,
+              "wrapperWidthPx": 368
+            }
+          },
+          "controls": [
+            {
+              "label": "WORK (05)",
+              "type": "link"
+            },
+            {
+              "label": "PROFILE",
+              "type": "link"
+            },
+            {
+              "label": "CONNECT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Yehor Herasymenko — Digital Designer",
+          "observation": "Exposes 4 recorded controls. Contains canvas.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          },
+          "controls": [
+            {
+              "label": "YEHOR HERASYMENKO",
+              "type": "link"
+            },
+            {
+              "label": "WORK (05)",
+              "type": "link"
+            },
+            {
+              "label": "PROFILE",
+              "type": "link"
+            },
+            {
+              "label": "CONNECT",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://herasymenkox.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://herasymenkox.com/connect",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "connect"
+          },
+          {
+            "url": "https://herasymenkox.com/profile",
+            "type": "content",
+            "outcome": "verified",
+            "pageId": "profile"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

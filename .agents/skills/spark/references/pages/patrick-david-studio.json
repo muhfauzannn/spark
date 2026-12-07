@@ -9,5 +9,237 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "work",
+      "type": "work",
+      "url": "https://patrickdavid.com/work",
+      "title": "WORK",
+      "summary": "Public work page with hero, media section sections.",
+      "discoveredFrom": "https://patrickdavid.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 20,
+              "wrapperWidthPx": 414
+            },
+            "mobile": {
+              "anchorY": 20,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "BEHANCE",
+              "type": "link"
+            },
+            {
+              "label": "DRIBBBLE",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORK",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "scroll Books in order: A website for a remote condominium accounting servic",
+          "observation": "Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            }
+          },
+          "controls": [
+            {
+              "label": "BEHANCE",
+              "type": "link"
+            },
+            {
+              "label": "DRIBBBLE",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "WORK",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Books in order: A website for a remote condominium accounting service, rebu",
+          "observation": "Contains video. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "work",
+            "video"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 9 recorded controls. Contains picture, img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 6561,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "LET'S CHAT",
+              "type": "link"
+            },
+            {
+              "label": "hello@patrickdavid.com",
+              "type": "link"
+            },
+            {
+              "label": "INDEX",
+              "type": "link"
+            },
+            {
+              "label": "WORKS",
+              "type": "link"
+            },
+            {
+              "label": "BEHANCE",
+              "type": "link"
+            },
+            {
+              "label": "DRIBBBLE",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "SITEMAP",
+              "type": "link"
+            },
+            {
+              "label": "V3",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 7228
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://patrickdavid.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://patrickdavid.com/work",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "work"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

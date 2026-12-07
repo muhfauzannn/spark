@@ -9,5 +9,231 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about",
+      "type": "about",
+      "url": "https://jorgetoloza.co/about",
+      "title": "About me",
+      "summary": "Public about page with hero, editorial section sections.",
+      "discoveredFrom": "https://jorgetoloza.co/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Projects",
+              "type": "link"
+            },
+            {
+              "label": "jorgetloza@gmail.com",
+              "type": "link"
+            },
+            {
+              "label": "Archive",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "About me",
+          "observation": "Exposes 3 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 144,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 159,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Awwwards",
+              "type": "link"
+            },
+            {
+              "label": "DDS Studio",
+              "type": "link"
+            },
+            {
+              "label": "resume here",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Clients",
+          "observation": "The visible landmark starts around y=1008 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1008,
+              "wrapperWidthPx": 317
+            },
+            "mobile": {
+              "anchorY": 782,
+              "wrapperWidthPx": 317
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Awards & honors",
+          "observation": "The visible landmark starts around y=1161 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1161,
+              "wrapperWidthPx": 317
+            },
+            "mobile": {
+              "anchorY": 935,
+              "wrapperWidthPx": 317
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Social",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1356,
+              "wrapperWidthPx": 317
+            },
+            "mobile": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 317
+            }
+          },
+          "controls": [
+            {
+              "label": "INSTAGRAM",
+              "type": "link"
+            },
+            {
+              "label": "TWITTER",
+              "type": "link"
+            },
+            {
+              "label": "SAVEE",
+              "type": "link"
+            },
+            {
+              "label": "BEHANCE",
+              "type": "link"
+            },
+            {
+              "label": "DRIBBBLE",
+              "type": "link"
+            },
+            {
+              "label": "LINKEDIN",
+              "type": "link"
+            },
+            {
+              "label": "CV / RESUME",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1652,
+          "mobileHeightPx": 1326
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://jorgetoloza.co/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 2,
+        "attempts": [
+          {
+            "url": "https://jorgetoloza.co/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about"
+          },
+          {
+            "url": "https://jorgetoloza.co/archive",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

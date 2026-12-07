@@ -9,5 +9,291 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "url": "https://betteroff.studio/pricing",
+      "title": "Pricing",
+      "summary": "Public pricing page with work gallery, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://betteroff.studio/",
+      "resolvedUrl": "https://betteroff.studio/pricing/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Overview",
+              "type": "link"
+            },
+            {
+              "label": "Work",
+              "type": "link"
+            },
+            {
+              "label": "Feed",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Subscriptions for ongoing creative services or bundled projects for building or reviving your br",
+          "observation": "The visible landmark starts around y=357 px in the inspected viewport.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 357,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 400,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Subscriptions are like having an in-house creative department without the headaches of managing ",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1131,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 1052,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Subscriptions Projects",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Part-time Pro",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1421,
+              "wrapperWidthPx": 113
+            },
+            "mobile": {
+              "anchorY": 1408,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Full-time Premium"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subscribe now Subscribe now",
+              "type": "link"
+            },
+            {
+              "label": "Need more info? Let’s chat.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Full-time Premium",
+          "observation": "Groups 1 supporting headings or labels. Exposes 4 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1421,
+              "wrapperWidthPx": 1392,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2278,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "headings": [
+              "Part-time Pro"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Subscribe now Subscribe now",
+              "type": "link"
+            },
+            {
+              "label": "Need more info? Let’s chat.",
+              "type": "link"
+            },
+            {
+              "label": "Still not sure? Let’s discuss.",
+              "type": "link"
+            },
+            {
+              "label": "Customize my plan Customize my plan",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Not sure yet? Have some questions? We listed the ones most frequently asked.",
+          "observation": "The visible landmark starts around y=2378 px in the inspected viewport.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2378,
+              "wrapperWidthPx": 1392
+            },
+            "mobile": {
+              "anchorY": 4165,
+              "wrapperWidthPx": 350
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Team or story",
+          "locate": "Build your own subscription. We’ll tailor the perfect team. Customize my pl",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3086,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "Customize my plan Customize my plan",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://betteroff.studio/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://betteroff.studio/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "resolvedUrl": "https://betteroff.studio/pricing/",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://betteroff.studio/work",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://betteroff.studio/feed",
+            "type": "content",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

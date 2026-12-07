@@ -459,11 +459,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 70,
+              "anchorY": 16,
               "wrapperWidthPx": 1240
             },
             "mobile": {
-              "anchorY": 107,
+              "anchorY": 16,
               "wrapperWidthPx": 358
             }
           },
@@ -500,8 +500,91 @@
             {
               "type": "disclosure",
               "label": "Toggle menu"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Partners",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Change region & language",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Canvas scene",
+          "observation": "The visible landmark starts around y=148 px in the inspected viewport.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 148,
+              "wrapperWidthPx": 1440
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Prompt your finance P P r r o o m m p p t t y y o o u u r r f f i i n n a a n n c c e e",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "landing"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 153,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "The era of zero"
+            ]
+          }
         },
         {
           "region": "main",
@@ -521,8 +604,8 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 277,
-              "wrapperWidthPx": 390
+              "anchorY": 198,
+              "wrapperWidthPx": 371
             }
           },
           "anchor": "eozf-title",
@@ -531,7 +614,17 @@
               "See it all",
               "Sign up for the release webinar"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "See it all",
+              "type": "link"
+            },
+            {
+              "label": "Sign up for the release webinar",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -614,15 +707,24 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 1792,
+              "anchorY": 1176,
               "wrapperWidthPx": 390
             }
           },
           "elements": {
             "links": [
               "Learn more"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -644,7 +746,7 @@
               "innerDisplay": "flex"
             },
             "mobile": {
-              "anchorY": 4281,
+              "anchorY": 3658,
               "wrapperWidthPx": 390
             }
           },
@@ -695,6 +797,48 @@
         },
         {
           "region": "main",
+          "type": "Team or story",
+          "locate": "AI that handles the work. Your team handles the decisions that matter",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. Contains video, img.",
+          "bestFor": "Introducing people or the background of a project",
+          "tags": [
+            "about",
+            "team",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4570,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Transform your finance work, beyond automation"
+            ],
+            "media": [
+              "video",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Pause",
+              "type": "button"
+            },
+            {
+              "label": "Explore AI agents",
+              "type": "link"
+            },
+            {
+              "label": "Explore agentic playbooks",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "The simplicity and speed of consumer banking, built for a global…",
           "observation": "This section exposes links including Explore Global payments.",
@@ -723,6 +867,35 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "The simplicity and speed of consumer banking, built for a global business",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "landing",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 7912,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Explore Global payments",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Feature section",
           "locate": "Control everything, exactly as you designed it",
           "observation": "This section exposes links including Learn more.",
@@ -739,15 +912,24 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 10758,
+              "anchorY": 10127,
               "wrapperWidthPx": 390
             }
           },
           "elements": {
             "links": [
               "Learn more"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -768,7 +950,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 12811,
+              "anchorY": 12174,
               "wrapperWidthPx": 390
             }
           },
@@ -776,6 +958,9 @@
             "links": [
               "Read full story",
               "Get a demo"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -786,6 +971,14 @@
             {
               "type": "button",
               "label": "Next slide"
+            },
+            {
+              "label": "Read full story",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
             }
           ]
         },
@@ -811,7 +1004,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 14101,
+              "anchorY": 13458,
               "wrapperWidthPx": 390
             }
           },
@@ -829,6 +1022,10 @@
             "present": [
               "images",
               "forms"
+            ],
+            "media": [
+              "form",
+              "img"
             ]
           },
           "controls": [
@@ -849,16 +1046,78 @@
               "label": "Contacts"
             },
             {
-              "type": "button",
-              "label": "Subscribe"
+              "label": "Subscribe",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Offices"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Contacts",
+              "type": "button"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Offices",
+              "type": "button"
+            },
+            {
+              "label": "App Store",
+              "type": "link"
+            },
+            {
+              "label": "Google Play",
+              "type": "link"
+            },
+            {
+              "label": "Legal",
+              "type": "link"
+            },
+            {
+              "label": "Cookie policy",
+              "type": "link"
+            },
+            {
+              "label": "Payhawk on LinkedIn",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "email for newsletter in footer",
+              "type": "email",
+              "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 14622
+        }
+      }
     },
     {
       "id": "product",
@@ -887,7 +1146,7 @@
               "wrapperWidthPx": 1240
             },
             "mobile": {
-              "anchorY": 107,
+              "anchorY": 105,
               "wrapperWidthPx": 358
             }
           },
@@ -898,6 +1157,9 @@
               "Pricing",
               "Login",
               "Get a demo"
+            ],
+            "headings": [
+              "BUSINESS FRAUD PREVENTION Stop payment fraud at the source"
             ]
           },
           "controls": [
@@ -924,6 +1186,50 @@
             {
               "type": "disclosure",
               "label": "Toggle menu"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Partners",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Change region & language",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
             }
           ]
         },
@@ -947,7 +1253,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 201,
+              "anchorY": 199,
               "wrapperWidthPx": 390
             }
           },
@@ -957,8 +1263,18 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -978,9 +1294,14 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 1262,
+              "anchorY": 1067,
               "wrapperWidthPx": 390
             }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -1001,9 +1322,14 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 3836,
+              "anchorY": 3615,
               "wrapperWidthPx": 390
             }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
           }
         },
         {
@@ -1020,11 +1346,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 3704,
+              "anchorY": 3762,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 5218,
+              "anchorY": 4946,
               "wrapperWidthPx": 390
             }
           },
@@ -1036,7 +1362,12 @@
               "3-D Secure authentication",
               "Real-time monitoring",
               "Approval workflows",
-              "Segregation of duties"
+              "Segregation of duties",
+              "Full audit trail",
+              "Two-factor authentication"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -1055,17 +1386,20 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5028,
+              "anchorY": 5085,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 8196,
+              "anchorY": 7900,
               "wrapperWidthPx": 390
             }
           },
           "elements": {
             "links": [
               "Read full story"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -1076,6 +1410,52 @@
             {
               "type": "button",
               "label": "Next slide"
+            },
+            {
+              "label": "Read full story",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Software & Tech “The OCR flags any duplicate invoices and populates the fie",
+          "observation": "Exposes 3 recorded controls. Contains picture, img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "picture",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5191,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "picture",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read full story",
+              "type": "link"
+            },
+            {
+              "label": "Previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Next slide",
+              "type": "button"
             }
           ]
         },
@@ -1093,11 +1473,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 5909,
+              "anchorY": 5967,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 9149,
+              "anchorY": 8851,
               "wrapperWidthPx": 390
             }
           },
@@ -1109,8 +1489,37 @@
               "Al Agents that do the busywork Multiply your team's capacity…",
               "Request a demo",
               "View product tour"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Corporate cards Smart cards with built-in control",
+              "type": "link"
+            },
+            {
+              "label": "Accounts Payable Automate invoice processing",
+              "type": "link"
+            },
+            {
+              "label": "Expenses that report themselves Fully digitised employee spend tracking, expense reports with cu",
+              "type": "link"
+            },
+            {
+              "label": "Al Agents that do the busywork Multiply your team's capacity with a suit of Al Agents. Handling ",
+              "type": "link"
+            },
+            {
+              "label": "Request a demo",
+              "type": "link"
+            },
+            {
+              "label": "View product tour",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1127,12 +1536,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 7364,
+              "anchorY": 7422,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 10411,
-              "wrapperWidthPx": 390
+              "anchorY": 10577,
+              "wrapperWidthPx": 69
             }
           },
           "elements": {
@@ -1178,6 +1587,42 @@
             {
               "type": "disclosure",
               "label": "Does Payhawk work with our existing accounting and ERP systems?"
+            },
+            {
+              "label": "How does Payhawk prevent business payment fraud?",
+              "type": "button"
+            },
+            {
+              "label": "business payments",
+              "type": "link"
+            },
+            {
+              "label": "What happens if a supplier requests a bank account change?",
+              "type": "button"
+            },
+            {
+              "label": "supplier management",
+              "type": "link"
+            },
+            {
+              "label": "How does Payhawk stop a fake or duplicate invoice being paid?",
+              "type": "button"
+            },
+            {
+              "label": "How does Payhawk prevent corporate card fraud?",
+              "type": "button"
+            },
+            {
+              "label": "How does Payhawk prevent fraudulent expense claims?",
+              "type": "button"
+            },
+            {
+              "label": "Is my money safe, and how are funds protected?",
+              "type": "button"
+            },
+            {
+              "label": "How is fraud prevention different from spend control?",
+              "type": "button"
             }
           ]
         },
@@ -1196,11 +1641,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 8535,
+              "anchorY": 8592,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 11694,
+              "anchorY": 11859,
               "wrapperWidthPx": 390
             }
           },
@@ -1208,16 +1653,27 @@
             "links": [
               "Blog How to prevent invoice fraud in accounts payable: six key…",
               "Blog Business expense fraud: Everything you need to know"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Previous articles"
+              "label": "Previous articles",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Next articles"
+              "label": "Next articles",
+              "type": "button"
+            },
+            {
+              "label": "Blog How to prevent invoice fraud in accounts payable: six key controls",
+              "type": "link"
+            },
+            {
+              "label": "Blog Business expense fraud: Everything you need to know",
+              "type": "link"
             }
           ]
         },
@@ -1237,16 +1693,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 9760,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 9817,
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 12294,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 12459,
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -1263,6 +1715,10 @@
             "present": [
               "images",
               "forms"
+            ],
+            "media": [
+              "form",
+              "img"
             ]
           },
           "controls": [
@@ -1289,10 +1745,72 @@
             {
               "type": "disclosure",
               "label": "Offices"
+            },
+            {
+              "label": "Request a demo",
+              "type": "link"
+            },
+            {
+              "label": "View product tour",
+              "type": "link"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Visa company cards",
+              "type": "link"
+            },
+            {
+              "label": "Expense management",
+              "type": "link"
+            },
+            {
+              "label": "Accounts payable",
+              "type": "link"
+            },
+            {
+              "label": "Business travel expenses",
+              "type": "link"
+            },
+            {
+              "label": "Governance and control",
+              "type": "link"
+            },
+            {
+              "label": "Multi-entity management",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "email for newsletter in footer",
+              "type": "email",
+              "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 11465,
+          "mobileHeightPx": 14009
+        }
+      }
     },
     {
       "id": "docs",
@@ -1503,13 +2021,14 @@
               "wrapperWidthPx": 1240
             },
             "mobile": {
-              "anchorY": 107,
+              "anchorY": 105,
               "wrapperWidthPx": 358
             }
           },
           "elements": {
             "headings": [
-              "CONTACT US Find out how you can save time and money for your…"
+              "CONTACT US Find out how you can save time and money for your…",
+              "CONTACT US Find out how you can save time and money for your company"
             ],
             "links": [
               "Payhawk",
@@ -1543,6 +2062,50 @@
             {
               "type": "disclosure",
               "label": "Toggle menu"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Partners",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Change region & language",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
             }
           ]
         },
@@ -1564,7 +2127,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 199,
+              "anchorY": 197,
               "wrapperWidthPx": 390
             }
           },
@@ -1572,7 +2135,13 @@
             "links": [
               "Get a demo"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1592,8 +2161,8 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 541,
-              "wrapperWidthPx": 390
+              "anchorY": 537,
+              "wrapperWidthPx": 115
             }
           },
           "elements": {
@@ -1610,8 +2179,33 @@
               "Talk to sales",
               "Become a partner",
               "Newsroom"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get support",
+              "type": "link"
+            },
+            {
+              "label": "Visit help center",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Become a partner",
+              "type": "link"
+            },
+            {
+              "label": "Newsroom",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1631,8 +2225,8 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 2140,
-              "wrapperWidthPx": 390
+              "anchorY": 2121,
+              "wrapperWidthPx": 208
             }
           },
           "elements": {
@@ -1643,7 +2237,15 @@
               "Munich Office",
               "Barcelona Office",
               "Amsterdam Office",
-              "Paris Office"
+              "Paris Office",
+              "Stockholm Office",
+              "Warsaw Office",
+              "Sofia Office",
+              "Vilnius Office",
+              "Luxembourg Office"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -1665,8 +2267,8 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 5608,
-              "wrapperWidthPx": 390
+              "anchorY": 5589,
+              "wrapperWidthPx": 203
             }
           },
           "elements": {
@@ -1675,8 +2277,29 @@
               "Youtube",
               "Instagram",
               "X (Twitter)"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Youtube",
+              "type": "link"
+            },
+            {
+              "label": "Instagram",
+              "type": "link"
+            },
+            {
+              "label": "X (Twitter)",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1695,15 +2318,11 @@
           "layout": {
             "desktop": {
               "anchorY": 3069,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 6041,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "anchorY": 6023,
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "footer",
@@ -1720,6 +2339,10 @@
             "present": [
               "images",
               "forms"
+            ],
+            "media": [
+              "form",
+              "img"
             ]
           },
           "controls": [
@@ -1746,10 +2369,72 @@
             {
               "type": "disclosure",
               "label": "Offices"
+            },
+            {
+              "label": "Request a demo",
+              "type": "link"
+            },
+            {
+              "label": "View product tour",
+              "type": "link"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Visa company cards",
+              "type": "link"
+            },
+            {
+              "label": "Expense management",
+              "type": "link"
+            },
+            {
+              "label": "Accounts payable",
+              "type": "link"
+            },
+            {
+              "label": "Business travel expenses",
+              "type": "link"
+            },
+            {
+              "label": "Governance and control",
+              "type": "link"
+            },
+            {
+              "label": "Multi-entity management",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "email for newsletter in footer",
+              "type": "email",
+              "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4717,
+          "mobileHeightPx": 7573
+        }
+      }
     },
     {
       "id": "customers",
@@ -1778,7 +2463,7 @@
               "wrapperWidthPx": 1240
             },
             "mobile": {
-              "anchorY": 106,
+              "anchorY": 105,
               "wrapperWidthPx": 358
             }
           },
@@ -1789,6 +2474,9 @@
               "Pricing",
               "Login",
               "Get a demo"
+            ],
+            "headings": [
+              "CUSTOMER STORIES 7,000+ companies in 33+ countries run finance on Payhawk"
             ]
           },
           "controls": [
@@ -1815,6 +2503,50 @@
             {
               "type": "disclosure",
               "label": "Toggle menu"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Partners",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Change region & language",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
             }
           ]
         },
@@ -1839,7 +2571,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 200,
+              "anchorY": 199,
               "wrapperWidthPx": 390
             }
           },
@@ -1851,7 +2583,12 @@
               "AllPoints Fibre Networks consolidates spend with Payhawk",
               "Aikido Security replaces Spendesk and brings accounting in-house…",
               "VinciWorks takes control of company spend with Payhawk",
-              "CWP Global fully-automates invoice collection with Payhawk"
+              "CWP Global fully-automates invoice collection with Payhawk",
+              "Donna closes faster and cuts international payment costs with Payhawk",
+              "How Girteka Equips a 10,000-driver Fleet with Real-Time Spend Control",
+              "Aikido Security replaces Spendesk and brings accounting in-house with Payhawk",
+              "From Spendesk to Payhawk: Chefclub speeds up its closing process by two days",
+              "How Vinted saves 188 hours of manual work every month with Payhawk"
             ],
             "links": [
               "Explore stories",
@@ -1864,20 +2601,156 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "picture",
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Industry"
+              "label": "Industry",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Size"
+              "label": "Size",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Load more"
+              "label": "Load more",
+              "type": "button"
+            },
+            {
+              "label": "Explore stories",
+              "type": "link"
+            },
+            {
+              "label": "How CERATIZIT Scandinavia saves up to 5 hours every month",
+              "type": "link"
+            },
+            {
+              "label": "Donna closes faster and cuts international payment costs with Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "How Girteka Equips a 10,000-driver Fleet with Real-Time Spend Control",
+              "type": "link"
+            },
+            {
+              "label": "AllPoints Fibre Networks consolidates spend with Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Aikido Security replaces Spendesk and brings accounting in-house with Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "VinciWorks takes control of company spend with Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "CWP Global fully-automates invoice collection with Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "From Spendesk to Payhawk: Chefclub speeds up its closing process by two days",
+              "type": "link"
+            },
+            {
+              "label": "How Vinted saves 188 hours of manual work every month with Payhawk",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How CERATIZIT Scandinavia saves up to 5 hours every month",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1207,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "How CERATIZIT Scandinavia saves up to 5 hours every month",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Donna closes faster and cuts international payment costs with Payhawk",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1596,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Donna closes faster and cuts international payment costs with Payhawk",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Girteka Equips a 10,000-driver Fleet with Real-Time Spend Control",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1985,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "How Girteka Equips a 10,000-driver Fleet with Real-Time Spend Control",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "AllPoints Fibre Networks consolidates spend with Payhawk",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2374,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "AllPoints Fibre Networks consolidates spend with Payhawk",
+              "type": "link"
             }
           ]
         },
@@ -1899,15 +2772,47 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4815,
+              "anchorY": 4577,
               "wrapperWidthPx": 390
             }
           },
           "elements": {
             "links": [
               "Get a demo"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Aikido Security replaces Spendesk and brings accounting in-house with Payhawk",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2763,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Aikido Security replaces Spendesk and brings accounting in-house with Payhawk",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1935,8 +2840,109 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "VinciWorks takes control of company spend with Payhawk",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3152,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "VinciWorks takes control of company spend with Payhawk",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "CWP Global fully-automates invoice collection with Payhawk",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3541,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "CWP Global fully-automates invoice collection with Payhawk",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "From Spendesk to Payhawk: Chefclub speeds up its closing process by two days",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3930,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "From Spendesk to Payhawk: Chefclub speeds up its closing process by two days",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "How Vinted saves 188 hours of manual work every month with Payhawk",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4319,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "How Vinted saves 188 hours of manual work every month with Payhawk",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1955,12 +2961,10 @@
           "layout": {
             "desktop": {
               "anchorY": 3837,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 6177,
+              "anchorY": 5938,
               "wrapperWidthPx": 390
             }
           },
@@ -1978,6 +2982,10 @@
             "present": [
               "images",
               "forms"
+            ],
+            "media": [
+              "form",
+              "img"
             ]
           },
           "controls": [
@@ -2004,10 +3012,757 @@
             {
               "type": "disclosure",
               "label": "Offices"
+            },
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Visa company cards",
+              "type": "link"
+            },
+            {
+              "label": "Expense management",
+              "type": "link"
+            },
+            {
+              "label": "Accounts payable",
+              "type": "link"
+            },
+            {
+              "label": "Business travel expenses",
+              "type": "link"
+            },
+            {
+              "label": "Governance and control",
+              "type": "link"
+            },
+            {
+              "label": "Multi-entity management",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "email for newsletter in footer",
+              "type": "email",
+              "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5101,
+          "mobileHeightPx": 7086
+        }
+      }
+    },
+    {
+      "id": "product-visa-cards",
+      "type": "product",
+      "url": "https://payhawk.com/product-visa-cards",
+      "title": "Corporate cardsSmart cards with built-in control",
+      "summary": "Public product page with hero, editorial section, content group, content grid sections.",
+      "discoveredFrom": "https://payhawk.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Groups 1 supporting headings or labels. Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 70,
+              "wrapperWidthPx": 1240
+            },
+            "mobile": {
+              "anchorY": 105,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "BUSINESS EXPENSE CARDS Not another corporate card — a finance accelerator"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Partners",
+              "type": "button"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Change region & language",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "Toggle menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "BUSINESS EXPENSE CARDS Not another corporate card — a finance accelerator",
+          "observation": "Exposes 2 recorded controls. Contains video.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 202,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 197,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "link"
+            },
+            {
+              "label": "See product tour",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Instant global access",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 820,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 813,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Controls that read the room",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2616,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2940,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read the case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Real-time intelligence",
+          "observation": "Groups 1 supporting headings or labels. Exposes 3 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4935,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 5213,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "See Payhawk corporate cards in action"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            },
+            {
+              "label": "Read the case study",
+              "type": "link"
+            },
+            {
+              "label": "Play video",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Cards designed for how you actually work",
+          "observation": "Exposes 3 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 7797,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 8452,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Learn more",
+              "type": "link"
+            },
+            {
+              "label": "Previous slide",
+              "type": "button"
+            },
+            {
+              "label": "Next slide",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Cards are just the beginning",
+          "observation": "Groups 1 supporting headings or labels. Exposes 7 recorded controls. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 9336,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 9300,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Strategic insight. Real impact"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "AI Agents that do the busywork Multiply your team's capacity with a suit of AI Agents. Handling ",
+              "type": "link"
+            },
+            {
+              "label": "Business accounts and global payments Dedicated IBANs, secure funds safeguarding in line with PS",
+              "type": "link"
+            },
+            {
+              "label": "Expenses that report themselves Fully digitised employee spend tracking, expense reports with cu",
+              "type": "link"
+            },
+            {
+              "label": "Native integrations, unified finance systems Market-leading integrations with your ERP, accounti",
+              "type": "link"
+            },
+            {
+              "label": "Business travel in style and in policy Reimagine business travel with intelligent in-policy book",
+              "type": "link"
+            },
+            {
+              "label": "Accounts payable automation Custom multi-level approvals, flawless matching and global invoice p",
+              "type": "link"
+            },
+            {
+              "label": "Intuitive purchasing from intake to payment Efficient and easy to follow purchasing your teams w",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Everything your business needs to elevate finance impact",
+          "observation": "Groups 9 supporting headings or labels. Contains img.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 10632,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 12065,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Instant global issuing",
+              "Universal acceptance",
+              "Fast onboarding",
+              "Mobile payments",
+              "Real-time top-ups",
+              "Sustainability tracking",
+              "Sophisticated proactive controls",
+              "Auto-block for delays",
+              "Instant card freezing"
+            ],
+            "media": [
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "FAQ",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 11799,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 14060,
+              "wrapperWidthPx": 53
+            }
+          },
+          "controls": [
+            {
+              "label": "What types of cards can I issue with Payhawk?",
+              "type": "button"
+            },
+            {
+              "label": "What's the difference between a debit and credit card?",
+              "type": "button"
+            },
+            {
+              "label": "How are Payhawk cards different from corporate cards issued by traditional banks?",
+              "type": "button"
+            },
+            {
+              "label": "How are Payhawk cards different from other smart corporate cards?",
+              "type": "button"
+            },
+            {
+              "label": "How secure are Payhawk cards?",
+              "type": "button"
+            },
+            {
+              "label": "How much does a Payhawk card cost?",
+              "type": "button"
+            },
+            {
+              "label": "Can we buy Payhawk cards without the full spend management software?",
+              "type": "button"
+            },
+            {
+              "label": "Can I use Payhawk cards for ATM withdrawals?",
+              "type": "button"
+            },
+            {
+              "label": "Can I use Payhawk cards to pay in foreign countries?",
+              "type": "button"
+            },
+            {
+              "label": "Request a demo",
+              "type": "link"
+            },
+            {
+              "label": "View product tour",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "More corporate cards insights",
+          "observation": "Exposes 4 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 13307,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 15612,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Customer story Quadrupling productivity at Discordia",
+              "type": "link"
+            },
+            {
+              "label": "Blog Why look for an alternative to traditional bank cards & how to switch a solution",
+              "type": "link"
+            },
+            {
+              "label": "Previous articles",
+              "type": "button"
+            },
+            {
+              "label": "Next articles",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains form, img. The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "form",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 14484,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 16205,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Payhawk",
+              "type": "link"
+            },
+            {
+              "label": "Product",
+              "type": "button"
+            },
+            {
+              "label": "Visa company cards",
+              "type": "link"
+            },
+            {
+              "label": "Expense management",
+              "type": "link"
+            },
+            {
+              "label": "Accounts payable",
+              "type": "link"
+            },
+            {
+              "label": "Business travel expenses",
+              "type": "link"
+            },
+            {
+              "label": "Governance and control",
+              "type": "link"
+            },
+            {
+              "label": "Multi-entity management",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Plans",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "button"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Webinars",
+              "type": "link"
+            },
+            {
+              "label": "Help center",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Customer stories",
+              "type": "link"
+            },
+            {
+              "label": "Free finance tools",
+              "type": "link"
+            },
+            {
+              "label": "Company",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "email for newsletter in footer",
+              "type": "email",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 15748,
+          "mobileHeightPx": 17370
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://payhawk.com/integrations",
+            "type": "integrations",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 6,
+        "attempts": [
+          {
+            "url": "https://payhawk.com/pricing-and-plans",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://payhawk.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://payhawk.com/platform/fraud-prevention",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product"
+          },
+          {
+            "url": "https://payhawk.com/help-center",
+            "type": "docs",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://payhawk.com/contact-us",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://payhawk.com/customers",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 81,
+        "attempts": [
+          {
+            "url": "https://portal.payhawk.com/auth/login",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://payhawk.com/platform/ai-agents/travel-ai-agent",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://payhawk.com/product-visa-cards",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "product-visa-cards"
+          }
+        ]
+      }
+    }
+  }
 }

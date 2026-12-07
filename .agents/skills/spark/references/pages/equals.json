@@ -730,28 +730,47 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search..."
+              "label": "Search...",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Ask Assistant"
+              "label": "Ask Assistant",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Change theme preference"
             },
             {
-              "type": "button",
-              "label": "Toggle assistant panel"
+              "label": "Toggle assistant panel",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Navigation Equals Documentation"
+              "label": "Navigation Equals Documentation",
+              "type": "button"
+            },
+            {
+              "label": "Concepts home page",
+              "type": "link"
+            },
+            {
+              "label": "Change theme preference",
+              "type": "button"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Documentation",
+              "type": "link"
             }
           ]
         },
@@ -779,12 +798,12 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Search docs, endpoints, guides… ⌘ K"
+              "label": "Search docs, endpoints, guides… ⌘ K",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Search docs, endpoints, guides…"
+              "label": "Search docs, endpoints, guides…",
+              "type": "button"
             }
           ]
         },
@@ -826,12 +845,72 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy the contents from the code block"
+              "label": "Copy the contents from the code block",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Ask Assistant"
+              "label": "Ask Assistant",
+              "type": "button"
+            },
+            {
+              "label": "workspace",
+              "type": "link"
+            },
+            {
+              "label": "Settings > Workspace",
+              "type": "link"
+            },
+            {
+              "label": "databases and warehouses",
+              "type": "link"
+            },
+            {
+              "label": "Stripe",
+              "type": "link"
+            },
+            {
+              "label": "Equals Warehouse",
+              "type": "link"
+            },
+            {
+              "label": "SQL editor",
+              "type": "link"
+            },
+            {
+              "label": "query builder",
+              "type": "link"
+            },
+            {
+              "label": "Schedule queries",
+              "type": "link"
+            },
+            {
+              "label": "spreadsheet functions",
+              "type": "link"
+            },
+            {
+              "label": "pivot tables",
+              "type": "link"
+            },
+            {
+              "label": "charts",
+              "type": "link"
+            },
+            {
+              "label": "AI Assist",
+              "type": "link"
+            },
+            {
+              "label": "ARR Build",
+              "type": "link"
+            },
+            {
+              "label": "dashboards",
+              "type": "link"
+            },
+            {
+              "label": "Distribute to Slack or email",
+              "type": "link"
             }
           ]
         },
@@ -872,9 +951,7 @@
           "layout": {
             "desktop": {
               "anchorY": 1895,
-              "wrapperWidthPx": 1120,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 502
             },
             "mobile": {
               "anchorY": 2084,
@@ -889,12 +966,51 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "View datasources"
+              "label": "View datasources",
+              "type": "button"
             },
             {
               "type": "button",
               "label": "Learn about Views"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Transform Data",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1895,
+              "wrapperWidthPx": 1120,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2334,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Connect Data"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View datasources",
+              "type": "button"
+            },
+            {
+              "label": "Learn about Views",
+              "type": "button"
             }
           ]
         },
@@ -913,9 +1029,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2121,
-              "wrapperWidthPx": 1120,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 502
             },
             "mobile": {
               "anchorY": 2584,
@@ -934,16 +1048,52 @@
               "label": "View datasources"
             },
             {
-              "type": "button",
-              "label": "Learn about Views"
+              "label": "Learn about Views",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Start querying"
+              "label": "Start querying",
+              "type": "button"
             },
             {
               "type": "button",
               "label": "Build analyses"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Analyze Data",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2121,
+              "wrapperWidthPx": 502
+            },
+            "mobile": {
+              "anchorY": 2834,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "headings": [
+              "Explore Data"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Build analyses",
+              "type": "button"
+            },
+            {
+              "label": "Start querying",
+              "type": "button"
             }
           ]
         },
@@ -961,12 +1111,40 @@
           "layout": {
             "desktop": {
               "anchorY": 2342,
-              "wrapperWidthPx": 1120
+              "wrapperWidthPx": 1120,
+              "innerColumns": 4,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 3079,
               "wrapperWidthPx": 358
             }
+          },
+          "controls": [
+            {
+              "label": "View all datasources →",
+              "type": "link"
+            },
+            {
+              "label": "Start querying",
+              "type": "button"
+            },
+            {
+              "label": "Build analyses",
+              "type": "button"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "AWS RDS",
+              "AWS Redshift",
+              "BigQuery",
+              "Snowflake",
+              "PostgreSQL",
+              "Supabase",
+              "PlanetScale",
+              "Azure SQL"
+            ]
           }
         },
         {
@@ -1058,6 +1236,19 @@
               "anchorY": 4311,
               "wrapperWidthPx": 358
             }
+          },
+          "controls": [
+            {
+              "label": "View all datasources →",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Organizing Workbooks",
+              "Preparing Data",
+              "Building Analyses"
+            ]
           }
         },
         {
@@ -1130,8 +1321,41 @@
             {
               "type": "disclosure",
               "label": "What is the Equals Warehouse?"
+            },
+            {
+              "label": "How do you keep my credentials secure?",
+              "type": "summary"
+            },
+            {
+              "label": "Do you connect from a static IP?",
+              "type": "summary"
+            },
+            {
+              "label": "What datasources are supported?",
+              "type": "summary"
+            },
+            {
+              "label": "What is the Equals Warehouse?",
+              "type": "summary"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "AWS Redshift",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3386,
+              "wrapperWidthPx": 358
+            }
+          }
         },
         {
           "region": "main",
@@ -1147,9 +1371,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3494,
-              "wrapperWidthPx": 1120,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 1120
             },
             "mobile": {
               "anchorY": 5407,
@@ -1161,9 +1383,149 @@
               "Tutorials",
               "Email Support"
             ]
+          },
+          "controls": [
+            {
+              "label": "Tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Email Support",
+              "type": "link"
+            },
+            {
+              "label": "What is the Equals Warehouse?",
+              "type": "summary"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BigQuery",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3512,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Snowflake",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3638,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Supabase",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 3890,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PlanetScale",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4016,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Azure SQL",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4142,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Preparing Data",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4666,
+              "wrapperWidthPx": 358
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Building Analyses",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 4816,
+              "wrapperWidthPx": 358
+            }
           }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3583,
+          "mobileHeightPx": 5648
+        }
+      }
     },
     {
       "id": "customers",
@@ -1209,16 +1571,90 @@
             "present": [
               "lists",
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Use cases"
+              "label": "Use cases",
+              "type": "button"
             },
             {
               "type": "button",
               "label": "Get a demo"
+            },
+            {
+              "label": "Equals home",
+              "type": "link"
+            },
+            {
+              "label": "ARR Daily Pulse",
+              "type": "link"
+            },
+            {
+              "label": "ARR Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "ARR Spreadsheet",
+              "type": "link"
+            },
+            {
+              "label": "Average Contract Value",
+              "type": "link"
+            },
+            {
+              "label": "Customer Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Customer Retention Cohorts",
+              "type": "link"
+            },
+            {
+              "label": "Net Revenue Retention",
+              "type": "link"
+            },
+            {
+              "label": "Operating Model Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Retention Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Deal Size and Velocity",
+              "type": "link"
+            },
+            {
+              "label": "Paid Campaign Performance",
+              "type": "link"
+            },
+            {
+              "label": "Pipeline Creation",
+              "type": "link"
+            },
+            {
+              "label": "Pipeline Movement Waterfall",
+              "type": "link"
+            },
+            {
+              "label": "Sales Conversion Rates",
+              "type": "link"
+            },
+            {
+              "label": "Sales Daily Pulse",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter email",
+              "type": "email",
+              "required": false
             }
           ]
         },
@@ -1256,8 +1692,47 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read case study →",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "4.8 out of 5",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5210,
+              "wrapperWidthPx": 1266,
+              "innerColumns": 4,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 7271,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Read G2 reviews",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1279,26 +1754,33 @@
               "wrapperWidthPx": 1306
             },
             "mobile": {
-              "anchorY": 7391,
+              "anchorY": 7443,
               "wrapperWidthPx": 390
             }
           },
           "elements": {
             "present": [
               "forms"
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "email",
               "label": "Enter your work email",
+              "type": "email",
               "required": true
             }
           ],
           "controls": [
             {
-              "type": "button",
-              "label": "Get a demo"
+              "label": "Get a demo",
+              "type": "button"
+            },
+            {
+              "label": "Read G2 reviews",
+              "type": "link"
             }
           ]
         },
@@ -1317,12 +1799,10 @@
           "layout": {
             "desktop": {
               "anchorY": 5722,
-              "wrapperWidthPx": 1440,
-              "innerColumns": 3,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 7631,
+              "anchorY": 7683,
               "wrapperWidthPx": 390
             }
           },
@@ -1336,9 +1816,431 @@
               "Use cases",
               "About"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "The Ultimate Guide to ARR",
+              "type": "link"
+            },
+            {
+              "label": "The Guide to SaaS Metrics",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Launches",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Help docs",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms & Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6481,
+          "mobileHeightPx": 8515
+        }
+      }
+    },
+    {
+      "id": "use-cases-arr-dashboard",
+      "type": "product",
+      "url": "https://equals.com/use-cases/arr-dashboard/",
+      "title": "ARR Dashboard",
+      "summary": "Public product page with hero, form sections.",
+      "discoveredFrom": "https://equals.com/customers/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Shows 1 form fields. Exposes 18 recorded controls. Contains form.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Equals home",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "button"
+            },
+            {
+              "label": "ARR Daily Pulse",
+              "type": "link"
+            },
+            {
+              "label": "ARR Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "ARR Spreadsheet",
+              "type": "link"
+            },
+            {
+              "label": "Average Contract Value",
+              "type": "link"
+            },
+            {
+              "label": "Customer Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Customer Retention Cohorts",
+              "type": "link"
+            },
+            {
+              "label": "Net Revenue Retention",
+              "type": "link"
+            },
+            {
+              "label": "Operating Model Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Retention Dashboard",
+              "type": "link"
+            },
+            {
+              "label": "Deal Size and Velocity",
+              "type": "link"
+            },
+            {
+              "label": "Paid Campaign Performance",
+              "type": "link"
+            },
+            {
+              "label": "Pipeline Creation",
+              "type": "link"
+            },
+            {
+              "label": "Pipeline Movement Waterfall",
+              "type": "link"
+            },
+            {
+              "label": "Sales Conversion Rates",
+              "type": "link"
+            },
+            {
+              "label": "Sales Daily Pulse",
+              "type": "link"
+            },
+            {
+              "label": "Sales Pacing vs Historicals",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "ARR Dashboard",
+          "observation": "Shows 1 form fields. Exposes 2 recorded controls. Contains form.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "form"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 176,
+              "wrapperWidthPx": 1306
+            },
+            "mobile": {
+              "anchorY": 161,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "← See all use cases",
+              "type": "link"
+            },
+            {
+              "label": "Get a demo",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your work email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Stop vibe-coding your numbers. Start trusting them.",
+          "observation": "Shows 1 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 892,
+              "wrapperWidthPx": 1306
+            },
+            "mobile": {
+              "anchorY": 809,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Get a demo",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your work email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1248,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1151,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "The Ultimate Guide to ARR",
+              "type": "link"
+            },
+            {
+              "label": "The Guide to SaaS Metrics",
+              "type": "link"
+            },
+            {
+              "label": "Customers",
+              "type": "link"
+            },
+            {
+              "label": "Launches",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Use cases",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Help docs",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "X",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms & Conditions",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2007,
+          "mobileHeightPx": 1983
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://equals.com/about/",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 5,
+        "attempts": [
+          {
+            "url": "https://go.equals.com/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://equals.com/pricing/",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "ERR_CONNECTION_CLOSED"
+          },
+          {
+            "url": "https://equals.com/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://docs.equals.com/",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://equals.com/customers/",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 33,
+        "attempts": [
+          {
+            "url": "https://go.equals.com/",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://equals.com/use-cases/arr-daily-pulse/",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://equals.com/use-cases/arr-dashboard/",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "use-cases-arr-dashboard"
+          }
+        ]
+      }
+    }
+  }
 }

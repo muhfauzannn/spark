@@ -9,5 +9,229 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.stefanobartoletti.it/contact/",
+      "title": "Contact",
+      "summary": "Public contact page with editorial section, form sections.",
+      "discoveredFrom": "https://www.stefanobartoletti.it/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 9,
+              "wrapperWidthPx": 372
+            }
+          },
+          "controls": [
+            {
+              "label": "Stefano Bartoletti | Freelance Frontend Developer & Headless CMS Architect",
+              "type": "link"
+            },
+            {
+              "label": "Main Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Do you want to talk about a project?",
+          "observation": "The visible landmark starts around y=339 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 339,
+              "wrapperWidthPx": 1040
+            },
+            "mobile": {
+              "anchorY": 310,
+              "wrapperWidthPx": 372
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "write-me",
+          "observation": "Shows 6 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1136,
+              "wrapperWidthPx": 1280
+            },
+            "mobile": {
+              "anchorY": 1016,
+              "wrapperWidthPx": 372
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "send-it-over!",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "full-name *",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "company",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "website",
+              "type": "url",
+              "required": false
+            },
+            {
+              "label": "email *",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "your-message *",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "label": "I agree with the terms of the Privacy Policy",
+              "type": "checkbox",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2431,
+              "wrapperWidthPx": 1382
+            },
+            "mobile": {
+              "anchorY": 2113,
+              "wrapperWidthPx": 372
+            }
+          },
+          "controls": [
+            {
+              "label": "Stefano Bartoletti | Freelance Frontend Developer & Headless CMS Architect",
+              "type": "link"
+            },
+            {
+              "label": "about",
+              "type": "link"
+            },
+            {
+              "label": "work",
+              "type": "link"
+            },
+            {
+              "label": "achievements",
+              "type": "link"
+            },
+            {
+              "label": "contact",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy (opens in a new tab)",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.stefanobartoletti.it/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "ERR_CONNECTION_CLOSED"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://www.stefanobartoletti.it/work/",
+            "type": "work",
+            "outcome": "unavailable",
+            "failure": "ERR_CONNECTION_CLOSED"
+          },
+          {
+            "url": "https://www.stefanobartoletti.it/about/",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "ERR_CONNECTION_CLOSED"
+          },
+          {
+            "url": "https://www.stefanobartoletti.it/contact/",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

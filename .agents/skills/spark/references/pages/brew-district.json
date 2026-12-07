@@ -9,5 +9,345 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "en-contact",
+      "type": "contact",
+      "url": "https://brewdistrict24.com/en/contact",
+      "title": "CONTACT",
+      "summary": "Public contact page with editorial section, form sections.",
+      "discoveredFrom": "https://brewdistrict24.com/en",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 69
+            },
+            "mobile": {
+              "anchorY": 236,
+              "wrapperWidthPx": 350
+            }
+          },
+          "controls": [
+            {
+              "label": "HOME",
+              "type": "link"
+            },
+            {
+              "label": "BEERS",
+              "type": "link"
+            },
+            {
+              "label": "ABOUT",
+              "type": "link"
+            },
+            {
+              "label": "ORDER NOW",
+              "type": "link"
+            },
+            {
+              "label": "CLICK THE CAN",
+              "type": "link"
+            },
+            {
+              "label": "CONTACT",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "BECOME PART OF OUR HOOD",
+          "observation": "The visible landmark starts around y=242 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 242,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 185,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "BREWDISTRICT24 BREWING COMPANY",
+          "observation": "Shows 8 form fields. Exposes 5 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 535,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 495,
+              "wrapperWidthPx": 350
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "(+31) 654253309",
+              "type": "link"
+            },
+            {
+              "label": "info@brewdistrict24.com",
+              "type": "link"
+            },
+            {
+              "label": "privacy and data protection policies",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "FULL NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "COMPANY NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "TYPE OF BUSINESS",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "COUNTRY",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "EMAIL ADDRESS",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "PHONE NUMBER",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Search",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "REASON FOR CONTACT",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "FULL NAME COMPANY NAME TYPE OF BUSINESS Horeca Groothandel Winkel Anders CO",
+          "observation": "Shows 8 form fields. Exposes 5 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 658,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "(+31) 654253309",
+              "type": "link"
+            },
+            {
+              "label": "info@brewdistrict24.com",
+              "type": "link"
+            },
+            {
+              "label": "privacy and data protection policies",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Terms of Service",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "FULL NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "COMPANY NAME",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "TYPE OF BUSINESS",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "COUNTRY",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "EMAIL ADDRESS",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "PHONE NUMBER",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Search",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "REASON FOR CONTACT",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 5 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1393,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1304,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Cookies",
+              "type": "link"
+            },
+            {
+              "label": "Privacy policy",
+              "type": "link"
+            },
+            {
+              "label": "Return policy",
+              "type": "link"
+            },
+            {
+              "label": "General conditions",
+              "type": "link"
+            },
+            {
+              "label": "De Jongens van Boven",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1465,
+          "mobileHeightPx": 1472
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://brewdistrict24.com/en",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://brewdistrict24.com/en/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "en-contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

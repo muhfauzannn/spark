@@ -547,8 +547,33 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "About us",
+              "type": "link"
+            },
+            {
+              "label": "Career",
+              "type": "link"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Become a supply partner",
+              "type": "link"
+            },
+            {
+              "label": "Get a quote",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -565,7 +590,7 @@
           "layout": {
             "desktop": {
               "anchorY": 586,
-              "wrapperWidthPx": 552
+              "wrapperWidthPx": 454
             },
             "mobile": {
               "anchorY": 395,
@@ -576,7 +601,13 @@
             "links": [
               "Apply Now"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Apply Now",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -601,6 +632,11 @@
               "anchorY": 857,
               "wrapperWidthPx": 390
             }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -631,10 +667,14 @@
             "headings": [
               "One of the things I value most at Andercore is the commitment to…",
               "At Andercore, the learning environment is excellent.",
-              "The atmosphere at Andercore is really special."
+              "The atmosphere at Andercore is really special.",
+              "One of the things I value most at Andercore is the commitment to quality and safety"
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -659,6 +699,11 @@
               "anchorY": 4237,
               "wrapperWidthPx": 390
             }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -680,6 +725,11 @@
               "innerColumns": 5,
               "innerDisplay": "grid"
             }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
           }
         },
         {
@@ -707,8 +757,21 @@
           "elements": {
             "links": [
               "[email protected]"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Apply Now",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -726,7 +789,7 @@
             "desktop": {
               "anchorY": 4297,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
+              "innerColumns": 3,
               "innerDisplay": "grid"
             },
             "mobile": {
@@ -743,10 +806,108 @@
               "LinkedIn",
               "Privacy Policy",
               "Imprint"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "About us",
+              "type": "link"
+            },
+            {
+              "label": "Career",
+              "type": "link"
+            },
+            {
+              "label": "FAQs",
+              "type": "link"
+            },
+            {
+              "label": "Company Profile",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "Imprint",
+              "type": "link"
+            },
+            {
+              "label": "Customer T&C",
+              "type": "link"
+            },
+            {
+              "label": "Supplier T&C",
+              "type": "link"
+            },
+            {
+              "label": "[email protected]",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4577,
+          "mobileHeightPx": 5684
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.andercore.com/about-us",
+            "type": "about",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://buy.andercore.com/en/auth/register",
+            "type": "signup",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.andercore.com/",
+            "type": "landing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.andercore.com/career",
+            "type": "careers",
+            "outcome": "verified",
+            "pageId": "careers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

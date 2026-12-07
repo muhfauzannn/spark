@@ -315,8 +315,62 @@
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Visual section",
+          "observation": "Groups 1 supporting headings or labels. Contains img.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 72,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 72,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Trusted by 40,000+ teams to make AI video that doesn’t look like AI video"
+            ],
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -412,8 +466,17 @@
           "elements": {
             "links": [
               "Explore examples"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Explore examples",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -431,7 +494,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2286,
-              "wrapperWidthPx": 536
+              "wrapperWidthPx": 1424
             },
             "mobile": {
               "anchorY": 1580,
@@ -441,6 +504,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -470,7 +536,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2479,
-              "wrapperWidthPx": 1436
+              "wrapperWidthPx": 1424
             },
             "mobile": {
               "anchorY": 1772,
@@ -480,6 +546,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -532,6 +601,14 @@
             ],
             "present": [
               "images"
+            ],
+            "headings": [
+              "On-brand every time",
+              "Learns from day one",
+              "Edit anything with AI"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -546,6 +623,10 @@
             {
               "type": "disclosure",
               "label": "Edit anything with AI Your first cut arrives in minutes. Then…"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
             }
           ]
         },
@@ -569,7 +650,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 3228,
+              "anchorY": 3227,
               "wrapperWidthPx": 390
             }
           },
@@ -582,10 +663,45 @@
               "Next quote",
               "Sign up",
               "Talk to sales"
+            ],
+            "headings": [
+              "Capture your real product",
+              "Make videos from your AI assistant",
+              "Start from your tools",
+              "Your next video doesn’t have to look like AI."
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Install Extension",
+              "type": "link"
+            },
+            {
+              "label": "Connect Arcade",
+              "type": "link"
+            },
+            {
+              "label": "Explore Apps",
+              "type": "link"
+            },
+            {
+              "label": "Previous quote",
+              "type": "link"
+            },
+            {
+              "label": "Next quote",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7004,
+          "mobileHeightPx": 6756
+        }
+      }
     },
     {
       "id": "docs",
@@ -626,16 +742,34 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Open table of contents"
+              "label": "Open table of contents",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More"
+              "label": "More",
+              "type": "button"
+            },
+            {
+              "label": "Login",
+              "type": "link"
+            },
+            {
+              "label": "Sign up for free",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Ask or search",
+              "type": "text",
+              "required": false
             }
           ]
         },
@@ -678,16 +812,63 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Copy"
+              "label": "Copy",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "More"
+              "label": "More",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "On this page"
+              "label": "On this page",
+              "type": "button"
+            },
+            {
+              "label": "AI Video",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Where to start",
+          "observation": "Exposes 5 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 389,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 513,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "AI Video",
+              "type": "link"
+            },
+            {
+              "label": "Templates",
+              "type": "link"
+            },
+            {
+              "label": "Use Cases",
+              "type": "link"
+            },
+            {
+              "label": "Brand Kit",
+              "type": "link"
             }
           ]
         },
@@ -736,10 +917,68 @@
             {
               "type": "button",
               "label": "No"
+            },
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Templates",
+              "type": "link"
+            },
+            {
+              "label": "Use Cases",
+              "type": "link"
+            },
+            {
+              "label": "Brand Kit",
+              "type": "link"
+            },
+            {
+              "label": "Plans, Credits & Pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Where did my interactive demos go?",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 830,
+              "wrapperWidthPx": 768
+            },
+            "mobile": {
+              "anchorY": 1137,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Direct link to heading",
+              "type": "link"
+            },
+            {
+              "label": "Plans, Credits & Pricing",
+              "type": "link"
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1269,
+          "mobileHeightPx": 1752
+        }
+      }
     },
     {
       "id": "integrations",
@@ -785,12 +1024,31 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "menu"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign up for free",
+              "type": "link"
             }
           ]
         },
@@ -808,11 +1066,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 176,
+              "anchorY": 192,
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 80,
+              "anchorY": 96,
               "wrapperWidthPx": 390
             }
           },
@@ -821,7 +1079,17 @@
               "Get started for free",
               "Talk to a GTM expert"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started for free",
+              "type": "link"
+            },
+            {
+              "label": "Talk to a GTM expert",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -865,8 +1133,427 @@
               "required": true
             }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Amplitude",
+          "observation": "Exposes 5 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 583,
+              "wrapperWidthPx": 301
+            },
+            "mobile": {
+              "anchorY": 509,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Amplitude Track and analyze audience behavior in Amplitude.",
+              "type": "link"
+            },
+            {
+              "label": "Clearbit Uncover high intent companies who are playing with your Arcades.",
+              "type": "link"
+            },
+            {
+              "label": "Google Analytics Track and analyze audience behavior in Google Analytics.",
+              "type": "link"
+            },
+            {
+              "label": "Get started for free",
+              "type": "link"
+            },
+            {
+              "label": "Talk to a GTM expert",
+              "type": "link"
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Clearbit",
+              "Google Analytics"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Clearbit",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 698,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Clearbit Uncover high intent companies who are playing with your Arcades.",
+              "type": "link"
+            },
+            {
+              "label": "Google Analytics Track and analyze audience behavior in Google Analytics.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Google Tag Manager",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 780,
+              "wrapperWidthPx": 301
+            },
+            "mobile": {
+              "anchorY": 1076,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "HubSpot",
+              "Intercom"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Google Tag Manager Send Arcade events to Google Tag Manager.",
+              "type": "link"
+            },
+            {
+              "label": "HubSpot Generate leads, sync behavior data, and drive action in HubSpot.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Google Analytics",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 887,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Google Analytics Track and analyze audience behavior in Google Analytics.",
+              "type": "link"
+            },
+            {
+              "label": "Google Tag Manager Send Arcade events to Google Tag Manager.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Mixpanel",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 976,
+              "wrapperWidthPx": 301
+            },
+            "mobile": {
+              "anchorY": 1642,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "PostHog",
+              "Product Hunt"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Mixpanel Track and analyze audience behavior in Mixpanel.",
+              "type": "link"
+            },
+            {
+              "label": "PostHog Send Arcade tracking events to PostHog.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Salesforce",
+          "observation": "Groups 2 supporting headings or labels. Exposes 2 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1173,
+              "wrapperWidthPx": 301
+            },
+            "mobile": {
+              "anchorY": 2187,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "headings": [
+              "Segment",
+              "Slack"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Salesforce Generate leads, sync behavior data, and drive action in Salesforce.",
+              "type": "link"
+            },
+            {
+              "label": "Segment Send Arcade tracking events to Segment.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "HubSpot",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1265,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "HubSpot Generate leads, sync behavior data, and drive action in HubSpot.",
+              "type": "link"
+            },
+            {
+              "label": "Intercom Add Intercom Messenger inside an Arcade for ongoing engagement.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Intercom",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1453,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Intercom Add Intercom Messenger inside an Arcade for ongoing engagement.",
+              "type": "link"
+            },
+            {
+              "label": "Mixpanel Track and analyze audience behavior in Mixpanel.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "PostHog",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1831,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "PostHog Send Arcade tracking events to PostHog.",
+              "type": "link"
+            },
+            {
+              "label": "Product Hunt Include Arcades in launches to showcase what you've built.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Smarter Stories, Every Month.",
+          "observation": "Shows 1 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1880,
+              "wrapperWidthPx": 316
+            },
+            "mobile": {
+              "anchorY": 3916,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Legal",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Product Hunt",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1998,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Product Hunt Include Arcades in launches to showcase what you've built.",
+              "type": "link"
+            },
+            {
+              "label": "Salesforce Generate leads, sync behavior data, and drive action in Salesforce.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Segment",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2375,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Segment Send Arcade tracking events to Segment.",
+              "type": "link"
+            },
+            {
+              "label": "Slack Notify Slack channels when new Arcades are published.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Slack",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2564,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Slack Notify Slack channels when new Arcades are published.",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1924,
+          "mobileHeightPx": 4072
+        }
+      }
     },
     {
       "id": "contact",
@@ -908,7 +1595,33 @@
               "Log in",
               "Sign up"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -935,34 +1648,38 @@
             },
             "mobile": {
               "anchorY": 128,
-              "wrapperWidthPx": 390
+              "wrapperWidthPx": 358
             }
           },
           "elements": {
             "present": [
               "images",
               "forms"
+            ],
+            "media": [
+              "img",
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "text",
               "label": "First name",
+              "type": "text",
               "required": true
             },
             {
-              "type": "text",
               "label": "Last name",
-              "required": true
-            },
-            {
-              "type": "email",
-              "label": "Work email",
-              "required": true
-            },
-            {
               "type": "text",
+              "required": true
+            },
+            {
+              "label": "Work email",
+              "type": "email",
+              "required": true
+            },
+            {
               "label": "Company",
+              "type": "text",
               "required": true
             },
             {
@@ -971,15 +1688,82 @@
               "required": false
             },
             {
-              "type": "textarea",
               "label": "How can we help?",
+              "type": "textarea",
+              "required": false
+            },
+            {
+              "label": "Company size",
+              "type": "select-one",
               "required": false
             }
           ],
           "controls": [
             {
-              "type": "button",
-              "label": "Talk to sales"
+              "label": "Talk to sales",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "First name Last name Work email Company Company size Select… 1–10 11–50 51–",
+          "observation": "Shows 6 form fields. Exposes 1 recorded controls. Contains form, img. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 663,
+              "wrapperWidthPx": 358
+            }
+          },
+          "elements": {
+            "media": [
+              "form",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Talk to sales",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "First name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Last name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Work email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "label": "Company",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Company size",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "How can we help?",
+              "type": "textarea",
+              "required": false
             }
           ]
         },
@@ -998,7 +1782,7 @@
           "layout": {
             "desktop": {
               "anchorY": 874,
-              "wrapperWidthPx": 1436
+              "wrapperWidthPx": 1440
             },
             "mobile": {
               "anchorY": 1396,
@@ -1008,8 +1792,20 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "headings": [
+              "Trusted by 40,000+ teams to make AI video that doesn’t look like AI video"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Talk to sales",
+              "type": "button"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1025,11 +1821,11 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 1402,
+              "anchorY": 1217,
               "wrapperWidthPx": 1436
             },
             "mobile": {
-              "anchorY": 1789,
+              "anchorY": 1636,
               "wrapperWidthPx": 390
             }
           },
@@ -1045,10 +1841,94 @@
             ],
             "present": [
               "images"
+            ],
+            "headings": [
+              "\"When a new feature comes out, we want to whip up a video in half an hour, all branded to our co",
+              "Your next video doesn’t have to look like AI."
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Sign up",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "AI Videos",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Chrome Extension",
+              "type": "link"
+            },
+            {
+              "label": "Interactive Demos",
+              "type": "link"
+            },
+            {
+              "label": "Blog",
+              "type": "link"
+            },
+            {
+              "label": "Changelog",
+              "type": "link"
+            },
+            {
+              "label": "Knowledge Base",
+              "type": "link"
+            },
+            {
+              "label": "Community",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "Brand",
+              "type": "link"
+            },
+            {
+              "label": "Security",
+              "type": "link"
+            },
+            {
+              "label": "Status",
+              "type": "link"
+            },
+            {
+              "label": "Legal",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2519,
+          "mobileHeightPx": 3177
+        }
+      }
     },
     {
       "id": "customers",
@@ -1091,12 +1971,34 @@
             ],
             "present": [
               "images"
+            ],
+            "headings": [
+              "Case Study"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
               "type": "disclosure",
               "label": "menu"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign up for free",
+              "type": "link"
             }
           ]
         },
@@ -1121,7 +2023,7 @@
               "innerDisplay": "grid"
             },
             "mobile": {
-              "anchorY": 96,
+              "anchorY": 99,
               "wrapperWidthPx": 390
             }
           },
@@ -1138,17 +2040,825 @@
             "present": [
               "images",
               "forms"
+            ],
+            "headings": [
+              "Smarter Stories, Every Month."
+            ],
+            "media": [
+              "form"
             ]
           },
           "fields": [
             {
-              "type": "email",
               "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "controls": [
+            {
+              "label": "How SpotOn Transformed Product Enablement with Arcade’s Interactive Demos November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How SightCall Doubled Pipeline in One Quarter With Arcade November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How Zapier Increased Booked Meetings by 70% with Arcade November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How Shopmonkey cut announcement launch time by over 50% with Arcade November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How Labelbox Increased MQLs by 30% with Arcade November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How RudderStack’s GTM Team Saw 2X Pipeline From Launches and Reduced Sales Training Time by 83% ",
+              "type": "link"
+            },
+            {
+              "label": "How Wrike’s Onboarding Arcades Boosted Conversion by 65% November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Behind the Arcade: How Skilljar Reimagined their Website Demo with Arcade November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "How Capchase tested new product concepts 4x faster with Arcade November 4, 2026",
+              "type": "link"
+            },
+            {
+              "label": "Next Page",
+              "type": "link"
+            },
+            {
+              "label": "Arcade on Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Arcade on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Interactive Demos",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Desktop App",
+              "type": "link"
+            },
+            {
+              "label": "Chrome Extension",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1637,
+          "mobileHeightPx": 3194
+        }
+      }
+    },
+    {
+      "id": "apps",
+      "type": "about",
+      "url": "https://www.arcade.software/apps",
+      "title": "AppsMake videos from your team's tools",
+      "summary": "Public about page with hero, content grid, faq sections.",
+      "discoveredFrom": "https://www.arcade.software/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 6 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Product",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Resources",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Log in",
+              "type": "link"
+            },
+            {
+              "label": "Sign up",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Turn your docs, tickets, and designs into videos",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 168,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 128,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Connect your apps",
+              "type": "link"
+            },
+            {
+              "label": "See pricing",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "How teams use Arcade Apps",
+          "observation": "Exposes 1 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 497,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 492,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Create video from prompt",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Arcade, wherever your work lives",
+          "observation": "Groups 3 supporting headings or labels. Exposes 18 recorded controls. Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1820,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2816,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "headings": [
+              "Build from your team's work",
+              "Post where your audience is",
+              "Make videos from your AI assistant"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Arcade Extension Record videos from your browser",
+              "type": "link"
+            },
+            {
+              "label": "Notion Pull specs, briefs, and launch docs",
+              "type": "link"
+            },
+            {
+              "label": "Google Drive Docs and Slides you choose",
+              "type": "link"
+            },
+            {
+              "label": "Linear Build videos from shipped issues",
+              "type": "link"
+            },
+            {
+              "label": "Jira Build videos from finished tickets and epics",
+              "type": "link"
+            },
+            {
+              "label": "Confluence Pull specs, process pages, and help articles",
+              "type": "link"
+            },
+            {
+              "label": "GitHub Release notes from merged PRs",
+              "type": "link"
+            },
+            {
+              "label": "Bitbucket Build videos from merged PRs",
+              "type": "link"
+            },
+            {
+              "label": "Loom Turn recording transcripts into videos",
+              "type": "link"
+            },
+            {
+              "label": "Granola Turn meeting notes into videos",
+              "type": "link"
+            },
+            {
+              "label": "Figma Show your designs in a video",
+              "type": "link"
+            },
+            {
+              "label": "Slack Use context from team conversations",
+              "type": "link"
+            },
+            {
+              "label": "GitLab Build release videos from merge requests",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn Share videos with your professional network",
+              "type": "link"
+            },
+            {
+              "label": "YouTube Publish videos to your channel",
+              "type": "link"
+            },
+            {
+              "label": "X Share short videos and product updates",
+              "type": "link"
+            },
+            {
+              "label": "Instagram Share videos and Reels",
+              "type": "link"
+            },
+            {
+              "label": "TikTok Share short-form videos",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "From shipped to shared in minutes",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "about"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3695,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 5559,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Groups 8 supporting headings or labels. Exposes 7 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4209,
+              "wrapperWidthPx": 1436
+            },
+            "mobile": {
+              "anchorY": 6420,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "What are Arcade Apps?",
+              "Which apps can I connect?",
+              "How do I make a video from a Notion doc?",
+              "Can Arcade change anything in my tools?",
+              "Which plans include Arcade Apps?",
+              "Does Arcade read my full Granola transcripts or Loom videos?",
+              "Do I need to find the exact file?",
+              "Your next video doesn’t have to look like AI."
+            ]
+          },
+          "controls": [
+            {
+              "label": "What are Arcade Apps?",
+              "type": "button"
+            },
+            {
+              "label": "Which apps can I connect?",
+              "type": "button"
+            },
+            {
+              "label": "How do I make a video from a Notion doc?",
+              "type": "button"
+            },
+            {
+              "label": "Can Arcade change anything in my tools?",
+              "type": "button"
+            },
+            {
+              "label": "Which plans include Arcade Apps?",
+              "type": "button"
+            },
+            {
+              "label": "Does Arcade read my full Granola transcripts or Loom videos?",
+              "type": "button"
+            },
+            {
+              "label": "Do I need to find the exact file?",
+              "type": "button"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5503,
+          "mobileHeightPx": 7788
+        }
+      }
+    },
+    {
+      "id": "integrations-product-hunt",
+      "type": "product",
+      "url": "https://www.arcade.software/integrations/product-hunt",
+      "title": "Product Hunt Include Arcades in launches to showcase what you've built.",
+      "summary": "Public product page with hero, editorial section, content grid, form sections.",
+      "discoveredFrom": "https://www.arcade.software/integrations",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Talk to sales",
+              "type": "link"
+            },
+            {
+              "label": "Sign up for free",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Product Hunt",
+          "observation": "Exposes 3 recorded controls. Contains iframe.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "iframe"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 315,
+              "wrapperWidthPx": 1080
+            },
+            "mobile": {
+              "anchorY": 225,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe"
+            ]
+          },
+          "controls": [
+            {
+              "label": "View docs",
+              "type": "link"
+            },
+            {
+              "label": "producthunt.com",
+              "type": "link"
+            },
+            {
+              "label": "Configure",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Salesforce",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1203,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Salesforce Generate leads, sync behavior data, and drive action in Salesforce.",
+              "type": "link"
+            },
+            {
+              "label": "Mixpanel Track and analyze audience behavior in Mixpanel.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Clearbit",
+          "observation": "Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1342,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 3,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1014,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Clearbit Uncover high intent companies who are playing with your Arcades.",
+              "type": "link"
+            },
+            {
+              "label": "Salesforce Generate leads, sync behavior data, and drive action in Salesforce.",
+              "type": "link"
+            },
+            {
+              "label": "Mixpanel Track and analyze audience behavior in Mixpanel.",
+              "type": "link"
+            },
+            {
+              "label": "View docs",
+              "type": "link"
+            },
+            {
+              "label": "producthunt.com",
+              "type": "link"
+            },
+            {
+              "label": "Configure",
+              "type": "link"
+            },
+            {
+              "label": "Arcade on Twitter",
+              "type": "link"
+            },
+            {
+              "label": "Arcade on LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Interactive Demos",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Enterprise",
+              "type": "link"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "Desktop App",
+              "type": "link"
+            },
+            {
+              "label": "Chrome Extension",
+              "type": "link"
+            },
+            {
+              "label": "AI Videos",
+              "type": "link"
+            },
+            {
+              "label": "For Product Marketing",
+              "type": "link"
+            },
+            {
+              "label": "For Growth Marketing",
+              "type": "link"
+            },
+            {
+              "label": "For Product Management",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "elements": {
+            "headings": [
+              "Salesforce",
+              "Mixpanel"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Mixpanel",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "product"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1392,
+              "wrapperWidthPx": 342
+            }
+          },
+          "controls": [
+            {
+              "label": "Mixpanel Track and analyze audience behavior in Mixpanel.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Smarter Stories, Every Month.",
+          "observation": "Shows 1 form fields. Exposes 1 recorded controls. Contains form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "product"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2065,
+              "wrapperWidthPx": 316
+            },
+            "mobile": {
+              "anchorY": 2758,
+              "wrapperWidthPx": 342
+            }
+          },
+          "elements": {
+            "media": [
+              "form"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Legal",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Enter your email",
+              "type": "email",
               "required": true
             }
           ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2109,
+          "mobileHeightPx": 2914
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.arcade.software/product/interactive-demo",
+            "type": "product",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://app.arcade.software/auth",
+            "type": "login",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://www.arcade.software/pricing",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.arcade.software/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://docs.arcade.software/kb/ai-video",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://www.arcade.software/integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://www.arcade.software/contact-sales",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          },
+          {
+            "url": "https://www.arcade.software/category/case-study",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "customers"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "deeper": {
+        "discovered": 31,
+        "attempts": [
+          {
+            "url": "https://www.arcade.software/pricing-interactive-demos",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://www.arcade.software/apps",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "apps"
+          },
+          {
+            "url": "https://www.arcade.software/integrations/product-hunt",
+            "type": "product",
+            "outcome": "verified",
+            "pageId": "integrations-product-hunt"
+          }
+        ]
+      }
+    }
+  }
 }

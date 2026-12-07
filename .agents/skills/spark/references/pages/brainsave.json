@@ -9,5 +9,115 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "investors",
+      "type": "content",
+      "url": "https://brainsave.ai/investors",
+      "title": "INVESTORS",
+      "summary": "Public content page with media section sections.",
+      "discoveredFrom": "https://brainsave.ai/",
+      "resolvedUrl": "https://brainsave.ai/investors/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 26,
+              "wrapperWidthPx": 1389
+            },
+            "mobile": {
+              "anchorY": 28,
+              "wrapperWidthPx": 338
+            }
+          },
+          "controls": [
+            {
+              "label": "ariaLabel",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual stage",
+          "observation": "Contains canvas. The landmark has a page anchor.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "content",
+            "canvas"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1800
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1688
+            }
+          },
+          "elements": {
+            "media": [
+              "canvas"
+            ]
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://brainsave.ai/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://brainsave.ai/investors",
+            "type": "content",
+            "outcome": "verified",
+            "resolvedUrl": "https://brainsave.ai/investors/",
+            "pageId": "investors"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

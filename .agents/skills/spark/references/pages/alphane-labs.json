@@ -9,5 +9,220 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contacts",
+      "type": "contact",
+      "url": "https://solutions.alphanelabs.com/contacts",
+      "title": "Contact us",
+      "summary": "Public contact page with call to action, content grid sections.",
+      "discoveredFrom": "https://solutions.alphanelabs.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Alphane Labs",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact us",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Call to action",
+          "locate": "Contact us",
+          "observation": "Shows 1 form fields.",
+          "bestFor": "Giving a reader a clear next action",
+          "tags": [
+            "cta",
+            "action"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 206,
+              "wrapperWidthPx": 255
+            },
+            "mobile": {
+              "anchorY": 149,
+              "wrapperWidthPx": 155
+            }
+          },
+          "fields": [
+            {
+              "label": "Name",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Our office ‍4122 Sorrento Valley Blvd., Ste. 101 San Diego, CA 92121 USA Ou",
+          "observation": "Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "contact"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "flex"
+            },
+            "mobile": {
+              "anchorY": 697,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "‍4122 Sorrento Valley Blvd., Ste. 101 San Diego, CA 92121 USA",
+              "type": "link"
+            },
+            {
+              "label": "info@matrixsensorsinc.com",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 8 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1488,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1456,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "Careers",
+              "type": "link"
+            },
+            {
+              "label": "About us",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Solutions",
+              "type": "link"
+            },
+            {
+              "label": "Linkedin",
+              "type": "link"
+            },
+            {
+              "label": "tubik",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2308,
+          "mobileHeightPx": 2056
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://solutions.alphanelabs.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://solutions.alphanelabs.com/contacts",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contacts"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

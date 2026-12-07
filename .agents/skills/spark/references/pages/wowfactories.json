@@ -9,5 +9,291 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "about-us",
+      "type": "about",
+      "url": "https://wowfactories.com/about-us",
+      "title": "About Us",
+      "summary": "Public about page with hero, media section, form sections.",
+      "discoveredFrom": "https://wowfactories.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "How To Buy",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Contact Us",
+              "type": "link"
+            },
+            {
+              "label": "Go to Mail",
+              "type": "link"
+            },
+            {
+              "label": "Go to Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Go to LinkedIn",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "We make tools that shape the way people make",
+          "observation": "Contains video.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 149,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 387,
+              "wrapperWidthPx": 347
+            }
+          },
+          "elements": {
+            "media": [
+              "video"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Media section",
+          "locate": "Visual section",
+          "observation": "Contains video, img.",
+          "bestFor": "Framing an embedded video or visual scene",
+          "tags": [
+            "media",
+            "visual",
+            "about",
+            "video",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 900,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 859,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "img"
+            ]
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Launched On",
+          "observation": "Shows 2 form fields. Contains video, form.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "about",
+            "video"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1585,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1511,
+              "wrapperWidthPx": 347
+            }
+          },
+          "elements": {
+            "media": [
+              "video",
+              "form"
+            ]
+          },
+          "fields": [
+            {
+              "label": "Name*",
+              "type": "text",
+              "required": true
+            },
+            {
+              "label": "Email*",
+              "type": "email",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 14 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1969,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 2254,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Home",
+              "type": "link"
+            },
+            {
+              "label": "How To Buy",
+              "type": "link"
+            },
+            {
+              "label": "About Us",
+              "type": "link"
+            },
+            {
+              "label": "Contact Us",
+              "type": "link"
+            },
+            {
+              "label": "FAQ",
+              "type": "link"
+            },
+            {
+              "label": "T&C",
+              "type": "link"
+            },
+            {
+              "label": "Privacy Policy",
+              "type": "link"
+            },
+            {
+              "label": "WowFactories PTE. LTD. 42 Jalan Bumbong, Singapore 739927",
+              "type": "link"
+            },
+            {
+              "label": "Press Kit",
+              "type": "link"
+            },
+            {
+              "label": "Go to mail",
+              "type": "link"
+            },
+            {
+              "label": "Go to Instagram",
+              "type": "link"
+            },
+            {
+              "label": "Go to LinkedIn",
+              "type": "link"
+            },
+            {
+              "label": "Minds&Mediums",
+              "type": "link"
+            },
+            {
+              "label": "Everything Flow",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2239,
+          "mobileHeightPx": 2602
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://wowfactories.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://wowfactories.com/about-us",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "about-us"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

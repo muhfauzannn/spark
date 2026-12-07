@@ -3,11 +3,57 @@
   "reviewedOn": "2026-12-08",
   "access": {
     "login": {
-      "status": "not-reviewed"
+      "status": "blocked",
+      "url": "https://webflow.com/login"
     },
     "signup": {
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://webflow.com/",
+            "type": "showcase",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://webflow.com/login",
+            "type": "login",
+            "outcome": "blocked",
+            "httpStatus": 403
+          },
+          {
+            "url": "https://webflow.com/pricing",
+            "type": "pricing",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://webflow.com/company/about",
+            "type": "about",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

@@ -188,9 +188,7 @@
             },
             "mobile": {
               "anchorY": 0,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -209,16 +207,55 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Developers"
+              "label": "Developers",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -236,7 +273,7 @@
           "layout": {
             "desktop": {
               "anchorY": 158,
-              "wrapperWidthPx": 540
+              "wrapperWidthPx": 460
             },
             "mobile": {
               "anchorY": 92,
@@ -259,9 +296,7 @@
           "layout": {
             "desktop": {
               "anchorY": 378,
-              "wrapperWidthPx": 848,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 332
             },
             "mobile": {
               "anchorY": 323,
@@ -270,7 +305,8 @@
           },
           "elements": {
             "headings": [
-              "Partner pricing. Everything you need to deploy wallet…"
+              "Partner pricing. Everything you need to deploy wallet…",
+              "Partner pricing. Everything you need to deploy wallet credentials for your channel or customers."
             ],
             "links": [
               "Sign up today",
@@ -288,7 +324,126 @@
               "label": "Per credential",
               "required": false
             }
+          ],
+          "controls": [
+            {
+              "label": "Sign up today",
+              "type": "link"
+            }
           ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Partner pricing. Everything you need to deploy wallet credentials for your channel or customers.",
+          "observation": "Groups 1 supporting headings or labels. Exposes 2 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 378,
+              "wrapperWidthPx": 848,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 869,
+              "wrapperWidthPx": 382
+            }
+          },
+          "elements": {
+            "headings": [
+              "Self serve. Everything you need to stand up wallet credentials in under 30 days."
+            ]
+          },
+          "controls": [
+            {
+              "label": "Sign up today",
+              "type": "link"
+            },
+            {
+              "label": "Book a demo",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Prices",
+          "observation": "Groups 3 supporting headings or labels. Shows 1 form fields. Exposes 2 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1079,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 1640,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "headings": [
+              "Employee badges",
+              "Multi-family",
+              "Hotel keys"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Contact us",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Per credential",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Dozens of systems and readers are compatible today.",
+          "observation": "Contains img. A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "pricing",
+            "img"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 1439,
+              "wrapperWidthPx": 390,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          }
         },
         {
           "region": "main",
@@ -325,40 +480,52 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "How do guest passes work?"
+              "label": "How do guest passes work?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Can I reuse a credential?"
+              "label": "Can I reuse a credential?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Can I pay on a monthly basis?"
+              "label": "Can I pay on a monthly basis?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "What payment methods do you accept?"
+              "label": "What payment methods do you accept?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Can I pay on net 30, net 45 or net 60 terms?"
+              "label": "Can I pay on net 30, net 45 or net 60 terms?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "How secure is your system?"
+              "label": "How secure is your system?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Does AccessGrid work with my existing reader deployment?"
+              "label": "Does AccessGrid work with my existing reader deployment?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Does Accessgrid work with MIFARE Classic?"
+              "label": "Does Accessgrid work with MIFARE Classic?",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Have a large employee base?"
+              "label": "Have a large employee base?",
+              "type": "button"
+            },
+            {
+              "label": "accessgrid.com/terms",
+              "type": "link"
+            },
+            {
+              "label": "Read about our security",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
             }
           ]
         },
@@ -380,7 +547,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4252,
+              "anchorY": 4276,
               "wrapperWidthPx": 390
             }
           },
@@ -390,7 +557,17 @@
               "Get started",
               "Contact sales"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -410,7 +587,7 @@
               "wrapperWidthPx": 1440
             },
             "mobile": {
-              "anchorY": 4480,
+              "anchorY": 4504,
               "wrapperWidthPx": 390
             }
           },
@@ -427,10 +604,74 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 4315,
+          "mobileHeightPx": 5145
+        }
+      }
     },
     {
       "id": "landing",
@@ -480,12 +721,48 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Developers"
+              "label": "Developers",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -519,7 +796,17 @@
             "present": [
               "images"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "See how it works",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -537,8 +824,8 @@
             "desktop": {
               "anchorY": 732,
               "wrapperWidthPx": 1440,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "innerColumns": 5,
+              "innerDisplay": "grid"
             },
             "mobile": {
               "anchorY": 545,
@@ -554,8 +841,25 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "View our integrations",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "See how it works",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -596,13 +900,26 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "fields": [
             {
-              "type": "text",
               "label": "Search readers",
+              "type": "text",
               "required": false
+            }
+          ],
+          "controls": [
+            {
+              "label": "View all readers",
+              "type": "link"
+            },
+            {
+              "label": "View customer stories",
+              "type": "link"
             }
           ]
         },
@@ -623,9 +940,7 @@
           "layout": {
             "desktop": {
               "anchorY": 2282,
-              "wrapperWidthPx": 1436,
-              "innerColumns": 4,
-              "innerDisplay": "grid"
+              "wrapperWidthPx": 1436
             },
             "mobile": {
               "anchorY": 3165,
@@ -637,36 +952,39 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
             {
-              "type": "tab",
-              "label": "Corporate ID"
+              "label": "Corporate ID",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Multifamily"
+              "label": "Multifamily",
+              "type": "tab"
             },
             {
-              "type": "tab",
-              "label": "Hospitality"
+              "label": "Hospitality",
+              "type": "tab"
             },
             {
-              "type": "button",
-              "label": "Expand at your pace."
+              "label": "Expand at your pace.",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Identity integrated."
+              "label": "Identity integrated.",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Mobile is additive."
+              "label": "Mobile is additive.",
+              "type": "button"
             },
             {
-              "type": "button",
-              "label": "Biometrics on device."
+              "label": "Biometrics on device.",
+              "type": "button"
             }
           ]
         },
@@ -685,7 +1003,7 @@
           "layout": {
             "desktop": {
               "anchorY": 3570,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 427
             },
             "mobile": {
               "anchorY": 4382,
@@ -697,7 +1015,13 @@
             "links": [
               "Read customer stories"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read customer stories",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -732,8 +1056,21 @@
             ],
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Read case study",
+              "type": "link"
+            },
+            {
+              "label": "Read customer stories",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -758,9 +1095,7 @@
             },
             "mobile": {
               "anchorY": 5080,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "anchor": "api-title-d",
@@ -771,6 +1106,9 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
           },
           "controls": [
@@ -795,8 +1133,36 @@
               "label": "5. Deploy your credentials to your users!"
             },
             {
-              "type": "button",
-              "label": "Play Icon’s pre-launch video"
+              "label": "Play Icon’s pre-launch video",
+              "type": "button"
+            },
+            {
+              "label": "Choose your reader",
+              "type": "link"
+            },
+            {
+              "label": "1. Create a card template",
+              "type": "button"
+            },
+            {
+              "label": "2. Select & configure your reader",
+              "type": "button"
+            },
+            {
+              "label": "3. Integrate your access control system",
+              "type": "button"
+            },
+            {
+              "label": "4. Collect pre-launch material",
+              "type": "button"
+            },
+            {
+              "label": "5. Deploy your credentials to your users!",
+              "type": "button"
+            },
+            {
+              "label": "Read case study",
+              "type": "link"
             }
           ]
         },
@@ -828,6 +1194,9 @@
           "elements": {
             "present": [
               "images"
+            ],
+            "media": [
+              "img"
             ]
           }
         },
@@ -858,7 +1227,13 @@
             "links": [
               "View status page"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "View status page",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -902,7 +1277,29 @@
             "present": [
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "See all",
+              "type": "link"
+            },
+            {
+              "label": "K-12 Access Control Market Report",
+              "type": "link"
+            },
+            {
+              "label": "We're making 2027 free for all customers",
+              "type": "link"
+            },
+            {
+              "label": "About page re-design",
+              "type": "link"
+            },
+            {
+              "label": "We now support Pass Balances",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -932,7 +1329,17 @@
               "Get started",
               "Contact sales"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -969,10 +1376,74 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 8881,
+          "mobileHeightPx": 12175
+        }
+      }
     },
     {
       "id": "docs",
@@ -1003,9 +1474,7 @@
             },
             "mobile": {
               "anchorY": 0,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1025,12 +1494,48 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Developers"
+              "label": "Developers",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -1051,11 +1556,11 @@
           "layout": {
             "desktop": {
               "anchorY": 158,
-              "wrapperWidthPx": 1008
+              "wrapperWidthPx": 332
             },
             "mobile": {
               "anchorY": 108,
-              "wrapperWidthPx": 358
+              "wrapperWidthPx": 307
             }
           },
           "fields": [
@@ -1196,6 +1701,33 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "Authentication",
+          "observation": "Exposes 1 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 508,
+              "wrapperWidthPx": 628
+            },
+            "mobile": {
+              "anchorY": 497,
+              "wrapperWidthPx": 207
+            }
+          },
+          "controls": [
+            {
+              "label": "API keys page in the AccessGrid console",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
           "type": "Technical guide",
           "locate": "Rate Limits",
           "observation": "This section exposes lists.",
@@ -1212,7 +1744,7 @@
             },
             "mobile": {
               "anchorY": 2325,
-              "wrapperWidthPx": 205
+              "wrapperWidthPx": 207
             }
           },
           "anchor": "rate-limits",
@@ -1240,7 +1772,7 @@
               "wrapperWidthPx": 1008
             },
             "mobile": {
-              "anchorY": 3497,
+              "anchorY": 3473,
               "wrapperWidthPx": 390
             }
           },
@@ -1258,9 +1790,66 @@
               "images",
               "lists"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2542,
+          "mobileHeightPx": 3965
+        }
+      }
     },
     {
       "id": "integrations",
@@ -1286,12 +1875,12 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 0,
-              "wrapperWidthPx": 1440
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 0,
-              "wrapperWidthPx": 390
+              "anchorY": 8,
+              "wrapperWidthPx": 374
             }
           },
           "elements": {
@@ -1313,116 +1902,145 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Developers"
+              "label": "Developers",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Back to menu",
+              "type": "button"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "API Documentation Everything you need to interact with AccessGrid via API.",
+              "type": "link"
             }
           ]
         },
         {
           "region": "main",
-          "type": "Hero",
-          "locate": "Integrations",
-          "observation": "This section exposes its heading and surrounding layout.",
-          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "type": "Content group",
+          "locate": "Guides",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
           "tags": [
-            "hero",
-            "headline",
-            "primary actions",
+            "content",
             "integrations"
           ],
           "layout": {
             "desktop": {
-              "anchorY": 228,
-              "wrapperWidthPx": 1440
+              "anchorY": 1044,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 92,
-              "wrapperWidthPx": 390
+              "anchorY": 1116,
+              "wrapperWidthPx": 428
             }
-          }
+          },
+          "elements": {
+            "headings": [
+              "Tools"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
-          "type": "Integration directory",
-          "locate": "Readers Use any Apple Wallet capable reader.",
-          "observation": "This section exposes links including HID, Farpointe Data, Dot Origin and images, lists.",
-          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "type": "Editorial section",
+          "locate": "Tools",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
           "tags": [
-            "connectors",
-            "directory",
+            "editorial",
             "integrations"
           ],
           "layout": {
             "desktop": {
-              "anchorY": 439,
-              "wrapperWidthPx": 1216,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 1130,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 270,
-              "wrapperWidthPx": 342,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 1220,
+              "wrapperWidthPx": 374
             }
           },
-          "anchor": "readers",
-          "elements": {
-            "links": [
-              "HID",
-              "Farpointe Data",
-              "Dot Origin",
-              "Elatec",
-              "+20 readers"
-            ],
-            "present": [
-              "images",
-              "lists"
-            ]
-          }
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
-          "type": "Integration directory",
-          "locate": "Delivery Simple methods for pass delivery.",
-          "observation": "This section exposes links including Twilio, SendGrid, SMTP2GO and images, lists.",
-          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "type": "Work gallery",
+          "locate": "Case studies",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
           "tags": [
-            "connectors",
-            "directory",
-            "integrations"
+            "work",
+            "portfolio",
+            "gallery"
           ],
           "layout": {
             "desktop": {
-              "anchorY": 944,
-              "wrapperWidthPx": 1216,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 1380,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 770,
-              "wrapperWidthPx": 342,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 1488,
+              "wrapperWidthPx": 374
             }
           },
-          "anchor": "delivery",
-          "elements": {
-            "links": [
-              "Twilio",
-              "SendGrid",
-              "SMTP2GO",
-              "Postmark"
-            ],
-            "present": [
-              "images",
-              "lists"
-            ]
-          }
+          "controls": [
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1468,9 +2086,64 @@
         },
         {
           "region": "main",
+          "type": "Editorial section",
+          "locate": "API Documentation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1647,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1755,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Read docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Integrations",
+          "observation": "This section exposes its heading and surrounding layout.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "hero",
+            "headline",
+            "primary actions",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2089,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2197,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "Readers Use any Apple Wallet capable reader."
+            ]
+          }
+        },
+        {
+          "region": "main",
           "type": "Integration directory",
-          "locate": "Authentication Connect your identity provider of choice.",
-          "observation": "This section exposes links including Rippling, Google, Microsoft Entra and images, lists.",
+          "locate": "Readers Use any Apple Wallet capable reader.",
+          "observation": "This section exposes links including HID, Farpointe Data, Dot Origin and images, lists.",
           "bestFor": "Helping visitors identify supported tools or connector options.",
           "tags": [
             "connectors",
@@ -1479,32 +2152,117 @@
           ],
           "layout": {
             "desktop": {
-              "anchorY": 2170,
-              "wrapperWidthPx": 1216,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 2185,
+              "wrapperWidthPx": 1424
             },
             "mobile": {
-              "anchorY": 1770,
-              "wrapperWidthPx": 342,
-              "innerColumns": 2,
-              "innerDisplay": "grid"
+              "anchorY": 2311,
+              "wrapperWidthPx": 374
             }
           },
-          "anchor": "authentication",
+          "anchor": "readers",
           "elements": {
             "links": [
-              "Rippling",
-              "Google",
-              "Microsoft Entra",
-              "Okta",
-              "Gusto"
+              "HID",
+              "Farpointe Data",
+              "Dot Origin",
+              "Elatec",
+              "+20 readers"
             ],
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
             ]
-          }
+          },
+          "controls": [
+            {
+              "label": "HID",
+              "type": "link"
+            },
+            {
+              "label": "Farpointe Data",
+              "type": "link"
+            },
+            {
+              "label": "Dot Origin",
+              "type": "link"
+            },
+            {
+              "label": "Elatec",
+              "type": "link"
+            },
+            {
+              "label": "+20 readers",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Delivery Simple methods for pass delivery.",
+          "observation": "This section exposes links including Twilio, SendGrid, SMTP2GO and images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2855,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3097,
+              "wrapperWidthPx": 374
+            }
+          },
+          "anchor": "delivery",
+          "elements": {
+            "links": [
+              "Twilio",
+              "SendGrid",
+              "SMTP2GO",
+              "Postmark"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Twilio",
+              "type": "link"
+            },
+            {
+              "label": "SendGrid",
+              "type": "link"
+            },
+            {
+              "label": "SMTP2GO",
+              "type": "link"
+            },
+            {
+              "label": "Postmark",
+              "type": "link"
+            },
+            {
+              "label": "Elatec",
+              "type": "link"
+            },
+            {
+              "label": "+20 readers",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "main",
@@ -1534,6 +2292,140 @@
               "Contact sales"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Access control systems Integrate with every access control system.",
+          "observation": "Exposes 10 recorded controls. Contains img. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3579,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4026,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "PDK",
+              "type": "link"
+            },
+            {
+              "label": "Millennium",
+              "type": "link"
+            },
+            {
+              "label": "Lenel S2",
+              "type": "link"
+            },
+            {
+              "label": "DMP",
+              "type": "link"
+            },
+            {
+              "label": "CDVI",
+              "type": "link"
+            },
+            {
+              "label": "Avigilon",
+              "type": "link"
+            },
+            {
+              "label": "Genetec",
+              "type": "link"
+            },
+            {
+              "label": "ZKTeco",
+              "type": "link"
+            },
+            {
+              "label": "SMTP2GO",
+              "type": "link"
+            },
+            {
+              "label": "Postmark",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integration directory",
+          "locate": "Authentication Connect your identity provider of choice.",
+          "observation": "This section exposes links including Rippling, Google, Microsoft Entra and images, lists.",
+          "bestFor": "Helping visitors identify supported tools or connector options.",
+          "tags": [
+            "connectors",
+            "directory",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 6455,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 7289,
+              "wrapperWidthPx": 374
+            }
+          },
+          "anchor": "authentication",
+          "elements": {
+            "links": [
+              "Rippling",
+              "Google",
+              "Microsoft Entra",
+              "Okta",
+              "Gusto"
+            ],
+            "present": [
+              "images",
+              "lists"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Rippling",
+              "type": "link"
+            },
+            {
+              "label": "Google",
+              "type": "link"
+            },
+            {
+              "label": "Microsoft Entra",
+              "type": "link"
+            },
+            {
+              "label": "Okta",
+              "type": "link"
+            },
+            {
+              "label": "Gusto",
+              "type": "link"
+            },
+            {
+              "label": "ZKTeco",
+              "type": "link"
+            }
+          ]
         },
         {
           "region": "footer",
@@ -1573,7 +2465,14 @@
             ]
           }
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7203,
+          "mobileHeightPx": 8065
+        }
+      }
     },
     {
       "id": "resources",
@@ -1604,9 +2503,7 @@
             },
             "mobile": {
               "anchorY": 0,
-              "wrapperWidthPx": 390,
-              "innerColumns": 2,
-              "innerDisplay": "flex"
+              "wrapperWidthPx": 390
             }
           },
           "elements": {
@@ -1629,12 +2526,48 @@
           },
           "controls": [
             {
-              "type": "button",
-              "label": "Developers"
+              "label": "Developers",
+              "type": "button"
             },
             {
               "type": "disclosure",
               "label": "Menu"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
             }
           ]
         },
@@ -2159,7 +3092,7 @@
           "layout": {
             "desktop": {
               "anchorY": 4308,
-              "wrapperWidthPx": 1440
+              "wrapperWidthPx": 640
             },
             "mobile": {
               "anchorY": 5193,
@@ -2202,10 +3135,2297 @@
             "present": [
               "images",
               "lists"
+            ],
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5122,
+          "mobileHeightPx": 5998
+        }
+      }
+    },
+    {
+      "id": "case-studies",
+      "type": "customers",
+      "url": "https://accessgrid.com/case-studies",
+      "title": "Case studies Our customers stories are the only ones that matter",
+      "summary": "Public customers page with content group, editorial section, work gallery sections.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to menu",
+              "type": "button"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "Developers",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "API Documentation Everything you need to interact with AccessGrid via API.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Guides",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1044,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1116,
+              "wrapperWidthPx": 428
+            }
+          },
+          "elements": {
+            "headings": [
+              "Tools"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tools",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1220,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Case studies",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1380,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1488,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "API Documentation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1647,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1755,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Read docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Partnering with you to deliver outcomes that matter",
+          "observation": "The visible landmark starts around y=2145 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2145,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2253,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Average time to go live",
+          "observation": "The visible landmark starts around y=2377 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2377,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2559,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Average number of credentials issued",
+          "observation": "Groups 1 supporting headings or labels.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2807,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2989,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "headings": [
+              "AccessGrid empowers organizations across industries to turn smartphones into secure digital keys"
             ]
           }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "AccessGrid empowers organizations across industries to turn smartphones into secure digital keys",
+          "observation": "The visible landmark starts around y=2893 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2893,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3103,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Corporate Quicknode deployed AccessGrid to modernize physical access across",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3021,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3397,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Corporate Badgepass needed a modernized credential issuance backend that co",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3393,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3787,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Multifamily ICON South Beach replaced its frustrating Bluetooth credentials",
+          "observation": "Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3765,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4177,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Read case study",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Mobile credentials. Zero complexity.",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "customers"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4310,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4758,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4398,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 4846,
+              "wrapperWidthPx": 374
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
         }
-      ]
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 5075,
+          "mobileHeightPx": 5523
+        }
+      }
+    },
+    {
+      "id": "tools",
+      "type": "docs",
+      "url": "https://accessgrid.com/tools",
+      "title": "Tools Our resources include the bit format comparison and NFC access control guides",
+      "summary": "Public docs page with content group, editorial section, work gallery sections.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to menu",
+              "type": "button"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "Developers",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "API Documentation Everything you need to interact with AccessGrid via API.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Guides",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1044,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1116,
+              "wrapperWidthPx": 428
+            }
+          },
+          "elements": {
+            "headings": [
+              "Tools"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tools",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1220,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Case studies",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1380,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1488,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "API Documentation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1647,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1755,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Read docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tools to get you up and running",
+          "observation": "The visible landmark starts around y=2049 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2049,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2157,
+              "wrapperWidthPx": 374
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "9:41 9:41 Name Alex Morgan Card art preview. See how your card art looks in",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "docs"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 2304,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "9:41 9:41 Name Alex Morgan Card art preview. See how your card art looks in Apple Wallet and Goo",
+              "type": "link"
+            },
+            {
+              "label": "101110011011000011111111111110110110001011110111111111111110110110001010111001101100001111111111",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 2297,
+          "mobileHeightPx": 2496
+        }
+      }
+    },
+    {
+      "id": "pricing-multi-family",
+      "type": "pricing",
+      "url": "https://accessgrid.com/pricing/multi-family",
+      "title": "Multi-family keys",
+      "summary": "Public pricing page with content group, editorial section, work gallery, pricing sections.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 11 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 8,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 8,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Back to menu",
+              "type": "button"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            },
+            {
+              "label": "Developers",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "API Documentation Everything you need to interact with AccessGrid via API.",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Content group",
+          "locate": "Guides",
+          "observation": "Groups 1 supporting headings or labels. Exposes 1 recorded controls.",
+          "bestFor": "Grouping related items under a shared heading",
+          "tags": [
+            "content",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1044,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1116,
+              "wrapperWidthPx": 428
+            }
+          },
+          "elements": {
+            "headings": [
+              "Tools"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Tools",
+          "observation": "Exposes 2 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1130,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1220,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Work gallery",
+          "locate": "Case studies",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Showing multiple projects and their supporting visuals",
+          "tags": [
+            "work",
+            "portfolio",
+            "gallery"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1380,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1488,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "API Documentation",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1647,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1755,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Read docs",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Fair pricing that grows with your business",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1789,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 1897,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Card template fee $299/mo How many templates do you need? 1 Per HID pass $7",
+          "observation": "Shows 3 form fields. Exposes 6 recorded controls.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2006,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2114,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Summary",
+              "type": "button"
+            },
+            {
+              "label": "Get started today",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family",
+              "type": "link"
+            }
+          ],
+          "fields": [
+            {
+              "label": "How many templates do you need?",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "0",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "500",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 7 recorded controls.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2654,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 2762,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Does Accessgrid work with MIFARE Classic?",
+              "type": "button"
+            },
+            {
+              "label": "Does AccessGrid work with my existing reader deployment?",
+              "type": "button"
+            },
+            {
+              "label": "Can I pay on a monthly basis?",
+              "type": "button"
+            },
+            {
+              "label": "How secure is your system?",
+              "type": "button"
+            },
+            {
+              "label": "How does support work?",
+              "type": "button"
+            },
+            {
+              "label": "Have a large employee base?",
+              "type": "button"
+            },
+            {
+              "label": "Get started today",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 12 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3343,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 3739,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3932,
+          "mobileHeightPx": 4328
+        }
+      }
+    },
+    {
+      "id": "pricing-hotel",
+      "type": "pricing",
+      "url": "https://accessgrid.com/pricing/hotel",
+      "title": "Hotel keys",
+      "summary": "Public pricing page with pricing, form, faq sections.",
+      "discoveredFrom": "https://accessgrid.com/about",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Developers",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Fair pricing that grows with your business",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 132,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Card template fee $499/mo How many templates do you need? 1 Per DESFire pas",
+          "observation": "Shows 2 form fields. Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 408,
+              "wrapperWidthPx": 1008,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 344,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started today",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family",
+              "type": "link"
+            },
+            {
+              "label": "Summary",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "How many templates do you need?",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "1000",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 930,
+              "wrapperWidthPx": 1008,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1151,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Does Accessgrid work with MIFARE Classic?",
+              "type": "button"
+            },
+            {
+              "label": "Does AccessGrid work with my existing reader deployment?",
+              "type": "button"
+            },
+            {
+              "label": "Can I pay on a monthly basis?",
+              "type": "button"
+            },
+            {
+              "label": "How secure is your system?",
+              "type": "button"
+            },
+            {
+              "label": "How does support work?",
+              "type": "button"
+            },
+            {
+              "label": "Have a large employee base?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 12 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1410,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 1807,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1786,
+          "mobileHeightPx": 2299
+        }
+      }
+    },
+    {
+      "id": "integrations-pdk",
+      "type": "integrations",
+      "url": "https://accessgrid.com/integrations/pdk",
+      "title": "Integrations",
+      "summary": "Public integrations page with integrations, editorial section, faq sections.",
+      "discoveredFrom": "https://accessgrid.com/docs",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Developers",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Integrations",
+          "locate": "Seamless integration with PDK access control systems.",
+          "observation": "Exposes 2 recorded controls. Contains iframe, img.",
+          "bestFor": "Presenting tools, partners or product connections",
+          "tags": [
+            "integrations",
+            "extensions",
+            "iframe",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 236,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 148,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "iframe",
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Get started today",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "We make it easy to issue and manage NFC keys for Apple and Google Wallet via API for startups, a",
+          "observation": "The visible landmark starts around y=901 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 901,
+              "wrapperWidthPx": 640
+            },
+            "mobile": {
+              "anchorY": 708,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 9 recorded controls. A rendered group arranges content in columns. The landmark has a page anchor.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1918,
+              "wrapperWidthPx": 1436,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 2279,
+              "wrapperWidthPx": 386
+            }
+          },
+          "controls": [
+            {
+              "label": "Can I use this with my PDK readers?",
+              "type": "button"
+            },
+            {
+              "label": "How do users install a NFC key / pass / badge on their device?",
+              "type": "button"
+            },
+            {
+              "label": "Do AccessGrid credentials work even if the phone is dead?",
+              "type": "button"
+            },
+            {
+              "label": "Does AccessGrid work with mobile device management?",
+              "type": "button"
+            },
+            {
+              "label": "How do I choose my facility code and card number?",
+              "type": "button"
+            },
+            {
+              "label": "How long does it take for a card template to be ready and approved by Apple?",
+              "type": "button"
+            },
+            {
+              "label": "How can I delete a credential?",
+              "type": "button"
+            },
+            {
+              "label": "Can unlinked credentials be re-issued?",
+              "type": "button"
+            },
+            {
+              "label": "Do unlink and delete calls completely remove passes from end users wallets?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Mobile credentials. Zero complexity.",
+          "observation": "Exposes 2 recorded controls. The landmark has a page anchor.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "integrations"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 2806,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3315,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Contact sales",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 13 recorded controls. Contains img.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 3170,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 3543,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Contact",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 3748,
+          "mobileHeightPx": 4184
+        }
+      }
+    },
+    {
+      "id": "pricing-partners",
+      "type": "pricing",
+      "url": "https://accessgrid.com/pricing/partners",
+      "title": "Partner pricing",
+      "summary": "Public pricing page with pricing, form, faq sections.",
+      "discoveredFrom": "https://accessgrid.com/case-studies",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "Exposes 10 recorded controls.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Developers",
+              "type": "button"
+            },
+            {
+              "label": "Pricing",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Guides Learn, create, innovate: Step-by-step access control & NFC tutorials",
+              "type": "link"
+            },
+            {
+              "label": "Tools Our resources include the bit format comparison and NFC access control guides",
+              "type": "link"
+            },
+            {
+              "label": "Case studies Our customers stories are the only ones that matter",
+              "type": "link"
+            },
+            {
+              "label": "Read docs",
+              "type": "link"
+            },
+            {
+              "label": "Sign in",
+              "type": "link"
+            },
+            {
+              "label": "Get started",
+              "type": "link"
+            },
+            {
+              "label": "Menu",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Pricing",
+          "locate": "Fair pricing that grows with your business",
+          "observation": "Exposes 4 recorded controls.",
+          "bestFor": "Presenting plans, tiers or billing choices",
+          "tags": [
+            "pricing",
+            "comparison"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 158,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 132,
+              "wrapperWidthPx": 358
+            }
+          },
+          "controls": [
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "Card template fee $49/mo How many templates do you need? 1 Per HID pass $6-",
+          "observation": "Shows 2 form fields. Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "pricing"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 408,
+              "wrapperWidthPx": 1008,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 344,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Get started today",
+              "type": "link"
+            },
+            {
+              "label": "Partners",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family",
+              "type": "link"
+            },
+            {
+              "label": "Summary",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "How many templates do you need?",
+              "type": "range",
+              "required": false
+            },
+            {
+              "label": "1000",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "FAQ",
+          "locate": "Frequently asked questions",
+          "observation": "Exposes 6 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Answering common questions about the page topic",
+          "tags": [
+            "questions",
+            "disclosure"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1082,
+              "wrapperWidthPx": 1008,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            },
+            "mobile": {
+              "anchorY": 1399,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Does Accessgrid work with MIFARE Classic?",
+              "type": "button"
+            },
+            {
+              "label": "Does AccessGrid work with my existing reader deployment?",
+              "type": "button"
+            },
+            {
+              "label": "Can I pay on a monthly basis?",
+              "type": "button"
+            },
+            {
+              "label": "How secure is your system?",
+              "type": "button"
+            },
+            {
+              "label": "How does support work?",
+              "type": "button"
+            },
+            {
+              "label": "Have a large employee base?",
+              "type": "button"
+            }
+          ]
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "Exposes 12 recorded controls.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1562,
+              "wrapperWidthPx": 1008
+            },
+            "mobile": {
+              "anchorY": 2055,
+              "wrapperWidthPx": 390
+            }
+          },
+          "controls": [
+            {
+              "label": "Documentation",
+              "type": "link"
+            },
+            {
+              "label": "Guides",
+              "type": "link"
+            },
+            {
+              "label": "Tools",
+              "type": "link"
+            },
+            {
+              "label": "Employee badges",
+              "type": "link"
+            },
+            {
+              "label": "Multi-family keys",
+              "type": "link"
+            },
+            {
+              "label": "Hotel keys",
+              "type": "link"
+            },
+            {
+              "label": "Partner pricing",
+              "type": "link"
+            },
+            {
+              "label": "Integrations",
+              "type": "link"
+            },
+            {
+              "label": "Case studies",
+              "type": "link"
+            },
+            {
+              "label": "About",
+              "type": "link"
+            },
+            {
+              "label": "Follow on X",
+              "type": "link"
+            },
+            {
+              "label": "LinkedIn",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 1938,
+          "mobileHeightPx": 2547
+        }
+      }
     }
-  ]
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://accessgrid.com/about",
+            "type": "about",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://accessgrid.com/users/sign_in",
+            "type": "login",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://accessgrid.com/signup",
+            "type": "signup",
+            "outcome": "other-page"
+          },
+          {
+            "url": "https://accessgrid.com/pricing",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing"
+          },
+          {
+            "url": "https://accessgrid.com/",
+            "type": "landing",
+            "outcome": "verified",
+            "pageId": "landing"
+          },
+          {
+            "url": "https://accessgrid.com/docs",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "docs"
+          },
+          {
+            "url": "https://accessgrid.com/integrations",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations"
+          },
+          {
+            "url": "https://accessgrid.com/changelog",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "resources"
+          }
+        ]
+      },
+      "linked": {
+        "discovered": 7,
+        "attempts": [
+          {
+            "url": "https://accessgrid.com/pricing/employee-badges",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://accessgrid.com/case-studies",
+            "type": "customers",
+            "outcome": "verified",
+            "pageId": "case-studies"
+          },
+          {
+            "url": "https://accessgrid.com/guides",
+            "type": "resources",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://accessgrid.com/tools",
+            "type": "docs",
+            "outcome": "verified",
+            "pageId": "tools"
+          },
+          {
+            "url": "https://accessgrid.com/pricing/multi-family",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing-multi-family"
+          },
+          {
+            "url": "https://accessgrid.com/pricing/hotel",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing-hotel"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 22,
+        "attempts": [
+          {
+            "url": "https://accessgrid.com/signup/step/1",
+            "type": "signup",
+            "outcome": "other-page"
+          },
+          {
+            "url": "https://accessgrid.com/pricing/multi-family",
+            "type": "pricing",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          },
+          {
+            "url": "https://accessgrid.com/integrations/pdk",
+            "type": "integrations",
+            "outcome": "verified",
+            "pageId": "integrations-pdk"
+          },
+          {
+            "url": "https://accessgrid.com/pricing/partners",
+            "type": "pricing",
+            "outcome": "verified",
+            "pageId": "pricing-partners"
+          }
+        ]
+      }
+    }
+  }
 }

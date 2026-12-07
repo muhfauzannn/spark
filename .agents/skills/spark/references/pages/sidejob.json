@@ -9,5 +9,168 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "contact",
+      "type": "contact",
+      "url": "https://www.itsasidejob.com/contact",
+      "title": "Talk to us",
+      "summary": "Public contact page with form sections.",
+      "discoveredFrom": "https://www.itsasidejob.com/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "let's hear what you've got.",
+          "observation": "Shows 6 form fields. Exposes 1 recorded controls. Contains img.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact",
+            "img"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 173,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 218,
+              "wrapperWidthPx": 390
+            }
+          },
+          "elements": {
+            "media": [
+              "img"
+            ]
+          },
+          "controls": [
+            {
+              "label": "Book a call",
+              "type": "button"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Select just an idea concept in progress concept locked ready to produce",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "Select campaign film photography content event / activation something else",
+              "type": "select-one",
+              "required": true
+            },
+            {
+              "label": "Select the whole thing creative + production production crew casting not sure yet",
+              "type": "select-one",
+              "required": false
+            },
+            {
+              "label": "where does it need to happen?",
+              "type": "text",
+              "required": false
+            },
+            {
+              "label": "when do you need it?",
+              "type": "date",
+              "required": false
+            },
+            {
+              "label": "Select under €25k €25–50k €50–100k €100–200k €200k+ not sure yet",
+              "type": "select-one",
+              "required": true
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Form",
+          "locate": "About the job where are you at?* Select just an idea concept in progress co",
+          "observation": "Shows 1 form fields.",
+          "bestFor": "Collecting information with visible labels and controls",
+          "tags": [
+            "form",
+            "contact"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 699,
+              "wrapperWidthPx": 335
+            }
+          },
+          "fields": [
+            {
+              "label": "Select just an idea concept in progress concept locked ready to produce",
+              "type": "select-one",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.itsasidejob.com/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://www.itsasidejob.com/contact",
+            "type": "contact",
+            "outcome": "verified",
+            "pageId": "contact"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 0,
+        "attempts": []
+      }
+    }
+  }
 }

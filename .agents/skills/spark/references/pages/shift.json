@@ -9,5 +9,94 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "explorations-t-rex-leather",
+      "type": "work",
+      "url": "https://shift.vml.dev/explorations/t-rex-leather",
+      "title": "See our latest work",
+      "summary": "Public work page with hero sections.",
+      "discoveredFrom": "https://shift.vml.dev/",
+      "resolvedUrl": "https://shift.vml.dev/explorations/t-rex-leather/",
+      "sections": [
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "T-Rex Leather",
+          "observation": "Exposes 1 recorded controls.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 47,
+              "wrapperWidthPx": 1424
+            },
+            "mobile": {
+              "anchorY": 47,
+              "wrapperWidthPx": 374
+            }
+          },
+          "controls": [
+            {
+              "label": "[ - Close ]",
+              "type": "link"
+            }
+          ]
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 900,
+          "mobileHeightPx": 844
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://shift.vml.dev/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://shift.vml.dev/explorations/t-rex-leather",
+            "type": "work",
+            "outcome": "verified",
+            "resolvedUrl": "https://shift.vml.dev/explorations/t-rex-leather/",
+            "pageId": "explorations-t-rex-leather"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://shift.vml.dev/explorations",
+            "type": "case-study",
+            "outcome": "unavailable",
+            "failure": "timeout"
+          }
+        ]
+      }
+    }
+  }
 }

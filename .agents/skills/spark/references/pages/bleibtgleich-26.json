@@ -9,5 +9,240 @@
       "status": "not-reviewed"
     }
   },
-  "pages": []
+  "pages": [
+    {
+      "id": "work",
+      "type": "work",
+      "url": "https://bleibtgleich.dev/work",
+      "title": "2WorkWork",
+      "summary": "Public work page with hero, editorial section sections.",
+      "discoveredFrom": "https://bleibtgleich.dev/",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Hero",
+          "locate": "Case Velor Dating App Explore Case bleibtgleich'25 Explore Case JDS Explore",
+          "observation": "Exposes 1 recorded controls. A rendered group arranges content in columns.",
+          "bestFor": "Introducing the page topic and its first visible action or image",
+          "tags": [
+            "hero",
+            "intro"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440,
+              "innerColumns": 2,
+              "innerDisplay": "grid"
+            }
+          },
+          "controls": [
+            {
+              "label": "Explore",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "region": "main",
+          "type": "Editorial section",
+          "locate": "Case Velor Dating App Case bleibtgleich'25 Case JDS Case Nabil Issa Case Gr",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Presenting a distinct topic within the page",
+          "tags": [
+            "editorial",
+            "work"
+          ],
+          "layout": {
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 4576,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 6408,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 6307,
+          "mobileHeightPx": 7440
+        }
+      }
+    },
+    {
+      "id": "works-insta-gallery",
+      "type": "resources",
+      "url": "https://bleibtgleich.dev/works/insta-gallery",
+      "title": "bleibtgleich - insta.gallery",
+      "summary": "Public resources page with content grid sections.",
+      "discoveredFrom": "https://bleibtgleich.dev/work",
+      "sections": [
+        {
+          "region": "header",
+          "type": "Navigation",
+          "locate": "Site navigation",
+          "observation": "The visible landmark starts around y=0 px in the inspected viewport.",
+          "bestFor": "Grouping primary destinations and actions",
+          "tags": [
+            "navigation",
+            "header"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 0,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 0,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "main",
+          "type": "Content grid",
+          "locate": "Visual section",
+          "observation": "A rendered group arranges content in columns.",
+          "bestFor": "Arranging related content in measured columns",
+          "tags": [
+            "grid",
+            "layout",
+            "resources"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 1832,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 922,
+              "wrapperWidthPx": 390
+            }
+          }
+        },
+        {
+          "region": "footer",
+          "type": "Footer",
+          "locate": "Site footer",
+          "observation": "The landmark has a page anchor.",
+          "bestFor": "Grouping secondary links and credits",
+          "tags": [
+            "navigation",
+            "footer"
+          ],
+          "layout": {
+            "desktop": {
+              "anchorY": 5325,
+              "wrapperWidthPx": 1440
+            },
+            "mobile": {
+              "anchorY": 7088,
+              "wrapperWidthPx": 390
+            }
+          }
+        }
+      ],
+      "sectionReview": {
+        "reviewedOn": "2026-12-08",
+        "depth": {
+          "desktopHeightPx": 7055,
+          "mobileHeightPx": 8120
+        }
+      }
+    }
+  ],
+  "publicReview": {
+    "reviewedOn": "2026-12-08",
+    "phases": {
+      "primary": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://bleibtgleich.dev/",
+            "type": "showcase",
+            "outcome": "verified",
+            "pageId": "primary"
+          }
+        ]
+      },
+      "existing": {
+        "discovered": 0,
+        "attempts": []
+      },
+      "linked": {
+        "discovered": 3,
+        "attempts": [
+          {
+            "url": "https://bleibtgleich.dev/work",
+            "type": "work",
+            "outcome": "verified",
+            "pageId": "work"
+          },
+          {
+            "url": "https://bleibtgleich.dev/contact",
+            "type": "contact",
+            "outcome": "no-visible-content"
+          },
+          {
+            "url": "https://bleibtgleich.dev/archive",
+            "type": "content",
+            "outcome": "no-visible-content"
+          }
+        ]
+      },
+      "deeper": {
+        "discovered": 1,
+        "attempts": [
+          {
+            "url": "https://bleibtgleich.dev/works/insta-gallery",
+            "type": "resources",
+            "outcome": "verified",
+            "pageId": "works-insta-gallery"
+          }
+        ]
+      }
+    }
+  }
 }
